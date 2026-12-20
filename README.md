@@ -10,6 +10,7 @@
 | Isle of the Dead (rooms) | `/isledead/` | `build_isledead.py` |
 | Isle of the Dead (in-game survey) | `/isledead/survey/` | walked in game; data from Mudlet |
 | Labyrinth (in-game survey) | `/labyrinth/` | all 92 rooms walked in game; descriptions, flags, secret doors, monsters |
+| Seren (in-game survey) | `/seren/` | 173 rooms in two areas (Seren and Seren temple); 172 walked in game with descriptions, flags, secret door and monsters; `well_room` unsurveyed |
 
 Interactive maps of [DikuMUD III](https://github.com/Seifert69/DikuMUD3) (Valhalla MUD) and [DikuMUD II](https://github.com/Seifert69/DikuMUD2).
 
