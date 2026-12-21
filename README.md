@@ -15,6 +15,7 @@
 | Northern Mountains, zone `mount` (in-game survey) | `/mount/` | picture map in the Urland style with a right info bar: 116 rooms in eight panels (every room surveyed in game), click a room for its description, flags and monsters |
 | Great Divide, zone `split` (in-game survey and DOT) | `/split/` | picture map in the Urland style with a right info bar: 110 rooms in six panels (every room surveyed in game), click a room for its description, flags and monsters; lake exits that need a boat are listed in the rooms |
 | Skaven Caves, zone `skaven` (in-game survey, no DOT) | `/skaven/` | picture map in the Urland style with a right info bar: 54 rooms on two levels, every room and every exit surveyed in game with `wstat room` and `look`; click a room for its description, flags and monsters |
+| Akaren Keep, zone `akaren` (in-game survey, no DOT) | `/akaren/` | picture map in the Urland style with a right info bar: 80 rooms in two panels (mountain trail and the keep), every room and every exit surveyed in game, closed doors opened with `open`; click a room for its description, flags and monsters |
 | The North overview (Great Divide, Northern Mountains, Arctic) | `/overview/` | schematic of how the three zones interconnect, areas sized by room count |
 
 Interactive maps of [DikuMUD III](https://github.com/Seifert69/DikuMUD3) (Valhalla MUD) and [DikuMUD II](https://github.com/Seifert69/DikuMUD2).
