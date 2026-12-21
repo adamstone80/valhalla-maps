@@ -6,12 +6,12 @@
 :root{--paper:#e9ecdf;--sheet:#f4f6ee;--ink:#1f2a24;--soft:#56645b;--rule:#b9c2b0;--street:#2f5d4a;--grass:#cfe2a8;--tuft:#9fbf72;--fd:"IM Fell English SC","Iowan Old Style",Georgia,serif;--fb:"Segoe UI",system-ui,sans-serif}
 @media(prefers-color-scheme:dark){:root{--paper:#121815;--sheet:#18201c;--ink:#dfe6d8;--soft:#97a597;--rule:#2e3a33;--street:#6fb497;color-scheme:dark}}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 var(--fb)}
-main{max-width:1000px;margin:0 auto;padding:24px 16px 48px}a{color:var(--street)}
+main{max-width:1380px;margin:0 auto;padding:24px 16px 48px}a{color:var(--street)}
 h1{font:400 2.2rem var(--fd);margin:8px 0 4px}h2{font:400 1.5rem var(--fd);margin:28px 0 6px}.sub{color:var(--soft);margin:0 0 18px}
 .map{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:6px;background:var(--sheet)}
 .ttl{font:400 30px var(--fd);fill:#f3e6c6;letter-spacing:1px}.tag text{font:700 11px var(--fb);fill:#fff}.exit{font:700 12px var(--fb);fill:#3a2e1c;paint-order:stroke;stroke:#ffffffaa;stroke-width:3}
 .sec{font:800 13px var(--fb);fill:#a3341f;pointer-events:none}.room{cursor:pointer}.room:hover rect,.room:focus rect,.room.on rect{stroke:#c0392b;stroke-width:3.5}
-#info{margin-top:14px;padding:12px 14px;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);font-size:.95rem}#info h3{margin:0;font:400 1.3rem var(--fd)}
+.lay{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:16px;align-items:start}.maps{min-width:0}#side{position:sticky;top:12px;max-height:calc(100vh - 24px);overflow:auto;padding:12px 14px;border:1px solid var(--rule);border-radius:6px;background:var(--sheet);font-size:.95rem}#info{margin-top:12px}#q{width:100%;padding:6px 9px;border:1px solid var(--rule);border-radius:6px;background:var(--paper);color:var(--ink);font:inherit;font-size:.9rem}#hits{margin-top:4px}.note{font-size:.85rem;color:var(--soft);margin-top:8px}code{background:var(--paper);padding:1px 5px;border-radius:4px}.chip.go{cursor:pointer}.chip.go:hover{border-color:var(--street)}@media(max-width:860px){.lay{grid-template-columns:1fr}#side{position:sticky;top:0;bottom:auto;max-height:42vh;z-index:5}}#info h3{margin:0;font:400 1.3rem var(--fd)}
 .k{color:var(--soft);font-size:.8rem;margin-top:8px}.chip{display:inline-block;margin:2px 4px 0 0;padding:1px 8px;border:1px solid var(--rule);border-radius:9px;font-size:.85rem}
 footer{margin-top:20px;color:var(--soft);font-size:.9rem}
 </style></head><body><svg width="0" height="0" style="position:absolute"><defs><pattern id="grass" width="44" height="44" patternUnits="userSpaceOnUse"><rect width="44" height="44" fill="var(--grass)"/><path d="M8 14l1-6 1 6M11 14l1-5 1 5M30 36l1-6 1 6M33 36l1-5 1 5" stroke="var(--tuft)" fill="none"/></pattern><pattern id="p_etz" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#4f8a4a"/><circle cx="4" cy="4" r="1.6" fill="#0003"/><circle cx="12" cy="11" r="1.6" fill="#0003"/></pattern><pattern id="p_road" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#cdb994"/><circle cx="4" cy="5" r="2.2" fill="none" stroke="#0002"/><circle cx="12" cy="12" r="1.6" fill="#0002"/></pattern><pattern id="p_store" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#b0744a"/><path d="M0 8h16M8 0v8M3 8v8" stroke="#0003"/></pattern><pattern id="p_path" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#d9c7a1"/><circle cx="4" cy="5" r="2.2" fill="none" stroke="#0002"/><circle cx="12" cy="12" r="1.6" fill="#0002"/></pattern><pattern id="p_fw" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#a7d37f"/><path d="M4 12l1-5 1 5M11 6l1-4 1 4" stroke="#0003" fill="none"/></pattern><pattern id="p_fe" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#b9db86"/><path d="M4 12l1-5 1 5M11 6l1-4 1 4" stroke="#0003" fill="none"/></pattern><pattern id="p_forest" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#3f8a4f"/><path d="M5 12l3-7 3 7z" fill="#0002"/></pattern><pattern id="p_extra" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#2f5f45"/><circle cx="4" cy="4" r="1.6" fill="#0003"/><circle cx="12" cy="11" r="1.6" fill="#0003"/></pattern><pattern id="p_lake" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#7fb2e0"/><path d="M1 6q3-3 6 0t6 0M3 13q3-3 6 0t6 0" stroke="#fff6" fill="none"/></pattern><pattern id="p_temple" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#d8d2c4"/><path d="M0 0h16v16H0zM0 8h16M8 0v8M4 8v8" stroke="#0002" fill="none"/></pattern><pattern id="p_stable" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#d7a55e"/><path d="M2 3l5 3M9 10l5 3M10 2l4 2M2 11l4 3" stroke="#0003"/></pattern><pattern id="p_wing" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#c6b3dd"/><path d="M0 0h16v16H0zM0 8h16M8 0v8M4 8v8" stroke="#0002" fill="none"/></pattern><pattern id="p_wall" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#a9a597"/><path d="M0 0h16v16H0zM0 8h16M8 0v8M4 8v8" stroke="#0002" fill="none"/></pattern><pattern id="p_loft" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#c99050"/><path d="M2 3l5 3M9 10l5 3M10 2l4 2M2 11l4 3" stroke="#0003"/></pattern><pattern id="p_lone" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#c9c9c9"/><circle cx="4" cy="4" r="1.6" fill="#0003"/><circle cx="12" cy="11" r="1.6" fill="#0003"/></pattern></defs></svg>
@@ -19,6 +19,7 @@ footer{margin-top:20px;color:var(--soft);font-size:.9rem}
 <a href="../">&larr; Valhalla Maps</a>
 <h1>Valley of Serenity and Temple of Serenity</h1>
 <p class="sub">The valley south of the Etz-Nab woods: the Old Road, the fields, the Forest of Serenity, the Lake of Remembrance and the Temple of Odin. 173 rooms, 172 walked in game. Click a room for its description.</p>
+<div class="lay"><div class="maps">
 <svg viewBox="0 0 934 1852" class="map" role="img" aria-label="Valley of Serenity"><rect width="100%" height="100%" fill="url(#grass)"/>
 <g transform="translate(467 44)"><rect x="-130" y="-28" width="260" height="54" rx="10" fill="#4a3826" stroke="#e8d9b5" stroke-width="3"/><text text-anchor="middle" y="11" class="ttl">Valley of Serenity</text></g>
 <rect x="434" y="114" width="66" height="70" fill="#2f5d2c"/>
@@ -516,7 +517,7 @@ footer{margin-top:20px;color:var(--soft);font-size:.9rem}
 <text x="541" y="1780" text-anchor="middle" class="sec">?</text>
 </g>
 </svg>
-<div id="info"><b>Click a room.</b> ▲ ▼ mark stairs up and down, <b>S</b> a secret door, <b>?</b> a room that could not be visited. The lake needs a boat. The cottage cellar (the Dreamroom) is down from the Dreamweaver's Cottage; the Tower of the Oracle has an upper room.</div>
+
 <h2>Temple of Serenity</h2>
 <svg viewBox="0 0 786 1038" class="map" role="img" aria-label="Temple of Serenity"><rect width="100%" height="100%" fill="url(#grass)"/>
 <g transform="translate(393 44)"><rect x="-194" y="-28" width="388" height="54" rx="10" fill="#4a3826" stroke="#e8d9b5" stroke-width="3"/><text text-anchor="middle" y="11" class="ttl">Temple of Serenity</text></g>
@@ -946,6 +947,11 @@ footer{margin-top:20px;color:var(--soft);font-size:.9rem}
 <path d="M91,518 l6,7 l6,-7z" fill="#5c4c30"/>
 </g>
 </svg>
+</div>
+<aside id="side"><input id="q" placeholder="Find a room (name or id)" autocomplete="off"><div id="hits"></div>
+<div id="info"><h3>Valley of Serenity and Temple of Serenity</h3><div class="note">Click a room on the map for its description, exits, flags and monsters. Exits are clickable. ▲ ▼ mark stairs up and down, <b>S</b> a secret door, <b>?</b> a room that could not be visited. The lake needs a boat. The cottage cellar (the Dreamroom) is down from the Dreamweaver's Cottage; the Tower of the Oracle has an upper room.</div>
+<div class="k">Entry</div>From the Labyrinth, <code>path1</code> west leads to <code>etzcon1</code>, the top of the valley.
+<div class="k">Exits to other zones</div><span class="chip">etzcon1 north → Etz-Nab Woods</span><span class="chip">etzcon1 east → Labyrinth (path1)</span><span class="chip">field12 north → Vendetta</span></div></aside></div>
 <footer>A picture map: each box is a room; every exit runs straight in its own direction. Walked room by room in game on 21 Dec 2026. Unofficial fan map; the game itself is the final word.</footer>
 </main>
 <script>
@@ -954,7 +960,14 @@ const F={n:"north",s:"south",e:"east",w:"west",u:"up",d:"down"},esc=s=>String(s)
 const info=document.getElementById("info");let on=null;
 function show(id){const r=S[id]||{t:id.split("@")[0]+" (not visited)",d:"No exit leads here and the game would not let the test character in.",f:[],m:[],h:[]};
  document.querySelectorAll(".room.on").forEach(e=>e.classList.remove("on"));document.querySelectorAll(`.room[data-id="${id}"]`).forEach(e=>e.classList.add("on"));
- const ex=(X[id]||[]).map(([d,b])=>`<span class="chip">${F[d]} → ${esc(b.endsWith(id.slice(id.indexOf("@")))?(S[b]||{t:b}).t:b)}</span>`).join("")||"none";
+ const ex=(X[id]||[]).map(([d,b])=>`<span class="chip go" data-go="${esc(b)}">${F[d]} → ${esc(b.endsWith(id.slice(id.indexOf("@")))?(S[b]||{t:b}).t:b)}</span>`).join("")||"none";
  info.innerHTML=`<h3>${esc(r.t)}</h3><div class="k">${esc(id)}</div>${r.d?`<p style="margin:6px 0">${esc(r.d)}</p>`:""}<div class="k">Exits</div>${ex}${r.h.length?`<div class="k">Secret door</div>${r.h.map(d=>`<span class="chip">${F[d]}: search, then open</span>`).join("")}`:""}${r.f.length?`<div class="k">Room flags</div>${r.f.map(f=>`<span class="chip">${esc(f)}</span>`).join("")}`:""}${r.m.length?`<div class="k">Seen here</div>${r.m.map(m=>`<div>${esc(m)}</div>`).join("")}`:""}`;}
-document.querySelectorAll(".room").forEach(g=>{g.addEventListener("click",()=>{show(g.dataset.id);if(!g.closest("svg").isSameNode(document.querySelector(".map")))info.scrollIntoView({block:"nearest"})});g.addEventListener("keydown",e=>{if(e.key==="Enter")show(g.dataset.id)})});
+document.querySelectorAll(".room").forEach(g=>{g.addEventListener("click",()=>show(g.dataset.id));g.addEventListener("keydown",e=>{if(e.key==="Enter")show(g.dataset.id)})});
+function goTo(id){const e=document.querySelector(`.room[data-id="${id}"]`);if(!e)return;show(id);e.scrollIntoView({block:"center",behavior:"smooth"})}
+info.addEventListener("click",e=>{const c=e.target.closest("[data-go]");if(c)goTo(c.dataset.go)});
+const q=document.getElementById("q"),hits=document.getElementById("hits");
+q.addEventListener("input",()=>{const v=q.value.trim().toLowerCase();hits.innerHTML="";if(v.length<2)return;
+ const m=Object.keys(S).filter(id=>id.toLowerCase().includes(v)||(S[id].t||"").toLowerCase().includes(v)).slice(0,12);
+ hits.innerHTML=m.map(id=>`<span class="chip go" data-go="${esc(id)}">${esc(S[id].t)}</span>`).join("")||"<div class=note>No match</div>"});
+hits.addEventListener("click",e=>{const c=e.target.closest("[data-go]");if(c)goTo(c.dataset.go)});
 </script></body></html>
