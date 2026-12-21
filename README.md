@@ -13,6 +13,7 @@
 | Valley of Serenity and Temple of Serenity (in-game survey) | `/seren/` | picture map in the Urland style: 173 rooms (172 walked in game) on a straight grid, click a room for its description, flags and monsters |
 | Arctic Outpost, Barren Islands and The Northern Light, zones `arctic`, `arcisle`, `arctship` (in-game survey) | `/arctic/` | picture map in the Urland style with a right info bar: 138 rooms (126 walked, 12 entered with goto) on straight grids, click a room for its description, flags and monsters |
 | Northern Mountains, zone `mount` (in-game survey) | `/mount/` | picture map in the Urland style with a right info bar: 116 rooms in eight panels (every room surveyed in game), click a room for its description, flags and monsters |
+| Great Divide, zone `split` (in-game survey and DOT) | `/split/` | picture map in the Urland style with a right info bar: 110 rooms in six panels (every room surveyed in game), click a room for its description, flags and monsters; lake exits that need a boat are listed in the rooms |
 
 Interactive maps of [DikuMUD III](https://github.com/Seifert69/DikuMUD3) (Valhalla MUD) and [DikuMUD II](https://github.com/Seifert69/DikuMUD2).
 
