@@ -53,6 +53,32 @@ for k, i in ix.items():
     R[k]["x"], R[k]["y"] = round(float(res.x[i])), round(float(res.x[N + i]))
 for r in D["rooms"]:
     r.pop("hunt", None); r.pop("why", None)
+# parts of a zone that only join through another zone have no fixed position: set them side by side
+adj = {k: set() for k in R}
+for r in R.values():
+    for t in r["ex"].values():
+        if t in R: adj[r["id"]].add(t); adj[t].add(r["id"])
+parts, seen = [], set()
+for k in R:
+    if k in seen: continue
+    part, todo = [], [k]; seen.add(k)
+    while todo:
+        a = todo.pop(); part.append(R[a])
+        for b in adj[a] - seen: seen.add(b); todo.append(b)
+    parts.append(part)
+if len(parts) > 1:
+    parts.sort(key=len, reverse=True)
+    edge, mid = None, None
+    for p in parts:
+        lo, hi = min(r["x"] for r in p), max(r["x"] for r in p)
+        cy = (min(r["y"] for r in p) + max(r["y"] for r in p)) // 2
+        if edge is None: edge, mid = hi, cy; continue
+        dx, dy = edge + 3 - lo, mid - cy
+        for r in p: r["x"] += dx; r["y"] += dy
+        edge = hi + dx
+if not any(r["x2"] or r["y2"] for r in D["rooms"]):  # no survey grid: the 2D view uses this layout
+    for r in D["rooms"]:
+        r["x2"], r["y2"] = r["x"], r["y"]
 
 # checks: unique positions, vertical stairs, straight directed exits, crossings
 assert len({(r["x"], r["y"], r["z"]) for r in R.values()}) == N, "two rooms share a spot"

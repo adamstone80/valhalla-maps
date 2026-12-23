@@ -66,8 +66,9 @@ function draw(){
     for(const [d,dest] of Object.entries(r.out)){ if(d==='u')continue; const v={n:[0,-1],s:[0,1],e:[1,0],w:[-1,0]}[d]; if(!v)continue;
       el('line',{x1:v[0]*BOX/2,y1:v[1]*BOX/2,x2:v[0]*S*0.5,y2:v[1]*S*0.5,stroke:'#ff5fd2','stroke-width':2.4,'stroke-dasharray':'3 3'},g);
       el('circle',{cx:v[0]*S*0.5,cy:v[1]*S*0.5,r:3.2,fill:'#ff5fd2'},g)}
+    if(r.sign){const t=el('text',{x:0,y:-BOX/2-5,'text-anchor':'middle',class:'rname'},g);t.style.fill='#ff8fe0';t.textContent='→ '+r.sign}
     if(names()){const t=el('text',{x:0,y:BOX/2+9,'text-anchor':'middle',class:'rname'},g);t.textContent=r.name.length>22?r.name.slice(0,21)+'…':r.name}
-    g.addEventListener('click',e=>{e.stopPropagation();onSelect(r.id)});
+    g.addEventListener('click',e=>{e.stopPropagation();if(!dragged)onSelect(r.id)});
     g.addEventListener('mousemove',e=>tip.show(e,r));g.addEventListener('mouseleave',()=>tipEl.style.display='none');
   });
   mark();
@@ -81,13 +82,13 @@ function fit(){const L=rooms.filter(r=>r.z===level);const xs=L.map(X),ys=L.map(Y
 function zoom(f,cx,cy){cx=cx??vb.x+vb.w/2;cy=cy??vb.y+vb.h/2;vb.x=cx-(cx-vb.x)*f;vb.y=cy-(cy-vb.y)*f;vb.w*=f;vb.h*=f;setVB()}
 svg.addEventListener('wheel',e=>{e.preventDefault();const p=pt(e);zoom(e.deltaY>0?1.12:1/1.12,p.x,p.y)},{passive:false});
 function pt(e){const b=svg.getBoundingClientRect();return{x:vb.x+(e.clientX-b.left)/b.width*vb.w,y:vb.y+(e.clientY-b.top)/b.height*vb.h}}
-let drag=null; const touches=new Map(); let pinch=0;
+let drag=null, dragged=false; const touches=new Map(); let pinch=0;
 svg.addEventListener('pointerdown',e=>touches.set(e.pointerId,e));
 for(const n of['pointerup','pointercancel'])window.addEventListener(n,e=>{touches.delete(e.pointerId);pinch=0});
 svg.addEventListener('pointermove',e=>{if(!touches.has(e.pointerId))return;touches.set(e.pointerId,e);if(touches.size!==2)return;drag=null;const [p,q]=[...touches.values()],d=Math.hypot(p.clientX-q.clientX,p.clientY-q.clientY);if(pinch){const m=pt({clientX:(p.clientX+q.clientX)/2,clientY:(p.clientY+q.clientY)/2});zoom(pinch/d,m.x,m.y)}pinch=d});
 svg.addEventListener('pointerdown',e=>{drag={x:e.clientX,y:e.clientY,vx:vb.x,vy:vb.y,moved:false};svg.classList.add('drag')});
 window.addEventListener('pointermove',e=>{if(!drag)return;const b=svg.getBoundingClientRect();const dx=(e.clientX-drag.x)/b.width*vb.w,dy=(e.clientY-drag.y)/b.height*vb.h;if(Math.abs(e.clientX-drag.x)+Math.abs(e.clientY-drag.y)>3)drag.moved=true;vb.x=drag.vx-dx;vb.y=drag.vy-dy;setVB()});
-window.addEventListener('pointerup',()=>{drag=null;svg.classList.remove('drag')});
+window.addEventListener('pointerup',()=>{dragged=!!drag?.moved;drag=null;svg.classList.remove('drag')});
 function mark(){svg.querySelectorAll('.room').forEach(g=>{g.classList.toggle('sel',g.dataset.id===getSel());g.classList.toggle('dim',!match(R[g.dataset.id]))})}
 return{
   show(){draw(); if(!fitted){fitted=true;fit()}},
