@@ -57,8 +57,9 @@ for r in D["rooms"]:
     r.pop("hunt", None); r.pop("why", None)
 # a room whose exits are all bent has no constraint: set it just below the middle of its neighbours
 for r in R.values():
-    free = all((r["short"], d) in BENT or (R[t]["short"], {"n": "s", "s": "n", "e": "w", "w": "e"}.get(d, d)) in BENT
-               for d, t in r["ex"].items() if t in R)
+    out = all((r["short"], d) in BENT for d, t in r["ex"].items() if t in R)
+    into = all((o["short"], d) in BENT for o in R.values() for d, t in o["ex"].items() if t == r["id"])
+    free = out and into  # a straight exit in or out already fixes its place
     nb = [R[t] for t in r["ex"].values() if t in R]
     if free and nb:
         r["x"] = round(sum(o["x"] for o in nb) / len(nb)); r["y"] = min(o["y"] for o in nb) - 1
