@@ -2,7 +2,7 @@
 export function make2D({D,svg,tabs,onSelect,getSel,match,names,tip}){
 const S=46, BOX=30, rooms=D.rooms, R={}; rooms.forEach(r=>R[r.id]=r);
 const LEVELS=(D.levels||[{z:0,name:"Surface"},{z:-1,name:"Below ground"},{z:1,name:"Above"}]).filter(l=>rooms.some(r=>r.z===l.z));
-let level=(LEVELS.find(l=>l.z===0)||LEVELS[0]).z, fitted=false;
+let level=(LEVELS.find(l=>l.z===0)||LEVELS[0]).z, fitted=false, focused=false;
 const NS="http://www.w3.org/2000/svg";
 function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
 LEVELS.forEach(l=>{const b=document.createElement('button');b.className='tab';b.dataset.z=l.z;b.textContent=l.name+' ('+rooms.filter(r=>r.z===l.z).length+')';b.onclick=()=>setLevel(l.z);tabs.appendChild(b)});
@@ -93,6 +93,8 @@ function mark(){svg.querySelectorAll('.room').forEach(g=>{g.classList.toggle('se
 return{
   show(){draw(); if(!fitted){fitted=true;fit()}},
   redraw:draw, mark, fit, zoom,
+  // centre on one room, close enough to read its neighbours; only until the reader has moved the map
+  focus(r){if(focused)return; focused=true; if(r.z!==level)setLevel(r.z); const k=svg.clientWidth/svg.clientHeight||1.5, w=S*(k<1?4.5:8.5); vb={x:X(r)-w/2,y:Y(r)-w/k/2,w,h:w/k}; setVB()},
   goTo(r,centre){if(r.z!==level){setLevel(r.z)}else mark(); if(centre){vb.x=X(r)-vb.w/2;vb.y=Y(r)-vb.h/2;setVB()}},
   reset(){fitted=false}
 }}

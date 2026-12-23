@@ -11,8 +11,8 @@ BACK = {"n": "s", "s": "n", "e": "w", "w": "e", "u": "d", "d": "u", "ne": "sw", 
 REGIONS = {
     "Udgaard Streets": ["#c9a46a", "The square, the village road and the path to Ben's trading post."],
     "Udgaard Shops": ["#d8905a", "Shops, the bank, the post office and records."],
-    "Udgaard Temple": ["#e8d8a0", "Temple of Odin, healing centre, crypt and newbie rooms."],
-    "Guards & Jail": ["#8f9ab8", "The guard office and the jail. Do not cause trouble here."],
+    "Udgaard Temple": ["#e8d8a0", "Temple of Odin, healing centre, donation room and crypt."],
+    "Guards & Jail": ["#8f9ab8", "The guard office. The captain stops you going further."],
     "The Chicken's Rest": ["#b9774a", "The inn and the back rooms where teachers wait."],
     "Udgaard Market": ["#d8c25a", "Small stalls south of the square."],
     "Watchtowers": ["#7fa86a", "Three wooden towers at the edges of the village."],
@@ -47,6 +47,20 @@ while todo:  # walk every link, both ways, so one-way rooms get a depth too
         if b in ids and b not in z: z[b] = z[a] + {"u": 1, "d": -1}.get(d, 0); todo.append(b)
 assert set(z) == set(ids), set(ids) - set(z)
 
+# Only rooms a player can walk (or swim, or climb) to from the square are drawn. Checked in game on
+# 24 December 2026: there is no way north from the village road into the Moot Hall (the hall's door only
+# leads out), and the captain stops anyone going south from the guard office to the jail.
+STOPPED = {("accuse_room@udgaard", "s")}
+walk = ["square@udgaard"]; reach = set(walk)
+while walk:
+    a = walk.pop()
+    for d, b in dot.get(a, {}).items():
+        if (a, d) not in STOPPED and b in ids and b not in reach: reach.add(b); walk.append(b)
+hidden_ids = set(ids) - reach
+ids = [i for i in ids if i in reach]
+dot = {a: {d: b for d, b in v.items() if b not in hidden_ids} for a, v in dot.items() if a not in hidden_ids}
+print("left out, no player access:", len(hidden_ids), sorted(i.split("@")[0] for i in hidden_ids))
+
 rooms = []
 def add(i, reg, depth, ex, **extra):
     r = D["rooms"][i]
@@ -64,12 +78,14 @@ for i in ids:
         if t.endswith("@udgaard") or any(r["id"] == t for r in rooms): continue
         back = {BACK[d]: i} if BACK[d] in D["rooms"][t]["listed"] else {}
         add(t, "Beyond: Udgaard", z[i] + {"u": 1, "d": -1}.get(d, 0), back, sign=ZONES[t.split("@")[1]])
+used = {r["region"] for r in rooms}
+REGIONS = {k: v for k, v in REGIONS.items() if k in used}
 levels = [{"z": 1, "name": "Upstairs & towers"}, {"z": 0, "name": "Village"}, {"z": -1, "name": "Below"}]
 with tempfile.TemporaryDirectory() as tmp:
-    json.dump({"rooms": rooms, "levels": levels, "regions": {k: {"c": c, "note": n} for k, (c, n) in REGIONS.items()}},
+    json.dump({"rooms": rooms, "levels": levels, "focus": "square@udgaard", "regions": {k: {"c": c, "note": n} for k, (c, n) in REGIONS.items()}},
               open(f"{tmp}/map.json", "w"), ensure_ascii=False)
     bent = [a for b in D["bent"] for a in ("--bent", b)] + [a for b in D.get("stretch", []) for a in ("--stretch", b)]
     subprocess.run([sys.executable, f"{HERE}/tools/map3d/scripts/build_3d.py", f"{tmp}/map.json", f"{HERE}/udgaard/index.html",
-                    "--keep", "--zone", "Village of Udgaard", "--short", "Udgaard", "--subtitle", "Square, market, watchtowers and the Moot Hall", *bent,
+                    "--keep", "--zone", "Village of Udgaard", "--short", "Udgaard", "--subtitle", "Square, shops, market, river and watchtowers", *bent,
                     "--note", "Unofficial fan map from an in-game survey of 24 December 2026, during Yule. Monsters and decorations change. The game is the final word."],
                    check=True, env={**os.environ, "NODE_DIR": HERE})

@@ -149,7 +149,7 @@ map2=make2D({D,svg:$('map2'),tabs:$('tabs'),onSelect:id=>openRoom(id)||select(id
 function setMode(m){mode=m==='3d'&&!noGL?'3d':'2d'; document.body.classList.toggle('m2',mode==='2d');
   for(const b of document.querySelectorAll('[data-mode]')){const on=b.dataset.mode===mode;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
   $('tip').style.display='none'; try{history.replaceState(null,'',mode==='2d'?'#2d':location.pathname+location.search)}catch{}
-  if(mode==='2d'){map2.show(); if(sel)map2.goTo(R[sel],true)}else{resize();build()}
+  if(mode==='2d'){map2.show(); if(sel)map2.goTo(R[sel],true);else if(R[D.focus])map2.focus(R[D.focus])}else{resize();build()}
   if(sel)renderPanel(R[sel]);else intro()}
 for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>setMode(b.dataset.mode);
 if(noGL){const b=document.querySelector('[data-mode="3d"]');b.disabled=true;b.title='3D needs WebGL, which this browser does not offer'}
@@ -175,4 +175,5 @@ function frame(now=0){requestAnimationFrame(frame);
   renderer.render(scene,cam); $('needle').style.transform=`rotate(${ctl.getAzimuthalAngle()}rad)`;}
 function showRoom(id){select(id,true); if(mode==='2d')map2.zoom(.45)}
 resize(); build(); setMode(mode); cam.position.set(20,60,70); home(false); fly.t0=-1e9; frame();
+if(!R[startRoom]&&R[D.focus]){ if(mode==='2d')map2.focus(R[D.focus]); else{const p=pos(R[D.focus]);ctl.target.copy(p);cam.position.copy(p).add(new THREE.Vector3(.25,.75,.85).setLength(15));fly=null;need()} }
 if(R[startRoom]){showRoom(startRoom); $('mapwrap').scrollIntoView({block:'nearest'})}
