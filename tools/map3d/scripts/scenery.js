@@ -106,7 +106,7 @@ export function scenery(r){
       if(r.short==='rn_0006'){bone(.3,.45);bone(-.35,.4);skull(.5,-.4);skull(-.45,-.45);skull(.15,.55)}
       if(R()<.5)deadTree(...spot(R(0,4)|0),.6,0x2c2018)}
     break;
-  default: // Sanctuary, underground
+  case 'Sanctuary (underground)':
     if(name.includes('lake')){W('box',0x2a78a8,0,.012,-.25,1.84,.02,1.3);W('box',0xa8e0ff,0,.42,-.82,.6,.8,.05);for(const x of[-.6,.6])rock(x,-.7,.55,0x4a4660);for(let i=0;i<5;i++)rock(R(-.8,.8),R(.45,.75),.12);fog(1,'#a0d8ff',.2);break}
     walls(0x5c5470,.5);
     for(let i=0;i<6;i++)Gl('ball',0x80ffc8,R(-.8,.8),R(.3,.52),-.8,.06,.04,.05);
@@ -120,6 +120,9 @@ export function scenery(r){
     else if(name.includes('barracks')){for(const x of[-.55,0,.55]){S('box',0x6a4628,x,.08,-.45,.32,.16,.62);S('box',0xa8a0b8,x,.18,-.45,.28,.05,.56)}flame(.7,.4,.5)}
     else if(name.includes('jail')){for(let i=-7;i<=7;i++)S('cyl',0x22222a,i*.11,.28,-.1,.03,.56,.03);S('box',0x22222a,0,.56,-.1,1.6,.04,.04)}
     else{flame(-.66,.42,-.62);flame(.66,.42,-.62);for(const x of[-.7,.7])pillar(x,.55,.5,0x7a7290)}
+    break;
+  default: // a region with no theme yet: scattered rocks, to be replaced by a themed case
+    for(let i=0;i<4;i++){const [x,z]=spot(i);rock(x,z,R(.08,.2))}
   }
   const join=a=>a.length?mergeGeometries(a):null, out={solid:join(solid),glow:join(glow),water:join(water),mist,flames};
   for(const a of[solid,glow,water])a.forEach(g=>g.dispose());
@@ -135,7 +138,7 @@ const GROUND={'The Marsh':['#1d2b22',['#2f4630','#14201c','#3a4a2a'],'blot'],'Th
 const cache={};
 export function ground(region,sand){
   const key=region+(sand?'s':''); if(cache[key])return cache[key];
-  const [base,cols,style]=sand?['#17151a',['#242026','#0c0b0e','#322c32'],'blot']:GROUND[region], R=rng(key);
+  const [base,cols,style]=sand?['#17151a',['#242026','#0c0b0e','#322c32'],'blot']:GROUND[region]||['#3a3d48',['#484c5a','#2c2f38','#555a6a'],'blot'], R=rng(key);
   const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.fillStyle=base;x.fillRect(0,0,128,128);
   if(style==='flag'||style==='cobble'){const n=style==='flag'?4:7,s=128/n;for(let i=0;i<n;i++)for(let j=0;j<n;j++){x.fillStyle=cols[R(0,3)|0];x.beginPath();x.roundRect(i*s+1.5+(style==='cobble'&&j%2?s/3:0),j*s+1.5,s-3,s-3,style==='cobble'?s/2.5:3);x.fill()}}
   else{for(let i=0;i<420;i++){x.fillStyle=cols[R(0,3)|0];x.globalAlpha=R(.3,.9);x.beginPath();x.ellipse(R(0,128),R(0,128),R(1,6),R(1,4),R(0,3),0,7);x.fill()}

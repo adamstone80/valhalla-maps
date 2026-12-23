@@ -7,9 +7,7 @@
 | World (every zone) | `/world/` | `world.py` |
 | Midgaard (rooms) | `/midgaard/` | `build.py` |
 | Xiyang (rooms) | `/xiyang/` | `build_xiyang.py` |
-| Isle of the Dead (rooms) | `/isledead/` | `build_isledead.py` |
-| Isle of the Dead (in-game survey) | `/isledead/survey/` | walked in game; data from Mudlet |
-| Isle of the Dead (3D) | `/isledead/3d/` | rotatable 3D map of the survey data, with vertical stairs and region scenery; `build_isle3d.py` (needs scipy, and `npm i three esbuild` in the repo root) |
+| Isle of the Dead (in-game survey) | `/isledead/` | 3D and 2D views of the survey in `isledead/data.json`; `build_isle3d.py` (needs scipy, and `npm i three esbuild` in the repo root) |
 | Labyrinth (in-game survey) | `/labyrinth/` | all 92 rooms walked in game; descriptions, flags, secret doors, monsters |
 | Valley of Serenity and Temple of Serenity (in-game survey) | `/seren/` | picture map in the Urland style: 173 rooms (172 walked in game) on a straight grid, click a room for its description, flags and monsters |
 | Arctic Outpost, Barren Islands and The Northern Light, zones `arctic`, `arcisle`, `arctship` (in-game survey) | `/arctic/` | picture map in the Urland style with a right info bar: 138 rooms (126 walked, 12 entered with goto) on straight grids, click a room for its description, flags and monsters |
@@ -30,12 +28,6 @@ Interactive maps of [DikuMUD III](https://github.com/Seifert69/DikuMUD3) (Valhal
 **Open it:** https://adamstone80.github.io/valhalla-maps/xiyang/
 
 Every room of Xiyang, its harbour and the lands outside, from DikuMUD II's `xiyang`, `xiyang2` and `oxiyang` zones (DikuMUD III's public source doesn't include them). These zones have no map positions, so rooms are laid out from their exits. Built by `python3 build_xiyang.py PATH/TO/DikuMUD3 PATH/TO/DikuMUD2`, which reads the zones with `world.py`'s parser (through DikuMUD III's preprocessor), so both maps read them the same way. Rooms sit on a grid; exits normally span two cells, lines never pass through a room that is not one of their ends, and where the zones' own exits contradict each other (the outer plains and desert are mazes) the exit is tagged in the room's exit list.
-
-## Isle of the Dead room map
-
-**Open it:** https://adamstone80.github.io/valhalla-maps/isledead/
-
-All 100 rooms of the Isle of the Dead, from DikuMUD II's `isledead` zone (DikuMUD III's public source doesn't include it). The zone has no map positions, so rooms are laid out from their exits the way the Xiyang map does it. Built by `python3 build_isledead.py PATH/TO/DikuMUD3 PATH/TO/DikuMUD2`, a copy of `build_xiyang.py` set up for this one zone. The Landing, where the ferry from Deathlink arrives, is the starting room. One room, Ares Chamber, has no exits in or out, so it stands apart on the map.
 
 ## World map: every zone and how they connect
 

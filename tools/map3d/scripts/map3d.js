@@ -1,7 +1,8 @@
 import * as THREE from 'three';
 import {OrbitControls} from 'three/examples/jsm/controls/OrbitControls.js';
-import {scenery,ground,MOOD,BOX,TOP} from './isle3d_scenery.js';
-const D=window.DATA, rooms=D.rooms, R={}; rooms.forEach(r=>R[r.id]=r);
+import {make2D} from './map2d.js';
+import {scenery,ground,MOOD,BOX,TOP} from './scenery.js';
+const D=window.DATA, Z=window.ZONE, rooms=D.rooms, R={}; rooms.forEach(r=>R[r.id]=r);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DIRN={n:"north",s:"south",e:"east",w:"west",u:"up",d:"down"};
@@ -14,7 +15,10 @@ for(const m of [sceneMat,glowMat,waterMat])m.userData.shared=true;
 function soft(color){const c=document.createElement('canvas');c.width=c.height=64;const x=c.getContext('2d'),g=x.createRadialGradient(32,32,0,32,32,32);g.addColorStop(0,color);g.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=g;x.fillRect(0,0,64,64);return soft.c[color]||=new THREE.CanvasTexture(c)}
 soft.c={};const tex=c=>soft.c[c]||soft(c);
 const wrap=$('mapwrap');
-const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true});
+let noGL=false, renderer;
+try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:true,preserveDrawingBuffer:true})}
+catch{noGL=true;renderer={domElement:document.createElement('canvas'),setPixelRatio(){},setSize(){},render(){}}}
+let mode=noGL||location.hash==='#2d'?'2d':'3d', map2;
 renderer.setPixelRatio(Math.min(devicePixelRatio,2)); wrap.prepend(renderer.domElement);
 const scene=new THREE.Scene(), cam=new THREE.PerspectiveCamera(42,1,.5,2000);
 scene.add(new THREE.HemisphereLight(0xffffff,0x4a5270,2.6));
@@ -91,14 +95,15 @@ function home(top){const span=Math.max((Math.max(...xs)-Math.min(...xs))*G,(Math
 const panel=$('panel');
 function chip(ok,yes,no){return `<span class="chip ${ok?'ok':'no'}">${ok?'✓':'✕'} ${ok?yes:no}</span>`}
 function select(id,move=true){sel=id; const r=R[id]; if(!shown[r.z]){shown[r.z]=true; syncLevels()} build(); renderPanel(r);
+  if(mode==='2d'){map2.goTo(r,move);return}
   if(move){const off=cam.position.clone().sub(ctl.target); off.setLength(Math.min(off.length(),20)); flyTo(pos(r),off)}}
 function renderPanel(r){
   const f=r.flags, reg=D.regions[r.region]||{};
   const exits=Object.entries(r.ex).map(([d,t])=>`<li>${DIRN[d]||d} → <a class="ex" data-id="${t}">${esc(R[t]?R[t].name:t)}</a> <span class="rid">${t.split('@')[0]}</span></li>`).join('')
-    +Object.entries(r.out).map(([d,t])=>`<li>${DIRN[d]||d} → <span style="color:#ff8fe0">${esc(t)}</span> <span class="rid">leaves the Isle</span></li>`).join('');
+    +Object.entries(r.out).map(([d,t])=>`<li>${DIRN[d]||d} → <span style="color:#ff8fe0">${esc(t)}</span> <span class="rid">leaves ${esc(Z.short)}</span></li>`).join('');
   const list=(h,a,i)=>a.length?`<div class="sec"><h3>${h}</h3><ul class="plain">${a.map(m=>`<li>${i}${esc(m)}</li>`).join('')}</ul></div>`:'';
   panel.innerHTML=`<h2>${esc(r.name)}</h2><div class="rid">${r.id}</div>
-   <div class="mood" style="--c:${reg.c}">${MOOD[r.region]}</div><button class="btn" id="closer">Look closer</button>
+   <div class="mood" style="--c:${reg.c}">${MOOD[r.region]||esc(reg.note||r.region)}</div>${mode==='3d'?'<button class="btn" id="closer">Look closer</button>':''}
    <div class="sec"><span class="chip info"><span class="sw" style="background:${reg.c}"></span>${r.region}</span><span class="chip info">${LV.find(l=>l.z===r.z).name}</span></div>
    ${r.desc?`<div class="sec"><h3>Description</h3><div class="desc">${esc(r.desc)}</div></div>`:(r.hidden?`<div class="sec hint">Reached by a hidden exit; not surveyed yet.</div>`:'')}
    <div class="sec"><h3>Magic</h3>${f.read?chip(f.tele,'Teleport works','No teleport')+chip(f.summon,'Summon works','No summon')+(f.sacred?'<span class="chip info">✦ Sacred</span>':'')+(f.nomob?'<span class="chip info">Monsters can’t wander in</span>':'')+(f.indoors?'<span class="chip info">Indoors</span>':''):'<span class="hint">Not read.</span>'}</div>
@@ -107,23 +112,37 @@ function renderPanel(r){
    ${list('Monsters seen',r.mobs,'⚔ ')}${list('Sanctuarian guards (never attack)',r.guards,'⛨ ')}${list('Also here',r.items,'')}
    <div class="sec"><h3>Exits</h3><ul class="plain">${exits||'<li class="hint">none</li>'}</ul></div>
    <div class="sec"><h3>${esc(r.region)}</h3><div class="regionnote">${esc(reg.note||'')}</div></div>`;
-  panel.querySelectorAll('a.ex').forEach(a=>a.onclick=()=>select(a.dataset.id)); panel.scrollTop=0; $('closer').onclick=()=>{const az=ctl.getAzimuthalAngle();flyTo(pos(r).add(new THREE.Vector3(0,.4,0)),new THREE.Vector3(Math.sin(az),.62,Math.cos(az)).setLength(5.2))};
+  panel.querySelectorAll('a.ex').forEach(a=>a.onclick=()=>select(a.dataset.id)); panel.scrollTop=0; if($('closer'))$('closer').onclick=()=>{const az=ctl.getAzimuthalAngle();flyTo(pos(r).add(new THREE.Vector3(0,.4,0)),new THREE.Vector3(Math.sin(az),.62,Math.cos(az)).setLength(5.2))};
 }
-function intro(){panel.innerHTML=`<h2>About this map</h2><p class="hint" style="font-size:14px;line-height:1.5">${rooms.length} rooms in three layers. The controls are listed under the map. Click a room for its details. Gold shafts are stairs.</p>
+function intro(){panel.innerHTML=`<h2>About this map</h2><p class="hint" style="font-size:14px;line-height:1.5">${rooms.length} rooms surveyed. ${mode==='3d'?'The layers are stacked, and gold shafts are stairs.':'One level at a time: pick it with the tabs.'} Click a room for its details. The controls are listed under the map.</p>
  <div class="sec"><h3>Regions</h3><div class="legend">${Object.entries(D.regions).map(([k,v])=>`<span><span class="sw" style="background:${v.c}"></span>${k}</span>`).join('')}</div></div>
- <div class="sec"><h3>Symbols</h3><div class="legend"><span>⚔ monsters seen</span><span>⛨ Sanctuarian guards</span><span>☠ boss lair</span><span>✕ dead end</span><span>? not surveyed</span>
- <span><span class="sw" style="background:#e3c27a"></span>stairs</span><span><span class="sw" style="background:#ff5fd2"></span>portal to Deathlink</span><span><span class="sw" style="background:#e0a85a"></span>one-way exit</span><span><span class="sw" style="border:2px solid #ff6b5e"></span>no teleport</span></div></div>`}
+ <div class="sec"><h3>Symbols</h3><div class="legend"><span>⚔ monsters seen</span><span>⛨ Sanctuarian guards</span><span>☠ boss lair</span><span>✕ dead end</span><span>? not surveyed</span><span>▲ ▼ stairs up / down</span>
+ <span><span class="sw" style="background:#e3c27a"></span>stairs</span><span><span class="sw" style="background:#ff5fd2"></span>exit to another zone</span><span><span class="sw" style="background:#e0a85a"></span>one-way exit</span><span><span class="sw" style="border:2px solid #ff6b5e"></span>no teleport</span></div></div>`}
 function syncLevels(){document.querySelectorAll('.lv').forEach(c=>c.checked=shown[c.dataset.z])}
 for(const l of LV){const e=document.createElement('label');e.className='toggle';e.innerHTML=`<input type="checkbox" class="lv" data-z="${l.z}" checked>${l.name} (${rooms.filter(r=>r.z===l.z).length})`;
   e.querySelector('input').onchange=ev=>{shown[l.z]=ev.target.checked;build()}; $('levels').appendChild(e)}
 $('gap').oninput=e=>{gap=+e.target.value;build()};
 $('scene').onchange=e=>{showScene=e.target.checked;build()};
-$('names').onchange=e=>{showNames=e.target.checked;need()};
-$('search').oninput=e=>{query=e.target.value.toLowerCase().trim();build();const m=query&&best(); if(m){if(!shown[m.z]){shown[m.z]=true;syncLevels();build()} const o=cam.position.clone().sub(ctl.target);o.setLength(Math.min(o.length(),45));flyTo(pos(m),o)}};
+$('names').onchange=e=>{showNames=e.target.checked;need();if(mode==='2d')map2.redraw()};
+function goSearch(m){ if(mode==='2d'){map2.goTo(m,false);return}
+  if(!shown[m.z]){shown[m.z]=true;syncLevels();build()} const o=cam.position.clone().sub(ctl.target);o.setLength(Math.min(o.length(),45));flyTo(pos(m),o)}
+$('search').oninput=e=>{query=e.target.value.toLowerCase().trim();build();if(mode==='2d')map2.mark();const m=query&&best();if(m)goSearch(m)};
 $('search').onkeydown=e=>{if(e.key==='Enter'){const m=query&&best();if(m)select(m.id)}};
 $('home').onclick=()=>home(false); $('top').onclick=()=>home(true);
 const zoomBy=f=>{const o=cam.position.clone().sub(ctl.target).multiplyScalar(f);o.clampLength(ctl.minDistance,ctl.maxDistance);cam.position.copy(ctl.target).add(o);need()};
-$('zin').onclick=()=>zoomBy(1/1.25); $('zout').onclick=()=>zoomBy(1.25);
+$('zin').onclick=()=>mode==='2d'?map2.zoom(1/1.25):zoomBy(1/1.25); $('zout').onclick=()=>mode==='2d'?map2.zoom(1.25):zoomBy(1.25); $('zfit').onclick=()=>map2.fit();
+map2=make2D({D,svg:$('map2'),tabs:$('tabs'),onSelect:id=>select(id,false)||map2.mark(),getSel:()=>sel,match,names:()=>showNames,
+  tip:{el:$('tip'),show(e,r){const b=wrap.getBoundingClientRect(),t=$('tip');t.style.display='block';t.style.left=e.clientX-b.left+14+'px';t.style.top=e.clientY-b.top+12+'px';
+    t.innerHTML=`<b>${esc(r.name)}</b><br>${esc(r.region)}`+(r.mobs.length?`<br>⚔ ${esc(r.mobs.join(', '))}`:'')+(r.guards.length?`<br>⛨ ${esc(r.guards.join(', '))}`:'')}}});
+function setMode(m){mode=m==='3d'&&!noGL?'3d':'2d'; document.body.classList.toggle('m2',mode==='2d');
+  for(const b of document.querySelectorAll('[data-mode]')){const on=b.dataset.mode===mode;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}
+  $('tip').style.display='none'; try{history.replaceState(null,'',mode==='2d'?'#2d':location.pathname+location.search)}catch{}
+  if(mode==='2d'){map2.show(); if(sel)map2.goTo(R[sel],true)}else{resize();build()}
+  if(sel)renderPanel(R[sel]);else intro()}
+for(const b of document.querySelectorAll('[data-mode]'))b.onclick=()=>setMode(b.dataset.mode);
+if(noGL){const b=document.querySelector('[data-mode="3d"]');b.disabled=true;b.title='3D needs WebGL, which this browser does not offer'}
+addEventListener('hashchange',()=>setMode(location.hash==='#2d'?'2d':'3d'));
+addEventListener('resize',()=>{if(mode==='2d')map2.fit()});
 const ray=new THREE.Raycaster(), tip=$('tip'); let down=null;
 function pick(e){const b=renderer.domElement.getBoundingClientRect(); ray.setFromCamera({x:(e.clientX-b.left)/b.width*2-1,y:-(e.clientY-b.top)/b.height*2+1},cam); const h=ray.intersectObjects(meshes)[0]; return h&&{r:R[h.object.userData.id],x:e.clientX-b.left,y:e.clientY-b.top}}
 const el=renderer.domElement;
@@ -136,10 +155,10 @@ let last=0;
 function frame(now=0){requestAnimationFrame(frame);
   if(showScene&&!still&&now-last>50){last=now;for(const p of puffs)p.position.x=p.userData.x+Math.sin(now/2600+p.userData.ph)*.22;for(const p of halos){const k=.6+Math.sin(now/110+p.userData.ph)*.05+Math.sin(now/47+p.userData.ph)*.04;p.scale.set(k,k,1)}if(puffs.length||halos.length)dirty=true}
   if(fly){const k=Math.min(1,(performance.now()-fly.t0)/600),s=k*k*(3-2*k);ctl.target.lerpVectors(fly.a,fly.b,s);cam.position.copy(ctl.target).add(fly.c.clone().lerp(fly.d,s));dirty=true;if(k>=1)fly=null}
-  ctl.update(); if(!dirty)return; dirty=false;
+  if(mode!=='3d')return; ctl.update(); if(!dirty)return; dirty=false;
   const far=cam.position.distanceTo(ctl.target);
   for(const s of names){const d=cam.position.distanceTo(s.userData.p);s.visible=s.userData.force||(showNames&&d<26&&s.userData.p.distanceTo(ctl.target)<Math.max(3.5,far*.75))}
   // keep labels a steady size on screen when the camera comes close
   for(const s of tags){const k=Math.min(1,cam.position.distanceTo(s.position)/17);s.scale.set(s.userData.w*k,s.userData.h*k,1)}
   renderer.render(scene,cam); $('needle').style.transform=`rotate(${ctl.getAzimuthalAngle()}rad)`;}
-resize(); build(); intro(); cam.position.set(20,60,70); home(false); fly.t0=-1e9; frame();
+resize(); build(); setMode(mode); cam.position.set(20,60,70); home(false); fly.t0=-1e9; frame();
