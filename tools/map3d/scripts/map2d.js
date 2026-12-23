@@ -1,8 +1,8 @@
 // Flat 2D view: one level at a time, on the survey's own grid.
 export function make2D({D,svg,tabs,onSelect,getSel,match,names,tip}){
 const S=46, BOX=30, rooms=D.rooms, R={}; rooms.forEach(r=>R[r.id]=r);
-const LEVELS=[{z:0,name:"Surface"},{z:-1,name:"Below ground"},{z:1,name:"Above"}].filter(l=>rooms.some(r=>r.z===l.z));
-let level=LEVELS[0].z, fitted=false;
+const LEVELS=(D.levels||[{z:0,name:"Surface"},{z:-1,name:"Below ground"},{z:1,name:"Above"}]).filter(l=>rooms.some(r=>r.z===l.z));
+let level=(LEVELS.find(l=>l.z===0)||LEVELS[0]).z, fitted=false;
 const NS="http://www.w3.org/2000/svg";
 function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
 LEVELS.forEach(l=>{const b=document.createElement('button');b.className='tab';b.dataset.z=l.z;b.textContent=l.name+' ('+rooms.filter(r=>r.z===l.z).length+')';b.onclick=()=>setLevel(l.z);tabs.appendChild(b)});

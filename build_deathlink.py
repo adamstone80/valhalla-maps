@@ -72,6 +72,7 @@ for i, (z, mobs, guards, items) in NEXT.items():
     rooms.append({"id": i, "name": r["title"], "desc": r["desc"], "z": z, "region": "Beyond: " + ZONE[i.split("@")[1]],
                   "ex": ex, "out": {}, "flags": flags(r["flags"]), "mobs": mobs, "guards": guards, "items": items, "sign": ZONE[i.split("@")[1]]})
     if i.endswith("@isledead"): rooms[-1]["link"] = "../isledead/"  # zones that have a map of their own
+    if i.endswith("@pit"): rooms[-1]["link"] = "../pit/"
 for r in rooms:  # survey grid for the builder's 2D view, filled from a first walk over the exits
     r["x"] = r["y"] = 0
 ids = {r["id"] for r in rooms}

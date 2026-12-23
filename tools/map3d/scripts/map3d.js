@@ -6,8 +6,8 @@ const D=window.DATA, Z=window.ZONE, rooms=D.rooms, R={}; rooms.forEach(r=>R[r.id
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const DIRN={n:"north",s:"south",e:"east",w:"west",u:"up",d:"down"};
-const LV=[{z:1,name:"Above"},{z:0,name:"Surface"},{z:-1,name:"Below ground"}];
-const G=2.7; let gap=10, showScene=true;
+const LV=D.levels||[{z:1,name:"Above"},{z:0,name:"Surface"},{z:-1,name:"Below ground"}];  // deep zones list their own
+const G=2.7; let gap=D.levels?6:10, showScene=true;  // deep zones start with the layers closer
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches, cache={};
 const sceneMat=new THREE.MeshLambertMaterial({vertexColors:true,flatShading:true}), glowMat=new THREE.MeshBasicMaterial({vertexColors:true}), waterMat=new THREE.MeshPhongMaterial({vertexColors:true,shininess:90,specular:0x88aacc,transparent:true,opacity:.92});
 let puffs=[], halos=[];
@@ -29,7 +29,7 @@ const ctl=new OrbitControls(cam,renderer.domElement);
 ctl.enableDamping=true; ctl.dampingFactor=.09; ctl.minDistance=3.5; ctl.maxDistance=260; ctl.zoomToCursor=true;
 ctl.maxPolarAngle=Math.PI*.95;
 let dirty=true; const need=()=>dirty=true; ctl.addEventListener('change',need);
-const xs=rooms.map(r=>r.x), ys=rooms.map(r=>r.y);
+const xs=rooms.map(r=>r.x), ys=rooms.map(r=>r.y), zs=rooms.map(r=>r.z);
 const cx=(Math.min(...xs)+Math.max(...xs))/2, cy=(Math.min(...ys)+Math.max(...ys))/2;
 const pos=r=>new THREE.Vector3((r.x-cx)*G, r.z*gap, -(r.y-cy)*G);   // north = away
 let tags=[];
@@ -42,7 +42,7 @@ function label(text,{size=44,color='#e9e4d6',bg='rgba(11,13,18,.72)',h=.55,font=
   s.scale.set(h*c.width/c.height,h,1); s.userData={w:s.scale.x,h}; tags.push(s); s.renderOrder=10; return s;
 }
 const boxGeo=new THREE.BoxGeometry(BOX,.3,BOX), edgeGeo=new THREE.EdgesGeometry(boxGeo), Y=new THREE.Vector3(0,1,0);
-let world, meshes=[], names=[], sel=null, shown={'1':true,'0':true,'-1':true}, showNames=true, query='';
+let world, meshes=[], names=[], sel=null, shown=Object.fromEntries(LV.map(l=>[l.z,true])), showNames=true, query='';
 function tube(a,b,rad,col,op=1){const d=b.clone().sub(a), m=new THREE.Mesh(new THREE.CylinderGeometry(rad,rad,d.length(),8),new THREE.MeshLambertMaterial({color:col,transparent:op<1,opacity:op}));
   m.position.copy(a).addScaledVector(d,.5); m.quaternion.setFromUnitVectors(Y,d.normalize()); world.add(m); return m;}
 function match(r){return !query||(r.name+' '+r.id+' '+r.region+' '+r.mobs.join(' ')+' '+r.guards.join(' ')+' '+r.desc).toLowerCase().includes(query)}
@@ -92,9 +92,10 @@ function build(){
 }
 let fly=null;
 function flyTo(target,offset){fly={t0:performance.now(),a:ctl.target.clone(),b:target.clone(),c:cam.position.clone().sub(ctl.target),d:offset||cam.position.clone().sub(ctl.target)};need()}
-function home(top){const span=Math.max((Math.max(...xs)-Math.min(...xs))*G,(Math.max(...ys)-Math.min(...ys))*G)+8;
+function home(top){const span=Math.max((Math.max(...xs)-Math.min(...xs))*G,(Math.max(...ys)-Math.min(...ys))*G, D.levels?(Math.max(...zs)-Math.min(...zs))*gap*1.1:0)+8;
+  const mid=D.levels?(Math.max(...zs)+Math.min(...zs))/2*gap:0;
   const fit=span/2/Math.tan(21*Math.PI/180)/Math.min(1,Math.max(.55,cam.aspect));
-  const dir=top?new THREE.Vector3(0,1,.0001):new THREE.Vector3(.25,.75,.85).normalize(); flyTo(new THREE.Vector3(),dir.multiplyScalar(fit*(top?1.05:1.15)))}
+  const dir=top?new THREE.Vector3(0,1,.0001):new THREE.Vector3(.25,.75,.85).normalize(); flyTo(new THREE.Vector3(0,mid,0),dir.multiplyScalar(fit*(top?1.05:1.15)))}
 const panel=$('panel');
 function chip(ok,yes,no){return `<span class="chip ${ok?'ok':'no'}">${ok?'✓':'✕'} ${ok?yes:no}</span>`}
 // a room that belongs to a neighbouring map opens that map, on the same room and in the same view
@@ -131,6 +132,7 @@ function intro(){panel.innerHTML=`<h2>About this map</h2><p class="hint" style="
 function syncLevels(){document.querySelectorAll('.lv').forEach(c=>c.checked=shown[c.dataset.z])}
 for(const l of LV){const e=document.createElement('label');e.className='toggle';e.innerHTML=`<input type="checkbox" class="lv" data-z="${l.z}" checked>${l.name} (${rooms.filter(r=>r.z===l.z).length})`;
   e.querySelector('input').onchange=ev=>{shown[l.z]=ev.target.checked;build()}; $('levels').appendChild(e)}
+if(D.levels)$('gap').value=gap;
 $('gap').oninput=e=>{gap=+e.target.value;build()};
 $('scene').onchange=e=>{showScene=e.target.checked;build()};
 $('names').onchange=e=>{showNames=e.target.checked;need();if(mode==='2d')map2.redraw()};

@@ -188,6 +188,46 @@ export function scenery(r){
     else if(name.includes('tower')){walls(0x6e6690,.7);for(let i=0;i<8;i++){const a=i*.7;S('box',0x8c849c,Math.cos(a)*.45,.04+i*.08,Math.sin(a)*.45,.36,.08,.18,0,-a,0)}flame(-.66,.5,-.62,0x70e0ff)}
     else{for(let i=0;i<3;i++){const [x,z]=spot(i);S('ball',0x5a8a4a,x,.09,z,.2,.18,.2)}flame(.66,.42,.66,0xffd070);for(const e of[-.72,.72])if(!(ex.has('e')||ex.has('w'))){S('box',0xd8c8a8,e,.22,0,.3,.44,.7);S('cone',0x8a4a32,e,.58,0,.55,.28,.8,0,Math.PI/4,0)}}
     break;
+  case 'Upper Tunnels': case 'Round & Shattered Tunnels':
+    walls(0x6a5c50,.5);
+    if(name.includes('shattered')||name.includes('gate'))for(let i=0;i<5;i++){const [x,z]=spot(i);rock(x+R(-.1,.1),z,R(.1,.28),0x5a5058)}
+    if(name.includes('gate')){S('box',0x2a2632,0,.45,-.8,.9,.9,.12);S('arch',0xb0a8c0,0,.9,-.8,.9,.5,1)}
+    else if(name.includes('warden')){S('box',0x6a4628,0,.18,-.45,.7,.36,.3);candle(.25,-.45)}
+    else flame(-.66,.4,-.62,0xff9040); break;
+  case 'The Lower Domain':
+    walls(0x7a6a44,.55);
+    if(name.includes('portal room')){  // an upright ring gate with a rippling surface and rune stones
+      const y=.82, z=.05;
+      S('box',0x4a4e5a,0,.04,z,1.35,.08,.55); S('box',0x5a5f6c,0,.1,z,1.05,.06,.4); S('box',0x5a5f6c,0,.05,z+.36,.7,.07,.2);
+      for(const x of[-.5,.5])S('box',0x6a6f7c,x,.2,z,.24,.2,.3);
+      S('ring',0x7c828f,0,y,z,1.3,1.3,2.4); S('ring',0x3c404c,0,y,z,1.14,1.14,2.6);
+      Gl('disc',0x1c58b8,0,y,z,1.08,.03,1.08,Math.PI/2,0,0);
+      for(const [w,c] of[[.86,0x3a8ae0],[.58,0x6cc0f8],[.3,0xc8f0ff]])for(const e of[-.03,.03])Gl('ring',c,R(-.02,.02),y+R(-.02,.02),z+e,w,w,.25);
+      for(let i=0;i<10;i++){const a=i*Math.PI/5+Math.PI/10,x=Math.cos(a)*.655,h=y+Math.sin(a)*.655;
+        S('box',0x2c303a,x,h,z,.11,.11,.2,0,0,a+Math.PI/4); for(const e of[-.11,.11])Gl('box',0xffc860,x,h,z+e,.05,.05,.02,0,0,a+Math.PI/4)}
+      for(const x of[-.065,.065])Gl('ring',0xffe0a0,x,y+.77,z,.14,.11,.5);  // the infinity sign carved on the portal
+      flames.push([0,TOP+y,z+.12,0x50a8ff]); flames.push([0,TOP+y,z-.12,0x50a8ff]); fog(2,'#70b0ff',.22)}
+    else if(name.includes('gold')||name.includes('silver')||name.includes('platinum')){const c=name.includes('gold')?0xe8c040:name.includes('silver')?0xc8d0d8:0xe0e8f0;S('box',c,0,.01,0,1.6,.02,1.6);for(const x of[-.66,.66])pillar(x,-.55,.8,c);S('box',c,0,.16,-.4,.5,.32,.24)}
+    else if(name.includes('prison')){for(let i=-7;i<=7;i++)S('cyl',0x22222a,i*.11,.28,.1,.03,.56,.03);Gl('cone',0x8030c0,0,.4,-.4,.3,.6,.3)}
+    else if(name.includes('bed')){S('box',0x6a1830,-.3,.14,-.3,.45,.12,.8);S('box',0xe8e0d0,-.3,.23,-.6,.36,.08,.18)}
+    else if(name.includes('mirror')){Gl('box',0xbfe8ff,0,.4,-.8,.7,.6,.03)}
+    else if(name.includes('dining')){S('box',0x6a4628,0,.2,0,1.1,.06,.4);for(const x of[-.3,.3])candle(x,0)}
+    else{for(const x of[-.66,.66])pillar(x,-.55,.85,0x6a9a70);flame(0,.45,-.6,0x80ffb0)}
+    break;
+  case 'Harnack Caverns':
+    for(const [x,z] of corners){rock(x*1.15,z*1.15,R(.35,.65),0x585c68);rock(x*.8,z*1.2,R(.15,.3),0x40444e)}
+    if(name.includes('granite'))for(let i=0;i<3;i++)rock(R(-.4,.4),R(-.4,.4),R(.08,.18),0x8a8890); fog(1,'#708090',.2); break;
+  case 'Ageless Chambers':
+    walls(0x3a5a50,.45);for(let i=0;i<5;i++)Gl('ball',0x60ffc0,R(-.7,.7),R(.15,.5),R(-.7,.7),.04,.05,.04);
+    if(name.includes('chamber'))for(const x of[-.6,.6])pillar(x,-.55,.7,0x5a7a70);else pool(R(-.3,.3),R(-.3,.3),.8,0x123028); fog(2,'#60c0a0',.18); break;
+  case 'Endless Stair':
+    for(let i=0;i<10;i++){const a=i*.63;S('box',0x8c7cac,Math.cos(a)*.52,.03+i*.08,Math.sin(a)*.52,.4,.07,.2,0,-a,0)}S('cyl',0x5a4a7a,0,.45,0,.22,.9,.22); flame(-.66,.4,-.66,0xb080ff); break;
+  case 'Ancient Temple':
+    for(const x of[-.66,.66])for(const z of[-.5,.5])pillar(x,z,R()<.3?R(.3,.5):.9,0x8a6a6a);
+    if(name.includes('lair')){Gl('cone',0xff3020,0,.55,-.2,.4,.9,.4);skull(-.4,.4);skull(.4,.45);bone(0,.5);fog(3,'#ff5040',.28)}
+    else{flame(0,.4,-.6,0xff5040);fog(1,'#804060',.2)} break;
+  case 'Beyond: Lower Pits':
+    walls(0x3a2a40,.55);if(name.includes('tunnel'))flame(0,.4,-.5,0xff5030);else if(name.includes('blue'))Gl('ball',0x4080ff,0,.35,0,.22,.22,.22);else{skull(-.3,.3);bone(.3,-.2)}fog(2,'#9060a0',.22);break;
   default: // a region with no theme yet: scattered rocks, to be replaced by a themed case
     for(let i=0;i<4;i++){const [x,z]=spot(i);rock(x,z,R(.08,.2))}
   }
@@ -197,7 +237,11 @@ export function scenery(r){
 }
 
 // speckled ground for each region
-const GROUND={'Beyond: Deathlink':['#5a5464',['#6e6878','#464050','#787284'],'cobble'],'Town Streets':['#6a6458',['#7e786a','#524e44','#8a8474'],'cobble'],'Shops and Houses':['#6e5034',['#80603e','#57402a','#8e6c48'],'flag'],
+const GROUND={'Upper Tunnels':['#5c4c3a',['#6e5c46','#443829','#7a6a52'],'blot'],'Round & Shattered Tunnels':['#4c4644',['#5e5654','#383432','#6a625e'],'crack'],
+  'The Lower Domain':['#5c5236',['#6e6442','#463e28','#7c724e'],'flag'],'Harnack Caverns':['#3c404a',['#4c505c','#2a2e36','#5a5e6a'],'blot'],
+  'Ageless Chambers':['#24423a',['#305248','#18302a','#3a6054'],'cobble'],'Endless Stair':['#3c3454',['#4a4266','#2c2640','#584e78'],'flag'],
+  'Ancient Temple':['#4a2c2c',['#5c3836','#361e1e','#6a4440'],'flag'],'Beyond: Lower Pits':['#342a3c',['#44384e','#241c2a','#524460'],'cobble'],
+  'Beyond: Deathlink':['#5a5464',['#6e6878','#464050','#787284'],'cobble'],'Town Streets':['#6a6458',['#7e786a','#524e44','#8a8474'],'cobble'],'Shops and Houses':['#6e5034',['#80603e','#57402a','#8e6c48'],'flag'],
   'Underwood Inn':['#5a3424',['#6e422c','#47291c','#7a4c34'],'flag'],'Rough Tunnel':['#4a4038',['#5c5046','#362e28','#685a4e'],'blot'],
   'Old Road':['#6e5e3e',['#82704a','#54472e','#4a6a34'],'blot'],'Beach and Waves':['#9a8660',['#ae9a72','#7e6c4c','#c0ac80'],'blot'],
   'Cemetery Path':['#3a4034',['#4c5442','#2a2e26','#5a5a48'],'blot'],'Tower Rooms':['#46405e',['#585074','#363048','#686088'],'flag'],
@@ -218,7 +262,11 @@ export function ground(region,sand){
     x.globalAlpha=1;if(style==='crack'){x.strokeStyle='#4a3020';x.lineWidth=1.4;for(let i=0;i<9;i++){let a=R(0,128),b=R(0,128);x.beginPath();x.moveTo(a,b);for(let k=0;k<5;k++)x.lineTo(a+=R(-18,18),b+=R(-18,18));x.stroke()}}}
   const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return cache[key]=t;
 }
-export const MOOD={'Beyond: Deathlink':'The first room over the boundary, in Deathlink.','Town Streets':'Small houses, wood trim and quiet lanes under glimmering moss.','Shops and Houses':'Warm light, tools of the trade and someone behind the counter.',
+export const MOOD={'Upper Tunnels':'Smooth warm walls, then square cut tunnels and hounds.','Round & Shattered Tunnels':'Polished bores that end in broken stone.',
+  'The Lower Domain':'Jade stairs, mithril inlay and the work of the ancient ones.','Harnack Caverns':'Black rock and the pawing of harnacks.',
+  'Ageless Chambers':'Damp, dismal halls where time seems to have stopped.','Endless Stair':'Flight after flight, down and down.',
+  'Ancient Temple':'Things lope across the void between the aisles.','Beyond: Lower Pits':'The first room of the lower pits.',
+  'Beyond: Deathlink':'The first room over the boundary, in Deathlink.','Town Streets':'Small houses, wood trim and quiet lanes under glimmering moss.','Shops and Houses':'Warm light, tools of the trade and someone behind the counter.',
   'Underwood Inn':'Creaking boards, casks and a fire kept low.','Rough Tunnel':'Rough hewn rock leading down towards the pit.',
   'Old Road':'An old, overgrown road winding down to the sea.','Beach and Waves':'Murky water, churning swell and an island cloaked in murk.',
   'Cemetery Path':'A narrow path towards a rusted iron gate.','Tower Rooms':"Isildur's private stairs and the space above his study.",

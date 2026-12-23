@@ -17,6 +17,7 @@ ap.add_argument("data"); ap.add_argument("out")
 ap.add_argument("--zone", required=True); ap.add_argument("--short", default="this zone")
 ap.add_argument("--subtitle", default="Above, on and below the ground")
 ap.add_argument("--bent", action="append", default=[])
+ap.add_argument("--stretch", action="append", default=[])  # room:direction drawn two squares long
 ap.add_argument("--note", default="Unofficial fan map from an in-game survey. Monsters wander and respawn. The game is the final word.")
 args = ap.parse_args()
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,6 +33,7 @@ for r in D["rooms"]:  # optional survey fields
     r["x2"], r["y2"] = r["x"], r["y"]  # the survey's own grid, used by the 2D view
 ids = list(R); ix = {k: i for i, k in enumerate(ids)}; N = len(ids)
 BENT = {tuple(b.split(":")) for b in args.bent}
+LONG = {tuple(b.split(":")) for b in args.stretch}
 
 Aeq, Aub, bub, c = [], [], [], np.zeros(2 * N)
 def row(a, b, s=1):
@@ -45,7 +47,7 @@ for r in D["rooms"]:
         else:
             same, along, s = {"e": (N, 0, 1), "w": (N, 0, -1), "n": (0, N, 1), "s": (0, N, -1)}[d]
             Aeq.append(row(same + a, same + b))
-            Aub.append(row(along + a, along + b, s)); bub.append(-1)
+            Aub.append(row(along + a, along + b, s)); bub.append(-2 if (r["short"], d) in LONG else -1)
             c[along + b] += s; c[along + a] -= s
 res = linprog(c, A_ub=Aub, b_ub=bub, A_eq=Aeq, b_eq=np.zeros(len(Aeq)), bounds=[(-200, 200)] * (2 * N))
 assert res.status == 0, "no layout fits: find the conflicting exit and pass it with --bent (" + res.message + ")"
@@ -53,6 +55,13 @@ for k, i in ix.items():
     R[k]["x"], R[k]["y"] = round(float(res.x[i])), round(float(res.x[N + i]))
 for r in D["rooms"]:
     r.pop("hunt", None); r.pop("why", None)
+# a room whose exits are all bent has no constraint: set it just below the middle of its neighbours
+for r in R.values():
+    free = all((r["short"], d) in BENT or (R[t]["short"], {"n": "s", "s": "n", "e": "w", "w": "e"}.get(d, d)) in BENT
+               for d, t in r["ex"].items() if t in R)
+    nb = [R[t] for t in r["ex"].values() if t in R]
+    if free and nb:
+        r["x"] = round(sum(o["x"] for o in nb) / len(nb)); r["y"] = min(o["y"] for o in nb) - 1
 # parts of a zone that only join through another zone have no fixed position: set them side by side
 adj = {k: set() for k in R}
 for r in R.values():

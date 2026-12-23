@@ -1,0 +1,1244 @@
+{
+"rooms": {
+"enter_pit@pit": {
+"title": "Entry Room",
+"desc": "Standing in this room below the pit, it does not look as if many people have passed this way recently. Unlike the rough hewn tunnels above, this passage's walls are smooth and warm to the touch. A tube leads upwards to the Sanctuarian mines, while this concave roofed passage leads south.",
+"flags": "no-weather",
+"listed": [
+"s",
+"u"
+],
+"seen": []
+},
+"ent_tun@pit": {
+"title": "Entry Tunnel",
+"desc": "This small passage comes to an abrupt halt. Carved in the black granite of the walls are many hundreds of runes and symbols, while a warm breeze blows up from what appears to be a spiral staircase. Through the dim light, bits of old bones can be seen, which lie about the corners of the tunnel. While a staircase leads down into the gloom, the passage travels north.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"d"
+],
+"seen": [
+"A daemon hound eyes you warily."
+]
+},
+"sq_tun1@pit": {
+"title": "Square Tunnel",
+"desc": "A small spiral staircase leads upwards into darkness. The air in this square walled tunnel is warm, and runes cover everything from ceiling to floor. Dust is thick on the ground, and stirred up clouds linger in the air. The tunnel is well lit, and a row of lights is visible along the eastern side of this corridor.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"u"
+],
+"seen": []
+},
+"sq_tun2@pit": {
+"title": "Square Tunnel",
+"desc": "It is now apparent that the light in these tunnels comes from oil burning in small alcoves. The oil is fed from an undiscernible source, but nonetheless the flames flicker brightly against the feeling of impending doom which surrounds this place. There is a faint humming sound, which is barely detectable by mortal ears. The passage of smooth black granite leads from east to west.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"w"
+],
+"seen": [
+"A prismatic hound growls quietly."
+]
+},
+"sq_tun3@pit": {
+"title": "Square Tunnel",
+"desc": "The humming in this place in the tunnel has reached a deafening roar. The sound might come from one of the rooms to the north or south, but it is impossible to be sure. The small lights flicker and dim, as if expecting your approach. You can exit in all directions.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"s",
+"w"
+],
+"seen": [
+"A prismatic hound growls quietly.",
+"[x3] A daemon hound eyes you warily."
+]
+},
+"warden_1@pit": {
+"title": "Wardens Room",
+"desc": "In this room stands a gigantic stone gargoyle which appears to have been the source of the noise. Upon entering this chamber, the sound seemed to dissipate and fade out. High above is a ceiling covered with small red and black tiles. The heat in this room seems almost oppressive as the gargoyle's red eyes bear down from above.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s"
+],
+"seen": []
+},
+"warden_2@pit": {
+"title": "Wardens Room",
+"desc": "In this room stands a gigantic stone gargoyle which appears to have been the source of the noise. Upon entering this chamber, the sound seemed to dissipate and fade out. High above is a ceiling covered with small red and black tiles. The heat in this room seems almost oppressive as the gargoyle's red eyes bear down from above.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n"
+],
+"seen": []
+},
+"sq_tun4@pit": {
+"title": "Stair Room",
+"desc": "The hallway ends here with a spiral staircase descending into darkness. The air is extremely dry here, and a faint but warm breeze can be felt issuing from the level below. A grinning skull adorns the railing that lines the steps, and a faint hum which bothers the inner ear slightly can be heard.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"w",
+"d"
+],
+"seen": [
+"A prismatic hound growls quietly.",
+"A daemon hound eyes you warily."
+]
+},
+"rnd_tun1@pit": {
+"title": "Round Tunnel",
+"desc": "The tunnel here is smaller now, and it is completely rounded. Only dwarves would not need to bend over to fit through this tube. A few inches of water sit on the floor, as if a small spring may burst through the tunnel walls. The water smells extremely foul, and the feeling creeps up that some malevolent presence does not like living things. The tunnel extends to the west while a small granite stairway leads up.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"w",
+"u"
+],
+"seen": [
+"A prismatic hound growls quietly."
+]
+},
+"rnd_tun2@pit": {
+"title": "Round Tunnel",
+"desc": "At this point in the circular tunnel it is possible to stand up because the ceiling appears to have collapsed. Rubble and dirt, which has yet to see the light of day, covers the floor of the passage. Fetid water trickles out of the gaping maw in the ceiling, while small beetles and grubs writhe sightlessly in the dirt. There is an overpowering stench here, and travel is possible east or west over the rubble.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"w"
+],
+"seen": []
+},
+"rnd_tun3@pit": {
+"title": "Round Tunnel Bend",
+"desc": "The turn in this circular tunnel suggests that the builders of this ancient place did not want to allow easy access. A stench emanates from the east, and the passage dries up to the north. Eerie lights which may not really exist flit across the path, while the tube leads from north to east.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e"
+],
+"seen": []
+},
+"rnd_tun4@pit": {
+"title": "Polished Round Tunnel",
+"desc": "While still completely round, the walls here are polished to gleaming brilliance. Your reflection is horribly distorted as the concave tunnel rolls from floor to ceiling. On the west wall are runes that at this point can not be deciphered. While there was once water here, it has left nothing more than a faint gunk on the floor. The tunnel leads from north to south here.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": []
+},
+"rn_013@pit": {
+"title": "Ancient Room",
+"desc": "This elder room is unknown to all but the ancients. It is a miracle that you were able to enter into it. The room is quite small, and there are runes splayed across the walls.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e"
+],
+"seen": [
+"A scrap of parchment sits on the ground here."
+]
+},
+"rnd_tun5@pit": {
+"title": "Polished Square Tunnel",
+"desc": "The formerly round tunnel has transmorphed into one with square walls. They are still polished, and you are unnerved by the fact that your reflection looks rather decayed. The warm air caresses your body, though it chills your soul. It is as if unseen hands were manipulating your very fibre. The square passageway bends from south to east here.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s"
+],
+"seen": []
+},
+"shat_tun1@pit": {
+"title": "Shattered Tunnel",
+"desc": "Upon entering this section of the tunnel, your visage is further skewed by claw marks which line the walls. The walls, which have turned into obsidian, gleam from the light of your torches. Flakes of the stone line the floor, and they cut into your shoes as you walk by. The tunnel runs from north to west.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"w"
+],
+"seen": []
+},
+"shat_tun2@pit": {
+"title": "Shattered Tunnel",
+"desc": "The tunnel here is so destroyed that it almost appears to be a cave. Rubble lies everywhere, shattered obsidian lying in shards upon the ground. The reflective stone glints with light and dazzles with miniature reflections. The tunnel leads from west to south.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s",
+"w"
+],
+"seen": [
+"A prismatic hound growls quietly.",
+"A daemon hound eyes you warily."
+]
+},
+"shat_tun3@pit": {
+"title": "Shattered Tunnel",
+"desc": "At this junction the tunnel has been completely destroyed. Bits of obsidian lie in heaps on the ground, and they form mirrored reflections. It now looks more like the tunnel was dug rather than carved, and passage from east to west is possible.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"w"
+],
+"seen": []
+},
+"shat_tun4@pit": {
+"title": "Bend in the Shattered Tunnel",
+"desc": "The tunnel at this point transmorphs from destroyed to nearly perfect. Whatever destroyed the tunnel at its eastern location could not do so past this point. To the north appears to be a set of stairs, and the tunnel bends from north to east.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e"
+],
+"seen": [
+"A prismatic hound growls quietly.",
+"A daemon hound eyes you warily."
+]
+},
+"great_gate@pit": {
+"title": "The Great Gate",
+"desc": "Leading downwards is a set of stairs, which are surrounded by a large granite ring. Upon this ring are shaped archaic symbols and wardings which appear to guard the downward passage. The walls are of white marble, and are in turn shaped with runes and ancient signs. The passage continues to the south, or down the stairs into a lower realm.",
+"flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s",
+"d"
+],
+"seen": []
+},
+"lower_dom@pit": {
+"title": "Entrance to the Lower Domain",
+"desc": "The set of spiral stairs which lead up from this cavern are more intricate than any you have ever seen. Constructed of green jade, and inlaid with mithril, they can only be the work of the ancient ones. The cavern itself rises above your head, and is a marvel to the eye. These caves must have been painstakingly cut from the living rock. Frescoes adorn the walls, and the marble floor is adorned with gold. Small tunnels lead off to the south, east and west.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s",
+"w",
+"u"
+],
+"seen": [
+"A transparent servant floats about here.",
+"A prismatic hound growls quietly."
+]
+},
+"summon_room@pit": {
+"title": "Summoning Room",
+"desc": "This smaller, yet completely magnificent antechamber must be some sort of summoning room. Carefully faceted precious and semi-precious gemstones have been placed in mosaics on the ceiling, walls, and floor. Light irradiates this chamber from an unknown source behind the walls. This room must be of some significance, but it is impossible to be sure of what. The only exit is back to the east.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e"
+],
+"seen": [
+"A large pedestal with a notch in the top stands here."
+]
+},
+"ward_room@pit": {
+"title": "Ward Room",
+"desc": "This room is much smaller than that to the west, and is filled from ceiling to floor with runes. Perhaps they are a ward to keep something out... or something in. Though the walls are black, the runes seem to be composed of a whitish stone. You can exit west to the large chamber, or north to another small room.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"w"
+],
+"seen": []
+},
+"prison@pit": {
+"title": "Prison Prism",
+"desc": "The roof of this small room is pyramid shaped, and covered with some type of mirrored substance. A phosphorescent light shoots from a hole in the floor and reflects off the ceiling, forming a matrix in this chamber. You are dazzled by the light show, which shifts endlessly before your eyes. There is what appears to be a small button on the wall. The only exit is back south to the ward room.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s"
+],
+"seen": [
+"A black demon swirls in the rays of the summoning field."
+]
+},
+"silver_rm@pit": {
+"title": "Silver Room",
+"desc": "Silver was the primary metal used to craft this room. Everything sparkles with its brilliant luster, and no signs of tarnish are apparent. The floor consists of small triangles spinning inwards and getting smaller, while the ceiling does much the same with squares. The small tables and chairs which sit in this room are also crafted of silver, and large banners hang from the ceiling. Doorways lead to the north, east and west.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"w"
+],
+"seen": [
+"A transparent servant floats about here.",
+"A hooded guard in a thick black cloak patrols here."
+]
+},
+"ark_rm@pit": {
+"title": "Ark Room",
+"desc": "All the beasts and animals of the world are carved upon the ivory of this chamber. It is almost a nonliving ark of sorts. Their eyes seem to follow you, as if they longed to escape from this ivory tomb. An enormous sarcophagus is placed on the dais in the center of this chamber. Dim lighting comes from small globes which hang from the ceiling. There are doorways on the eastern and western walls of this room. Hot air blows from a large crack in one tile of the floor.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"w"
+],
+"seen": []
+},
+"dining_rm@pit": {
+"title": "Dining Room",
+"desc": "This chamber is built of fine redwood, and it gleams in its polished purity. The majestic room is filled with desks, chairs, and small tables. Everything is shined to a bright luster, and most of the chairs have embroidered upholstery. It is astounding that these beautiful pieces have withstood the ravages of time. A large brick fireplace burns with magical flames which throw illumination onto the paneled walls. Doorways make it possible to exit the chamber to the south or east.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s"
+],
+"seen": [
+"A hooded guard in a thick black cloak patrols here."
+]
+},
+"mirror_rm@pit": {
+"title": "Mirror Room",
+"desc": "The walls of the room are filled with mirrors that make everything here appear to flow off into infinity. A large dining table of mahogany runs the length of this chamber, and massive candelabras stand stately on its polished surface. It appears as if a meal has been set, but for who or what in this place, one can only begin to guess. There are exits to the north and east in this chamber.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e"
+],
+"seen": [
+"A transparent servant floats about here.",
+"A hooded guard in a thick black cloak patrols here."
+]
+},
+"bed_rm@pit": {
+"title": "Bedroom",
+"desc": "Following suit, this chamber is filled with four poster beds. They have beautifully laced canopies, and appear to be stuffed with feathers. Nightstands hold pitchers of water, and large tapestries adorn the walls. Small chests sit at the end of each bed, and the beauty of the wood inlaid ceiling and parquet floor is incalculable.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s",
+"w",
+"u"
+],
+"seen": [
+"A transparent servant floats about here."
+]
+},
+"port_ant1@pit": {
+"title": "Portal Antechamber",
+"desc": "This nondescript chamber has exits to the north and south. The doorway to the south is surrounded by wardings, and a sense of dread and wonder washes over your being.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": []
+},
+"port1@pit": {
+"title": "Portal Room",
+"desc": "This room is crafted entirely of steel, and has more wardings than you have seen in your entire life. There is a large mithril portal in the floor of this room.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n"
+],
+"seen": [
+"Umr at-Tawil, the most ancient one, stands here guarding the third portal."
+]
+},
+"gold_rm@pit": {
+"title": "Gold Room",
+"desc": "This cavernous chamber equals in comparison to those before. It seems to be plated with solid gold, and swirling patterns are etched into it. Gothic pillars rise from floor to ceiling, and line the northern and eastern walls. There are bricked over doorways on the eastern wall and a spectacular set of doors to the north. The doors are gilded with bronze and inlaid with mithril. This is obviously a temple of some sort, as there is an altar in the center of this room.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s",
+"w"
+],
+"seen": [
+"[x2] A transparent servant floats about here.",
+"A hooded guard in a thick black cloak patrols here."
+]
+},
+"platinum_rm@pit": {
+"title": "Platinum Room",
+"desc": "Even more spectacular than the temple to the north is this chamber. Everything here from the floor to the ceiling is made of platinum. A large throne encrusted with jewels sits upon the altar here. You might be inclined to take a few, but you fear the wrath of the ancient ones. Carved into the platinum on the walls are various dancing skeletons and pictures of creatures that you can not fathom nor understand. You can leave to the north or east. A dank passage leads west where a door has been ripped down.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"w"
+],
+"seen": [
+"[x2] A transparent servant floats about here.",
+"A hooded guard in a thick black cloak patrols here."
+]
+},
+"port_ant2@pit": {
+"title": "Portal Antechamber",
+"desc": "This chamber is rather nondescript in comparison to those lying northwest. Perhaps this is because it is only an intersection. Powerful wardings lie around the doorway to the east, while the room continues to the south. A sense of dread and wonder fills the air, questioning as to what may lie beyond the eastern doorway.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s",
+"w"
+],
+"seen": []
+},
+"port2@pit": {
+"title": "Portal Room",
+"desc": "This room is crafted entirely of iron, and is seamless except for a large mithril portal in the floor. The room is covered with powerful wardings.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"w"
+],
+"seen": [
+"A hooded guard in a thick black cloak patrols here.",
+"Yark Bak Zahn, an ancient one, stands here guarding the second portal."
+]
+},
+"port_ant3@pit": {
+"title": "Portal Antechamber",
+"desc": "This is the southern end of a rather nondescript chamber. A doorway to the south is circumscribed by powerful wardings, and a sense of wonder and dread seems to emanate from it.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": [
+"[x2] A hooded guard in a thick black cloak patrols here."
+]
+},
+"port3@pit": {
+"title": "Portal Room",
+"desc": "This room is crafted entirely of zinc, and is seamless except for a mithril portal in the floor.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n"
+],
+"seen": [
+"Kah Met Nawa, an ancient one, stands here guarding the first portal."
+]
+},
+"below_port1@pit": {
+"title": "Stair Room",
+"desc": "Descending below the first portal, a reek of death clouds the air. The pillared hallway is as black as night, and it is quite obvious that some evil entity awaits below. The rough earth and stone that this passage is made of looks decayed but sturdy. It is possible to exit to the south, or up through the portal.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s"
+],
+"seen": []
+},
+"black_tun1@pit": {
+"title": "Black Tunnel",
+"desc": "Passing through this unlit tunnel, the vague shapes of worms and bugs crawl along the ground. The smell here is almost unbearable, the malfeasant stench of death. There are exits to the north and south.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": [
+"A four legged harnack paws the ground."
+]
+},
+"black_tun2@pit": {
+"title": "Black Tunnel",
+"desc": "At this point in the tunnel bright lights can be seen to the east. Though the passage is still rocky and dirty here, eastward are what look to be large granite stones.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e"
+],
+"seen": [
+"[x2] A four legged harnack paws the ground."
+]
+},
+"gran_cav1@pit": {
+"title": "Granite Cavern",
+"desc": "This massive cavern is constructed of large granite blocks. Torches illuminate the walls, while to the southeast appears to be a vague blackness. The ceiling spans high above, while the cavern extends to the south and east. The exit west leads to a black tunnel.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s",
+"w"
+],
+"seen": [
+"[x4] A four legged harnack paws the ground."
+]
+},
+"gran_cav2@pit": {
+"title": "Granite Cavern",
+"desc": "Standing in the northeastern corner of this chamber, the sheer monstrosity of this place is overwhelming. The light from the torches seems to be eaten up by the blackness that exudes from the south.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s",
+"w"
+],
+"seen": []
+},
+"gran_cav3@pit": {
+"title": "Granite Cavern",
+"desc": "After moving further south into this large chamber, your sense of dread increases tenfold at the thought of seeing what lies to the east. You feel like vomiting, or killing yourself, or simply running away for fear of eternal damnation. You can walk north or east in the dismal cavern room.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e"
+],
+"seen": []
+},
+"balrog_lair@pit": {
+"title": "Granite Cavern",
+"desc": "This appears to be the location of an ancient balrog. His throne is constructed of human skulls, with tanned flesh stretched across the open spaces. Massive black flags adorn the walls behind this horrible edifice. The room is better kept here, but for a being such as the balrog, mortal constraints of space do not matter.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"w"
+],
+"seen": [
+"A form cloaked in darkness stands before you."
+]
+},
+"below_port2@pit": {
+"title": "Stair Room",
+"desc": "This awesome tunnel stands below the second great portal. Piled from floor to ceiling are human skulls, and their eyeless visages stare sightlessly in the blackness. The tunnel is damp, and ancient moss grows upon the skulls and floor of this tunnel.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n"
+],
+"seen": []
+},
+"dis_tun1@pit": {
+"title": "Dismal Tunnel",
+"desc": "As the tunnel bends from south to east here, it becomes quite narrow. Some of the skulls have fallen from the walls, and they lie broken upon the ground. An occasional drop of water condenses on the ceiling, making the ground soft underfoot. Necromantic symbols and evil designs are carven into the walls of this tunnel.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s"
+],
+"seen": []
+},
+"dis_tun2@pit": {
+"title": "Dismal Tunnel",
+"desc": "A long staircase slopes downwards to the north in this section of the tunnel. Worn by the passage of feet for years uncounted, one must carefully pick their way through the broken skulls and mortar. The faint odor of spices and pungent herbs clings to the very marrow of this catacomb.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"w"
+],
+"seen": [
+"An evil noflot hops towards you."
+]
+},
+"dis_tun3@pit": {
+"title": "Dismal Tunnel",
+"desc": "The stairs of the passage begin to slope more steeply here as the roof of the tunnel bears down from above. Evil and archaic symbols are scratched into the walls, and the ceiling is cracked with age. Small granite blocks look to have fallen from the walls.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": []
+},
+"dis_tun4@pit": {
+"title": "Dismal Tunnel",
+"desc": "The stairs bend sharply to the east here as they descend into darkness. As the tunnel bends, faint lights can be seen glowing ahead. The stonework here reveals brick walls behind which scratching can be heard.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s"
+],
+"seen": [
+"An evil noflot hops towards you."
+]
+},
+"age_cham1@pit": {
+"title": "Ageless Chamber",
+"desc": "Upon entering this accursed chamber, you gasp at the sheer malfeasance of the unholy edifice. Mummified bodies hang from the ceiling in various twisted positions, and the walls seem to swim with the carnal visage of a thousand blackened and bloated corpses. While some might call this art, it only reminds you of the loathsome terror that may lurk in this tomb.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s",
+"w"
+],
+"seen": []
+},
+"age_cham2@pit": {
+"title": "Ageless Chamber",
+"desc": "Huge pillars stand symmetrically in this chamber, holding up a roof that does not look as if it was built by the hands of man. This onyx void which spans before you reminds your conscious mind of the evils only seen and felt in the most horrible of dreams. Darkness impinges from everywhere, trying to suffocate what light shines in this blackened tomb.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s",
+"w"
+],
+"seen": [
+"An evil noflot hops towards you."
+]
+},
+"age_cham3@pit": {
+"title": "Ageless Chamber",
+"desc": "Standing in the eastern end of this foul chamber, it can be seen that the brunt of the darkness lies to the south. The mummified corpses have fallen from the ceiling in many places here, leaving their tattered remains in heaps on the floor. The floor itself is cracked and broken from age old disuse and decay.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s",
+"w"
+],
+"seen": [
+"An evil noflot hops towards you."
+]
+},
+"age_cham4@pit": {
+"title": "Ageless Chamber",
+"desc": "The dust rises up in clouds about this forgotten corner of the room. The thick stones of the walls are lined with alcoves piled full with the decayed remains of some unknown creatures. Horrible is the name this place could be called, and the cold damp air freezes you to the marrow.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"w"
+],
+"seen": []
+},
+"age_cham5@pit": {
+"title": "Ageless Chamber",
+"desc": "Further south into the gloom, faint hisses and murmurs seem to echo all around. What may once have been white granite has been stained black by the hands of time. The ceiling has disappeared, leaving a disquieting feeling of spacelessness. No walls are visible here, giving the notion that something might be waiting just beyond the shadows.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"s",
+"w"
+],
+"seen": []
+},
+"age_cham6@pit": {
+"title": "Ageless Chamber",
+"desc": "Here stands the massive throne of Unenhol. Entombed in this place since the roots of time, it is far more hideous than the fear enhancing carvings behind it. Runes and ancient symbols of power, including a large pentagram are carved into the floor. These exude an aura of terror which stiffens your joints and tightens your sinews.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"w"
+],
+"seen": [
+"A great shape looms before you."
+]
+},
+"age_cham7@pit": {
+"title": "Ageless Chamber",
+"desc": "At this end of the cavernous chamber is a shrine and monument to the ancient beings of other places and times. Rising in the chamber to the south, and spanning to the east is a grotesque carved edifice. Leering visages and blackened carvings grin maliciously from the stony petrification.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e"
+],
+"seen": [
+"An evil noflot hops towards you."
+]
+},
+"age_cham8@pit": {
+"title": "Ageless Chamber",
+"desc": "This voluminous chamber is as horrible as death itself, and impending doom surrounds the place. The ceiling above is unapparent in the gloom, and the wall to the west appears to be stained with dry blood. This dreadful room is truly a revolting place.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"s"
+],
+"seen": [
+"An evil noflot hops towards you."
+]
+},
+"below_p3@pit": {
+"title": "Below the Third Portal",
+"desc": "Standing below the third great portal you can see a stairway which leads downwards.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"d"
+],
+"seen": []
+},
+"end_stair1@pit": {
+"title": "Endless Stair",
+"desc": "This spiral staircase is constructed of a material unlike any you have ever seen before. Nevertheless, the stairs span beyond the range of your view.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"u",
+"d"
+],
+"seen": []
+},
+"end_stair2@pit": {
+"title": "Endless Stair",
+"desc": "This spiral staircase is constructed of a material unlike any you have ever seen before. Nevertheless, the stairs span beyond the range of your view.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"u",
+"d"
+],
+"seen": []
+},
+"end_stair3@pit": {
+"title": "Endless Stair",
+"desc": "This spiral staircase is constructed of a material unlike any you have ever seen before. Nevertheless, the stairs span beyond the range of your view.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"u",
+"d"
+],
+"seen": []
+},
+"end_stair4@pit": {
+"title": "Endless Stair",
+"desc": "This spiral staircase is constructed of a material unlike any you have ever seen before. Nevertheless, the stairs span beyond the range of your view.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"u",
+"d"
+],
+"seen": []
+},
+"end_stair5@pit": {
+"title": "Endless Stair",
+"desc": "This spiral staircase is constructed of a material unlike any you have ever seen before. Nevertheless, the stairs span beyond the range of your view.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"u",
+"d"
+],
+"seen": []
+},
+"end_stair6@pit": {
+"title": "Endless Stair",
+"desc": "This spiral staircase is constructed of a material unlike any you have ever seen before. Nevertheless, the stairs span beyond the range of your view.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"u",
+"d"
+],
+"seen": []
+},
+"end_st_room@pit": {
+"title": "Stair Room",
+"desc": "At the bottom of the stairs, extending into the distance is a gigantic temple of some sort. The air reeks of decrepitude and decay, and a malevolent evil unknown to the waking world vibrates through the air. Something unknown, something that was thought to have been lost from the world resides here, and its name spells doom.",
+"flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s",
+"u"
+],
+"seen": []
+},
+"anc_tem1@pit": {
+"title": "Ancient Temple",
+"desc": "The hoary and purely evil energy which surrounds this temple is out of time. Massive charnel pillars line the left and right sides of this wretched sanctum, lost for aeons from the memory of waking beings. Upon the floor is engraved a mesmerizing pattern of archaic designs, some understood and others beyond comprehension. Darkened corridors span the length of this temple, cloaked in the same shadows which cling to everything.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"s",
+"w"
+],
+"seen": [
+"The foul yangthar lopes across the void."
+]
+},
+"anc_tem2@pit": {
+"title": "Ancient Temple",
+"desc": "Incalculable evil inhabits this forgotten place, a seething and malevolent hatred of all that lives. The ancient pillars which line this evil place are as immense as they are foreboding. Upon the floor are carven dreadful images of malfeasant forms which writhe with tentacles. The ceiling is cloaked in the dreary shadows which surround this place.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"s",
+"w"
+],
+"seen": []
+},
+"anc_tem3@pit": {
+"title": "Ancient Temple",
+"desc": "Dreadful images and unknown evil fit the description of this decrepit and hateful place. Shadows surround everything here and a baleful silence drives chill into the marrow of your bones. There is a strange wall to the south, constructed of a material that can not quite be placed. The corrupt temple extends to the north, flanked by aisles on either side.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"w"
+],
+"seen": [
+"The foul yangthar lopes across the void."
+]
+},
+"east_aisle1@pit": {
+"title": "Eastern Aisle",
+"desc": "This side of the antiquated temple is broken and shattered. Mortar and stones are strewn across the floor, as it looks like the ceiling and walls have been ripped down. A haze seems to hang in the air, but it is that of an ephemeral quality. The haze can not be distinguished from any other of the natural world.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"s",
+"w"
+],
+"seen": []
+},
+"east_aisle2@pit": {
+"title": "Eastern Aisle",
+"desc": "Where frescoes may have once been fashioned along the wall of this temple, there are none. Where the wall once stood, is naught but a sheet of metal, with much the same quality as that which you saw in the portal above the stairs. The floor is strewn with rubble, which obscures the evil and unfathomable carvings graven upon its surface.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s",
+"w"
+],
+"seen": []
+},
+"east_aisle3@pit": {
+"title": "Eastern Aisle",
+"desc": "The eastern aisle of this damned place has been completely destroyed by some unknown being. There is no question that it was of extraordinary size, and must have been less than pleased with its current surroundings. One of the pillars which line this aisle has been thrown down, and sits among the rubble which was once the wall.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s",
+"w"
+],
+"seen": [
+"[x2] The foul yangthar lopes across the void."
+]
+},
+"east_aisle4@pit": {
+"title": "Eastern Aisle",
+"desc": "The walls here are unfathomably in one piece. There is but one thing on the fresco here, that is the sun, which endlessly sets and rises. Upon the floor are drawn incalculably evil beings, which can not be placed in memory, and are unknown to the mortal world. To the north, the eastern aisle is in a shambles, the walls having been ripped down.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": []
+},
+"west_aisle1@pit": {
+"title": "Western Aisle",
+"desc": "The western side of the chamber is lined with ancient frescoes of amazing craftsmanship. The pictures here depict the birth of the universe as it expanded exponentially from gaseous matter. A multitude of facets are visible here, almost as if parallel universes co-exist with each other. The plaster of the fresco morphs endlessly, but as it reaches the end of its story, what can only be this world is seen quite clearly from the reaches of space.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"s"
+],
+"seen": [
+"[x2] The foul yangthar lopes across the void."
+]
+},
+"west_aisle2@pit": {
+"title": "Western Aisle",
+"desc": "This part of the western aisle which spans the loathsome temple has a fresco which depicts the birth of the first creatures to leave the seas and walk upon the rocky coasts. Reptilian they were, and they were a pittance in comparison to the power of those who shaped this place. The plaster of the fresco moves in an endless wash of color and activity.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"s"
+],
+"seen": []
+},
+"west_aisle3@pit": {
+"title": "Western Aisle",
+"desc": "The ceiling here begins to slope downwards as the chamber nears its apex to the south. The fresco shows the growth of the subraces from primate to their current status. Suddenly, you see yourself appear in this mural, and you can see you looking at yourself looking at you. You can head north or south in the western aisle, or east through the pillars.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e",
+"s"
+],
+"seen": [
+"The foul yangthar lopes across the void."
+]
+},
+"west_aisle4@pit": {
+"title": "Western Aisle",
+"desc": "The chamber nears an end to the south while the fresco displays something which can not be fathomed. Metallic birds fly through the sky and tall castles built of an unknown substance stretch forever into the sky. These pictures turn into sheets of fire and blinding light. You do not know what this means, and may never live to see it.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": [
+"The foul yangthar lopes across the void."
+]
+},
+"lair3@pit": {
+"title": "The Lair of Greyarnek",
+"desc": "The evil and hatred felt previously is nothing compared to the sheer demonic presence sensed here. Hideously grotesque carvings are flanked by an ebon throne bearing noachian symbols of a forgotten epoch. The very foundation of your soul is overturned as waves of fear crash upon your shores. Doomed is the name of this place, and with it comes the end of the soul and the beginning of eternal damnation.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"w"
+],
+"seen": [
+"The foul yangthar lopes across the void.",
+"The ancient demon Greyarnek rises before you."
+]
+},
+"ent_1@pit2": {
+"title": "A Dark Tunnel",
+"desc": "This is the bottom of a rock shaft which extends upwards into the darkness. The cavern is very narrow, it may very well be a naturally formed tunnel. The earthen walls are very dry, although they have a slick look and feel. Breathing has become a bit more difficult here, the air is quite warm and dry. The cavern continues north, with the shaft offering an exit upwards.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"u"
+],
+"seen": [
+"A shadowy yet burning shape fades in and out of view."
+]
+},
+"tow_pass1@pit2": {
+"title": "A Small Passage",
+"desc": "This small passage appears to be volcanic in nature, formed by an ancient lava flow. To the north there appears to be some sort of cavern, which is lit by an eerie light. Nothing grows in this passageway, and you can enter the mirror room to the east.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"e"
+],
+"seen": [
+"A mage's familiar flaps around here."
+]
+},
+"blue_room@pit2": {
+"title": "Blue Room",
+"desc": "This room is clad in all shades of blue. The floor is tiled with a deep blue mosaic, and the ceiling is paneled with greyish blue oak boards. A reddish blue, almost purple sofa sits against one wall, and a sky blue table sits before it.",
+"flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"w",
+"d"
+],
+"seen": []
+},
+"bur_pass@pit2": {
+"title": "Burial Passage",
+"desc": "Passing in from the golden room to the south, you are greeted by a long hallway which extends into the distance. Ancient sentences, written runicly travel parallel with the floor which is covered by a layer of dust. Burned out torches line the walls in the racks, and the bricks of the ceiling are cracked with age. Your only options are to head north or re-enter the gold room to the south.",
+"flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"n",
+"s"
+],
+"seen": []
+},
+"dank_pass@pit2": {
+"title": "Dank Catacomb",
+"desc": "This dank catacomb passes down from the platinum room to the east. The acrid stench of a thousand years of death and decay hangs in the air, and the floor is slick with a greenish slime. Brackish fungus grows on everything and the passageway leads down to the west.",
+"flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+"listed": [
+"e",
+"w"
+],
+"seen": [
+"[x2] A zombie stumbles around here."
+]
+}
+},
+"dot": {
+"anc_tem3@pit": {
+"e": "east_aisle3@pit",
+"w": "west_aisle3@pit",
+"n": "anc_tem2@pit"
+},
+"dining_rm@pit": {
+"e": "ark_rm@pit",
+"s": "mirror_rm@pit"
+},
+"port_ant2@pit": {
+"e": "port2@pit",
+"s": "port_ant3@pit",
+"w": "platinum_rm@pit"
+},
+"ent_tun@pit": {
+"d": "sq_tun1@pit",
+"n": "enter_pit@pit"
+},
+"age_cham3@pit": {
+"s": "age_cham4@pit",
+"w": "age_cham2@pit"
+},
+"age_cham6@pit": {
+"w": "age_cham7@pit",
+"n": "age_cham5@pit"
+},
+"age_cham8@pit": {
+"e": "age_cham5@pit",
+"s": "age_cham7@pit",
+"n": "age_cham1@pit"
+},
+"sq_tun1@pit": {
+"e": "sq_tun2@pit",
+"u": "ent_tun@pit"
+},
+"end_stair6@pit": {
+"u": "end_stair5@pit",
+"d": "end_st_room@pit"
+},
+"end_stair3@pit": {
+"u": "end_stair2@pit",
+"d": "end_stair4@pit"
+},
+"summon_room@pit": {
+"e": "lower_dom@pit"
+},
+"port1@pit": {
+"n": "port_ant1@pit"
+},
+"below_p3@pit": {
+"d": "end_stair1@pit"
+},
+"dis_tun3@pit": {
+"s": "dis_tun2@pit",
+"n": "dis_tun4@pit"
+},
+"rnd_tun1@pit": {
+"w": "rnd_tun2@pit",
+"u": "sq_tun4@pit"
+},
+"anc_tem2@pit": {
+"e": "east_aisle2@pit",
+"w": "west_aisle2@pit",
+"s": "anc_tem3@pit",
+"n": "anc_tem1@pit"
+},
+"anc_tem1@pit": {
+"e": "east_aisle1@pit",
+"w": "west_aisle1@pit",
+"s": "anc_tem2@pit",
+"n": "end_st_room@pit"
+},
+"shat_tun1@pit": {
+"w": "rnd_tun5@pit",
+"n": "shat_tun2@pit"
+},
+"dis_tun4@pit": {
+"e": "age_cham1@pit",
+"s": "dis_tun3@pit"
+},
+"age_cham1@pit": {
+"e": "age_cham2@pit",
+"s": "age_cham8@pit",
+"w": "dis_tun4@pit"
+},
+"east_aisle2@pit": {
+"w": "anc_tem2@pit",
+"s": "east_aisle3@pit",
+"n": "east_aisle1@pit"
+},
+"west_aisle3@pit": {
+"e": "anc_tem3@pit",
+"s": "west_aisle4@pit",
+"n": "west_aisle2@pit"
+},
+"port2@pit": {
+"w": "port_ant2@pit"
+},
+"enter_pit@pit": {
+"s": "ent_tun@pit",
+"u": "rn_oo@deathlink"
+},
+"gran_cav1@pit": {
+"e": "gran_cav2@pit",
+"s": "gran_cav3@pit",
+"w": "black_tun2@pit"
+},
+"east_aisle4@pit": {
+"s": "lair3@pit",
+"n": "east_aisle3@pit"
+},
+"below_port2@pit": {
+"n": "dis_tun1@pit"
+},
+"mirror_rm@pit": {
+"e": "bed_rm@pit",
+"w": "tow_pass1@pit2",
+"n": "dining_rm@pit"
+},
+"rnd_tun5@pit": {
+"e": "shat_tun1@pit",
+"s": "rnd_tun4@pit"
+},
+"sq_tun4@pit": {
+"w": "sq_tun3@pit",
+"d": "rnd_tun1@pit"
+},
+"end_stair2@pit": {
+"u": "end_stair1@pit",
+"d": "end_stair3@pit"
+},
+"age_cham4@pit": {
+"w": "age_cham5@pit",
+"n": "age_cham3@pit"
+},
+"dis_tun2@pit": {
+"w": "dis_tun1@pit",
+"n": "dis_tun3@pit"
+},
+"rnd_tun2@pit": {
+"e": "rnd_tun1@pit",
+"w": "rnd_tun3@pit"
+},
+"age_cham2@pit": {
+"e": "age_cham3@pit",
+"s": "age_cham5@pit",
+"w": "age_cham1@pit"
+},
+"west_aisle2@pit": {
+"e": "anc_tem2@pit",
+"s": "west_aisle3@pit",
+"n": "west_aisle1@pit"
+},
+"prison@pit": {
+"s": "ward_room@pit"
+},
+"port3@pit": {
+"n": "port_ant3@pit"
+},
+"warden_2@pit": {
+"n": "sq_tun3@pit"
+},
+"end_stair1@pit": {
+"u": "below_p3@pit",
+"d": "end_stair2@pit"
+},
+"sq_tun3@pit": {
+"e": "sq_tun4@pit",
+"w": "sq_tun2@pit",
+"s": "warden_2@pit",
+"n": "warden_1@pit"
+},
+"west_aisle4@pit": {
+"s": "lair3@pit",
+"n": "west_aisle3@pit"
+},
+"end_st_room@pit": {
+"s": "anc_tem1@pit",
+"u": "end_stair6@pit"
+},
+"black_tun1@pit": {
+"s": "black_tun2@pit",
+"n": "below_port1@pit"
+},
+"rnd_tun3@pit": {
+"e": "rnd_tun2@pit",
+"n": "rnd_tun4@pit"
+},
+"rn_013@pit": {
+"e": "rnd_tun4@pit"
+},
+"below_port1@pit": {
+"s": "black_tun1@pit"
+},
+"black_tun2@pit": {
+"e": "gran_cav1@pit",
+"n": "black_tun1@pit"
+},
+"east_aisle3@pit": {
+"w": "anc_tem3@pit",
+"s": "east_aisle4@pit",
+"n": "east_aisle2@pit"
+},
+"great_gate@pit": {
+"s": "shat_tun4@pit",
+"d": "lower_dom@pit"
+},
+"age_cham7@pit": {
+"e": "age_cham6@pit",
+"n": "age_cham8@pit"
+},
+"balrog_lair@pit": {
+"w": "gran_cav3@pit",
+"n": "gran_cav2@pit"
+},
+"end_stair5@pit": {
+"u": "end_stair4@pit",
+"d": "end_stair6@pit"
+},
+"shat_tun3@pit": {
+"e": "shat_tun2@pit",
+"w": "shat_tun4@pit"
+},
+"end_stair4@pit": {
+"u": "end_stair3@pit",
+"d": "end_stair5@pit"
+},
+"ward_room@pit": {
+"w": "lower_dom@pit",
+"n": "prison@pit"
+},
+"rnd_tun4@pit": {
+"w": "rn_013@pit",
+"s": "rnd_tun3@pit",
+"n": "rnd_tun5@pit"
+},
+"age_cham5@pit": {
+"e": "age_cham4@pit",
+"w": "age_cham8@pit",
+"s": "age_cham6@pit",
+"n": "age_cham2@pit"
+},
+"lair3@pit": {
+"e": "east_aisle4@pit",
+"w": "west_aisle4@pit"
+},
+"gran_cav2@pit": {
+"s": "balrog_lair@pit",
+"w": "gran_cav1@pit"
+},
+"port_ant1@pit": {
+"s": "port1@pit",
+"n": "bed_rm@pit"
+},
+"warden_1@pit": {
+"s": "sq_tun3@pit"
+},
+"sq_tun2@pit": {
+"e": "sq_tun3@pit",
+"w": "sq_tun1@pit"
+},
+"gold_rm@pit": {
+"s": "platinum_rm@pit",
+"w": "silver_rm@pit",
+"n": "bur_pass@pit2"
+},
+"silver_rm@pit": {
+"e": "gold_rm@pit",
+"w": "ark_rm@pit",
+"n": "lower_dom@pit"
+},
+"dis_tun1@pit": {
+"e": "dis_tun2@pit",
+"s": "below_port2@pit"
+},
+"bed_rm@pit": {
+"u": "blue_room@pit2",
+"w": "mirror_rm@pit",
+"s": "port_ant1@pit"
+},
+"east_aisle1@pit": {
+"s": "east_aisle2@pit",
+"w": "anc_tem1@pit"
+},
+"gran_cav3@pit": {
+"e": "balrog_lair@pit",
+"n": "gran_cav1@pit"
+},
+"shat_tun4@pit": {
+"e": "shat_tun3@pit",
+"n": "great_gate@pit"
+},
+"west_aisle1@pit": {
+"e": "anc_tem1@pit",
+"s": "west_aisle2@pit"
+},
+"ark_rm@pit": {
+"e": "silver_rm@pit",
+"d": "ent_1@pit2",
+"w": "dining_rm@pit"
+},
+"lower_dom@pit": {
+"e": "ward_room@pit",
+"u": "great_gate@pit",
+"s": "silver_rm@pit",
+"w": "summon_room@pit"
+},
+"port_ant3@pit": {
+"s": "port3@pit",
+"n": "port_ant2@pit"
+},
+"shat_tun2@pit": {
+"s": "shat_tun1@pit",
+"w": "shat_tun3@pit"
+},
+"platinum_rm@pit": {
+"e": "port_ant2@pit",
+"w": "dank_pass@pit2",
+"n": "gold_rm@pit"
+}
+}
+}

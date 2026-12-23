@@ -7,6 +7,7 @@
 | World (every zone) | `/world/` | `world.py` |
 | Midgaard (rooms) | `/midgaard/` | `build.py` |
 | Xiyang (rooms) | `/xiyang/` | `build_xiyang.py` |
+| The Pit (in-game survey) | `/pit/` | 2D and 3D map: 76 rooms over 13 levels plus the first room of each neighbouring zone, data in `pit/data.json`; `build_pit.py` (needs scipy, three, esbuild) |
 | Deathlink (in-game survey) | `/deathlink/` | 2D and 3D map: 76 rooms plus the first room of each neighbouring zone, data in `deathlink/data.json`; `build_deathlink.py` (needs scipy, three, esbuild) |
 | Isle of the Dead (in-game survey) | `/isledead/` | 3D and 2D views of the survey in `isledead/data.json`; `build_isle3d.py` (needs scipy, and `npm i three esbuild` in the repo root) |
 | Labyrinth (in-game survey) | `/labyrinth/` | all 92 rooms walked in game; descriptions, flags, secret doors, monsters |
