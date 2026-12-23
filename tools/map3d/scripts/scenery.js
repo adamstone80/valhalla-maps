@@ -189,10 +189,36 @@ export function scenery(r){
     else{for(let i=0;i<3;i++){const [x,z]=spot(i);S('ball',0x5a8a4a,x,.09,z,.2,.18,.2)}flame(.66,.42,.66,0xffd070);for(const e of[-.72,.72])if(!(ex.has('e')||ex.has('w'))){S('box',0xd8c8a8,e,.22,0,.3,.44,.7);S('cone',0x8a4a32,e,.58,0,.55,.28,.8,0,Math.PI/4,0)}}
     break;
   case 'Upper Tunnels': case 'Round & Shattered Tunnels':
+    if(name.includes('great gate')){  // a granite ring of wardings round a stair going down, in rune-cut white marble
+      // marble floor and walls, open to the south
+      S('box',0xd8d6de,0,.004,0,1.78,.008,1.78);
+      for(let i=0;i<9;i++)S('box',0xa8a6b4,R(-.75,.75),.01,R(-.75,.75),R(.12,.4),.002,.008,0,R(0,3),0);
+      walls(0xeceaf0,.8);
+      // a rune: two to four glowing strokes on a wall face; side walls run along z
+      const rune=(px,py,pz,side)=>{const n=2+(R(0,3)|0);for(let k=0;k<n;k++){const du=R(-.035,.035),dv=R(-.045,.045),t=[0,Math.PI/2,.7,-.7][R(0,4)|0];
+        side?Gl('box',0x5aa8e0,px,py+dv,pz+du,.008,.09,.014,t,0,0):Gl('box',0x5aa8e0,px+du,py+dv,pz,.014,.09,.008,0,0,t)}};
+      for(let i=0;i<8;i++){const u=-.7+i*.2;rune(u,.55,-.828,false);rune(-.828,.55,u,true);rune(.828,.55,u,true)}
+      for(const y of[.4,.7]){Gl('box',0x3a6a98,0,y,-.83,1.6,.012,.006);for(const x of[-.832,.832])Gl('box',0x3a6a98,x,y,0,.006,.012,1.6)}
+      // corner columns with capitals
+      for(const [x,z] of[[-.74,-.74],[.74,-.74]]){S('box',0xf4f2f8,x,.04,z,.22,.08,.22);S('cyl',0xf4f2f8,x,.45,z,.13,.82,.13);S('box',0xf4f2f8,x,.88,z,.21,.06,.21);Gl('ball',0x90d0ff,x,.97,z,.09,.11,.09)}
+      // the stairwell: black shaft, then steps that wind from the lip of the ring down into the dark
+      S('disc',0x050408,0,.014,0,.98,.01,.98);
+      for(let i=0;i<13;i++){const a=Math.PI/2+i*.44,h=.17*(1-i/13)+.008,v=Math.round(190*(1-i/13))+25,c=(v<<16)|(v<<8)|Math.min(255,v+14);
+        S('box',c,Math.cos(a)*.3,h/2+.012,Math.sin(a)*.3,.34,h,.15,0,-a,0)}
+      S('cyl',0x26222e,0,.09,0,.12,.18,.12);Gl('disc',0x7a40d0,0,.022,0,.24,.006,.24);
+      // the granite ring: speckled blocks, each cut with its own symbol
+      for(let i=0;i<20;i++){const a=i*Math.PI/10,x=Math.cos(a)*.57,z=Math.sin(a)*.57,south=Math.abs(a-Math.PI/2)<.2;
+        const h=south?.05:.2; S('box',[0x6e6a70,0x7c7880,0x625e66][i%3],x,h/2,z,.17,h,.185,0,-a,0);
+        for(let k=0;k<3;k++)S('box',0xb8b0b4,x+R(-.05,.05),h+.002,z+R(-.05,.05),.018,.004,.018);
+        if(!south&&i%2===0){const n=2+(R(0,2)|0);for(let k=0;k<n;k++)Gl('box',0xffc050,x+R(-.025,.025),h+.008,z+R(-.025,.025),.075,.008,.014,0,-a+[0,Math.PI/2,.8,-.8][R(0,4)|0],0)}}
+      // wardings: two faint circles and sparks hanging over the way down
+      for(const [rad,y,c,n] of[[.48,.3,0x70c8ff,28],[.36,.42,0xb080ff,20]])for(let i=0;i<n;i++){const a=i*Math.PI*2/n;
+        Gl('box',c,Math.cos(a)*rad,y,Math.sin(a)*rad,.012,.008,rad*3.4/n,0,-a,0)}
+      for(let i=0;i<8;i++){const a=i*Math.PI/4;Gl('ball',0xa0e0ff,Math.cos(a)*.42,.36,Math.sin(a)*.42,.022,.045,.022)}
+      flames.push([0,TOP+.12,0,0x6050d0]);break}
     walls(0x6a5c50,.5);
-    if(name.includes('shattered')||name.includes('gate'))for(let i=0;i<5;i++){const [x,z]=spot(i);rock(x+R(-.1,.1),z,R(.1,.28),0x5a5058)}
-    if(name.includes('gate')){S('box',0x2a2632,0,.45,-.8,.9,.9,.12);S('arch',0xb0a8c0,0,.9,-.8,.9,.5,1)}
-    else if(name.includes('warden')){S('box',0x6a4628,0,.18,-.45,.7,.36,.3);candle(.25,-.45)}
+    if(name.includes('shattered'))for(let i=0;i<5;i++){const [x,z]=spot(i);rock(x+R(-.1,.1),z,R(.1,.28),0x5a5058)}
+    if(name.includes('warden')){S('box',0x6a4628,0,.18,-.45,.7,.36,.3);candle(.25,-.45)}
     else flame(-.66,.4,-.62,0xff9040); break;
   case 'The Lower Domain':
     walls(0x7a6a44,.55);
