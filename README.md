@@ -9,6 +9,7 @@
 | Xiyang (rooms) | `/xiyang/` | `build_xiyang.py` |
 | Isle of the Dead (rooms) | `/isledead/` | `build_isledead.py` |
 | Isle of the Dead (in-game survey) | `/isledead/survey/` | walked in game; data from Mudlet |
+| Isle of the Dead (3D) | `/isledead/3d/` | rotatable 3D map of the survey data, with vertical stairs and region scenery; `build_isle3d.py` (needs scipy, and `npm i three esbuild` in the repo root) |
 | Labyrinth (in-game survey) | `/labyrinth/` | all 92 rooms walked in game; descriptions, flags, secret doors, monsters |
 | Valley of Serenity and Temple of Serenity (in-game survey) | `/seren/` | picture map in the Urland style: 173 rooms (172 walked in game) on a straight grid, click a room for its description, flags and monsters |
 | Arctic Outpost, Barren Islands and The Northern Light, zones `arctic`, `arcisle`, `arctship` (in-game survey) | `/arctic/` | picture map in the Urland style with a right info bar: 138 rooms (126 walked, 12 entered with goto) on straight grids, click a room for its description, flags and monsters |

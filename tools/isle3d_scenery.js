@@ -1,0 +1,149 @@
+// Low-poly scenery for each room, chosen from its region and name. All drawn in code.
+import * as THREE from 'three';
+import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
+export const BOX=1.9, TOP=.15;
+function rng(s){let h=2166136261;for(const ch of s)h=Math.imul(h^ch.charCodeAt(0),16777619);
+  return (a=0,b=1)=>{h=Math.imul(h^(h>>>15),2246822507);h=Math.imul(h^(h>>>13),3266489909);h^=h>>>16;return a+(h>>>0)/4294967296*(b-a)}}
+const P={box:new THREE.BoxGeometry(1,1,1),cyl:new THREE.CylinderGeometry(.5,.5,1,7),cone:new THREE.ConeGeometry(.5,1,6),
+  taper:new THREE.CylinderGeometry(.25,.5,1,6),ball:new THREE.IcosahedronGeometry(.5,0),dome:new THREE.SphereGeometry(.5,9,5,0,Math.PI*2,0,Math.PI/2),
+  disc:new THREE.CylinderGeometry(.5,.5,1,14),arch:new THREE.TorusGeometry(.5,.09,5,10,Math.PI),ring:new THREE.TorusGeometry(.5,.07,5,16)};
+for(const k in P){P[k]=P[k].index?P[k].toNonIndexed():P[k];P[k].deleteAttribute('uv')}
+const M=new THREE.Matrix4(), Q=new THREE.Quaternion(), Eu=new THREE.Euler();
+
+export function scenery(r){
+  const R=rng(r.id), solid=[], glow=[], water=[], mist=[], flames=[];
+  const put=(list,kind,color,x,y,z,sx,sy,sz,rx=0,ry=0,rz=0)=>{
+    const g=P[kind].clone(); M.compose(new THREE.Vector3(x,TOP+y,z),Q.setFromEuler(Eu.set(rx,ry,rz)),new THREE.Vector3(sx,sy,sz)); g.applyMatrix4(M);
+    const c=new THREE.Color(color), n=g.attributes.position.count, a=new Float32Array(n*3); for(let i=0;i<n;i++)c.toArray(a,i*3);
+    g.setAttribute('color',new THREE.BufferAttribute(a,3)); list.push(g)};
+  const S=(...a)=>put(solid,...a), Gl=(...a)=>put(glow,...a), W=(...a)=>put(water,...a);
+  const ex=new Set([...Object.keys(r.ex),...Object.keys(r.out)]), name=r.name.toLowerCase();
+  const corners=[[-.62,-.62],[.62,-.62],[-.62,.62],[.62,.62]];
+  const spot=i=>{const [x,z]=corners[i%4];return [x+R(-.12,.12),z+R(-.12,.12)]};
+  const flame=(x,y,z,c=0xffa040)=>{S('cyl',0x3a2a20,x,y/2,z,.05,y,.05);Gl('cone',c,x,y+.09,z,.11,.2,.11);flames.push([x,TOP+y+.09,z,c])};
+  const candle=(x,z)=>{S('cyl',0xe8dfc8,x,.07,z,.05,.14,.05);Gl('ball',0xffd070,x,.18,z,.06,.09,.06)};
+  const rock=(x,z,s,c=0x55535c)=>S('ball',c,x,s*.3,z,s*R(.8,1.4),s*R(.6,1),s,R(0,3),R(0,3),0);
+  const bone=(x,z)=>{const a=R(0,3);S('cyl',0xd8d2bd,x,.03,z,.04,.26,.04,0,a,Math.PI/2);for(const e of[-.13,.13])S('ball',0xd8d2bd,x+Math.cos(a)*e,.03,z-Math.sin(a)*e,.07,.07,.07)};
+  const skull=(x,z)=>{S('ball',0xddd6c0,x,.08,z,.15,.14,.16);for(const e of[-.03,.03])S('box',0x15121a,x+e,.09,z+.075,.03,.03,.01)};
+  const deadTree=(x,z,h,c=0x4a4258)=>{S('taper',c,x,h/2,z,.17,h,.17,0,0,R(-.1,.1));
+    for(let i=0;i<4;i++){const a=R(0,6.3),y=h*R(.5,.92),l=h*R(.22,.42);S('taper',c,x+Math.cos(a)*l*.35,y+l*.25,z+Math.sin(a)*l*.35,.06,l,.06,Math.sin(a)*.9,0,-Math.cos(a)*.9)}};
+  const stone=(x,z,fallen)=>{const c=[0x8b93a0,0x767d88,0x9aa0a8][R(0,3)|0];
+    if(fallen){S('box',c,x,.04,z,.19,.06,.3,0,R(0,3),0);return}
+    const tilt=R(-.22,.22),h=R(.2,.34);
+    if(R()<.25){S('box',c,x,h*.7,z,.06,h*1.4,.06,0,0,tilt);S('box',c,x-Math.sin(tilt)*h*.25,h,z,.2,.06,.06,0,0,tilt)}
+    else{S('box',c,x,h/2,z,.2,h,.07,0,0,tilt);S('cyl',c,x-Math.sin(tilt)*h/2,h,z,.2,.07,.2,Math.PI/2,0,0)}};
+  const pillar=(x,z,h,c=0x9a92a8)=>{S('box',c,x,.04,z,.22,.08,.22);S('cyl',c,x,h/2,z,.13,h,.13);if(h>.6)S('box',c,x,h+.03,z,.2,.07,.2);else rock(x+.14,z+.1,.12,c)};
+  // walls on the sides with no exit; a doorway on sides with one
+  const walls=(c,h,all=false)=>{for(const [d,x,z,ry] of [['n',0,-.89,0],['s',0,.89,0],['e',.89,0,Math.PI/2],['w',-.89,0,Math.PI/2]]){
+      const hh=d==='s'?h*.4:h;  // keep the near wall low so you can see in
+      if(!ex.has(d)) S('box',c,x,hh/2,z,1.86,hh,.11,0,ry,0);
+      else for(const e of[-.66,.66]) S('box',c,x+(ry?0:e),hh/2,z+(ry?e:0),.54,hh,.11,0,ry,0)}};
+  const reeds=n=>{for(let i=0;i<n;i++){const [x,z]=spot(i);for(let k=0;k<4;k++){const a=x+R(-.13,.13),b=z+R(-.13,.13),h=R(.18,.4);S('cyl',0x5f7a3a,a,h/2,b,.022,h,.022,R(-.2,.2),0,R(-.2,.2));if(k<2)S('cyl',0x4a3522,a,h,b,.05,.11,.05)}}};
+  const pool=(x,z,s,c)=>{W('disc',c,x,.012,z,s,.02,s*R(.75,1))};
+  const fog=(n,c,o=.22)=>{for(let i=0;i<n;i++)mist.push([R(-.6,.6),TOP+R(.15,.4),R(-.6,.6),R(.9,1.6),c,o,R(0,6.3)])};
+
+  switch(r.region){
+  case 'The Marsh':
+    pool(R(-.35,.35),R(-.35,.35),R(.8,1.2),0x14302c); pool(...spot(R(0,4)|0),.6,0x0c1c1c); reeds(3); fog(2,'#7fe0c4',.2);
+    for(let i=0;i<3;i++)Gl('ball',0x8effc0,R(-.6,.6),R(.12,.5),R(-.6,.6),.035,.035,.035);
+    if(name.includes('monument')){S('box',0x777d84,0,.07,0,.5,.14,.5);S('taper',0x8c949c,0,.72,0,.24,1.2,.24,0,Math.PI/4,0);Gl('cone',0xb8ffe0,0,1.41,0,.13,.18,.13)}
+    if(name.includes('black pool'))pool(0,0,1.6,0x050507);
+    if(name.includes('reaper')){Gl('cone',0xc4122c,0,.55,0,.36,.8,.36);Gl('ball',0xff3048,0,1.02,0,.17,.19,.17);S('cyl',0x8a8a90,.28,.55,0,.035,1.05,.035,0,0,-.2);S('box',0xc0c0c8,.3,1.08,0,.36,.06,.03,0,0,.25);skull(-.5,.4);bone(.4,.5);bone(-.35,-.5);fog(2,'#ff4050',.3)}
+    break;
+  case 'The Graveyard':{
+    const crypt=(c,w,h)=>{S('box',c,0,h/2,-.3,w,h,.62);S('cone',0x4a4f5a,0,h+.17,-.3,w*1.32,.34,.82,0,Math.PI/4,0);S('box',0x0b0a10,0,h*.36,.02,w*.3,h*.72,.03);S('arch',0xb4bac4,0,h*.72,.03,w*.34,w*.34,.5)};
+    if(name.includes('gates')){for(let i=-8;i<=8;i++){if(Math.abs(i)<3)continue;S('cyl',0x1c1c22,i*.1,.34,-.6,.028,.68,.028);S('cone',0x1c1c22,i*.1,.72,-.6,.06,.1,.06)}
+      S('arch',0x26262e,0,.62,-.6,.62,.62,1);for(const x of[-.31,.31])pillar(x,-.6,.66,0x5b5f68);stone(...spot(2));stone(...spot(3))}
+    else if(name.includes('mausoleum')){crypt(0xa7a9b0,1.05,.7);for(const x of[-.42,-.22,.22,.42])S('cyl',0xc8cad0,x,.32,.12,.09,.64,.09);flame(-.7,.4,.45,0x70e0ff);flame(.7,.4,.45,0x70e0ff)}
+    else if(name.includes('crypt')){crypt(0x747a86,.82,.52);flame(.66,.36,.4,0x70e0ff);stone(...spot(2))}
+    else if(name.includes('pool')){pool(0,0,1.25,0x5a0a12);for(let i=0;i<9;i++){const a=i*.7;rock(Math.cos(a)*.7,Math.sin(a)*.6,.14)}deadTree(...spot(0),.8,0x2a2028)}
+    else{for(const x of[-.66,-.34,.34,.66])for(const z of[-.62,-.28,.36,.66])if(R()<.62)stone(x+R(-.05,.05),z,name.includes('overturned')||R()<.12);if(R()<.35)deadTree(...spot(R(0,4)|0),R(.7,1),0x241e26)}
+    fog(1,'#aab8d0',.14); break}
+  case 'The Black Woods & Shore':
+    if(/shore|beach|outcropping/.test(name)){W('box',0x071018,-.62,.012,0,.6,.02,1.84);for(let i=0;i<5;i++)S('ball',0x8fa6b8,-.33+R(-.04,.04),.02,-.75+i*.37,.09,.03,.22);fog(2,'#8d9db0',.2);
+      if(name.includes('along')){bone(.3,.55);skull(.6,-.5);bone(.55,.1);for(let i=0;i<4;i++)S('box',0x4a3424,-.6,.12,-.35+i*.14,.04,R(.18,.3),.04,0,0,R(-.6,.6));S('box',0x3c2a1c,-.6,.09,-.14,.12,.12,.55,0,0,.3)}
+      if(name.includes('rocky'))for(let i=0;i<6;i++)rock(R(.1,.7),R(-.7,-.2),R(.25,.5),0x3c3a44)}
+    else if(name.includes('clearing')){S('disc',0x050506,0,.01,0,1.55,.02,1.55);Gl('ring',0x6a4cff,0,.035,0,1.55,1.55,.3,Math.PI/2,0,0);for(const [x,z] of corners)deadTree(x*1.25,z*1.25,R(.8,1.1))}
+    else if(name.includes('darkness')){walls(0x14101a,.75);S('box',0x2c1c24,0,.12,-.25,.55,.24,.3);S('box',0x2c1c24,0,.44,-.39,.55,.5,.08);for(let i=0;i<5;i++)skull(R(-.6,.6),R(.2,.65));flame(-.62,.5,-.55,0xff2838);flame(.62,.5,-.55,0xff2838);fog(2,'#701028',.3)}
+    else if(name.includes('waterfall')){S('box',0x2a2630,0,.55,-.72,1.3,1.1,.3);W('box',0x9a0f1c,0,.55,-.55,.5,1.1,.05);pool(0,-.25,1,0x7a0c16);rock(-.55,-.35,.35);rock(.55,-.35,.3);fog(3,'#ff3a48',.28)}
+    else if(name.includes('arborway')){for(const z of[-.55,0,.55]){for(const x of[-.55,.55])S('taper',0x4c465a,x,.34,z,.17,.72,.17);S('arch',0x4c465a,0,.68,z,1.1,.8,1.1)}deadTree(...spot(0),.9)}
+    else{for(let i=0;i<4;i++)deadTree(...spot(i),R(.65,1.25));if(name.includes('inside'))deadTree(R(-.8,-.4),R(-.2,.2),.9);for(let i=0;i<2;i++)Gl('ball',0xff4030,.6+i*.07,.3,-.66,.028,.028,.028);fog(1,'#3a3450',.3)}
+    break;
+  case 'The Cathedral':
+    if(name.includes('study')){walls(0x6a4a30,.55);for(let k=0;k<3;k++){const x=-.55+k*.55;S('box',0x5a3418,x,.34,-.74,.45,.66,.16);for(let j=0;j<12;j++)S('box',[0x8a2a2a,0x2a4a7a,0x6a6a2a,0x3a6a4a][R(0,4)|0],x-.17+(j%4)*.11,.14+(j/4|0)*.21,-.65,.08,.15,.04)}
+      S('box',0x9a6a30,.1,.2,.2,.55,.05,.34);for(const x of[-.13,.33])S('box',0x7a4a20,x,.09,.2,.05,.18,.28);candle(.28,.2);S('ring',0xd0a84a,-.58,.34,.2,.42,.66,1,0,.6,0);Gl('disc',0xbfe8ff,-.58,.34,.2,.33,.01,.55,Math.PI/2,0,-.6)}
+    else if(name.includes('stairs')){walls(0x6e6680,.6);for(let i=0;i<9;i++){const a=i*.62;S('box',0x8c849c,Math.cos(a)*.5,.04+i*.085,Math.sin(a)*.5,.4,.08,.2,0,-a,0)}S('cyl',0x7a7290,0,.42,0,.24,.84,.24)}
+    else if(name.includes('square')){S('box',0x7a7290,0,.55,-.66,1.2,1.1,.2);S('cone',0x524a66,0,1.3,-.66,.9,.4,.35);for(const x of[-.7,.7]){S('box',0x6e6684,x,.65,-.66,.3,1.3,.3);S('cone',0x4a4260,x,1.55,-.66,.36,.5,.36)}
+      S('box',0x0c0a12,0,.3,-.55,.3,.6,.03);S('arch',0xc0b8d0,0,.6,-.54,.34,.5,1);Gl('disc',0xc070ff,0,.92,-.54,.24,.02,.24,Math.PI/2,0,0)}
+    else{walls(0x6e6680,.42);for(const x of[-.66,.66])for(const z of[-.5,.5])pillar(x,z,R()<.4?R(.3,.5):.95);
+      if(name.includes('altar')){S('box',0xb0a8bc,0,.17,-.45,.66,.34,.3);S('box',0x6a1830,0,.35,-.45,.7,.025,.32);candle(-.24,-.45);candle(.24,-.45);for(const [x,c] of[[-.3,0x3060c0],[0,0xc03050],[.3,0xd0a030]]){Gl('box',c,x,.66,-.82,.16,.34,.02);Gl('disc',c,x,.83,-.82,.16,.02,.16,Math.PI/2,0,0)}}
+      else if(name.includes('nave'))for(const x of[-.36,.36])for(const z of[-.45,-.1,.25,.6]){const a=R(-.3,.3);S('box',0x5a3c28,x,.08,z,.42,.05,.11,0,a,R(-.12,.12));S('box',0x4a3020,x,.15,z+.06,.42,.15,.03,0,a,0)}
+      else for(let i=0;i<14;i++)S('box',0xd8ceb0,R(-.6,.6),.008+i*.001,R(-.6,.6),.14,.008,.1,0,R(0,3),0)}
+    break;
+  case 'The Ancient Burial Ground':
+    if(name.includes('barrow')&&r.z<0){walls(0x4a3c30,.5);for(const x of[-.55,.55]){S('box',0x6a5c4c,x,.09,-.3,.3,.18,.62);S('box',0x857562,x,.2,-.3+R(-.08,.08),.33,.05,.66,0,R(-.25,.25),0)}skull(0,-.55);bone(.1,.45);flame(-.7,.34,.55,0x80ff90);fog(1,'#80d090',.2)}
+    else if(name.includes('entrance')){for(const x of[-.66,.66]){S('dome',0x5a4632,x,0,-.1,.75,.8,1.5);bone(x,.7)}S('cyl',0x3a2c20,-.28,.3,-.1,.07,.6,.07);S('cyl',0x3a2c20,.28,.3,-.1,.07,.6,.07);S('box',0x3a2c20,0,.6,-.1,.68,.07,.08);skull(0,-.1);fog(2,'#a8b090',.22)}
+    else if(name.includes('burial mound')){S('dome',0x6a5a40,0,0,-.05,1.45,1.25,1.3);S('box',0x0a0806,0,.14,.58,.26,.28,.06);for(const x of[-.18,.18])S('box',0x8a8278,x,.17,.62,.09,.34,.1);S('box',0x9a9288,0,.37,.62,.5,.09,.12);for(let i=0;i<10;i++)rock(R(-.6,.6),R(-.6,.5),.07,0x2a2018);fog(2,'#b0b890',.2)}
+    else{const torn=!/entrance|peaceful/.test(name)&&r.short!=='rn_0079';for(let i=0;i<4;i++){const [x,z]=spot(i);S('dome',0x6e5236,x,0,z,.5,.34,.4,0,R(0,3),0);if(torn){S('disc',0x0c0806,x,.17,z,.2,.02,.16);for(let k=0;k<3;k++)rock(x+R(-.26,.26),z+R(-.22,.22),.09,0x4a3422)}}bone(R(-.3,.3),R(.2,.5));skull(R(-.4,.4),R(-.5,-.2));
+      if(name.includes('fresh'))for(let k=0;k<3;k++)S('box',0x2a1408,-.1+k*.1,.01,.3,.025,.01,.36,0,.5,0);fog(2,'#b8c0a0',.24)}
+    break;
+  case 'The Barren Path':
+    if(name.includes('bridge')){W('box',0x04080a,0,.012,0,1.86,.02,1.86);const ns=ex.has('n')||ex.has('s');for(let i=-6;i<=6;i++)if(i!==3)S('box',0x6a4a2c,ns?0:i*.14,.09,ns?i*.14:0,ns?.62:.11,.05,ns?.11:.62,0,R(-.08,.08),0);for(const e of[-.34,.34])for(let i=-2;i<=2;i++)S('cyl',0x4a3420,ns?e:i*.38,.2,ns?i*.38:e,.05,.3,.05,0,0,R(-.15,.15));fog(2,'#506850',.25)}
+    else{for(let i=0;i<7;i++){const [x,z]=spot(i);rock(x+R(-.15,.15),z+R(-.15,.15),R(.06,.2),0x7a5a40)}
+      if(name.includes('four corners'))for(const a of[Math.PI/4,-Math.PI/4]){S('cyl',0xe0d8c0,0,.04,0,.07,1.7,.07,0,a,Math.PI/2);for(const e of[-.85,.85])S('ball',0xe0d8c0,Math.cos(a)*e,.05,-Math.sin(a)*e,.15,.12,.15)}
+      if(name.includes('dead end')){for(let i=0;i<5;i++)rock(-.6+i*.3,-.62,R(.3,.5),0x6a4a36);skull(.1,-.3)}
+      if(R()<.3)bone(R(-.6,.6),R(.4,.7))}
+    break;
+  case 'The Shrouded Path':
+    for(let i=0;i<4;i++){const [x,z]=spot(i);for(let k=0;k<3;k++)S('ball',0x1c2c1c,x+R(-.14,.14),R(.08,.2),z+R(-.14,.14),R(.2,.34),R(.2,.34),R(.2,.34),R(0,3),R(0,3),0);for(let k=0;k<3;k++){const a=x*.65+R(-.1,.1),b=z*.65+R(-.1,.1);S('cyl',0x302830,a,.05,b,.025,.1,.025);S('dome',0x0e0a12,a,.09,b,.11,.1,.11)}}
+    deadTree(...spot(R(0,4)|0),R(.7,.95));fog(3,'#c8d4e8',.2); break;
+  case 'The Landing & Main Street':
+    if(name.includes('landing')){W('box',0x0a1418,-.68,.012,0,.5,.02,1.84);for(let i=0;i<8;i++)S('box',0x7a5a34,-.82+i*.14,.09,.42,.11,.05,.42);for(const x of[-.82,-.34])for(const z of[.2,.64])S('cyl',0x4a3420,x,.09,z,.07,.22,.07);
+      S('cyl',0x4a3420,.45,.26,-.5,.06,.52,.06);S('box',0xa8844c,.45,.46,-.5,.46,.26,.05);S('dome',0x5a3a22,-.62,.09,-.35,.36,.26,.7,Math.PI,0,0);deadTree(...spot(3),.7)}
+    else if(name.includes('circular stone')){for(let i=0;i<10;i++){const a=i*Math.PI/5;S('box',0x8a847a,Math.cos(a)*.68,.05,Math.sin(a)*.68,.3,.1,.16,0,-a+Math.PI/2,0);S('cyl',0x1a1a20,Math.cos(a)*.6,.28,Math.sin(a)*.6,.025,.5,.025)}S('ring',0x1a1a20,0,.5,0,1.2,1.2,.4,Math.PI/2,0,0)}
+    else if(name.includes('entryway')){walls(0x7a7468,.6);for(let i=0;i<8;i++){const a=i*.7;S('box',0xe8e0c8,Math.cos(a)*.26,.3-i*.033,Math.sin(a)*.26,.3,.04,.12,0,-a,0)}S('cyl',0xe8e0c8,0,.24,0,.08,.5,.08);flame(-.66,.42,-.62)}
+    else{for(const [x,z] of corners){if(R()<.7){const h=R(.18,.6),c=0x8a7458;S('box',c,x,h/2,z+Math.sign(z)*.12,.46,h,.09);S('box',c,x+Math.sign(x)*.2,h*.35,z,.09,h*.7,.3);rock(x-Math.sign(x)*.12,z,.14,0x756350)}}
+      if(r.short==='rn_0006'){bone(.3,.45);bone(-.35,.4);skull(.5,-.4);skull(-.45,-.45);skull(.15,.55)}
+      if(R()<.5)deadTree(...spot(R(0,4)|0),.6,0x2c2018)}
+    break;
+  default: // Sanctuary, underground
+    if(name.includes('lake')){W('box',0x2a78a8,0,.012,-.25,1.84,.02,1.3);W('box',0xa8e0ff,0,.42,-.82,.6,.8,.05);for(const x of[-.6,.6])rock(x,-.7,.55,0x4a4660);for(let i=0;i<5;i++)rock(R(-.8,.8),R(.45,.75),.12);fog(1,'#a0d8ff',.2);break}
+    walls(0x5c5470,.5);
+    for(let i=0;i<6;i++)Gl('ball',0x80ffc8,R(-.8,.8),R(.3,.52),-.8,.06,.04,.05);
+    if(name.includes('armory')){S('box',0x3a3438,-.45,.22,-.5,.55,.44,.45);Gl('box',0xff7020,-.45,.18,-.265,.26,.18,.02);flames.push([-.45,TOP+.25,-.2,0xff7020]);S('box',0x50555e,.35,.2,.1,.36,.09,.16);S('box',0x40444c,.35,.09,.1,.13,.18,.11);for(let i=0;i<4;i++){S('box',0xc8ced8,.2+i*.16,.38,-.78,.035,.46,.02);S('box',0x8a6a30,.2+i*.16,.17,-.78,.12,.035,.04)}}
+    else if(name.includes('store')){for(const y of[.14,.3,.46]){S('box',0x6a4628,0,y,-.72,1.3,.03,.2);for(let i=0;i<8;i++)S('cyl',[0x60c0e0,0xe06080,0x80d060,0xe0c060][R(0,4)|0],-.55+i*.155,y+.06,-.72,.07,.1,.07)}S('box',0x7a5030,0,.14,.1,.8,.28,.2);for(const x of[-.6,.6]){S('cyl',0x8a6238,x,.14,.5,.22,.28,.22)}}
+    else if(name.includes('hut')){S('box',0xc8a850,-.45,.07,-.45,.6,.13,.4);S('box',0x2a2a30,.5,.18,-.5,.3,.36,.3);Gl('box',0xff9030,.5,.14,-.345,.13,.11,.02);S('box',0x6a4628,.55,.27,.35,.25,.54,.2)}
+    else if(name.includes('chapel')){for(const x of[-.55,0,.55]){S('box',[0x8a2838,0x284a8a,0x8a7428][x<0?0:x>0?2:1],x,.3,-.82,.3,.42,.02);Gl('disc',0xffe0a0,x,.36,-.8,.09,.01,.09,Math.PI/2,0,0)}S('box',0xb8b0a0,0,.14,-.45,.5,.28,.22);candle(-.17,-.45);candle(.17,-.45);for(const z of[.05,.4])for(const x of[-.4,.4])S('box',0x5a3c28,x,.08,z,.4,.14,.1)}
+    else if(name.includes('crematorium')){S('box',0x3a302c,0,.25,-.55,.7,.5,.4);Gl('box',0xff5018,0,.17,-.34,.34,.24,.02);flames.push([0,TOP+.25,-.28,0xff5018]);for(const x of[-.66,.66])for(const y of[.14,.34])S('box',0x14101a,x,y,-.8,.25,.14,.04)}
+    else if(name.includes('catacomb')){for(const x of[-.55,.55]){S('box',0x7a7060,x,.1,-.4,.3,.2,.65,0,R(-.4,.4),0);S('box',0x8a8070,x+.1,.22,-.2,.3,.05,.4,.3,R(0,3),.2)}skull(0,-.5);bone(.15,.4);bone(-.3,.3);fog(1,'#90a070',.2)}
+    else if(name.includes('gates')){S('box',0x2a2632,0,.4,.8,.66,.8,.12);S('arch',0xb0a8c0,0,.8,.8,.68,.5,1);for(let i=0;i<7;i++)S('box',0xf0e8d0,-.5+i*.02,.03+i*.07,-.6+i*.08,.42,.05,.14);flame(-.66,.44,.5);flame(.66,.44,.5)}
+    else if(name.includes('barracks')){for(const x of[-.55,0,.55]){S('box',0x6a4628,x,.08,-.45,.32,.16,.62);S('box',0xa8a0b8,x,.18,-.45,.28,.05,.56)}flame(.7,.4,.5)}
+    else if(name.includes('jail')){for(let i=-7;i<=7;i++)S('cyl',0x22222a,i*.11,.28,-.1,.03,.56,.03);S('box',0x22222a,0,.56,-.1,1.6,.04,.04)}
+    else{flame(-.66,.42,-.62);flame(.66,.42,-.62);for(const x of[-.7,.7])pillar(x,.55,.5,0x7a7290)}
+  }
+  const join=a=>a.length?mergeGeometries(a):null, out={solid:join(solid),glow:join(glow),water:join(water),mist,flames};
+  for(const a of[solid,glow,water])a.forEach(g=>g.dispose());
+  return out;
+}
+
+// speckled ground for each region
+const GROUND={'The Marsh':['#1d2b22',['#2f4630','#14201c','#3a4a2a'],'blot'],'The Graveyard':['#2c332e',['#3f4a3c','#22261f','#515a50'],'blot'],
+  'The Black Woods & Shore':['#27222f',['#352e40','#19161f','#433a4e'],'blot'],'The Cathedral':['#4a4458',['#5c566c','#3c3648','#696278'],'flag'],
+  'The Ancient Burial Ground':['#3a2c20',['#4e3c2a','#2a1f16','#5a4a34'],'blot'],'The Barren Path':['#8a6444',['#9c7450','#6e4c32','#b08a60'],'crack'],
+  'The Shrouded Path':['#1f2a26',['#2c3a30','#141c18','#38443a'],'blot'],'The Landing & Main Street':['#5a4c38',['#6e5e46','#44392a','#2a2620'],'blot'],
+  'Sanctuary (underground)':['#403a50',['#544c68','#322c40','#645c78'],'cobble']};
+const cache={};
+export function ground(region,sand){
+  const key=region+(sand?'s':''); if(cache[key])return cache[key];
+  const [base,cols,style]=sand?['#17151a',['#242026','#0c0b0e','#322c32'],'blot']:GROUND[region], R=rng(key);
+  const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d');x.fillStyle=base;x.fillRect(0,0,128,128);
+  if(style==='flag'||style==='cobble'){const n=style==='flag'?4:7,s=128/n;for(let i=0;i<n;i++)for(let j=0;j<n;j++){x.fillStyle=cols[R(0,3)|0];x.beginPath();x.roundRect(i*s+1.5+(style==='cobble'&&j%2?s/3:0),j*s+1.5,s-3,s-3,style==='cobble'?s/2.5:3);x.fill()}}
+  else{for(let i=0;i<420;i++){x.fillStyle=cols[R(0,3)|0];x.globalAlpha=R(.3,.9);x.beginPath();x.ellipse(R(0,128),R(0,128),R(1,6),R(1,4),R(0,3),0,7);x.fill()}
+    x.globalAlpha=1;if(style==='crack'){x.strokeStyle='#4a3020';x.lineWidth=1.4;for(let i=0;i<9;i++){let a=R(0,128),b=R(0,128);x.beginPath();x.moveTo(a,b);for(let k=0;k<5;k++)x.lineTo(a+=R(-18,18),b+=R(-18,18));x.stroke()}}}
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return cache[key]=t;
+}
+export const MOOD={'The Marsh':'Black water, rank gas and reeds that pull at your boots.','The Graveyard':'Toppled headstones and cold crypts under a black sky.',
+  'The Black Woods & Shore':'Petrified ebony trees, black sand and wrecks in the mist.','The Cathedral':'A shattered Gothic hulk: broken pews, blasted stone, dead glass.',
+  'The Ancient Burial Ground':'Burst barrows, old bones and vapour that hides the ground.','The Barren Path':'A dry track hanging in absolute nothingness.',
+  'The Shrouded Path':'Thorns, black mushrooms and pale moonlight.','The Landing & Main Street':'Black sand, the ferry jetty and a town fallen to ruin.',
+  'Sanctuary (underground)':'Vaulted stone, glimmering moss and torchlight far below.'};
