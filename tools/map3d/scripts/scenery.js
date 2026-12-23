@@ -182,7 +182,7 @@ export function scenery(r){
     for(let i=0;i<6;i++)S('box',0xd8b880,R(-.25,.25),.01+i*.001,-.75+i*.3,.4,.01,.26);break;
   case 'Beyond: The Pit':
     walls(0x6a3a34,.55);for(const x of[-.6,.6])pillar(x,-.55,.6,0x8a5a50);Gl('ball',0xff4030,-.12,.25,-.3,.06,.06,.06);Gl('ball',0xff4030,.12,.25,-.3,.06,.06,.06);flame(.66,.42,.5,0xff5030);fog(2,'#ff7050',.2);break;
-  case 'Beyond: Deathlink':
+  case 'Beyond: Sanctuary End':
     if(name.includes('waves')){W('box',0x1c5478,0,.012,0,1.86,.02,1.86);for(let i=0;i<7;i++)S('arch',0xa8d8f0,R(-.65,.65),.01,R(-.7,.7),R(.25,.5),R(.12,.24),.25);fog(2,'#a0c8e0',.2)}
     else if(name.includes('narrow path')){for(const e of[-.55,.55])for(let i=-3;i<=3;i++){S('cyl',0x20222a,e,.17,i*.24,.03,.34,.03);S('cone',0x20222a,e,.37,i*.24,.06,.08,.06)}stone(-.78,.2);fog(1,'#b0c0a0',.18)}
     else if(name.includes('tower')){walls(0x6e6690,.7);for(let i=0;i<8;i++){const a=i*.7;S('box',0x8c849c,Math.cos(a)*.45,.04+i*.08,Math.sin(a)*.45,.36,.08,.18,0,-a,0)}flame(-.66,.5,-.62,0x70e0ff)}
@@ -220,6 +220,97 @@ export function scenery(r){
     if(name.includes('shattered'))for(let i=0;i<5;i++){const [x,z]=spot(i);rock(x+R(-.1,.1),z,R(.1,.28),0x5a5058)}
     if(name.includes('warden')){S('box',0x6a4628,0,.18,-.45,.7,.36,.3);candle(.25,-.45)}
     else flame(-.66,.4,-.62,0xff9040); break;
+  case 'Burial Passages':{
+    const sand=0x9a825c;
+    const torch=(x,z)=>{S('box',0x4a4038,x,.3,z,.1,.04,.1);S('cyl',0x2a1c12,x,.4,z,.045,.22,.045,R(-.2,.2),0,R(-.2,.2))};
+    const web=(x,z)=>{for(let k=0;k<4;k++)S('box',0xc8c8c0,x,.5-k*.06,z,.28-k*.06,.006,.006,0,k%2?.8:-.8,0)};
+    const casket=c=>{S('box',0xb8ac90,0,.06,-.2,.9,.12,.62);S('box',c,0,.24,-.2,.68,.24,.36);S('box',c,0,.4,-.2,.72,.08,.4);S('ball',0xd0a840,-.2,.46,-.2,.14,.09,.14)};
+    if(name.includes('grand hall')){S('box',0xeeeae0,0,.004,0,1.78,.008,1.78);walls(sand,.75);
+      for(let i=0;i<40;i++)Gl('ball',[0xff4060,0xe0f4ff][i%2],R(-.8,.8),R(.3,.7),-.82,.03,.03,.02);
+      for(const [x,z] of corners){S('box',0x6a4020,x,.09,z,.28,.18,.2);S('box',0xd0a840,x,.19,z,.3,.03,.22);for(let k=0;k<5;k++)Gl('ball',0xffd040,x+R(-.12,.12),.22,z+R(-.08,.08),.05,.04,.05)}}
+    else{walls(sand,.6);
+      for(let i=0;i<10;i++)Gl('box',0x8a7048,-.75+i*.17,.2,-.83,.09,.02,.005);
+      if(name.includes('chamber')){casket(0xc0b498);for(let i=0;i<14;i++)S('box',[0x8a2a2a,0x2a4a7a,0xc09030][i%3],-.72+i*.11,.42,-.83,.07,.11,.01);
+        for(let i=0;i<14;i++)Gl('ball',0xc0e8ff,R(-.6,.6),R(.75,.95),R(-.6,.4),.025,.04,.025)}
+      else{torch(-.78,-.5);torch(.78,.5);web(-.6,-.6);web(.6,-.6);for(let i=0;i<8;i++)S('box',0x6a5638,R(-.7,.7),.008,R(-.7,.7),R(.1,.3),.004,.008,0,R(0,3),0)}
+      if(name.includes('junction')){S('box',0x6a6a70,0,.08,-.6,.36,.16,.3);S('taper',0x9a9aa2,0,.42,-.6,.26,.52,.2);S('ball',0x9a9aa2,0,.76,-.6,.16,.18,.16);Gl('cone',0xffd040,0,.9,-.6,.19,.12,.19);S('box',0xc8c8d0,.2,.5,-.55,.035,.8,.03,0,0,-.12);S('box',0xc8c8d0,.17,.3,-.55,.18,.035,.035)}
+      if(ex.size===1&&!name.includes('chamber')){S('box',0x8a96a4,.8,.36,0,.06,.72,1.5);for(let i=0;i<8;i++)S('ball',0xc8d0d8,.76,.1+(i%2)*.45,-.6+(i>>1)*.4,.04,.05,.05)}}
+    break}
+  case 'Dank Catacombs':{
+    const end=name.includes('chamber'), n=+(r.id.match(/pass(\d)/)||[0,0])[1], deep=[.02,.08,.17,.17,.15,.1][n]||.02;
+    walls(0x4a5446,.65);
+    for(const x of[-.55,0,.55]){S('box',0x141a12,x,.3,-.83,.28,.14,.02);bone(x,-.8)}
+    for(let i=0;i<8;i++)Gl('ball',0x7a9a30,R(-.82,.82),R(.45,.62),-.82,.07,.05,.04);
+    if(end){S('box',0x9adcf0,0,.05,-.2,.82,.1,.52);S('box',0xc8f0ff,0,.13,-.2,.66,.07,.4);S('box',0x6a6a60,0,.28,-.2,.56,.22,.3);S('box',0x7a7a70,0,.42,-.2,.6,.07,.34)}
+    else{W('box',0x24402c,0,deep/2,0,1.76,deep,1.76);
+      for(let i=0;i<4;i++)bone(R(-.6,.6),R(-.5,.6));
+      for(let i=0;i<3;i++)S('box',0x5a5240,R(-.6,.6),deep+.01,R(-.5,.6),R(.12,.25),.01,R(.08,.18),0,R(0,3),0);
+      for(let i=0;i<3;i++)skull(R(-.6,.6),R(-.4,.6))}
+    fog(n>=4?3:2,n===4?'#f0f8ff':'#8aa888',n===4?.34:.2); break}
+  case 'Massive Tower':{
+    const blk=0x6e6a78;
+    const candela=(x,z)=>{S('cyl',0x22222a,x,.24,z,.03,.48,.03);S('box',0x22222a,x,.47,z,.22,.02,.02);for(const e of[-.1,0,.1]){S('cyl',0xe8dfc8,x+e,.53,z,.035,.1,.035);Gl('ball',0xffc050,x+e,.61,z,.04,.07,.04)}};
+    const spiral=()=>{S('cyl',0x4a4654,0,.45,0,.2,.9,.2);for(let i=0;i<11;i++){const a=Math.PI/2+i*.55,x=Math.cos(a)*.45,z=Math.sin(a)*.45;S('box',0x8a8494,x,.04+i*.075,z,.42,.07,.2,0,-a,0);S('cyl',0x2a2a32,x*1.45,.16+i*.075,z*1.45,.025,.24,.025)}};
+    if(name.includes('library')){walls(0x5a5248,.8);for(let k=0;k<3;k++){const x=-.56+k*.56;S('box',0x5a3418,x,.36,-.74,.48,.72,.16);for(let j=0;j<15;j++)S('box',[0x8a2a2a,0x2a4a7a,0x6a6a2a,0xd8c8a0][R(0,4)|0],x-.18+(j%5)*.09,.13+(j/5|0)*.22,-.65,.065,.16,.04)}
+      S('box',0x3a2a20,0,.24,.1,.8,.07,.4);for(const x of[-.34,.34])S('box',0x2a1c14,x,.11,.1,.08,.22,.34);for(const x of[-.22,.24]){S('box',0x6a3030,x,.2,.5,.24,.08,.22);S('box',0x6a3030,x,.36,.6,.24,.28,.05)}candle(.3,.05)}
+    else if(name.includes('top of')){walls(blk,.34,true);S('disc',0x3a3644,0,.008,0,1.5,.012,1.5);
+      for(let i=0;i<5;i++){const a=-Math.PI/2+i*Math.PI*.8,b=a+Math.PI*.8,p=[Math.cos(a)*.66,Math.sin(a)*.66],q=[Math.cos(b)*.66,Math.sin(b)*.66],dx=q[0]-p[0],dz=q[1]-p[1];Gl('box',0xd04070,(p[0]+q[0])/2,.024,(p[1]+q[1])/2,Math.hypot(dx,dz),.008,.02,0,-Math.atan2(dz,dx),0)}
+      Gl('ring',0xd04070,0,.024,0,1.34,1.34,.15,Math.PI/2,0,0);S('cyl',0x5a5266,0,.2,0,.16,.4,.16);S('box',0x6a3020,0,.43,0,.34,.07,.24);Gl('box',0xfff0c0,0,.475,0,.3,.008,.2);
+      for(const x of[-.62,.62]){S('box',0x6a4a30,x,.2,-.45,.3,.05,.6);for(let k=0;k<3;k++){S('cyl',0x8a8a90,x,.25,-.65+k*.2,.05,.06,.05);Gl('ball',[0x50ff80,0x60a0ff,0xff60c0][k],x,.33,-.65+k*.2,.11,.13,.11)}}}
+    else if(name.includes('corridor')){walls(0x26242e,.72);for(const x of[-.5,0,.5])for(const z of[-.42,.42])S('box',0x3a3844,x,.36,z,.1,.72,.1);S('box',0x1a181e,0,.004,0,1.78,.008,.7)}
+    else if(name.includes('stairs')||name.includes('second')||name.includes('in the tower')){walls(blk,.55);spiral();candle(-.68,-.68);candle(.68,-.68);
+      if(name.includes('in the tower')){Gl('ring',0xfff0b0,0,1,0,.55,.55,.6,Math.PI/2,0,0);for(const x of[-.66,.66])Gl('ball',0xc0e0ff,x,.55,.3,.09,.11,.09)}}
+    else if(name.includes('massive')&&r.id.startsWith('first')){walls(blk,.8);for(let y=.2;y<.8;y+=.2)S('box',0x2a2832,0,y,-.832,1.7,.012,.005);candela(-.62,-.6);candela(.62,-.6);for(const x of[-.7,.7])for(let k=0;k<4;k++)S('box',0xd0d0d0,x,.68-k*.05,-.74,.3-k*.06,.005,.005,0,k%2?.8:-.8,0)}
+    else if(name.includes('massive')||name.includes('beside')){const tx=name.includes('beside')?0:0,tz=-.45;
+      S('cyl',0x6e6a78,tx,.75,tz,.66,1.5,.66);for(let y=.2;y<1.5;y+=.22)S('cyl',0x54505e,tx,y,tz,.68,.02,.68);S('cone',0x3a3648,tx,1.7,tz,.8,.42,.8);
+      S('box',0x14101a,tx,.18,tz+.33,.2,.36,.03);S('arch',0xa8a0b0,tx,.36,tz+.34,.22,.22,.5);for(const y of[.75,1.15])Gl('box',0xffc050,tx,y,tz+.335,.06,.12,.01);
+      for(let i=0;i<5;i++)rock(R(-.8,.8),R(.2,.75),R(.1,.24),0x3c3438);for(const x of[-.82,.82])S('box',0x2e2a30,x,.55,-.4,.16,1.1,.8)}
+    else if(name.includes('passage')){walls(0x342a2c,.55);for(let i=0;i<8;i++)rock(i%2?-.68:.68,-.7+i*.2,R(.18,.3),0x3a3034);Gl('ball',0xa0e8d0,0,.5,-.7,.08,.08,.08);fog(1,'#90d0c0',.18)}
+    else{for(let i=0;i<10;i++)rock(R(-.75,.75),R(-.75,.75),R(.1,.3),0x3c3438);for(const [x,z] of[[-.8,-.7],[.8,-.7]])S('box',0x2e2a30,x,.55,z,.2,1.1,.4);fog(1,'#806070',.16)}
+    break}
+  case 'Caverns of Doom':{  // grisly room text, shown with symbols rather than gore
+    for(let i=0;i<4;i++){const [x,z]=spot(i);rock(x*1.2,z*1.2,R(.16,.3),0x3a3034)}
+    pool(0,0,1.5,0x3a1418); fog(2,'#8a3038',.2);
+    const n=+(r.id.match(/doom(\d*)/)[1]||0);
+    if(n===1){S('cyl',0x3a2a24,0,.04,-.2,.8,.08,.8);S('box',0x4a3020,0,.55,-.2,.08,1,.08);S('box',0x4a3020,0,.8,-.2,.52,.08,.08)}
+    else if(n===3){for(let i=0;i<6;i++)S('ring',0x7a3a44,R(-.2,.2),.05+i*.05,R(-.3,.1),.7-i*.09,.7-i*.09,1.2,Math.PI/2+R(-.2,.2),R(-.2,.2),0)}
+    else if(n===4){for(let i=0;i<14;i++){const x=R(-.55,.55),z=R(-.55,.55);S('ball',0xe8e4d8,x,.05,z,.08,.08,.08);S('ball',0x1a2a30,x,.09,z,.03,.02,.03)}}
+    else if(n===5){for(let i=0;i<15;i++){const a=i*.42,x=Math.cos(a)*.34,z=Math.sin(a)*.34-.1;S('cyl',0x6a5030,x*.55,.34,z*.6-.04,.025,.8,.025,-Math.sin(a)*.5,0,Math.cos(a)*.5)}S('cone',0x5a3a34,0,.3,-.1,.62,.5,.62)}
+    else if(n===6){for(let i=0;i<30;i++)S('cyl',0xb89080,R(-.6,.6),.03,R(-.6,.6),.025,.1,.025,0,R(0,3),Math.PI/2)}
+    else if(n===7){for(let i=0;i<7;i++)skull(R(-.6,.6),R(-.55,.55))}
+    else if(n===8){S('box',0x14121a,0,.08,-.3,.8,.16,.45);S('box',0x1e1a26,0,.42,-.35,.55,.55,.22);S('cone',0x14121a,0,.82,-.35,.6,.28,.3);for(let i=0;i<9;i++)Gl('box',0xc02030,-.16+(i%3)*.16,.28+(i/3|0)*.14,-.235,.08,.025,.006,0,0,R(-1,1));candle(-.55,-.2);candle(.55,-.2)}
+    else if(n===9){for(let i=0;i<14;i++){const y=.08+i*.085,w=.4-i*.024;S('cyl',0xd8d2bd,R(-.04,.04),y,-.2,.04,w+.1,.04,0,R(0,3),R(1,1.57))}S('cyl',0xd8d2bd,0,.65,-.2,.05,1.3,.05);skull(0,-.2)}
+    else if(n===10){S('box',0x5a3a24,0,.24,-.3,.6,.46,.4);S('cone',0x4a2e1c,0,.6,-.3,.86,.28,.6,0,Math.PI/4,0);S('box',0x100a08,0,.16,-.09,.18,.3,.02);for(let i=0;i<8;i++)S('box',0x8a8a90,-.24+(i%4)*.16,.14+(i/4|0)*.22,-.085,.018,.018,.04)}
+    else if(n===11||n===12){S('box',0x2a2630,0,1,-.35,1.3,.07,.07);for(let k=0;k<5;k++){const x=-.52+k*.26,l=R(.3,.55);for(let y=0;y<l;y+=.08)S('ring',0x6a6a72,x,.95-y,-.35,.08,.08,.6,0,(y/.08)%2?1.57:0,0);S('arch',0x9a9aa2,x,.93-l,-.35,.1,.1,1,Math.PI,0,0)}}
+    else if(n===13){pool(0,0,1.2,0x2a1c0c);for(let i=0;i<8;i++)rock(R(-.4,.4),R(-.4,.4),R(.08,.16),0x3a2a14);fog(1,'#806830',.22)}
+    else{for(let i=0;i<9;i++)bone(R(-.65,.65),R(-.65,.65));skull(R(-.4,.4),R(-.4,.4))}
+    break}
+  case 'Torture Chambers':{
+    const wood=0x6a4628, iron=0x55555e;
+    if(name.includes('blue')){walls(0x3a5a9a,.65);S('box',0x1c3a7a,0,.008,0,1.7,.012,1.7);for(let i=0;i<30;i++)S('box',0x3a6ac0,R(-.8,.8),.016,R(-.8,.8),.07,.004,.07);
+      S('box',0x6a3a8a,0,.12,-.55,.8,.18,.3);S('box',0x6a3a8a,0,.34,-.68,.8,.3,.08);S('box',0x8ac0e8,0,.17,-.14,.48,.05,.26);for(const x of[-.2,.2])S('box',0x5a90c0,x,.07,-.14,.05,.14,.2)}
+    else if(name.includes('oak')){walls(0x5a2a1c,.7);S('box',0x9a6a34,0,.006,0,1.76,.01,1.76);for(const x of[-.55,0,.55])S('box',0x6a4420,x,.75,0,.09,.07,1.76);S('box',0x7a4a22,0,.22,-.2,.7,.06,.4);for(const x of[-.28,.28])S('box',0x5a3418,x,.1,-.2,.07,.2,.32);for(const x of[-.62,.62])candle(x,-.62)}
+    else if(name.includes('rack')){walls(0x4a4448,.6);for(const x of[-.2,.2])S('box',wood,x,.22,0,.08,.08,1.1);for(const z of[-.52,.52]){S('cyl',wood,0,.26,z,.11,.54,.11,0,0,Math.PI/2);for(const x of[-.26,.26])S('box',wood,x,.11,z,.09,.22,.12)}for(const x of[-.1,.1])for(const z of[-.36,.36]){S('cyl',0xc8b080,x,.26,z*.95,.02,.3,.02,Math.PI/2,0,0);S('ring',iron,x,.26,z*.55,.09,.09,1.4,Math.PI/2,0,0)}S('ring',iron,.36,.26,-.52,.34,.34,1,0,Math.PI/2,0)}
+    else if(name.includes('guillotine')){walls(0x4a3030,.6);for(const x of[-.22,.22])S('box',wood,x,.55,-.15,.09,1.1,.1);S('box',wood,0,1.12,-.15,.56,.09,.12);S('box',0xc8ccd4,0,.86,-.15,.34,.2,.03);S('box',0xc8ccd4,0,.75,-.15,.36,.08,.031,0,0,.28);S('box',wood,0,.3,-.15,.44,.14,.14);S('box',wood,0,.14,.25,.36,.1,.6);pool(.1,.3,.7,0x4a0a10);S('cyl',0x6a5030,.5,.1,.1,.3,.2,.3)}
+    else if(name.includes('gallows')){walls(0x3a3438,.45);S('box',wood,0,.06,-.3,1.2,.12,.5);for(const x of[-.55,.55])S('box',wood,x,.6,-.3,.09,1.15,.09);S('box',wood,0,1.16,-.3,1.24,.09,.09);for(const x of[-.3,0,.3]){S('cyl',0xc8b080,x,.95,-.3,.018,.34,.018);S('ring',0xc8b080,x,.72,-.3,.13,.15,1.2)}for(const x of[-.4,.42]){S('ball',0x14121a,x,1.25,-.3,.11,.09,.15);S('cone',0xc89030,x,1.25,-.2,.03,.07,.03,Math.PI/2,0,0)}}
+    else if(name.includes('pendulum')){walls(0x3a3440,.7);S('disc',0x050406,0,.012,0,.95,.012,.95);Gl('ring',0x702028,0,.028,0,.98,.98,.2,Math.PI/2,0,0);S('cyl',iron,.2,.8,0,.03,.8,.03,0,0,.5);S('arch',0xc8ccd4,.4,.45,0,.55,.45,1.6,Math.PI,0,.5)}
+    else{walls(0x3a2c28,.6);S('box',0x4a4248,-.45,.25,-.55,.55,.5,.4);Gl('box',0xff6020,-.45,.24,-.345,.3,.18,.01);S('cone',0x3a3438,-.45,.72,-.55,.55,.45,.4);flames.push([-.45,TOP+.3,-.3,0xff6020]);S('box',iron,.3,.2,0,.34,.1,.16);S('box',0x3a2a20,.3,.08,0,.18,.16,.14);for(let i=0;i<6;i++)S('cyl',iron,-.55+i*.22,.45,-.82,.025,R(.2,.36),.025)}
+    break}
+  case 'Fire Tunnels':{
+    const lava=(x,z,w,d)=>{Gl('box',0xff5a10,x,.02,z,w,.012,d);for(let i=0;i<6;i++)Gl('box',0xffc030,x+R(-w*.4,w*.4),.029,z+R(-d*.4,d*.4),R(.05,.14),.008,R(.03,.08),0,R(0,3),0);flames.push([x,TOP+.1,z,0xff6020])};
+    const rocks=(c,n)=>{for(let i=0;i<n;i++){const [x,z]=spot(i);rock(x*1.15,z*1.15,R(.16,.32),c)}};
+    const t=r.id.split('@')[0];
+    if(t.startsWith('branch_')&&t!=='branch_7'&&t!=='branch_1'){walls(0x1e2430,.7);for(let i=0;i<12;i++)Gl('box',0x5a80a8,-.75+R(0,1.5),R(.15,.6),-.83,.012,R(.08,.22),.006,0,0,R(-.3,.3));S('box',0x14181f,0,.006,0,1.76,.01,1.76)}
+    else if(t==='ent_1'){walls(0x8a6a4a,1.1);rocks(0x7a5a3c,4);Gl('disc',0xbfe0ff,0,1.35,0,.5,.01,.5)}
+    else if(t==='ent_2'){walls(0x6a3a2a,.7);rocks(0x5a3426,4);fog(2,'#ff8040',.24)}
+    else if(t==='ent_3'){walls(0x5a3024,.55);S('box',0x3a2620,0,.05,.4,1.6,.1,.8);lava(0,-.45,1.7,.7);S('box',0xff7a20,.55,.5,-.82,.2,.9,.04);Gl('box',0xff7a20,.55,.5,-.8,.14,.9,.01)}
+    else if(t==='bridge'){lava(0,0,1.8,1.0);for(let i=0;i<9;i++){const z=-.8+i*.2,y=.06+.2*Math.sin(Math.PI*i/8);S('box',i%2?0x5a4a44:0x4c3e3a,0,y,z,.5,.09,.22)}fog(2,'#ff6030',.22)}
+    else if(t.startsWith('path_')){const e=t==='path_1'||t==='path_2'?[0,.45,1.8,.8]:[t==='path_3'?.45:-.45,0,.8,1.8];lava(...e);rocks(0x4a2e28,4);if(t==='path_1')for(let i=0;i<5;i++)S('box',0x6a4a3a,-.5+i*.2,.3-i*.055,-.45,.22,.07,.4)}
+    else if(t==='tunnel_3'){walls(0x4a241c,.55);for(let i=0;i<4;i++)Gl('ring',[0xff4010,0xff7a20,0xffa030,0xffd040][i],R(-.04,.04),.03+i*.004,0,1.2-i*.3,1.2-i*.3,.2,Math.PI/2,0,0);Gl('disc',0x200804,0,.03,0,.2,.01,.2);flames.push([0,TOP+.1,0,0xff6020])}
+    else if(t==='tunnel_1'||t==='tunnel_2'){walls(0x4a241c,.55);lava(0,-.42,1.74,.6);for(let i=0;i<5;i++)Gl('box',0xff6a18,R(-.8,.8),R(.1,.4),-.83,.02,R(.12,.3),.006,0,0,R(-.6,.6))}
+    else if(t==='tunnel_4'||t==='tunnel_5'||t==='tunnel_6'){walls(0x4a4a50,.6);rocks(0x55555c,4);for(let i=0;i<4;i++){const x=R(-.5,.5),z=R(-.4,.5);pool(x,z,.3,0x60a0b0);S('cone',0xd8f0ff,x,.2,z,.08,.4,.08)}fog(t==='tunnel_4'?3:5,'#e8f4ff',.26);if(t==='tunnel_4')Gl('box',0xff7a20,0,.2,-.82,.5,.4,.008)}
+    else{walls(0x4a2c24,.6);rocks(0x3c2c2a,4);Gl('box',0xff7a20,t==='branch_7'?0:.3,.02,-.5,.7,.008,.5);flames.push([0,TOP+.3,-.6,0xff6020])}
+    break}
   case 'The Lower Domain':
     walls(0x7a6a44,.55);
     if(name.includes('portal room')){  // an upright ring gate with a rippling surface and rune stones
@@ -263,11 +354,11 @@ export function scenery(r){
 }
 
 // speckled ground for each region
-const GROUND={'Upper Tunnels':['#5c4c3a',['#6e5c46','#443829','#7a6a52'],'blot'],'Round & Shattered Tunnels':['#4c4644',['#5e5654','#383432','#6a625e'],'crack'],
+const GROUND={'Burial Passages':['#7a6440',['#8e764e','#645232','#9a845a'],'flag'],'Dank Catacombs':['#33402c',['#404e36','#222c1e','#4c5a40'],'blot'],'Massive Tower':['#44404c',['#54505e','#343038','#605c6a'],'flag'],'Caverns of Doom':['#3c2628',['#4a2e30','#281a1c','#583438'],'blot'],'Torture Chambers':['#48403c',['#584e48','#332c2a','#645a52'],'flag'],'Fire Tunnels':['#3a2420',['#4c2e26','#241614','#5c342a'],'crack'],'Upper Tunnels':['#5c4c3a',['#6e5c46','#443829','#7a6a52'],'blot'],'Round & Shattered Tunnels':['#4c4644',['#5e5654','#383432','#6a625e'],'crack'],
   'The Lower Domain':['#5c5236',['#6e6442','#463e28','#7c724e'],'flag'],'Harnack Caverns':['#3c404a',['#4c505c','#2a2e36','#5a5e6a'],'blot'],
   'Ageless Chambers':['#24423a',['#305248','#18302a','#3a6054'],'cobble'],'Endless Stair':['#3c3454',['#4a4266','#2c2640','#584e78'],'flag'],
   'Ancient Temple':['#4a2c2c',['#5c3836','#361e1e','#6a4440'],'flag'],'Beyond: Lower Pits':['#342a3c',['#44384e','#241c2a','#524460'],'cobble'],
-  'Beyond: Deathlink':['#5a5464',['#6e6878','#464050','#787284'],'cobble'],'Town Streets':['#6a6458',['#7e786a','#524e44','#8a8474'],'cobble'],'Shops and Houses':['#6e5034',['#80603e','#57402a','#8e6c48'],'flag'],
+  'Beyond: Sanctuary End':['#5a5464',['#6e6878','#464050','#787284'],'cobble'],'Town Streets':['#6a6458',['#7e786a','#524e44','#8a8474'],'cobble'],'Shops and Houses':['#6e5034',['#80603e','#57402a','#8e6c48'],'flag'],
   'Underwood Inn':['#5a3424',['#6e422c','#47291c','#7a4c34'],'flag'],'Rough Tunnel':['#4a4038',['#5c5046','#362e28','#685a4e'],'blot'],
   'Old Road':['#6e5e3e',['#82704a','#54472e','#4a6a34'],'blot'],'Beach and Waves':['#9a8660',['#ae9a72','#7e6c4c','#c0ac80'],'blot'],
   'Cemetery Path':['#3a4034',['#4c5442','#2a2e26','#5a5a48'],'blot'],'Tower Rooms':['#46405e',['#585074','#363048','#686088'],'flag'],
@@ -288,11 +379,11 @@ export function ground(region,sand){
     x.globalAlpha=1;if(style==='crack'){x.strokeStyle='#4a3020';x.lineWidth=1.4;for(let i=0;i<9;i++){let a=R(0,128),b=R(0,128);x.beginPath();x.moveTo(a,b);for(let k=0;k<5;k++)x.lineTo(a+=R(-18,18),b+=R(-18,18));x.stroke()}}}
   const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return cache[key]=t;
 }
-export const MOOD={'Upper Tunnels':'Smooth warm walls, then square cut tunnels and hounds.','Round & Shattered Tunnels':'Polished bores that end in broken stone.',
+export const MOOD={'Burial Passages':'Cracked brick, dead torches and ancient spices.','Dank Catacombs':'Black water, alcoves of the dead and a white mist.','Massive Tower':'A spiral stair climbs a tower of immense blocks.','Caverns of Doom':'Filth, foul air and grim monuments.','Torture Chambers':'Fine rooms that give way to the machinery of pain.','Fire Tunnels':'Magma, steam and tunnels of volcanic glass.','Upper Tunnels':'Smooth warm walls, then square cut tunnels and hounds.','Round & Shattered Tunnels':'Polished bores that end in broken stone.',
   'The Lower Domain':'Jade stairs, mithril inlay and the work of the ancient ones.','Harnack Caverns':'Black rock and the pawing of harnacks.',
   'Ageless Chambers':'Damp, dismal halls where time seems to have stopped.','Endless Stair':'Flight after flight, down and down.',
   'Ancient Temple':'Things lope across the void between the aisles.','Beyond: Lower Pits':'The first room of the lower pits.',
-  'Beyond: Deathlink':'The first room over the boundary, in Deathlink.','Town Streets':'Small houses, wood trim and quiet lanes under glimmering moss.','Shops and Houses':'Warm light, tools of the trade and someone behind the counter.',
+  'Beyond: Sanctuary End':'The first room over the boundary, in Sanctuary End.','Town Streets':'Small houses, wood trim and quiet lanes under glimmering moss.','Shops and Houses':'Warm light, tools of the trade and someone behind the counter.',
   'Underwood Inn':'Creaking boards, casks and a fire kept low.','Rough Tunnel':'Rough hewn rock leading down towards the pit.',
   'Old Road':'An old, overgrown road winding down to the sea.','Beach and Waves':'Murky water, churning swell and an island cloaked in murk.',
   'Cemetery Path':'A narrow path towards a rusted iron gate.','Tower Rooms':"Isildur's private stairs and the space above his study.",

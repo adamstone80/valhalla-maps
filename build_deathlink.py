@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build deathlink/index.html, the 2D and 3D Deathlink map, from the in-game survey deathlink/data.json.
+"""Build deathlink/index.html, the 2D and 3D Sanctuary End map, from the in-game survey deathlink/data.json.
 
 deathlink/neighbours.json holds the first room over each zone boundary.
 Needs scipy, and `npm i three esbuild` in the repo root.
@@ -80,8 +80,8 @@ assert len(ids) == 85 and all(t in ids for r in rooms for t in r["ex"].values())
 json.dump({"rooms": rooms, "regions": {k: {"c": c, "note": n} for k, (c, n) in REGIONS.items()}},
           open(f"{HERE}/deathlink/map.json", "w"), ensure_ascii=False)
 subprocess.run([sys.executable, f"{HERE}/tools/map3d/scripts/build_3d.py", f"{HERE}/deathlink/map.json",
-                f"{HERE}/deathlink/index.html", "--zone", "Deathlink", "--short", "Deathlink",
-                "--subtitle", "76 Deathlink rooms, plus the first room of each neighbouring zone",
+                f"{HERE}/deathlink/index.html", "--zone", "Sanctuary End", "--short", "Sanctuary End",
+                "--subtitle", "76 Sanctuary End rooms, plus the first room of each neighbouring zone",
                 "--bent", "water4:n", "--bent", "water8:n", "--note",
                 "Unofficial fan map from an in-game survey of 24 December 2026. Pink and red rooms belong to the next zone. The water exits need a boat. The game is the final word."],
                check=True, env={**os.environ, "NODE_DIR": HERE})

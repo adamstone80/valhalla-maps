@@ -16,8 +16,8 @@ REGIONS = {
     "Ageless Chambers": ["#63b59a", "Dismal tunnels and the ageless chambers. Not joined on foot: beyond a portal."],
     "Endless Stair": ["#b39ddb", "Six flights down from below the third portal."],
     "Ancient Temple": ["#c9605c", "The temple, its aisles and the lair of Greyarnek."],
-    "Beyond: Lower Pits": ["#e06aa8", "Next zone (pit2): the first room through each exit."],
-    "Beyond: Deathlink": ["#e06aa8", "Next zone: click a room to open the Deathlink map there."],
+    "Beyond: Lower Pits": ["#e06aa8", "Next zone (pit2): click a room to open the Lower Pits map there."],
+    "Beyond: Sanctuary End": ["#e06aa8", "Next zone: click a room to open the Sanctuary End map there."],
 }
 def region(n):
     if n in ("enter_pit", "ent_tun") or n.startswith(("sq_", "warden")): return "Upper Tunnels"
@@ -66,12 +66,12 @@ for i in ids:
         depth = z[i] + {"u": 1, "d": -1}.get(d, 0)
         if t.endswith("@pit2"):
             back = {BACK[d]: i} if BACK[d] in [x[0] for x in D["rooms"][t]["listed"]] else {}
-            add(t, "Beyond: Lower Pits", depth, back, sign="Lower Pits")
+            add(t, "Beyond: Lower Pits", depth, back, sign="Lower Pits", link="../pit2/")
         else:
             n = DL[t]
-            rooms.append({**n, "x": 0, "y": 0, "z": depth, "region": "Beyond: Deathlink", "out": {},
-                          "ex": {BACK[d]: i}, "sign": "Deathlink", "link": "../deathlink/"})
-NAMES = {1: "Deathlink (above)", 0: "Entry", -1: "Square tunnels", -2: "Round tunnels", -3: "Lower Domain",
+            rooms.append({**n, "x": 0, "y": 0, "z": depth, "region": "Beyond: Sanctuary End", "out": {},
+                          "ex": {BACK[d]: i}, "sign": "Sanctuary End", "link": "../deathlink/"})
+NAMES = {1: "Sanctuary End (above)", 0: "Entry", -1: "Square tunnels", -2: "Round tunnels", -3: "Lower Domain",
          -4: "Beyond the portals", -11: "Ancient Temple"}
 levels = [{"z": d, "name": NAMES.get(d, f"Stair {-4 - d}")} for d in sorted({r["z"] for r in rooms}, reverse=True)]
 used = {r["region"] for r in rooms}

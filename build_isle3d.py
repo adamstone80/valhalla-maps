@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build isledead/index.html, the 2D and 3D Isle of the Dead map, from isledead/data.json.
 
-The first room over each Deathlink boundary comes from deathlink/map.json (run build_deathlink.py
-first) and links to the Deathlink map. Needs scipy, and `npm i three esbuild` in the repo root.
+The first room over each Sanctuary End boundary comes from deathlink/map.json (run build_deathlink.py
+first) and links to the Sanctuary End map. Needs scipy, and `npm i three esbuild` in the repo root.
 """
 import json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -21,10 +21,10 @@ for r in D["rooms"]:
         while dz == 0 and (x, y, z) in taken: x, y = x + dx, y + dy  # keep the 2D grid free of overlaps
         taken.add((x, y, z))
         r["ex"][d] = n["id"]; del r["out"][d]
-        new.append({**n, "x": x, "y": y, "z": z, "region": "Beyond: Deathlink", "out": {},
-                    "ex": {BACK[d]: r["id"]}, "sign": "Deathlink", "link": "../deathlink/"})
+        new.append({**n, "x": x, "y": y, "z": z, "region": "Beyond: Sanctuary End", "out": {},
+                    "ex": {BACK[d]: r["id"]}, "sign": "Sanctuary End", "link": "../deathlink/"})
 D["rooms"] += new
-D["regions"]["Beyond: Deathlink"] = {"c": "#e06aa8", "note": "Next zone: click a room to open the Deathlink map there."}
+D["regions"]["Beyond: Sanctuary End"] = {"c": "#e06aa8", "note": "Next zone: click a room to open the Sanctuary End map there."}
 with tempfile.TemporaryDirectory() as tmp:
     json.dump(D, open(f"{tmp}/map.json", "w"), ensure_ascii=False)
     subprocess.run([sys.executable, f"{HERE}/tools/map3d/scripts/build_3d.py", f"{tmp}/map.json",

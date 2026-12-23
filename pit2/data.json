@@ -1,0 +1,1017 @@
+{
+ "rooms": {
+  "bur_pass@pit2": {
+   "title": "Burial Passage",
+   "desc": "Passing in from the golden room to the south, you are greeted by a long hallway which extends into the distance. Ancient sentences, written runicly travel parallel with the floor which is covered by a layer of dust. Burned out torches line the walls in the racks, and the bricks of the ceiling are cracked with age. Your only options are to head north or re-enter the gold room to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": []
+  },
+  "bur_pass1@pit2": {
+   "title": "Burial Passage",
+   "desc": "This burial passage runs due north and south, and is paved with cracked bricks. Burned out torches sit in their racks, and cobwebs float about in the bone dry air. There is hardly any detectable scent to the air, but perhaps you can sense some mystic and unremembered spice.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "[x2] An ancient mummy stands here groping towards you."
+   ]
+  },
+  "bur_pass2@pit2": {
+   "title": "A Junction in the Burial Passage",
+   "desc": "The burial passage comes to a T-junction at this point, leading south, east, and west. A statue of a man bearing an immense sword and wearing a golden crown dominates the northern wall. Faint wisps of cobwebs hang from this edifice of a man with what could only be called a stern expression. The eyes of the statue seem to follow you as you look at it.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": []
+  },
+  "grand_hall@pit2": {
+   "title": "Grand Hall",
+   "desc": "The Burial Passage peters out into the grand hall which extends before you. The ceiling seems to be encrusted with diamonds and rubies, and the walls sparkle with an unknown substance. The floor is paved in the most pure white marble, and though dusty, is polished to a shining luster. Chests of all types of treasure sit around the room, but as you reach for them, an invisible barrier blocks you. Passages lead east and west out of this grand hall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "[x2] An ancient mummy stands here groping towards you."
+   ]
+  },
+  "bur_pass3@pit2": {
+   "title": "Burial Passage",
+   "desc": "This passage is similar to others in these dry catacombs, but the scent of mystic and unremembered spices is quite strong. The bricks of the ceiling and floor are cracked with age, but do not appear to have weakened even slightly. The passage leads east and west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "An ancient mummy stands here groping towards you."
+   ]
+  },
+  "bur_chamber@pit2": {
+   "title": "Burial Chamber",
+   "desc": "The vaulted ceiling of this chamber spans above your head and is tiled with small crystals. Upon the walls are murals depicting the deeds of a king of quite some merit, the pictures being small in size and great in number. This brick floored room is relatively bare aside from a large sarcophagus which stands on a dais.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e"
+   ],
+   "seen": [
+    "An ancient mummy stands here groping towards you."
+   ]
+  },
+  "bur_pass4@pit2": {
+   "title": "Burial Passage",
+   "desc": "The burial passage comes to an abrupt halt here, ending in what appears to be a wall of solid steel. The paving of the floor is cracked somewhat, and the dust hanging in the air gives off a scent of mystic spices. The only apparent exit is back to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "w"
+   ],
+   "seen": [
+    "An ancient mummy stands here groping towards you."
+   ]
+  },
+  "dank_pass@pit2": {
+   "title": "Dank Catacomb",
+   "desc": "This dank catacomb passes down from the platinum room to the east. The acrid stench of a thousand years of death and decay hangs in the air, and the floor is slick with a greenish slime. Brackish fungus grows on everything and the passageway leads down to the west.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "[x2] A zombie stumbles around here."
+   ]
+  },
+  "dank_pass1@pit2": {
+   "title": "Dank Catacomb",
+   "desc": "The dank catacomb levels out at this point, and shin deep water swirls about, completely covering the ground. A few bones and some tattered cloth float about, apparently having fallen from alcoves along the walls. The ceiling hangs with a brackish fungus, and the murky air seethes with moisture.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "A corpse eater lurches along."
+   ]
+  },
+  "dank_pass2@pit2": {
+   "title": "Dank Catacomb",
+   "desc": "Fetid water swirls waist deep at this point in the dank catacombs. The rotten remains of bodies bob in the water, and at shoulder level, the placid remains of the dead can be seen in small alcoves. A wispy fog hangs in the clammy air, frigid with the chill of a crypt. The catacomb leads east and west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "A burning beast stands before you."
+   ]
+  },
+  "dank_pass3@pit2": {
+   "title": "Dank Catacomb",
+   "desc": "Rank water swirls about in this charnel catacomb of unknown horrors. The remains of the dead float about in the black murk, and a strange mist seems to cling to everything. The ceiling of this catacomb spans just overhead and this river of sorts flows from east to west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": []
+  },
+  "dank_pass4@pit2": {
+   "title": "Dank Catacomb",
+   "desc": "A shimmering light seems to emanate from a white mist which hangs everywhere. Floating through this dank catacomb is troubling to the heart. Why was this place built and for whom? The remains of something floats by your boat and you shudder in disgust.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": []
+  },
+  "dank_pass5@pit2": {
+   "title": "Burial Chamber",
+   "desc": "This chamber at the end of a long and dank passageway is relatively clean. Down a passage to the east grey green waters swirl about, and corpses bob endlessly within. This room is completely bare aside from a large sarcophagus set upon a crystal dais.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e"
+   ],
+   "seen": [
+    "A zombie stands here with defiance in his eyes."
+   ]
+  },
+  "first_flr@pit2": {
+   "title": "A Massive Tower",
+   "desc": "The massive stone blocks which were used to construct this place are like none that you have ever seen before. Large wrought iron candelabras are spiked into the walls and fat sputtering candles cast back the gloom. Spider webs fill the corners, and a glistening sheen of dew appears to cover everything. Occasionally, a faint 'bloop' can be heard, created by water dripping from some unknown source. On the eastern wall, a massive staircase begins a steady climb upwards into half darkness.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "u"
+   ],
+   "seen": [
+    "A mage's familiar flaps around here."
+   ]
+  },
+  "second_flr@pit2": {
+   "title": "The Second Floor of a Massive Tower",
+   "desc": "Climbing the spiral stair, you perceive the fact that the blocks have gotten smaller, though not by much. A massive iron railing skirts the edge of the staircase, preventing anyone from tumbling into the murk below. The steps are worn down by the passage of many feet, traveling up and down for ages uncounted. The candles here cast strange shadows, and travel both up and down is possible on the staircase.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "d",
+    "u"
+   ],
+   "seen": []
+  },
+  "third_flr@pit2": {
+   "title": "On the Stairs in the Tower",
+   "desc": "Having traveled now for time unchecked, you are unsure as to how long this climb may take. It is almost as if this staircase is endless, existing forever. As you progress a short distance more, a narrow corridor appears which worms its way through the wall of this massive tower. It is arched at the top, and leads off into darkness. Small glowing orbs have replaced the candles, the light within them swirling and frothing.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "d",
+    "e",
+    "u"
+   ],
+   "seen": [
+    "A mage's familiar flaps around here."
+   ]
+  },
+  "corridor@pit2": {
+   "title": "A Narrow Corridor",
+   "desc": "This small passageway is utterly without light. You grope along towards who knows where or what, your hands scraping along the smooth, wet stones of this tower. At last you have arrived at a large door constructed of what you think to be wood, and bound by immense iron supports. At your touch, the door swings open and you are greeted by a lighted chamber.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": []
+  },
+  "librar@pit2": {
+   "title": "The Library",
+   "desc": "This room appears to be a library of some sort or other. It is quite amazing that such a large room could be contained in what appeared from the outside to be a narrow tower. Oak bookshelves line the walls, and within them are stacked a motley collection of tomes and scroll tubes. An immense desk of ironwood sits in front of two stained glass windows, and light from some unknown source pours in through them. The impression in the air is that this room has powerful wardings placed over it, due to the fact that when you come within one foot of anything, a humming and vibration fills the air. Perhaps it would be better to touch nothing. A massive oak door leads back into the hallway opening into this library.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "w"
+   ],
+   "seen": [
+    "[x2] A mage's familiar flaps around here."
+   ]
+  },
+  "fourth_flr@pit2": {
+   "title": "In the Tower",
+   "desc": "Light seems to shine through a round door at the top of this spiral staircase. The massive blocks of this tower seem to be smaller than those at the base but as yet unmoveable and ancient. Small orbs light the way, and a sturdy iron railing prevents a fall to death. The ancient steps are worn by the passage of many feet, bearing large depressions from those who passed over them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "d",
+    "u"
+   ],
+   "seen": []
+  },
+  "wiz_cham@pit2": {
+   "title": "The Top of the Tower",
+   "desc": "The top of the tower provides an awe striking view of the surrounding cavern. Potions and flasks sit on large tables bubbling, and an immense tome rests on a pedestal in the center of the room. There is a pentagram carved into the floor, and its grooves are filled with a fine dust. The only apparent exit is down.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "d"
+   ],
+   "seen": [
+    "[x2] A cloaked assassin in shining plate stands here.",
+    "Arah en Acrino pores over a large tome.",
+    "A mage's familiar flaps around here."
+   ]
+  },
+  "tow_ent@pit2": {
+   "title": "A Massive Tower",
+   "desc": "A tower constructed of massive stone blocks shoots upwards to a point which can not be fathomed. It is near to impossible to tell how tall this tower might be, but the ceiling of this cavern is not to be seen overhead. Although quite tall, the cavern itself is narrow, the walls rising into oblivion. Passage is possible west and south; to the north is the door into the tower.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A mage's familiar flaps around here."
+   ]
+  },
+  "aro_tow1@pit2": {
+   "title": "In the Cavern",
+   "desc": "To the northeast an immense tower rises into the air. The bare and rocky wall of this cavern shoots skyward to an unknown end. Though this cavern can not be more than two hundred feet wide, it spans as far northward as the eye can see. The ground is rocky and broken, looking to be volcanic in nature. Travel is possible to the north and east in this endless cavern.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n"
+   ],
+   "seen": [
+    "A mage's familiar flaps around here."
+   ]
+  },
+  "aro_tow2@pit2": {
+   "title": "Beside the Tower",
+   "desc": "A tower built of immense blocks rises out of the barren rocks of this cavern's floor. Though the cavern is quite long and the ceiling can not be seen, a high cliff blocks all passage to the north. The rocky wall of this colossal underground chamber rises straight into the air, making a climb to the west impossible. The only option is to head south around the tower.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s"
+   ],
+   "seen": []
+  },
+  "tow_pass1@pit2": {
+   "title": "A Small Passage",
+   "desc": "This small passage appears to be volcanic in nature, formed by an ancient lava flow. To the north there appears to be some sort of cavern, which is lit by an eerie light. Nothing grows in this passageway, and you can enter the mirror room to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n"
+   ],
+   "seen": []
+  },
+  "cav_doom@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "There is an ankle deep layer of some unrecognizable filth covering the ground. It looks to be the twisted and rotting remains of small furry animals, some rabbits and perhaps a fox or two. Everything else is mangled or rotten beyond recognition, and the cavern is clear in all directions with passages to the north and south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A grey scavenger lopes about here."
+   ]
+  },
+  "cav_doom1@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Surmounting a tiny hill above the murk is a large crucifix. Mounted on this large cross is a small lamb, its entrails ripped out and dragging on the ground. The lamb itself looks to be completely drained of blood, and its sad dead eyes peer at you strangely. The air smells of the most foul rot and death, and a warm reeking wind blows in from the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A grey scavenger lopes about here."
+   ]
+  },
+  "cav_doom3@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Filling this section of the caverns is what looks to be a large pile, what could almost be called a hill, of intestines. From what or whom they were ripped you cannot know. What is true is that they smell with the foul odor of a pit of rotting feces, and maggots writhe throughout. The whole pile is so alive with the little scavengers that it seems to writhe and move.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n"
+   ],
+   "seen": [
+    "A zombie stumbles around here."
+   ]
+  },
+  "cav_doom4@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "What appears to be a pool of eyeballs floats in this section of the murk. They bob about as your foot catches on the spine of some creature or other. It is quite uncanny, but they all appear to be staring at you. They roll about, seeming to take in everything that is going on. They hardly smile, as you can't see any lips floating in the vicinity of these little white orbs.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": []
+  },
+  "cav_doom5@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Rising through the blood and other refuse that floats about are roughly fifteen spears. Though it is not apparent at first, they appear to form a tent of some kind, with the rotten skin of some beasts stretched between their tines. The skin is torn in places, and the architects did not take too much care in removing the last few chunks of flesh.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A grey scavenger lopes about here.",
+    "A corpse eater lurches along.",
+    "[x2] A zombie stumbles around here."
+   ]
+  },
+  "cav_doom6@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Crawling about in search of their former hands are what look to be a few hundred fingers. Some are only as long as to reach the first joint of a hand, while most of the rest are fully intact. They look a lot like ticks, and a few attempt to climb up your legs. One or two has found a loose eyeball and has stuck itself through the cornea.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "w"
+   ],
+   "seen": [
+    "A corpse eater lurches along."
+   ]
+  },
+  "cav_doom7@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Floating about in the murk here are what look to be cloven heads. Some are split right down the middle while others have been chopped off horizontally at the eyes. There seems to be a profusion of brains and other cranial matter drifting about and the source of this is obvious. A pair of lips looks to be sucking on the eye socket of one of the heads, but you turn yours away in disgust.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n",
+    "s"
+   ],
+   "seen": [
+    "[x2] A grey scavenger lopes about here."
+   ]
+  },
+  "cav_doom8@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "An evil shrine rises out of the murk of entrails and an assortment of other body parts. Graven upon its surface are bas reliefs of horrendous rituals involving demon creatures and humans in an orgy of death and mayhem. The black basalt shrine is smeared with wet and dried blood, and there appears to be a fresh tongue sticking through the teeth of an ancient skull.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A grey scavenger lopes about here.",
+    "A corpse eater lurches along."
+   ]
+  },
+  "cav_doom9@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Through the murk and darkness rises into the air what could only be classified as a sculpture of some sort. It looks to be mostly constructed using the femurs of people and animals, and is probably twenty feet tall. The bones are bound together with pieces of intestine ranging in length, and bits of pulpy flesh cling to their otherwise white surfaces.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "w"
+   ],
+   "seen": [
+    "A grey scavenger lopes about here.",
+    "A corpse eater lurches along.",
+    "A zombie stumbles around here."
+   ]
+  },
+  "cav_doom10@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "What looks to be a small wooden structure has been erected here. It appears to be quite normal in all this desolation. Upon closer examination it seems that someone or something has nailed a large number of kittens to it. Some of these small fuzzy creatures are not so furry as they have been skinned and turned inside out.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": []
+  },
+  "cav_doom11@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Hanging from the ceiling by their entrails are what look to be twenty or thirty small puppies of different breeds. A pitiful looking black labrador sticks his tongue out at you as if to give you a kiss, but this could not be possible as he is disemboweled. Some paws and maybe a few tails swish about your boots, and one of the corpses breaks loose, splattering you with gore.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A zombie stumbles around here."
+   ]
+  },
+  "cav_doom12@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "Large barbed chains are spiked into the ceiling, and corpses hang from the meat hooks which are attached. The corpses are in various states of decay, and represent all of the races of the world. In some instances most of the bodies are eaten away, leaving an arm, leg, or torso. Blood and other pus flows from gaping rents on the bodies, and bloops into the pool of vile liquid below.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": [
+    "A corpse eater lurches along."
+   ]
+  },
+  "cav_doom13@pit2": {
+   "title": "Caverns of Doom",
+   "desc": "What lies here is a pool of the most dark brown and disgusting feces. The rancor of this pit is unbelievable, being a mass of both hard and soft excrement. If you were to fall in who knows what would happen, but the prospects are less than pleasant.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s"
+   ],
+   "seen": []
+  },
+  "ent_1@pit2": {
+   "title": "A Dark Tunnel",
+   "desc": "This is the bottom of a rock shaft which extends upwards into the darkness. The cavern is very narrow, it may very well be a naturally formed tunnel. The earthen walls are very dry, although they have a slick look and feel. Breathing has become a bit more difficult here, the air is quite warm and dry. The cavern continues north, with the shaft offering an exit upwards.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "u"
+   ],
+   "seen": [
+    "A shadowy yet burning shape fades in and out of view."
+   ]
+  },
+  "ent_2@pit2": {
+   "title": "In the Dark Tunnel",
+   "desc": "The air is noticeably warmer in this section of the tunnel. The walls themselves seem to be generating the heat. Farther north there is a soft reddish-orange glow emanating, but its source is unclear from here. The passage also leads south towards the bottom of the shaft.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": []
+  },
+  "ent_3@pit2": {
+   "title": "The Edge of the Dark Tunnel",
+   "desc": "The source of the glow becomes apparent at the end of the passage. The mouth of the tunnel widens into a massive cavern overlooking a lake of smoldering magma. The lake, which is almost a hundred feet below you and collecting at the west end of the cave, is fed by a river of lava which cascades down from a large hole in the upper east wall of the cavern. The heat is nearly unbearable and the air reeks of sulfur. The path here forms a natural bridge over this fiery river, allowing passage farther north or south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "[x2] A shadowy yet burning shape fades in and out of view."
+   ]
+  },
+  "bridge@pit2": {
+   "title": "On the Bridge",
+   "desc": "The river of lava flows directly underneath the rock bridge which has fortunately formed here. A few short feet west of you the lava flows over the precipice to the magma pool below. The heat emanating from the lava is enough to make you sweat profusely, and the noxious fumes burn in your lungs. The bridge connects to a more solid path to the north and south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A shadowy yet burning shape fades in and out of view.",
+    "A fire elemental glows with a cruel rage."
+   ]
+  },
+  "path_1@pit2": {
+   "title": "Top of the Path",
+   "desc": "The path begins a sharp descent around the north side of the cavern here. The path itself is very loose and extremely treacherous. You shiver to think what would become of you were you to fall from here. The path seems to wind downward towards the tunnel where the magma lake drains into. To the south, the natural footbridge spans over the lava river.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "d",
+    "s"
+   ],
+   "seen": [
+    "A fire elemental glows with a cruel rage."
+   ]
+  },
+  "path_2@pit2": {
+   "title": "Next to the Lake of Magma",
+   "desc": "The magma lake boils only a few feet south of here, occupying most of the bottom of the massive cavern. The immense heat it generates sucks the very strength out of you. Just to the west, there is a tunnel hewn into the wall of the cavern where the lake drains, and a natural walkway leads alongside of it, mere inches above the lethal molten flow. The walkway seems passable, but for how long you cannot tell. The pathway also runs upwards alongside the cavern walls at a dangerously steep angle towards the source of the lava falls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "u",
+    "w"
+   ],
+   "seen": []
+  },
+  "tunnel_1@pit2": {
+   "title": "Along the Magma River",
+   "desc": "The igneous walls glow with raw thermal energy along this tunnel. Small rivulets of lava trickle through small cracks in the rock, almost as if the walls themselves were bleeding. The air here is nearly unbreathable due to the fumes from the magma flowing next to you. Staying here much longer would certainly not be healthy. There is a split in the tunnel here, one way leads north, the other runs west and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n",
+    "w"
+   ],
+   "seen": [
+    "A burning beast stands before you."
+   ]
+  },
+  "tunnel_2@pit2": {
+   "title": "Along the Magma River",
+   "desc": "The temperature here is far above any you have ever experienced before. The walkway beneath you feels sticky, the rock must be near the melting point. The gases from the bright molten rock flowing next to you torture your breathing with every step. This unearthly walkway continues to the west and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "A fire elemental glows with a cruel rage."
+   ]
+  },
+  "tunnel_3@pit2": {
+   "title": "The End of the River",
+   "desc": "The magma river flows into a large hole in its path here, swirling down in a surreal fiery whirlpool. Thankfully, the heat is less intense here since its source is disappearing through the hole before you. The walkway wanders around the whirlpool to the south, and in a straighter path to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": []
+  },
+  "tunnel_4@pit2": {
+   "title": "A Turn in the Tunnel",
+   "desc": "The tunnel here branches to the north and east. To the north there is an intense orange glow, most likely another source of magma. Steam rises from the pathway below you, and small bursts of superheated water spurt up through cracks in the ground. The pathway also extends to the east, disappearing amidst a dense cloud of water vapor.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n"
+   ],
+   "seen": []
+  },
+  "tunnel_5@pit2": {
+   "title": "A Steam-Filled Tunnel",
+   "desc": "Clouds of steam surround you here, blurring your eyes. The extreme humidity is suffocating, and your clothes quickly become soaked. The pathway and walls are slick with water droplets, making every surface dangerously slippery. The path leads on to the west and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": []
+  },
+  "tunnel_6@pit2": {
+   "title": "Inside the Steamy Cave",
+   "desc": "Small vents of steam flow inside of this darkened cave, obscuring what lies to the west. To the east, the tunnel expands into the scorching cavern of the magma lake.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": []
+  },
+  "path_3@pit2": {
+   "title": "A Path Along the Magma Lake",
+   "desc": "The lake of magma boils just to your east, burning you with its incredible heat. From here, the lavafall against the east wall of the cavern creates one of the most spectacular images you have ever seen. The path leads into a small tunnel to the west, as well as continuing to the south along the lake.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A burning beast stands before you.",
+    "A shadowy yet burning shape fades in and out of view.",
+    "A fire elemental glows with a cruel rage."
+   ]
+  },
+  "path_4@pit2": {
+   "title": "A Path Along the Magma Lake",
+   "desc": "This is the southeastern corner of the immense cavern, right next to the magma lake. It feels like standing on the surface of the sun, or in the bowels of hell even. The pathway extends to the north along the lake, and leads to a dark tunnel just to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A burning beast stands before you.",
+    "A fire elemental glows with a cruel rage."
+   ]
+  },
+  "branch_7@pit2": {
+   "title": "Inside the Small Tunnel",
+   "desc": "The tunnel turns to the north and east here. To the north lies the magma cavern, while the tunnel runs eastward into the darkness. The glow from the cavern adds considerable light to this section of the tunnel, bathing the walls in a harsh orange hue.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n"
+   ],
+   "seen": [
+    "A shadowy yet burning shape fades in and out of view."
+   ]
+  },
+  "branch_6@pit2": {
+   "title": "The Glass Tunnel",
+   "desc": "This part of the tunnel is noticeably cooler than the rest, thankfully. The glass walls are remarkably smooth and they appear to glisten softly when viewed from different angles. A truly impressive sight, indeed. The tunnel proceeds west and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "A fire elemental glows with a cruel rage."
+   ]
+  },
+  "branch_5@pit2": {
+   "title": "A Turn in the Small Tunnel",
+   "desc": "The subterranean tunnel turns here, leading north and west. Your footfalls reverberate almost endlessly in both directions. It is difficult to guess how long this tunnel will stretch.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "w"
+   ],
+   "seen": [
+    "A fire elemental glows with a cruel rage."
+   ]
+  },
+  "branch_4@pit2": {
+   "title": "Deep in the Glass Tunnel",
+   "desc": "The tunnel seems to stretch for thousands of yards, but since there is nothing to give a sense of scale, it is too hard to determine even its approximate length. At the least, this tunnel isn't nearly as hot as the main cavern. It continues indeterminately to the north and south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": []
+  },
+  "branch_3@pit2": {
+   "title": "A Bend in the Glass Tunnel",
+   "desc": "The tunnel finally turns here, bending to the west and south. Along the walls there are many imperfections imbedded, mostly just small rocks and pebbles which hardened into the glass while this tunnel was still a magma vein.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "w"
+   ],
+   "seen": []
+  },
+  "branch_2@pit2": {
+   "title": "Along a Glass Tunnel",
+   "desc": "The tunnel extends much farther than can be seen. The volcanic glass which the walls are composed of is almost perfectly smooth and arrow-straight. To the west there is a faint orange glow, while total darkness pervades to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "[x2] A burning beast stands before you."
+   ]
+  },
+  "branch_1@pit2": {
+   "title": "A Dark Tunnel",
+   "desc": "The tunnel here bends sharply. To the east the tunnel extends into the darkness. Another brighter tunnel runs perpendicular to this one just south of here. The heat is rather uncomfortable, the magma lake must be very close.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": [
+    "A burning beast stands before you."
+   ]
+  },
+  "blue_room@pit2": {
+   "title": "Blue Room",
+   "desc": "This room is clad in all shades of blue. The floor is tiled with a deep blue mosaic, and the ceiling is paneled with greyish blue oak boards. A reddish blue, almost purple sofa sits against one wall, and a sky blue table sits before it.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "d",
+    "w"
+   ],
+   "seen": []
+  },
+  "oak_room@pit2": {
+   "title": "Oak Room",
+   "desc": "The oak floor glows with a deep polished luster. Rough oak beams hold the ceiling up, and solid but finely crafted furniture is placed around the room. The walls are inlaid with a deep cordovan brown, and the room is lit with small glass lamps.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": []
+  },
+  "rack@pit2": {
+   "title": "Rack Room",
+   "desc": "The focal point in this room is a large rack. It is a wooden construction with thick ropes connected to large iron manacles. The manacles are attached to a body which was stretched so much that it is almost torn apart. It seems as if a large crank was employed to rend this body.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "A corpse eater lurches along."
+   ]
+  },
+  "guil@pit2": {
+   "title": "Guillotine Chamber",
+   "desc": "An immense guillotine with a cruel blade dominates the center of this chamber. It looks as if the guillotine is prepared for its next victim and the room is littered with both corpses and severed heads. Blood covers the walls, ceiling and floor, with large pools having collected in places.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": []
+  },
+  "gallows@pit2": {
+   "title": "The Gallows",
+   "desc": "Large wooden frames have been constructed at this place. Hanging from crossbeams by thick ropes are a multitude of bodies. The faces are twisted into various menaced positions, their necks for the most part having been broken. In some cases, it appears that this one or another has bitten off their tongue, and some crows look to have plucked out one woman's eyes.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n"
+   ],
+   "seen": []
+  },
+  "pit@pit2": {
+   "title": "The Pit and the Pendulum",
+   "desc": "This round room has an open pit directly in its center, and a large blade swings back and forth. The stench emanating from the pit is indiscernible, but the unending sense of it is death. The bottom of the pit can not be seen, nor can the ceiling from which the pendulum is hung. Against one wall is a body which has been mostly severed in half.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": []
+  },
+  "smithy@pit2": {
+   "title": "The Smithy",
+   "desc": "This smithy looks to be used specifically for torture. Here and there is a body with its eyes burned out of the sockets. Other bodies bear large welts and scars. Near one low block sits a pile of fingers; some tongues are strung from the ceiling.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": []
+  }
+ },
+ "dot": {
+  "path_1@pit2": {
+   "s": "bridge@pit2",
+   "d": "path_2@pit2"
+  },
+  "path_2@pit2": {
+   "w": "tunnel_1@pit2",
+   "u": "path_1@pit2"
+  },
+  "blue_room@pit2": {
+   "w": "oak_room@pit2",
+   "d": "bed_rm@pit"
+  },
+  "branch_2@pit2": {
+   "e": "branch_3@pit2",
+   "w": "branch_1@pit2"
+  },
+  "dank_pass@pit2": {
+   "w": "dank_pass1@pit2",
+   "e": "platinum_rm@pit"
+  },
+  "tow_ent@pit2": {
+   "w": "aro_tow1@pit2",
+   "s": "tow_pass1@pit2",
+   "n": "first_flr@pit2"
+  },
+  "cav_doom10@pit2": {
+   "e": "cav_doom11@pit2",
+   "s": "cav_doom7@pit2"
+  },
+  "branch_6@pit2": {
+   "e": "branch_5@pit2",
+   "w": "branch_7@pit2"
+  },
+  "second_flr@pit2": {
+   "u": "third_flr@pit2",
+   "d": "first_flr@pit2"
+  },
+  "cav_doom7@pit2": {
+   "e": "cav_doom8@pit2",
+   "s": "cav_doom5@pit2",
+   "n": "cav_doom10@pit2"
+  },
+  "librar@pit2": {
+   "w": "corridor@pit2"
+  },
+  "bur_pass2@pit2": {
+   "e": "bur_pass4@pit2",
+   "s": "bur_pass1@pit2",
+   "w": "grand_hall@pit2"
+  },
+  "path_3@pit2": {
+   "s": "path_4@pit2",
+   "w": "tunnel_6@pit2"
+  },
+  "wiz_cham@pit2": {
+   "d": "fourth_flr@pit2"
+  },
+  "cav_doom13@pit2": {
+   "s": "cav_doom11@pit2"
+  },
+  "first_flr@pit2": {
+   "s": "tow_ent@pit2",
+   "u": "second_flr@pit2"
+  },
+  "tow_pass1@pit2": {
+   "e": "mirror_rm@pit",
+   "n": "tow_ent@pit2"
+  },
+  "branch_7@pit2": {
+   "e": "branch_6@pit2",
+   "n": "path_4@pit2"
+  },
+  "cav_doom8@pit2": {
+   "e": "cav_doom9@pit2",
+   "w": "cav_doom7@pit2",
+   "s": "cav_doom6@pit2",
+   "n": "cav_doom11@pit2"
+  },
+  "bridge@pit2": {
+   "s": "ent_3@pit2",
+   "n": "path_1@pit2"
+  },
+  "ent_2@pit2": {
+   "s": "ent_1@pit2",
+   "n": "ent_3@pit2"
+  },
+  "cav_doom9@pit2": {
+   "w": "cav_doom8@pit2",
+   "n": "cav_doom12@pit2"
+  },
+  "dank_pass5@pit2": {
+   "e": "dank_pass4@pit2"
+  },
+  "dank_pass4@pit2": {
+   "e": "dank_pass3@pit2",
+   "w": "dank_pass5@pit2"
+  },
+  "cav_doom5@pit2": {
+   "e": "cav_doom6@pit2",
+   "w": "cav_doom4@pit2",
+   "s": "cav_doom1@pit2",
+   "n": "cav_doom7@pit2"
+  },
+  "cav_doom@pit2": {
+   "s": "smithy@pit2",
+   "n": "cav_doom1@pit2"
+  },
+  "branch_3@pit2": {
+   "s": "branch_4@pit2",
+   "w": "branch_2@pit2"
+  },
+  "third_flr@pit2": {
+   "u": "fourth_flr@pit2",
+   "d": "second_flr@pit2",
+   "e": "corridor@pit2"
+  },
+  "branch_5@pit2": {
+   "w": "branch_6@pit2",
+   "n": "branch_4@pit2"
+  },
+  "bur_pass@pit2": {
+   "s": "gold_rm@pit",
+   "n": "bur_pass1@pit2"
+  },
+  "dank_pass1@pit2": {
+   "e": "dank_pass@pit2",
+   "w": "dank_pass2@pit2"
+  },
+  "cav_doom12@pit2": {
+   "e": "cav_doom11@pit2",
+   "s": "cav_doom9@pit2"
+  },
+  "gallows@pit2": {
+   "e": "guil@pit2",
+   "n": "pit@pit2"
+  },
+  "ent_3@pit2": {
+   "s": "ent_2@pit2",
+   "n": "bridge@pit2"
+  },
+  "path_4@pit2": {
+   "s": "branch_7@pit2",
+   "w": "path_3@pit2"
+  },
+  "tunnel_6@pit2": {
+   "e": "path_3@pit2",
+   "w": "tunnel_5@pit2"
+  },
+  "cav_doom4@pit2": {
+   "e": "cav_doom5@pit2",
+   "s": "cav_doom3@pit2"
+  },
+  "aro_tow1@pit2": {
+   "e": "tow_ent@pit2",
+   "n": "aro_tow2@pit2"
+  },
+  "aro_tow2@pit2": {
+   "s": "aro_tow1@pit2"
+  },
+  "bur_chamber@pit2": {
+   "e": "bur_pass3@pit2"
+  },
+  "tunnel_2@pit2": {
+   "e": "tunnel_1@pit2",
+   "w": "tunnel_3@pit2"
+  },
+  "dank_pass2@pit2": {
+   "e": "dank_pass1@pit2",
+   "w": "dank_pass3@pit2"
+  },
+  "pit@pit2": {
+   "s": "gallows@pit2",
+   "n": "smithy@pit2"
+  },
+  "smithy@pit2": {
+   "s": "pit@pit2",
+   "n": "cav_doom@pit2"
+  },
+  "guil@pit2": {
+   "e": "rack@pit2",
+   "w": "gallows@pit2"
+  },
+  "rack@pit2": {
+   "e": "oak_room@pit2",
+   "w": "guil@pit2"
+  },
+  "branch_1@pit2": {
+   "e": "branch_2@pit2",
+   "s": "tunnel_1@pit2"
+  },
+  "grand_hall@pit2": {
+   "e": "bur_pass2@pit2",
+   "w": "bur_pass3@pit2"
+  },
+  "bur_pass1@pit2": {
+   "s": "bur_pass@pit2",
+   "n": "bur_pass2@pit2"
+  },
+  "dank_pass3@pit2": {
+   "e": "dank_pass2@pit2",
+   "w": "dank_pass4@pit2"
+  },
+  "oak_room@pit2": {
+   "e": "blue_room@pit2",
+   "w": "rack@pit2"
+  },
+  "ent_1@pit2": {
+   "u": "ark_rm@pit",
+   "n": "ent_2@pit2"
+  },
+  "cav_doom1@pit2": {
+   "e": "cav_doom5@pit2",
+   "w": "cav_doom3@pit2",
+   "s": "cav_doom@pit2",
+   "n": "cav_doom5@pit2"
+  },
+  "cav_doom6@pit2": {
+   "w": "cav_doom5@pit2",
+   "n": "cav_doom8@pit2"
+  },
+  "fourth_flr@pit2": {
+   "u": "wiz_cham@pit2",
+   "d": "third_flr@pit2"
+  },
+  "tunnel_5@pit2": {
+   "e": "tunnel_6@pit2",
+   "w": "tunnel_4@pit2"
+  },
+  "bur_pass4@pit2": {
+   "w": "bur_pass2@pit2"
+  },
+  "tunnel_4@pit2": {
+   "e": "tunnel_5@pit2",
+   "n": "tunnel_3@pit2"
+  },
+  "branch_4@pit2": {
+   "s": "branch_5@pit2",
+   "n": "branch_3@pit2"
+  },
+  "corridor@pit2": {
+   "e": "librar@pit2",
+   "w": "third_flr@pit2"
+  },
+  "cav_doom3@pit2": {
+   "e": "cav_doom1@pit2",
+   "n": "cav_doom4@pit2"
+  },
+  "bur_pass3@pit2": {
+   "e": "grand_hall@pit2",
+   "w": "bur_chamber@pit2"
+  },
+  "tunnel_3@pit2": {
+   "e": "tunnel_2@pit2",
+   "s": "tunnel_4@pit2"
+  },
+  "cav_doom11@pit2": {
+   "e": "cav_doom12@pit2",
+   "w": "cav_doom10@pit2",
+   "s": "cav_doom8@pit2",
+   "n": "cav_doom13@pit2"
+  },
+  "tunnel_1@pit2": {
+   "e": "path_2@pit2",
+   "w": "tunnel_2@pit2",
+   "n": "branch_1@pit2"
+  }
+ }
+}
