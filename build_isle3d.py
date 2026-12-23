@@ -66,6 +66,8 @@ js = subprocess.run(["npx", "esbuild", f"{HERE}/tools/isle3d.js", "--bundle", "-
 css = src[src.index("<style>"):src.index("</style>")]
 fonts = re.search(r'<link rel="preconnect".*?rel="stylesheet">', src, re.S).group(0)
 css += """
+.home{display:inline-block;margin-bottom:6px;font-size:13px;color:var(--gold);text-decoration:none}
+.home:hover,.home:focus-visible{text-decoration:underline}
 #search{min-width:180px}
 #help{display:flex;flex-wrap:wrap;gap:6px 26px;padding:10px 20px;border-top:1px solid var(--line);background:var(--panel);font-size:13px;color:var(--dim)}
 #help b{color:var(--ink);font-weight:500}#help h3{margin:0;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold)}
@@ -90,7 +92,7 @@ html = f"""<!DOCTYPE html>
 {css}
 </head>
 <body>
-<header><h1>Isle of the Dead</h1><div class="sub">Above, on and below the ground</div>
+<header><a class="home" href="https://adamstone80.github.io/valhalla-maps/">← Valhalla Maps</a><h1>Isle of the Dead</h1><div class="sub">Above, on and below the ground</div>
 <div class="bar"><div id="levels"></div>
 <label class="toggle">Layer spacing <input type="range" id="gap" min="4" max="20" value="10"></label>
 <label class="toggle"><input type="checkbox" id="scene" checked>Scenery</label>
