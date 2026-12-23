@@ -1,0 +1,1839 @@
+{
+ "rooms": {
+  "newbie_chat@udgaard": {
+   "title": "The Newbie Guide Chat Room",
+   "desc": "You have entered the 'newbie zone'. If you have been brought to this place then you must be seeking help. Sit still and your guide will explain all you need to know about life in the world of Valhalla.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "u"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "command_chat@udgaard": {
+   "title": "Commands Chat Room",
+   "desc": "You have entered the 'newbie zone'. If you have been brought to this place then you must be seeking help. Sit still and your guide will explain all you need to know about life in the world of Valhalla.",
+   "flags": "NOBITS",
+   "listed": [
+    "u"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    2
+   ]
+  },
+  "village_rd3@udgaard": {
+   "title": "Village Road",
+   "desc": "The village square is just west of here. The finest building in Udgaard, the bank, is north. Safeguarding the bank is the guard headquarters to the south. The village road continues east.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    0
+   ]
+  },
+  "inn_3@udgaard": {
+   "title": "Back Room",
+   "desc": "You're in the northern part of the back room. The room still smells of stale beer and smoke.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "Tue Ironside the weapons teacher is here."
+   ],
+   "pos": [
+    -5,
+    3
+   ]
+  },
+  "village_rd6@udgaard": {
+   "title": "Village Road",
+   "desc": "The village road leads from north to south here. West of the road is the side of the armourer's shop, and trees block all passage to the east.",
+   "flags": "NOBITS",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    6,
+    2
+   ]
+  },
+  "watch_tower@udgaard": {
+   "title": "Underneath the Wooden Watchtower",
+   "desc": "The floor of a wooden watchtower spreads above your head. The Cypress Forest grows to the east, or you can enter Udgaard to the west. Trees block all passage to the north and south. A ladder leads upwards into the watchtower.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "u",
+    "w"
+   ],
+   "seen": [
+    "A cityguard is here."
+   ],
+   "pos": [
+    8,
+    0
+   ]
+  },
+  "weaponsmith@udgaard": {
+   "title": "Sharper Swords",
+   "desc": "This is a neat and tidy small weapon shop. You wonder why there is no smithy in here but soon realize that Arny must be working with Slade from across the street. A sign is hanging on the wall.",
+   "flags": "no-mobile no-weather indoors",
+   "listed": [
+    "n"
+   ],
+   "seen": [
+    "Arny is sitting here."
+   ],
+   "pos": [
+    4,
+    -1
+   ]
+  },
+  "moot_bet@udgaard": {
+   "title": "The Betting Windows",
+   "desc": "A wall goes all the way to the ceiling with barred windows where bets are taken. A sign explains the betting procedure.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "ne"
+   ],
+   "seen": [],
+   "pos": [
+    -3,
+    7
+   ]
+  },
+  "inn_4@udgaard": {
+   "title": "Back Room",
+   "desc": "You're in the southern part of the back room. The room still smells of stale beer and smoke.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n"
+   ],
+   "seen": [
+    "Gustav the skill teacher is here."
+   ],
+   "pos": [
+    -5,
+    1
+   ]
+  },
+  "moot_lib1@udgaard": {
+   "title": "The Northern Library",
+   "desc": "Bookcases line the outer walls of this circular room. They reach almost to the ceiling. In the room's center is a large metal cylinder with seats around it. Lamps hang from the ceiling to provide light for readers. The room continues to the southwest and to the southeast, with a hall heading towards the stairs to the north.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "n",
+    "se",
+    "sw"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    10
+   ]
+  },
+  "moot_sou@udgaard": {
+   "title": "The Southern Hall",
+   "desc": "The circular hall has long tables with benches and chairs set throughout. Pillars support the flat ceiling with beams of wood stretching between each one. Lamps hang from the ceiling beams augmenting the light from the great northern fireplace. The pillar nearest to the door has a plaque mounted on it. Vendor stalls ring the hall providing services and displaying wares. A food vendor's stall is southeast, while southwest is a mead shop. Other parts of the hall are to the east and the west.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "se",
+    "sw",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    8
+   ]
+  },
+  "heal_room@udgaard": {
+   "title": "Healing Center of the Temple",
+   "desc": "You are in the healing center of the small and humble village temple. The walls are made of bare stone with intricate etchings depicting many great battles. The atmosphere here is calm and serene, a haven for weary adventurers seeking respite and healing.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "Father Nicholas is sitting here, chanting softly.",
+    "The Phoenix is here, aiding those near doom.",
+    "Father Nicholas looks at you."
+   ],
+   "pos": [
+    0,
+    3
+   ]
+  },
+  "udonate@udgaard": {
+   "title": "The Udgaard Donations Room",
+   "desc": "You find yourself in a modest room within the Temple of Udgaard, dedicated to donations. This space serves as a communal area where adventurers can leave items they no longer need or take something that may aid them on their journey. The spirit of generosity and camaraderie fills the room, creating a sense of unity among the village's inhabitants.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "w"
+   ],
+   "seen": [
+    "[x2] A bottle of cleaning water is here."
+   ],
+   "pos": [
+    1,
+    2
+   ]
+  },
+  "moot_ent@udgaard": {
+   "title": "The Entrance",
+   "desc": "The short entrance way to The Hall of Broken Arms is dim, with two high solid wooden walls constricting traffic. There is room for one person to defend the entrance with an axe or a large sword in case of invasion. Nicks and scratches on the wall indicate that perhaps it has been necessary in the past. A sign hangs on the eastern wall and the head of a broken pike on the western. The main room of the hall is visible to the north and the village road goes south.",
+   "flags": "can-be-buried no-mobile no-weather indoors",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    6
+   ]
+  },
+  "square@udgaard": {
+   "title": "Village Square",
+   "desc": "You are at the small village square of Udgaard. The temple is located just north of here. The Village road continues both east and west. South of here is the small village marketplace.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A straw Yule goat, tied with red ribbon, stands here looking hungry.",
+    "A great wooden Yule Wheel stands in the square, its 24 spokes hung with candles.",
+    "A magical pole of ice stands in the center of the room.",
+    "A Christmas Tree grows here filling the city with cheer.",
+    "A large map of the various parts of Valhalla hangs on the wall.",
+    "A singing, happy drunk is here.",
+    "Boldin the wise is here."
+   ],
+   "pos": [
+    0,
+    0
+   ]
+  },
+  "inn_5@udgaard": {
+   "title": "Back Room",
+   "desc": "You're in the western part of the back room. The room still smells of stale beer and smoke.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e"
+   ],
+   "seen": [
+    "Kaare the spells teacher is here."
+   ],
+   "pos": [
+    -6,
+    2
+   ]
+  },
+  "moot_cen@udgaard": {
+   "title": "Hall Center",
+   "desc": "A low retaining wall of bricks circles the huge fire roaring in the center of the hall. A chimney funnels the smoke from the fire away from the platform that serves as a stage. The platform circles the retaining wall. Six pillars surround the stage at intervals. One has a harp and a plaque on it. Another has a sign. The wrestling ring can be spied to the southwest, seating areas farther from the heat of the flames can be seen to the north, south, southeast, southwest, northwest and northeast.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "n",
+    "ne",
+    "nw",
+    "s",
+    "se",
+    "sw"
+   ],
+   "seen": [
+    "A sprig of mistletoe hangs here.",
+    "A large golden bucket hangs from a hook."
+   ],
+   "pos": [
+    0,
+    10
+   ]
+  },
+  "postoffice@udgaard": {
+   "title": "The Post Office",
+   "desc": "You are inside the small tidy post office of Udgaard. If you wish to send a letter before departing on your next adventure this would be a good time to do so. There is a sign with instructions mounted on the wall. The Records office is just west of here.",
+   "flags": "no-mobile no-weather indoors",
+   "listed": [
+    "n",
+    "w"
+   ],
+   "seen": [
+    "A large brightly decorated Christmas Tree stands in the corner of the room.",
+    "The Newsstand is here.",
+    "A paper shredder is waiting to shred your old letters.",
+    "Hansen the Postman is standing here."
+   ],
+   "pos": [
+    -4,
+    -1
+   ]
+  },
+  "moot_bar@udgaard": {
+   "title": "The Gulp and Belch",
+   "desc": "Bottles line the back of the bar reflected in the polished metal mirror. There are no chairs to be seen here. The bar top is spotless. A broken ball and chain are hung behind the bar with a brass plaque under it. The main room is to the northeast.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "ne"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    7
+   ]
+  },
+  "mageshop@udgaard": {
+   "title": "At a small tailor booth",
+   "desc": "This small market stand seems filled with random merchandise. Clothes seem the main feature here, but a few weapons and other random trinkets complete the collection of the absolute must for the well-equipped beginner student of magic. A sign hanging over the booth tries to explain a few things.",
+   "flags": "NOBITS",
+   "listed": [
+    "ne"
+   ],
+   "seen": [
+    "Mr Winky walks around here, taking care of the merchandise."
+   ],
+   "pos": [
+    -1,
+    -3
+   ]
+  },
+  "inn_2@udgaard": {
+   "title": "Back Room",
+   "desc": "The room smells of stale beer and old tobacco, with a number of round tables, this is where the village residents gather to play cards and have a cold one during the long nights.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "The Yule log burns slowly in the hearth.",
+    "A chat board is mounted on a wall here.",
+    "Rune the ability teacher is here."
+   ],
+   "pos": [
+    -5,
+    2
+   ]
+  },
+  "moot_lib2@udgaard": {
+   "title": "The Northern Library",
+   "desc": "Bookcases reach almost to the ceiling filled with scrolls, books and manuscripts from all parts of the world. A large metal cylinder with seats around radiates heat and keeps the room comfortable on even the coldest nights. Lamps hung from chains from the ceiling provide light. The room continues to the northwest and northeast.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "ne",
+    "nw"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    9
+   ]
+  },
+  "up_tower3@udgaard": {
+   "title": "Up in the Wooden Watchtower",
+   "desc": "This watchtower has a sturdy wooden floor. From the top of it, there is a good view of all of Udgaard, and a small farming hamlet is visible over the fields to the north. The tower can be exited by way of a ladder leading down.",
+   "flags": "NOBITS",
+   "listed": [
+    "d"
+   ],
+   "seen": [
+    "A crafty looking man is lounging here.",
+    "[x2] A cityguard is here."
+   ],
+   "pos": [
+    -3,
+    5
+   ]
+  },
+  "watch_tower2@udgaard": {
+   "title": "Underneath the Wooden Watchtower",
+   "desc": "The floor of a wooden watchtower looms over your head. The forest of Haon-Dor is to the west, and the Village Road of Udgaard leads east. Trees block all passage to the north and south. A ladder leads upwards into the watchtower.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "u",
+    "w"
+   ],
+   "seen": [
+    "A Giant Worker Ant is here foraging about.",
+    "A cityguard is here."
+   ],
+   "pos": [
+    -6,
+    0
+   ]
+  },
+  "moot_nor@udgaard": {
+   "title": "Northern Hall",
+   "desc": "A lighted glass display case stands near a staircase leading up. Lamps illuminate the staircase and when combined with the soft firelight from the south, they lend a relaxed air to this section of seating. Tables are smaller in this part of the hall. Each table has only one or two chairs. A vendor's stall is to the north, more tables are east and west.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "u",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    12
+   ]
+  },
+  "food_store@udgaard": {
+   "title": "Rosanne's Food Store",
+   "desc": "A scent of various foods fills the store. There is a sign placed on the wall. The village road is south of here.",
+   "flags": "no-mobile no-weather indoors",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "Rosanne is here."
+   ],
+   "pos": [
+    -2,
+    1
+   ]
+  },
+  "moot_soea@udgaard": {
+   "title": "The Southeastern Hall",
+   "desc": "The tables in this section are not in any particular formation, as if they are moved a great deal. Wooden pillars support darkened beams hung with lamps. One has a plaque attached to it. Northwest of here the fire flickers in the center hall. A vendor's stall of some sort waits to the southeast. North leads deeper into the hall, while west heads towards the exit.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "n",
+    "nw",
+    "se",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    8
+   ]
+  },
+  "village_rd2@udgaard": {
+   "title": "Village Road",
+   "desc": "The village square is east of here and the Village road continues west. The food store is to the north and Harold's is to the south.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "An anonymous looking man in a dark cloak is here.",
+    "A janitor is walking around, cleaning up."
+   ],
+   "pos": [
+    -2,
+    0
+   ]
+  },
+  "moot_urm1@udgaard": {
+   "title": "A Large Room",
+   "desc": "A large room with some tables pushed against one wall and some stools stacked atop each other. A statue faces the wall and a picture is hastily hung upside down on the east wall. There is a large amount of floor space like someone pushed everything back to dance. The only exit is back to the west.",
+   "flags": "NOBITS",
+   "listed": [
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    10
+   ]
+  },
+  "village_rd7@udgaard": {
+   "title": "Village Road North of Udgaard",
+   "desc": "At this point the village road bends from west to south. To the north is a small house, and to the east all passage is blocked by large trees.",
+   "flags": "NOBITS",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    6,
+    4
+   ]
+  },
+  "village_rd4@udgaard": {
+   "title": "Village Road",
+   "desc": "To the east is a bend in the village road. The armourer and weapon smith are located north and south of here. The village road continues east and west.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    4,
+    0
+   ]
+  },
+  "moot_uha7@udgaard": {
+   "title": "A Circular Hallway",
+   "desc": "Windows look out over the town below. A breeze blows through a rent in the window covering. A door to the northwest seems to be used a lot. The hall curves to the west and to the north.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "n",
+    "nw",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    7
+   ]
+  },
+  "tobacco_shop@udgaard": {
+   "title": "At 'Ye Olde Tobacco Shoppe'",
+   "desc": "This booth is very small. Even so, the aroma of tobacco permeates the air. The table is filled with jars and boxes of tobacco, cigars, pipes and other articles for the well-supplied smoker. A small sign stands amongst the wares.",
+   "flags": "NOBITS",
+   "listed": [
+    "w"
+   ],
+   "seen": [
+    "A cityguard is here.",
+    "A harried janitor is walking around, cleaning graffiti.",
+    "A small, wizened man regards you suspiciously from above his glasses."
+   ],
+   "pos": [
+    1,
+    -2
+   ]
+  },
+  "inn@udgaard": {
+   "title": "The Chicken's Rest",
+   "desc": "The Chicken's Rest is a cozy bar often used by adventurers returning from the dangerous forest of Haon-Dor just west of here. A small sign has been hung on the wall. A rickety staircase leads upstairs and a small door leads west into a back room.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "u",
+    "w"
+   ],
+   "seen": [
+    "A sprig of mistletoe hangs here.",
+    "A large bulletin board is mounted on a wall here.",
+    "Sam watches you calmly, while he skillfully mixes a drink."
+   ],
+   "pos": [
+    -4,
+    2
+   ]
+  },
+  "moot_prac@udgaard": {
+   "title": "A Practice Room",
+   "desc": "The panels on the wall here look strange, but no noise seeps in from the hall. Nor can you hear anything that goes on here from outside this room. Musical instruments hang on the wall and several music stands with sheet music stand here and there.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "ne"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    11
+   ]
+  },
+  "moot_urm4@udgaard": {
+   "title": "A Large Room",
+   "desc": "This huge room has no furniture or anything of importance in it. It is quite empty. The only door is east to the hallway.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    9
+   ]
+  },
+  "moot_urm3@udgaard": {
+   "title": "A Small Apartment",
+   "desc": "This one room apartment is obviously inhabited by a very sick person. Every object is painstakingly aligned perfectly and clothing neatly folded or hung. The bed is made so tightly you could bounce a coin off the sheets. A book rests on the night stand. The only apparent exit is southeast, out the door you came in.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "se"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    8
+   ]
+  },
+  "records@udgaard": {
+   "title": "The Records Office",
+   "desc": "This neatly kept office is where the Town Records are kept. All of the citizens of Valhalla have a file here, and they can change the information which the files contain. There are two strange cabinets, one on each side of the room. On one is written the word 'Mailing Addresses', and the other has the words 'Maiden Name' carefully engraved upon it. There is an important SIGN on the far wall which you really should look at. The Post Office is east of here.",
+   "flags": "no-mobile no-weather indoors",
+   "listed": [
+    "e"
+   ],
+   "seen": [
+    "Kurt the Master of Records is sitting behind his desk here."
+   ],
+   "pos": [
+    -5,
+    -1
+   ]
+  },
+  "village_rd1@udgaard": {
+   "title": "Village Road at Haon-Dor",
+   "desc": "Just west of here is a watchtower which protects Udgaard from the dangers of the forest. Farther west from that is the forest of Haon-Dor where many adventurers travel. Very conveniently the Chicken's Rest is next to you just north while the post office is south in case you would like to send a last farewell letter.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A cityguard is here.",
+    "A harried janitor is walking around, cleaning graffiti.",
+    "A bully stands here, looking for newbies to push around."
+   ],
+   "pos": [
+    -4,
+    0
+   ]
+  },
+  "moot_stor@udgaard": {
+   "title": "A Storeroom",
+   "desc": "Dust covers everything here. The unfinished walls are covered in balls of dust. The northern wall seems to have a dark line of dust filling a crack between panels. The door to the hallway is to the south.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    8
+   ]
+  },
+  "moot_urm2@udgaard": {
+   "title": "A Small Apartment",
+   "desc": "This one room apartment is obviously inhabited by a slob. Clothing lies on the unmade bed. Remains of a previous meal rest on the night stand. The only apparent exit is southwest out the door you came in.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "sw"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    8
+   ]
+  },
+  "moot_weap@udgaard": {
+   "title": "The Moot Point",
+   "desc": "The counter is coated with a fine layer of rock and metal dust. Tools lie scattered here and there about the floor next to the grindstone. Jars of various grades of oil sit on a bench near the work area. A sign sits on the counter.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "sw"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    13
+   ]
+  },
+  "dump@udgaard": {
+   "title": "Village Waste Heap",
+   "desc": "Located just outside the village walls and close to the boat bridge, the village waste heap is quite a dirty mess. The pile of discarded items and refuse is a reminder of the everyday life in Udgaard. You are convinced that if you drop any items here, you won't be able to find them again. To the south, the large river calmly flows east towards the Cypress Forest, but you need to head over to the boat bridge if you want to jump in.",
+   "flags": "NOBITS",
+   "listed": [
+    "w"
+   ],
+   "seen": [
+    "Beastly Fido is here."
+   ],
+   "pos": [
+    1,
+    -4
+   ]
+  },
+  "village_rd10@udgaard": {
+   "title": "End of the Village Road",
+   "desc": "The village road leads back to the east from here. To the north is a wooden watchtower, and to the south is the back side of the Udgaard temple.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n"
+   ],
+   "seen": [],
+   "pos": [
+    -3,
+    4
+   ]
+  },
+  "village_rd8@udgaard": {
+   "title": "Village Road",
+   "desc": "The village road travels from west to east here. Some small houses are north, while to the south is the back side of Slade's Better Clothing.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    4
+   ]
+  },
+  "moot_uha9@udgaard": {
+   "title": "A Circular Hallway",
+   "desc": "A door to the southwest looks heavier than the others in this hall. The wooden walls are slightly finished here. The hall curves to the west where the staircase descends into the main room. The hall continues around the building to the east.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "s",
+    "sw",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    12
+   ]
+  },
+  "bank@udgaard": {
+   "title": "Mammon's Nest",
+   "desc": "Without doubt this is the finest building in Udgaard, although not large, it has been made from large granite rocks. A white marble sign hangs on the wall. A small passage north leads into a back room and the street is to the south.",
+   "flags": "no-mobile no-weather indoors",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A tarnished Yule coin lies in a bowl on the counter.",
+    "A cityguard is here.",
+    "Bob is sitting here."
+   ],
+   "pos": [
+    2,
+    1
+   ]
+  },
+  "moot_uha8@udgaard": {
+   "title": "A Circular Hallway",
+   "desc": "The rough wooden walls are covered with balls of dust and dirt. The hall could use a good cleaning from top to bottom. There is a door to the west and the hall curves to the north and to the south.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    9
+   ]
+  },
+  "market@udgaard": {
+   "title": "The Udgaard Market",
+   "desc": "You are at the Udgaard market just south of the village square. This used to be a larger and busier market. Now only a few small merchants are scattered around the market. The boat bridge is south of here, and Hearth Lane leads west between the shops.",
+   "flags": "NOBITS",
+   "listed": [
+    "d",
+    "e",
+    "n",
+    "ne",
+    "nw",
+    "s",
+    "se",
+    "sw",
+    "w"
+   ],
+   "seen": [
+    "A bronze Yule bell hangs on a post here.",
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "pos": [
+    0,
+    -2
+   ]
+  },
+  "moot_uha4@udgaard": {
+   "title": "A Circular Hallway",
+   "desc": "Unpainted wooden walls rise on either side of you and lamps filled with scented oil hang from chains to light your way. A dusty door is to the east. The hall curves north and to the south.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e",
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    -2,
+    10
+   ]
+  },
+  "moot_uha5@udgaard": {
+   "title": "A Circular Hallway",
+   "desc": "Unpainted wooden walls rise on either side of you and lamps filled with scented oil hang from heavy chains to light your way. Windows look out over the street below. Sounds of the bar rise muffled through the floor. There is a door to the northeast and the hall curves to the north and to the east.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e",
+    "n",
+    "ne"
+   ],
+   "seen": [],
+   "pos": [
+    -2,
+    7
+   ]
+  },
+  "crypt@udgaard": {
+   "title": "Village Crypt",
+   "desc": "You find yourself in the cold crypt beneath the Temple of Udgaard. A pair of torches cast flickering shadows across the room, revealing stone shelves built into the walls. The air is heavy with a sense of foreboding, and the only way out is a set of stairs leading up.",
+   "flags": "NOBITS",
+   "listed": [
+    "u"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    2
+   ]
+  },
+  "jail@udgaard": {
+   "title": "The Jail",
+   "desc": "You are in a dark and humid jail. The dark stone walls are hard and cold to the touch. A heavy steel door, supposed to keep prisoners inside the jail, is in the north stone wall.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n"
+   ],
+   "seen": [
+    "A tattered piece of paper is lying on the floor.",
+    "A cup has been set here.",
+    "A loaf of bread has been left here.",
+    "Sunbeam the human is standing here."
+   ],
+   "pos": [
+    2,
+    -2
+   ]
+  },
+  "moot_uha6@udgaard": {
+   "title": "A Circular Hallway",
+   "desc": "Lamps filled with scented oil hang from the beams above brightening the hall. Windows look out over the street below letting in some light through the thin cloth coverings. There is a door to the north and the hall curves to the west and to the east.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e",
+    "n",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    7
+   ]
+  },
+  "moot_uha3@udgaard": {
+   "title": "A Circular Hallway",
+   "desc": "The unpainted wooden walls rise to the slanting ceiling. It is reminiscent of a round tent. The door to the southeast has some sort of picture painted on it. The stairs down are to the east and the hall curves to the south.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e",
+    "s",
+    "se"
+   ],
+   "seen": [],
+   "pos": [
+    -2,
+    12
+   ]
+  },
+  "moot_uha2@udgaard": {
+   "title": "A North South Hallway",
+   "desc": "The hall is dim. Unpainted wooden walls rise on either side of you and the ceiling slants up toward the center. There is a flickering light to the south and the stairs down are to the north at the junction.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    11
+   ]
+  },
+  "village_rd9@udgaard": {
+   "title": "Village Road",
+   "desc": "The village road runs from west to east here. To the south is the back side of the bank.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    4
+   ]
+  },
+  "moot_noea@udgaard": {
+   "title": "The Northeastern Hall",
+   "desc": "Motes of metal from the booth to the northeast sparkle in the flickering firelight before they float to the floor and disappear in the joints between boards. Orderly arranged tables curve to the shape of the hall between wooden pillars. One pillar has an old axe mounted to it. There is a plaque beneath the axe. More seating can be seen to the west and to the south.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "ne",
+    "s",
+    "sw",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    12
+   ]
+  },
+  "moot_food@udgaard": {
+   "title": "Village Road Kill Cafe",
+   "desc": "Dingy grease-stained walls soak up the torchlight turning everything a little yellow. The counter is smeared with grease, making the wood appear almost black. A notched cleaver hangs near the grill. There is no room to sit, it seems people buy their food and return to the room to the northwest.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "nw"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    7
+   ]
+  },
+  "post_path@udgaard": {
+   "title": "A Small Dirt Path",
+   "desc": "The small dirt path has trees lining both sides of it. Not far in the distance a spiral of smoke floats up from a chimney of a log cabin. In front of the cabin are various furs and pelts hung to dry in the wind. Southward along the path one can hear the everyday lives of a small village.",
+   "flags": "NOBITS",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "pos": [
+    6,
+    5
+   ]
+  },
+  "moot_vote@udgaard": {
+   "title": "The Polling Place",
+   "desc": "Boxes stuffed with papers are here. Each has a sign on it stating the election type. The boxes are chained to the counter. The only exit from this room is to the northwest.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "nw"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    7
+   ]
+  },
+  "moot_sta2@udgaard": {
+   "title": "An empty stall",
+   "desc": "An empty stall waits for an enterprising shopkeeper to open an exciting new store to bilk the locals out of their hard earned cash. A sign rests on the dusty counter. You can return south to the hall.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    13
+   ]
+  },
+  "watch_tower3@udgaard": {
+   "title": "Underneath the Wooden Watchtower",
+   "desc": "The floor of a wooden watchtower looms over your head. Some farm fields are to the north, and the Village Road of Udgaard is south. To the east and west are the fences of farm fields. A ladder leads upwards into the watchtower.",
+   "flags": "NOBITS",
+   "listed": [
+    "n",
+    "s",
+    "u"
+   ],
+   "seen": [],
+   "pos": [
+    -3,
+    5
+   ]
+  },
+  "bridge@udgaard": {
+   "title": "On the Boat Bridge",
+   "desc": "The river gently flows east towards the Cypress Forest. The village of Udgaard is just north of here, and to the east is the village waste heap. The boat bridge spans the river, connecting the village with the surrounding areas.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A Giant Worker Ant is here foraging about.",
+    "A harried janitor is walking around, cleaning graffiti.",
+    "A cityguard is here."
+   ],
+   "pos": [
+    0,
+    -4
+   ]
+  },
+  "ud_storage@udgaard": {
+   "title": "Storage Office",
+   "desc": "You have entered a room which is filled with all kinds of junk. Piles of weapons and armor, bottles, flasks, and scrolls litter the floor. Small cupboards with doors line the walls, and boxes and crates are stacked on large shelves. You are amazed at the size of this room, it seems to extend fifty feet to the north. There is a small sign on the wall.",
+   "flags": "no-weather",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "The storage clerk stands here waiting to serve you."
+   ],
+   "pos": [
+    2,
+    2
+   ]
+  },
+  "trading_post@udgaard": {
+   "title": "Ben's Trading",
+   "desc": "Although the cabin is fairly large, there are so many furs and pelts lying around that it is difficult to move. A wood stove along the north wall of the cabin provides heat to help dry some of the newer hides.",
+   "flags": "NOBITS",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "Ben is waiting to buy some skins."
+   ],
+   "pos": [
+    6,
+    6
+   ]
+  },
+  "river@udgaard": {
+   "title": "On the River",
+   "desc": "You are on the river flowing past the village of Udgaard, with a picturesque view of the village beyond the boat bridge. The village waste heap is visible to the northeast, but the beauty of the surrounding landscape overshadows its presence.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    -5
+   ]
+  },
+  "field_shop@udgaard": {
+   "title": "Field Equipment Booth",
+   "desc": "This small market booth is filled with all sorts of equipment, useful in the outdoors. Perhaps you can browse the many items here and find something you might like. A small sign hangs over the booth.",
+   "flags": "NOBITS",
+   "listed": [
+    "sw"
+   ],
+   "seen": [
+    "Thorbjorn waits here, watching you suspiciously."
+   ],
+   "pos": [
+    1,
+    -1
+   ]
+  },
+  "accuse_room@udgaard": {
+   "title": "Guard's Office",
+   "desc": "You are inside the guards' office. Through the window in the northern wall you see the Bank beyond the village road. There is a sign hanging on the wall.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A large board with wanted persons is mounted on a wall here.",
+    "A safe is placed in a dark corner of the room.",
+    "[x3] A cityguard is here.",
+    "Adolf the Captain of the guard is here."
+   ],
+   "pos": [
+    2,
+    -1
+   ]
+  },
+  "up_tower1@udgaard": {
+   "title": "Up in the Wooden Watchtower",
+   "desc": "It is obvious why this watchtower was built. From the top of it, there is a good view of all of Udgaard, and it is possible to scan the surrounding lands for infidels. The tower can be exited by way of a ladder leading down.",
+   "flags": "NOBITS",
+   "listed": [
+    "d"
+   ],
+   "seen": [
+    "A dark iron beacon stands ready on the watchtower.",
+    "[x2] A cityguard is here.",
+    "Dof the Knight Avatar is standing here."
+   ],
+   "pos": [
+    8,
+    0
+   ]
+  },
+  "moot_uha1@udgaard": {
+   "title": "A Hallway",
+   "desc": "The stairs end at a sort of junction of two hallways. One seems to go around the outer edge of the building. The other goes south towards the center.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "d",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    12
+   ]
+  },
+  "village_rd5@udgaard": {
+   "title": "Bend in the Village Road",
+   "desc": "The village road bends from north to west here. To the east is a tall wooden watchtower, and large trees block all passage to the south.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    6,
+    0
+   ]
+  },
+  "moot_sta1@udgaard": {
+   "title": "A fern bar",
+   "desc": "The bar is tastefully decorated with wispy plants, silver candelabras, portraits of famous patrons and a staff of wood with live vines growing from it. Bottles of fine wine and brandy are lined up against a polished silver mirror. A few stools are in front of the highly polished bar. They are wooden with black leather covered seats. There is a sign on the wall.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "se"
+   ],
+   "seen": [],
+   "pos": [
+    -3,
+    13
+   ]
+  },
+  "moot_dres@udgaard": {
+   "title": "A Dressing Room",
+   "desc": "Light blazes in comparison to the dim hall. White, gold, and red flares settle down to become a large dressing room strewn with costly clothing. Lamps and candles are placed throughout the room. A bed is against the west wall, partially hidden by a cloth covered screen.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "nw"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    11
+   ]
+  },
+  "ironmonger@udgaard": {
+   "title": "Harold's Assorted Goods",
+   "desc": "Various items cover the shelves behind the counter. It is clear that this shop has all the nifty little things you need on your adventures. A sign has been hung on the wall.",
+   "flags": "no-mobile no-weather indoors",
+   "listed": [
+    "n"
+   ],
+   "seen": [
+    "Harold the Ironmonger stands behind the counter."
+   ],
+   "pos": [
+    -2,
+    -1
+   ]
+  },
+  "moot_nowe@udgaard": {
+   "title": "The Northwestern Hall",
+   "desc": "Light from the fire to the southeast warms the tone of the wooden floor, giving it a reddish hue. The shadows cast dance eerily between the tables and chairs like shades of the fallen. A staff is mounted to one of the pillars. A plaque is next to it. There is a wine vendor to the northwest and more of the hall can be seen to both the south and east.",
+   "flags": "can-be-buried no-weather indoors",
+   "listed": [
+    "e",
+    "nw",
+    "s",
+    "se"
+   ],
+   "seen": [],
+   "pos": [
+    -2,
+    12
+   ]
+  },
+  "heal_shop@udgaard": {
+   "title": "The Herbalist & Talismonger stand",
+   "desc": "The air in the northwest corner of the Udgaard Market smells faintly of herbs, incense and other various healer ingredients. You hear a weak tinkle of small bells hanging from the small market stand in front of you. The stand is filled with trinkets of all sorts and a sign catches your attention.",
+   "flags": "NOBITS",
+   "listed": [
+    "se"
+   ],
+   "seen": [
+    "Roskva the Talismonger is preparing some charms for needy adventurers."
+   ],
+   "pos": [
+    -1,
+    -1
+   ]
+  },
+  "side_alley@udgaard": {
+   "title": "A scruffy booth at the Udgaard Market",
+   "desc": "You're at the southeast corner of the Udgaard Market and it is clearly the scruffy looking part of the marketplace. An old booth with what looks like mostly junk items is here and you're wondering how anyone could possibly make a living from this. Some smashed old barrels with vegetables stand next to the booth.",
+   "flags": "NOBITS",
+   "listed": [
+    "nw"
+   ],
+   "seen": [
+    "A person of apparent low moral fiber looks like he might be fencing something."
+   ],
+   "pos": [
+    1,
+    -3
+   ]
+  },
+  "armourer@udgaard": {
+   "title": "Better Clothing",
+   "desc": "This shop is actually a combined armory and smith. The smell of hot iron fills the room. A sign is hanging on the wall.",
+   "flags": "no-mobile no-weather indoors",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "Slade is sitting here."
+   ],
+   "pos": [
+    4,
+    1
+   ]
+  },
+  "moot_sowe@udgaard": {
+   "title": "The Southwestern Hall",
+   "desc": "Sawdust is scattered all over the floor. Barrels and footprints mark a round area in the cleared portion of this room. No tables or chairs are in this part of the hall, although a couple of benches sit between the pillars. The easternmost pillar has the remains of a katana sheared off close to the handle mounted with a plaque beside it. It seems impromptu battles take place here a lot. There is more of the hall north and west and the performance area is to the northeast.",
+   "flags": "can-be-buried sacred no-weather indoors",
+   "listed": [
+    "e",
+    "n",
+    "ne",
+    "sw"
+   ],
+   "seen": [],
+   "pos": [
+    -2,
+    8
+   ]
+  },
+  "temple@udgaard": {
+   "title": "Temple of Udgaard",
+   "desc": "You are inside the small and humble village temple in Udgaard. A simple stone altar, with strange stone carvings, is placed against the north wall. A small donation room is to the east, while the temple exit is to the south, leading to the Village Square. Stairs along the west wall lead down into the crypt.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "d",
+    "e",
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A small Yule fire burns before Odin's statue.",
+    "A tall Yule candle stands unlit by the altar.",
+    "A statue of Odin is standing behind the altar.",
+    "A Sign for Newbies is here."
+   ],
+   "pos": [
+    0,
+    2
+   ]
+  },
+  "up_tower2@udgaard": {
+   "title": "Up in the Wooden Watchtower",
+   "desc": "This watchtower has a sturdy wooden floor. From the top of it, there is a good view of all of Udgaard, and it is possible to look over the surrounding lands. The tower can be exited by way of a ladder leading down.",
+   "flags": "NOBITS",
+   "listed": [
+    "d"
+   ],
+   "seen": [
+    "Daf the brother of the Knight Avatar is standing here.",
+    "A cityguard is here."
+   ],
+   "pos": [
+    -6,
+    0
+   ]
+  },
+  "forest_edge@haon_dor": {
+   "title": "The Edge of the Forest",
+   "desc": "You are standing at the eastern edge of a big forest. To the east is the village of Udgaard and to the west is a narrow trail, leading in through the forest.",
+   "flags": "no-mobile",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "A large sign mounted on a pole is standing by the roadside."
+   ],
+   "pos": [
+    -7,
+    0
+   ]
+  },
+  "sew_ent@udsewer": {
+   "title": "Entrance to the Sewers",
+   "desc": "As you descend the rust encrusted ladder, you are met with a horrible wave of stench from below. Your nostrils slam shut and your mind reels as you struggle to reach the bottom. Gods! What could possibly exist down here? You realize you reach the sewer floor when your boots splash down in a stream of black, oily, slime and muck. Looking around you find you are in a wide tunnel which serves the purpose of carrying away the waste of Udgaard. Despite the deathly smell and disgusting ooze, you find the construction of the sewers is of amazing quality. The sewer continues in all directions, with the water flowing southward. A slight splashing sound comes from the south. A small sign is posted by the ladder here.",
+   "flags": "indoors",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "u",
+    "w"
+   ],
+   "seen": [
+    "A halfling man is standing here, looking quite nervous."
+   ],
+   "pos": [
+    0,
+    -2
+   ]
+  },
+  "lane1@uhouses": {
+   "title": "Hearth Lane",
+   "desc": "A narrow lane of packed earth leads west from the Udgaard market, between the backs of the shops. The noise of the market is behind you to the east; to the west the lane opens up, with houses on both sides.",
+   "flags": "no-weather",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "pos": [
+    -1,
+    -2
+   ]
+  },
+  "sm_path@hamlet": {
+   "title": "A Small Path",
+   "desc": "This small path is just north of the watchtower in Udgaard. It leads northward between two fields, and is made of hard packed dirt. A post and rail fence blocks all passage to the east or west, and the path leads north-south.",
+   "flags": "NOBITS",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    -3,
+    6
+   ]
+  },
+  "hallway@offices": {
+   "title": "A Hallway",
+   "desc": "You are above the Chicken's Rest Inn in what seems to be an ordinary hallway. The walls are covered in a fine mahogany panelling which gives you the feeling this level may contain some offices. There are doorways leading East, West and North, an open way leading South, and there is a set of stairs leading down to the inn. You notice a small sign above each of the doors.",
+   "flags": "no-weather indoors",
+   "listed": [
+    "d",
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    -4,
+    2
+   ]
+  },
+  "river@cypress": {
+   "title": "On the River in Cypress Forest",
+   "desc": "You are on the river flowing eastwards through the Cypress forest. If you continue east you will reach the city of Midgaard while the village of Udgaard is upstream to the west. A quiet part of the Cypress forest is just north of here.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -5
+   ]
+  },
+  "lightriver@haon_dor": {
+   "title": "On the River in Haon-Dor",
+   "desc": "The river slowly flows east towards the village of Udgaard. North you see a landing spot in the light part of the forest.",
+   "flags": "NOBITS",
+   "listed": [
+    "e",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    -5
+   ]
+  },
+  "hill@cypress": {
+   "title": "Top of Hill",
+   "desc": "Standing at the very top of a hill in the cypress forest you have a magnificent view. The hill is just tall enough for you to peek above the tree crowns of the cypress trees. Udgaard is just west of here and a stable is to the north. A path leads down the hill but the view is obstructed by the trees.",
+   "flags": "NOBITS",
+   "listed": [
+    "d",
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "The low winter sun hangs over the trees."
+   ],
+   "pos": [
+    9,
+    0
+   ]
+  }
+ },
+ "dot": {
+  "newbie_chat@udgaard": {
+   "u": "square@udgaard"
+  },
+  "command_chat@udgaard": {
+   "u": "temple@udgaard"
+  },
+  "village_rd3@udgaard": {
+   "e": "village_rd4@udgaard",
+   "w": "square@udgaard",
+   "s": "accuse_room@udgaard",
+   "n": "bank@udgaard"
+  },
+  "inn_3@udgaard": {
+   "s": "inn_2@udgaard"
+  },
+  "village_rd6@udgaard": {
+   "s": "village_rd5@udgaard",
+   "n": "village_rd7@udgaard"
+  },
+  "watch_tower@udgaard": {
+   "u": "up_tower1@udgaard",
+   "w": "village_rd5@udgaard",
+   "e": "hill@cypress"
+  },
+  "weaponsmith@udgaard": {
+   "n": "village_rd4@udgaard"
+  },
+  "moot_sta2@udgaard": {
+   "s": "moot_nor@udgaard"
+  },
+  "inn_4@udgaard": {
+   "n": "inn_2@udgaard"
+  },
+  "moot_lib1@udgaard": {
+   "se": "moot_lib2@udgaard",
+   "n": "moot_uha2@udgaard",
+   "sw": "moot_lib2@udgaard"
+  },
+  "moot_sou@udgaard": {
+   "s": "moot_ent@udgaard",
+   "se": "moot_food@udgaard",
+   "e": "moot_soea@udgaard",
+   "w": "moot_sowe@udgaard",
+   "n": "moot_cen@udgaard",
+   "sw": "moot_bar@udgaard"
+  },
+  "heal_room@udgaard": {
+   "s": "temple@udgaard"
+  },
+  "udonate@udgaard": {
+   "w": "temple@udgaard"
+  },
+  "moot_ent@udgaard": {
+   "s": "village_rd9@udgaard",
+   "n": "moot_sou@udgaard"
+  },
+  "square@udgaard": {
+   "e": "village_rd3@udgaard",
+   "w": "village_rd2@udgaard",
+   "s": "market@udgaard",
+   "n": "temple@udgaard"
+  },
+  "inn_5@udgaard": {
+   "e": "inn_2@udgaard"
+  },
+  "moot_cen@udgaard": {
+   "ne": "moot_noea@udgaard",
+   "s": "moot_sou@udgaard",
+   "se": "moot_soea@udgaard",
+   "nw": "moot_nowe@udgaard",
+   "n": "moot_nor@udgaard",
+   "sw": "moot_sowe@udgaard"
+  },
+  "postoffice@udgaard": {
+   "w": "records@udgaard",
+   "n": "village_rd1@udgaard"
+  },
+  "moot_bar@udgaard": {
+   "ne": "moot_sou@udgaard"
+  },
+  "mageshop@udgaard": {
+   "ne": "market@udgaard"
+  },
+  "inn_2@udgaard": {
+   "e": "inn@udgaard",
+   "w": "inn_5@udgaard",
+   "s": "inn_4@udgaard",
+   "n": "inn_3@udgaard"
+  },
+  "moot_lib2@udgaard": {
+   "ne": "moot_lib1@udgaard",
+   "s": "moot_stor@udgaard",
+   "nw": "moot_lib1@udgaard"
+  },
+  "up_tower3@udgaard": {
+   "d": "watch_tower3@udgaard"
+  },
+  "watch_tower2@udgaard": {
+   "u": "up_tower2@udgaard",
+   "w": "forest_edge@haon_dor",
+   "e": "village_rd1@udgaard"
+  },
+  "moot_nor@udgaard": {
+   "s": "moot_cen@udgaard",
+   "e": "moot_noea@udgaard",
+   "u": "moot_uha1@udgaard",
+   "w": "moot_nowe@udgaard",
+   "n": "moot_sta2@udgaard"
+  },
+  "food_store@udgaard": {
+   "s": "village_rd2@udgaard"
+  },
+  "moot_soea@udgaard": {
+   "se": "moot_vote@udgaard",
+   "nw": "moot_cen@udgaard",
+   "w": "moot_sou@udgaard",
+   "n": "moot_noea@udgaard"
+  },
+  "village_rd2@udgaard": {
+   "e": "square@udgaard",
+   "w": "village_rd1@udgaard",
+   "s": "ironmonger@udgaard",
+   "n": "food_store@udgaard"
+  },
+  "moot_urm1@udgaard": {
+   "w": "moot_uha4@udgaard"
+  },
+  "village_rd7@udgaard": {
+   "w": "village_rd8@udgaard",
+   "s": "village_rd6@udgaard",
+   "n": "post_path@udgaard"
+  },
+  "village_rd4@udgaard": {
+   "e": "village_rd5@udgaard",
+   "w": "village_rd3@udgaard",
+   "s": "weaponsmith@udgaard",
+   "n": "armourer@udgaard"
+  },
+  "moot_uha7@udgaard": {
+   "nw": "moot_urm3@udgaard",
+   "w": "moot_uha6@udgaard",
+   "n": "moot_uha8@udgaard"
+  },
+  "tobacco_shop@udgaard": {
+   "w": "market@udgaard"
+  },
+  "inn@udgaard": {
+   "u": "hallway@offices",
+   "w": "inn_2@udgaard",
+   "s": "village_rd1@udgaard"
+  },
+  "records@udgaard": {
+   "e": "postoffice@udgaard"
+  },
+  "village_rd1@udgaard": {
+   "e": "village_rd2@udgaard",
+   "w": "watch_tower2@udgaard",
+   "s": "postoffice@udgaard",
+   "n": "inn@udgaard"
+  },
+  "moot_prac@udgaard": {
+   "ne": "moot_uha9@udgaard"
+  },
+  "moot_urm4@udgaard": {
+   "e": "moot_uha8@udgaard"
+  },
+  "moot_urm3@udgaard": {
+   "se": "moot_uha7@udgaard"
+  },
+  "dump@udgaard": {
+   "w": "bridge@udgaard"
+  },
+  "moot_stor@udgaard": {
+   "s": "moot_uha6@udgaard",
+   "n": "moot_lib2@udgaard"
+  },
+  "village_rd8@udgaard": {
+   "e": "village_rd7@udgaard",
+   "w": "village_rd9@udgaard"
+  },
+  "village_rd10@udgaard": {
+   "e": "village_rd9@udgaard",
+   "n": "watch_tower3@udgaard"
+  },
+  "bank@udgaard": {
+   "s": "village_rd3@udgaard",
+   "n": "ud_storage@udgaard"
+  },
+  "moot_uha9@udgaard": {
+   "s": "moot_uha8@udgaard",
+   "w": "moot_uha1@udgaard",
+   "sw": "moot_prac@udgaard"
+  },
+  "market@udgaard": {
+   "ne": "field_shop@udgaard",
+   "w": "lane1@uhouses",
+   "s": "bridge@udgaard",
+   "se": "side_alley@udgaard",
+   "e": "tobacco_shop@udgaard",
+   "d": "sew_ent@udsewer",
+   "nw": "heal_shop@udgaard",
+   "n": "square@udgaard",
+   "sw": "mageshop@udgaard"
+  },
+  "moot_uha8@udgaard": {
+   "w": "moot_urm4@udgaard",
+   "s": "moot_uha7@udgaard",
+   "n": "moot_uha9@udgaard"
+  },
+  "moot_uha5@udgaard": {
+   "e": "moot_uha6@udgaard",
+   "ne": "moot_urm2@udgaard",
+   "n": "moot_uha4@udgaard"
+  },
+  "crypt@udgaard": {
+   "u": "temple@udgaard"
+  },
+  "jail@udgaard": {
+   "n": "accuse_room@udgaard"
+  },
+  "moot_uha6@udgaard": {
+   "e": "moot_uha7@udgaard",
+   "w": "moot_uha5@udgaard",
+   "n": "moot_stor@udgaard"
+  },
+  "moot_uha4@udgaard": {
+   "e": "moot_urm1@udgaard",
+   "s": "moot_uha5@udgaard",
+   "n": "moot_uha3@udgaard"
+  },
+  "moot_uha3@udgaard": {
+   "e": "moot_uha1@udgaard",
+   "s": "moot_uha4@udgaard",
+   "se": "moot_dres@udgaard"
+  },
+  "moot_uha2@udgaard": {
+   "s": "moot_lib1@udgaard",
+   "n": "moot_uha1@udgaard"
+  },
+  "moot_noea@udgaard": {
+   "ne": "moot_weap@udgaard",
+   "w": "moot_nor@udgaard",
+   "s": "moot_soea@udgaard",
+   "sw": "moot_cen@udgaard"
+  },
+  "accuse_room@udgaard": {
+   "s": "jail@udgaard",
+   "n": "village_rd3@udgaard"
+  },
+  "post_path@udgaard": {
+   "s": "village_rd7@udgaard",
+   "n": "trading_post@udgaard"
+  },
+  "moot_vote@udgaard": {
+   "nw": "moot_soea@udgaard"
+  },
+  "watch_tower3@udgaard": {
+   "u": "up_tower3@udgaard",
+   "s": "village_rd10@udgaard",
+   "n": "sm_path@hamlet"
+  },
+  "ud_storage@udgaard": {
+   "s": "bank@udgaard"
+  },
+  "bridge@udgaard": {
+   "e": "dump@udgaard",
+   "s": "river@udgaard",
+   "n": "market@udgaard"
+  },
+  "trading_post@udgaard": {
+   "s": "post_path@udgaard"
+  },
+  "moot_bet@udgaard": {
+   "ne": "moot_sowe@udgaard"
+  },
+  "river@udgaard": {
+   "e": "river@cypress",
+   "w": "lightriver@haon_dor",
+   "n": "bridge@udgaard"
+  },
+  "moot_food@udgaard": {
+   "nw": "moot_sou@udgaard"
+  },
+  "up_tower1@udgaard": {
+   "d": "watch_tower@udgaard"
+  },
+  "village_rd9@udgaard": {
+   "e": "village_rd8@udgaard",
+   "w": "village_rd10@udgaard"
+  },
+  "moot_uha1@udgaard": {
+   "e": "moot_uha9@udgaard",
+   "d": "moot_nor@udgaard",
+   "s": "moot_uha2@udgaard",
+   "w": "moot_uha3@udgaard"
+  },
+  "village_rd5@udgaard": {
+   "e": "watch_tower@udgaard",
+   "w": "village_rd4@udgaard",
+   "n": "village_rd6@udgaard"
+  },
+  "moot_sta1@udgaard": {
+   "se": "moot_nowe@udgaard"
+  },
+  "moot_dres@udgaard": {
+   "nw": "moot_uha3@udgaard"
+  },
+  "ironmonger@udgaard": {
+   "n": "village_rd2@udgaard"
+  },
+  "moot_nowe@udgaard": {
+   "e": "moot_nor@udgaard",
+   "nw": "moot_sta1@udgaard",
+   "s": "moot_sowe@udgaard",
+   "se": "moot_cen@udgaard"
+  },
+  "heal_shop@udgaard": {
+   "se": "market@udgaard"
+  },
+  "side_alley@udgaard": {
+   "nw": "market@udgaard"
+  },
+  "armourer@udgaard": {
+   "s": "village_rd4@udgaard"
+  },
+  "moot_sowe@udgaard": {
+   "e": "moot_sou@udgaard",
+   "ne": "moot_cen@udgaard",
+   "n": "moot_nowe@udgaard",
+   "sw": "moot_bet@udgaard"
+  },
+  "temple@udgaard": {
+   "e": "udonate@udgaard",
+   "d": "crypt@udgaard",
+   "s": "square@udgaard",
+   "n": "heal_room@udgaard"
+  },
+  "up_tower2@udgaard": {
+   "d": "watch_tower2@udgaard"
+  },
+  "field_shop@udgaard": {
+   "sw": "market@udgaard"
+  },
+  "moot_weap@udgaard": {
+   "sw": "moot_noea@udgaard"
+  },
+  "moot_urm2@udgaard": {
+   "sw": "moot_uha5@udgaard"
+  }
+ },
+ "notes": {
+  "moot_lib2@udgaard": [
+   "Hidden exit south, to the Storeroom (not shown by the game)"
+  ],
+  "moot_stor@udgaard": [
+   "Hidden exit north, to the Northern Library (not shown by the game)",
+   "Door south"
+  ],
+  "moot_uha9@udgaard": [
+   "Closed door southwest; the room beyond is inferred",
+   "Door southwest"
+  ],
+  "moot_urm2@udgaard": [
+   "Closed door southwest; the room beyond is inferred",
+   "Door southwest"
+  ],
+  "accuse_room@udgaard": [
+   "The captain stops you going south"
+  ],
+  "jail@udgaard": [
+   "A steel door to the north",
+   "Door north"
+  ],
+  "bridge@udgaard": [
+   "Swim south to the river"
+  ],
+  "river@udgaard": [
+   "Swimming needed"
+  ],
+  "market@udgaard": [
+   "Climb down to the sewers"
+  ],
+  "moot_uha3@udgaard": [
+   "Door southeast"
+  ],
+  "moot_uha4@udgaard": [
+   "Door east"
+  ],
+  "moot_uha5@udgaard": [
+   "Door northeast"
+  ],
+  "moot_uha6@udgaard": [
+   "Door north"
+  ],
+  "moot_uha7@udgaard": [
+   "Door northwest"
+  ],
+  "moot_uha8@udgaard": [
+   "Door west"
+  ],
+  "moot_dres@udgaard": [
+   "Door northwest"
+  ],
+  "moot_urm1@udgaard": [
+   "Door west"
+  ],
+  "moot_urm4@udgaard": [
+   "Door east"
+  ],
+  "moot_prac@udgaard": [
+   "Door northeast"
+  ]
+ },
+ "bent": [
+  "mageshop:n",
+  "side_alley:n",
+  "heal_shop:s",
+  "moot_lib2:ne",
+  "moot_lib1:sw",
+  "command_chat:u"
+ ]
+}

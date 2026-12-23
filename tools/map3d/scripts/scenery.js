@@ -1,5 +1,6 @@
 // Low-poly scenery for each room, chosen from its region and name. All drawn in code.
 import * as THREE from 'three';
+import {udgaard} from './udgaard.js';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 export const BOX=1.9, TOP=.15;
 function rng(s){let h=2166136261;for(const ch of s)h=Math.imul(h^ch.charCodeAt(0),16777619);
@@ -311,6 +312,18 @@ export function scenery(r){
     else if(t==='tunnel_4'||t==='tunnel_5'||t==='tunnel_6'){walls(0x4a4a50,.6);rocks(0x55555c,4);for(let i=0;i<4;i++){const x=R(-.5,.5),z=R(-.4,.5);pool(x,z,.3,0x60a0b0);S('cone',0xd8f0ff,x,.2,z,.08,.4,.08)}fog(t==='tunnel_4'?3:5,'#e8f4ff',.26);if(t==='tunnel_4')Gl('box',0xff7a20,0,.2,-.82,.5,.4,.008)}
     else{walls(0x4a2c24,.6);rocks(0x3c2c2a,4);Gl('box',0xff7a20,t==='branch_7'?0:.3,.02,-.5,.7,.008,.5);flames.push([0,TOP+.3,-.6,0xff6020])}
     break}
+  case "Udgaard Streets":
+  case "Watchtowers":
+  case "Udgaard Shops":
+  case "Udgaard Temple":
+  case "Guards & Jail":
+  case "The Chicken's Rest":
+  case "Udgaard Market":
+  case "River & Outskirts":
+  case "The Moot Hall":
+  case "Moot Upstairs":
+  case "Beyond: Udgaard":
+    udgaard({r,R,S,Gl,W,flames,mist,ex,TOP});break;
   case 'The Lower Domain':
     walls(0x7a6a44,.55);
     if(name.includes('portal room')){  // an upright ring gate with a rippling surface and rune stones
@@ -354,7 +367,7 @@ export function scenery(r){
 }
 
 // speckled ground for each region
-const GROUND={'Burial Passages':['#7a6440',['#8e764e','#645232','#9a845a'],'flag'],'Dank Catacombs':['#33402c',['#404e36','#222c1e','#4c5a40'],'blot'],'Massive Tower':['#44404c',['#54505e','#343038','#605c6a'],'flag'],'Caverns of Doom':['#3c2628',['#4a2e30','#281a1c','#583438'],'blot'],'Torture Chambers':['#48403c',['#584e48','#332c2a','#645a52'],'flag'],'Fire Tunnels':['#3a2420',['#4c2e26','#241614','#5c342a'],'crack'],'Upper Tunnels':['#5c4c3a',['#6e5c46','#443829','#7a6a52'],'blot'],'Round & Shattered Tunnels':['#4c4644',['#5e5654','#383432','#6a625e'],'crack'],
+const GROUND={"Udgaard Streets":["#dfe6ee",["#c6ced8","#eef3f8","#c6ced8"],"blot"],"Watchtowers":["#5a6a3a",["#6e7e46","#465430","#6e7e46"],"blot"],"Udgaard Shops":["#6e5034",["#80603e","#57402a","#80603e"],"flag"],"Udgaard Temple":["#6a6668",["#7e7a7c","#545052","#7e7a7c"],"flag"],"Guards & Jail":["#4c4a54",["#5c5a66","#3a3842","#5c5a66"],"flag"],"The Chicken's Rest":["#5a3424",["#6e422c","#47291c","#6e422c"],"flag"],"Udgaard Market":["#7a7062",["#8e8474","#625a4e","#8e8474"],"cobble"],"River & Outskirts":["#44583a",["#566e48","#33422c","#566e48"],"blot"],"The Moot Hall":["#5c3c24",["#6e4a2e","#48301c","#6e4a2e"],"flag"],"Moot Upstairs":["#64482c",["#765636","#503a22","#765636"],"flag"],"Beyond: Udgaard":["#3a4a38",["#4a5c46","#2a362a","#4a5c46"],"blot"],'Burial Passages':['#7a6440',['#8e764e','#645232','#9a845a'],'flag'],'Dank Catacombs':['#33402c',['#404e36','#222c1e','#4c5a40'],'blot'],'Massive Tower':['#44404c',['#54505e','#343038','#605c6a'],'flag'],'Caverns of Doom':['#3c2628',['#4a2e30','#281a1c','#583438'],'blot'],'Torture Chambers':['#48403c',['#584e48','#332c2a','#645a52'],'flag'],'Fire Tunnels':['#3a2420',['#4c2e26','#241614','#5c342a'],'crack'],'Upper Tunnels':['#5c4c3a',['#6e5c46','#443829','#7a6a52'],'blot'],'Round & Shattered Tunnels':['#4c4644',['#5e5654','#383432','#6a625e'],'crack'],
   'The Lower Domain':['#5c5236',['#6e6442','#463e28','#7c724e'],'flag'],'Harnack Caverns':['#3c404a',['#4c505c','#2a2e36','#5a5e6a'],'blot'],
   'Ageless Chambers':['#24423a',['#305248','#18302a','#3a6054'],'cobble'],'Endless Stair':['#3c3454',['#4a4266','#2c2640','#584e78'],'flag'],
   'Ancient Temple':['#4a2c2c',['#5c3836','#361e1e','#6a4440'],'flag'],'Beyond: Lower Pits':['#342a3c',['#44384e','#241c2a','#524460'],'cobble'],
@@ -379,7 +392,7 @@ export function ground(region,sand){
     x.globalAlpha=1;if(style==='crack'){x.strokeStyle='#4a3020';x.lineWidth=1.4;for(let i=0;i<9;i++){let a=R(0,128),b=R(0,128);x.beginPath();x.moveTo(a,b);for(let k=0;k<5;k++)x.lineTo(a+=R(-18,18),b+=R(-18,18));x.stroke()}}}
   const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return cache[key]=t;
 }
-export const MOOD={'Burial Passages':'Cracked brick, dead torches and ancient spices.','Dank Catacombs':'Black water, alcoves of the dead and a white mist.','Massive Tower':'A spiral stair climbs a tower of immense blocks.','Caverns of Doom':'Filth, foul air and grim monuments.','Torture Chambers':'Fine rooms that give way to the machinery of pain.','Fire Tunnels':'Magma, steam and tunnels of volcanic glass.','Upper Tunnels':'Smooth warm walls, then square cut tunnels and hounds.','Round & Shattered Tunnels':'Polished bores that end in broken stone.',
+export const MOOD={"Udgaard Streets":"A snowy village dressed for Yule.","Watchtowers":"Wooden towers watching forest and fields.","Udgaard Shops":"Counters, signs and patient shopkeepers.","Udgaard Temple":"Stone, candlelight and the statue of Odin.","Guards & Jail":"The captain keeps a close eye here.","The Chicken's Rest":"A cosy bar, stale beer and teachers in the back.","Udgaard Market":"A few stalls of herbs, tobacco and odds and ends.","River & Outskirts":"The boat bridge and the slow river.","The Moot Hall":"The Hall of Broken Arms around its great fire.","Moot Upstairs":"Lamp-lit halls, libraries and lodgers.","Beyond: Udgaard":"The first room over the village boundary.",'Burial Passages':'Cracked brick, dead torches and ancient spices.','Dank Catacombs':'Black water, alcoves of the dead and a white mist.','Massive Tower':'A spiral stair climbs a tower of immense blocks.','Caverns of Doom':'Filth, foul air and grim monuments.','Torture Chambers':'Fine rooms that give way to the machinery of pain.','Fire Tunnels':'Magma, steam and tunnels of volcanic glass.','Upper Tunnels':'Smooth warm walls, then square cut tunnels and hounds.','Round & Shattered Tunnels':'Polished bores that end in broken stone.',
   'The Lower Domain':'Jade stairs, mithril inlay and the work of the ancient ones.','Harnack Caverns':'Black rock and the pawing of harnacks.',
   'Ageless Chambers':'Damp, dismal halls where time seems to have stopped.','Endless Stair':'Flight after flight, down and down.',
   'Ancient Temple':'Things lope across the void between the aisles.','Beyond: Lower Pits':'The first room of the lower pits.',

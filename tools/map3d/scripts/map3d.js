@@ -5,7 +5,7 @@ import {scenery,ground,MOOD,BOX,TOP} from './scenery.js';
 const D=window.DATA, Z=window.ZONE, rooms=D.rooms, R={}; rooms.forEach(r=>R[r.id]=r);
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const DIRN={n:"north",s:"south",e:"east",w:"west",u:"up",d:"down"};
+const DIRN={n:"north",s:"south",e:"east",w:"west",u:"up",d:"down",ne:"northeast",nw:"northwest",se:"southeast",sw:"southwest"};
 const LV=D.levels||[{z:1,name:"Above"},{z:0,name:"Surface"},{z:-1,name:"Below ground"}];  // deep zones list their own
 const G=2.7; let gap=D.levels?6:10, showScene=true;  // deep zones start with the layers closer
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches, cache={};

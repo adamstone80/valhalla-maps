@@ -17,6 +17,7 @@ ap.add_argument("data"); ap.add_argument("out")
 ap.add_argument("--zone", required=True); ap.add_argument("--short", default="this zone")
 ap.add_argument("--subtitle", default="Above, on and below the ground")
 ap.add_argument("--bent", action="append", default=[])
+ap.add_argument("--keep", action="store_true")  # use the x, y already in the data (hand-placed)
 ap.add_argument("--stretch", action="append", default=[])  # room:direction drawn two squares long
 ap.add_argument("--note", default="Unofficial fan map from an in-game survey. Monsters wander and respawn. The game is the final word.")
 args = ap.parse_args()
@@ -44,54 +45,61 @@ for r in D["rooms"]:
         a, b = ix[r["id"]], ix[t]
         if d in "ud":
             Aeq += [row(a, b), row(N + a, N + b)]
+        elif len(d) == 2:  # diagonal: only the quadrant is fixed
+            sx, sy = {"ne": (1, 1), "nw": (-1, 1), "se": (1, -1), "sw": (-1, -1)}[d]
+            Aub += [row(a, b, sx), row(N + a, N + b, sy)]; bub += [-1, -1]
+            c[b] += sx; c[a] -= sx; c[N + b] += sy; c[N + a] -= sy
         else:
             same, along, s = {"e": (N, 0, 1), "w": (N, 0, -1), "n": (0, N, 1), "s": (0, N, -1)}[d]
             Aeq.append(row(same + a, same + b))
             Aub.append(row(along + a, along + b, s)); bub.append(-2 if (r["short"], d) in LONG else -1)
             c[along + b] += s; c[along + a] -= s
-res = linprog(c, A_ub=Aub, b_ub=bub, A_eq=Aeq, b_eq=np.zeros(len(Aeq)), bounds=[(-200, 200)] * (2 * N))
-assert res.status == 0, "no layout fits: find the conflicting exit and pass it with --bent (" + res.message + ")"
-for k, i in ix.items():
-    R[k]["x"], R[k]["y"] = round(float(res.x[i])), round(float(res.x[N + i]))
-for r in D["rooms"]:
-    r.pop("hunt", None); r.pop("why", None)
-# a room whose exits are all bent has no constraint: set it just below the middle of its neighbours
-for r in R.values():
-    out = all((r["short"], d) in BENT for d, t in r["ex"].items() if t in R)
-    into = all((o["short"], d) in BENT for o in R.values() for d, t in o["ex"].items() if t == r["id"])
-    free = out and into  # a straight exit in or out already fixes its place
-    nb = [R[t] for t in r["ex"].values() if t in R]
-    if free and nb:
-        r["x"] = round(sum(o["x"] for o in nb) / len(nb)); r["y"] = min(o["y"] for o in nb) - 1
-# parts of a zone that only join through another zone have no fixed position: set them side by side
-adj = {k: set() for k in R}
-for r in R.values():
-    for t in r["ex"].values():
-        if t in R: adj[r["id"]].add(t); adj[t].add(r["id"])
-parts, seen = [], set()
-for k in R:
-    if k in seen: continue
-    part, todo = [], [k]; seen.add(k)
-    while todo:
-        a = todo.pop(); part.append(R[a])
-        for b in adj[a] - seen: seen.add(b); todo.append(b)
-    parts.append(part)
-if len(parts) > 1:
-    parts.sort(key=len, reverse=True)
-    edge, mid = None, None
-    for p in parts:
-        lo, hi = min(r["x"] for r in p), max(r["x"] for r in p)
-        cy = (min(r["y"] for r in p) + max(r["y"] for r in p)) // 2
-        if edge is None: edge, mid = hi, cy; continue
-        dx, dy = edge + 3 - lo, mid - cy
-        for r in p: r["x"] += dx; r["y"] += dy
-        edge = hi + dx
+if not args.keep:
+    res = linprog(c, A_ub=Aub, b_ub=bub, A_eq=Aeq, b_eq=np.zeros(len(Aeq)), bounds=[(-200, 200)] * (2 * N))
+    assert res.status == 0, "no layout fits: find the conflicting exit and pass it with --bent (" + res.message + ")"
+    for k, i in ix.items():
+        R[k]["x"], R[k]["y"] = round(float(res.x[i])), round(float(res.x[N + i]))
+    for r in D["rooms"]:
+        r.pop("hunt", None); r.pop("why", None)
+    # a room whose exits are all bent has no constraint: set it just below the middle of its neighbours
+    for r in R.values():
+        out = all((r["short"], d) in BENT for d, t in r["ex"].items() if t in R)
+        into = all((o["short"], d) in BENT for o in R.values() for d, t in o["ex"].items() if t == r["id"])
+        free = out and into  # a straight exit in or out already fixes its place
+        nb = [R[t] for t in r["ex"].values() if t in R]
+        if free and nb:
+            r["x"] = round(sum(o["x"] for o in nb) / len(nb)); r["y"] = min(o["y"] for o in nb) - 1
+    # parts of a zone that only join through another zone have no fixed position: set them side by side
+    adj = {k: set() for k in R}
+    for r in R.values():
+        for t in r["ex"].values():
+            if t in R: adj[r["id"]].add(t); adj[t].add(r["id"])
+    parts, seen = [], set()
+    for k in R:
+        if k in seen: continue
+        part, todo = [], [k]; seen.add(k)
+        while todo:
+            a = todo.pop(); part.append(R[a])
+            for b in adj[a] - seen: seen.add(b); todo.append(b)
+        parts.append(part)
+    if len(parts) > 1:
+        parts.sort(key=len, reverse=True)
+        edge, mid = None, None
+        for p in parts:
+            lo, hi = min(r["x"] for r in p), max(r["x"] for r in p)
+            cy = (min(r["y"] for r in p) + max(r["y"] for r in p)) // 2
+            if edge is None: edge, mid = hi, cy; continue
+            dx, dy = edge + 3 - lo, mid - cy
+            for r in p: r["x"] += dx; r["y"] += dy
+            edge = hi + dx
 if not any(r["x2"] or r["y2"] for r in D["rooms"]):  # no survey grid: the 2D view uses this layout
     for r in D["rooms"]:
         r["x2"], r["y2"] = r["x"], r["y"]
 
 # checks: unique positions, vertical stairs, straight directed exits, crossings
-assert len({(r["x"], r["y"], r["z"]) for r in R.values()}) == N, "two rooms share a spot"
+import collections as _c
+_d = [k for k, v in _c.Counter((r["x"], r["y"], r["z"]) for r in R.values()).items() if v > 1]
+assert not _d, "two rooms share a spot: " + str([[r["short"] for r in R.values() if (r["x"], r["y"], r["z"]) == k] for k in _d])
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
 segs = []
 for r in R.values():
@@ -99,6 +107,10 @@ for r in R.values():
         o = R[t]; dx, dy = o["x"] - r["x"], o["y"] - r["y"]
         if (r["short"], d) in BENT: continue
         if d in "ud": assert (dx, dy) == (0, 0), (r["short"], d)
+        elif len(d) == 2:
+            sx, sy = {"ne": (1, 1), "nw": (-1, 1), "se": (1, -1), "sw": (-1, -1)}[d]
+            assert dx * sx > 0 and dy * sy > 0, (r["short"], d)
+            segs.append((r["z"], frozenset((r["id"], t)), (r["x"], r["y"]), (o["x"], o["y"])))
         else:
             assert dx * V[d][1] == dy * V[d][0] and dx * V[d][0] + dy * V[d][1] > 0, (r["short"], d)
             segs.append((r["z"], frozenset((r["id"], t)), (r["x"], r["y"]), (o["x"], o["y"])))
@@ -117,7 +129,7 @@ print("corridor crossings:", cross, "| corridors through rooms:", len(thru))
 
 # esbuild resolves "three" from the entry file's folder, so bundle from a copy beside node_modules
 tmp = tempfile.mkdtemp(dir=NODE)
-for f in ("map3d.js", "map2d.js", "scenery.js"):
+for f in ("map3d.js", "map2d.js", "scenery.js", "udgaard.js"):
     shutil.copy(f"{HERE}/{f}", tmp)
 js = subprocess.run(["npx", "esbuild", f"{tmp}/map3d.js", "--bundle", "--minify", "--format=iife"],
                     capture_output=True, text=True, check=True, cwd=NODE).stdout
