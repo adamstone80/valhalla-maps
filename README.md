@@ -10,6 +10,8 @@
 | The Pit (in-game survey) | `/pit/` | 2D and 3D map: 76 rooms over 13 levels plus the first room of each neighbouring zone, data in `pit/data.json`; `build_pit.py` (needs scipy, three, esbuild) |
 | The Lower Pits (in-game survey) | `/pit2/` | 2D and 3D map: 65 rooms plus five Pit rooms, data in `pit2/data.json`; `build_pit2.py` |
 | Mt Chen (in-game survey) | `/mt_chen/` | 2D and 3D map: 67 rooms plus the first room of each neighbouring zone, data in `mt_chen/data.json`; `build_mt_chen.py` |
+| Yamato (in-game survey) | `/yamato/` | 2D and 3D map: 81 rooms plus the first room of each neighbouring zone, data in `yamato/data.json`; `build_yamato.py` |
+| Yamato Ruins (in-game survey) | `/yamruins/` | 2D and 3D map: 85 rooms plus one over the border, data in `yamruins/data.json`; `build_yamato.py` |
 | Udgaard (in-game survey) | `/udgaard/` | 2D and 3D map of the village rooms players can reach, plus the boundary rooms, data in `udgaard/data.json`; `build_udgaard.py` |
 | Sanctuary End (in-game survey) | `/deathlink/` | 2D and 3D map: 76 rooms plus the first room of each neighbouring zone, data in `deathlink/data.json`; `build_deathlink.py` (needs scipy, three, esbuild) |
 | Isle of the Dead (in-game survey) | `/isledead/` | 3D and 2D views of the survey in `isledead/data.json`; `build_isle3d.py` (needs scipy, and `npm i three esbuild` in the repo root) |

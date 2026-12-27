@@ -1,0 +1,1429 @@
+{
+ "rooms": {
+  "room_1@yamruins": {
+   "title": "Intersection of Hoseki Way and Otomo Road",
+   "desc": "The road bends here, giving you a choice of either Hoseki Way or Otomo Road. Neither pathway seems more pleasant than the other. As you look around, you can't seem to find any sign of human life. You may travel east or south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato.",
+    "A soul of a samurai stands guard here.",
+    "A very large unicorn stands here."
+   ]
+  },
+  "room_2@yamruins": {
+   "title": "Otomo Road",
+   "desc": "You are walking along Otomo Road. You can see some weeds growing out of the ground along the way, making you feel that this place has not been kept up very well in a while. Small rats scatter across the road. You may continue to travel on Otomo Road to the east or to the west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_3@yamruins": {
+   "title": "Intersection of Otomo Road and Yotsu Way",
+   "desc": "You find yourself standing at the intersection of Otomo Road and Yotsu Way. You can't seem to find anything special in the area and decide it best to keep moving. A small breeze blows your hair. Travel may be done to the west, south, or east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_4@yamruins": {
+   "title": "Otomo Road",
+   "desc": "The road seems to look a bit better in this section. You see some footprints as you look around for any signs of life. You get the urge to travel farther along the road. You hear a noise in the background. East or west are the directions in which you may move.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_5@yamruins": {
+   "title": "Otomo Road",
+   "desc": "You are nearing the middle of Otomo Road. Looking around for signs of life, you jump a little as a rat dashes across the road. After regaining yourself, you decide to move on. Travel may be done to the east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_6@yamruins": {
+   "title": "Otomo Road",
+   "desc": "You find yourself in the dead center of Otomo Road. This is perhaps the cleanest part of old Yamato you have seen yet. Oddly enough, unlike most of the roadway, there are no weeds growing along here...You may travel to the east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_7@yamruins": {
+   "title": "Otomo Road",
+   "desc": "You stand on Otomo Road, the northernmost roadway in Old Yamato. You have yet to see a single person, but have spotted many footprints as you walk around. A few boulders lie next to the road. The roadway continues east and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_8@yamruins": {
+   "title": "Otomo Road",
+   "desc": "This part of the road seems to be well traveled. How it could be with such little life around is beyond you. After looking around for a bit, you decide to move on. A mouse runs past your feet just as you start to move. You can move east or west from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_9@yamruins": {
+   "title": "Intersection of Otomo Road and Seiki Way",
+   "desc": "You are standing at the intersection of Otomo Road and Seiki Way. Otomo Road is the northernmost road in Old Yamato while Seiki Way is the second most eastern road. To stay on Otomo Road travel east or west. Moving south will lead you onto Seiki Way.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_10@yamruins": {
+   "title": "Otomo Road",
+   "desc": "You find yourself on the eastern end of Otomo Road. A few bushes grow alongside the roadway, giving it a nice, calm feeling. The roadway seems to be well kept, despite obvious destruction around the city. You may travel east or west from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_11@yamruins": {
+   "title": "Intersection of Otomo Road and Isawa Way",
+   "desc": "You find yourself at the intersection of Otomo Road and Isawa Way. This intersection connects the northernmost road and the easternmost road together. After looking around, you decide there isn't anything special about this area. You may either move south or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_12@yamruins": {
+   "title": "Hoseki Way",
+   "desc": "You are on the westernmost road in Old Yamato. Some small grass grows beside the roadway, reaching for the sky. You can either follow your feet south along Hoseki Way, or move north to an intersection.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_13@yamruins": {
+   "title": "Yotsu Way",
+   "desc": "You are standing at the northernmost part of Yotsu Way. Many footprints can be seen in the area, mostly coming and going eastward. Looking east you notice a bunkhouse of some sort. Travel may be done to the north, east, and south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_14@yamruins": {
+   "title": "Citizen Bunkhouse",
+   "desc": "This is a building where many citizens of Yamato sleep. All along the walls are beds with a dresser beside each. Right next to the doorway is a mat where the citizens leave their sandals when they enter the house. As you look over the walls you see all kinds of paintings, mostly of cranes and such. In the middle of the room is a low table at which the people that live here may eat. The only exit is to the west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_15@yamruins": {
+   "title": "Galeen's Magic Shop",
+   "desc": "This is Galeen's magic shop. All along the walls are shelves filled with magic potions and ingredients for making magical scrolls and potions. In the middle of the shop there is a large brewing pot for spell creation. You notice a traveler's backpack in the corner of the store. A pedestal stands behind the pot, with a book upon it. The only exit out of the store is to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "Galeen, the follower of neutrality, is here."
+   ]
+  },
+  "room_16@yamruins": {
+   "title": "Seiki Way",
+   "desc": "You find yourself standing on Seiki Way. You notice, by far, fewer footprints about here. Looking westward you notice a small magic shop. Eastward you notice a small healing shop. You get the feeling they may have some good items for sale. After you look around a bit more, you decide to move on. You may travel north, south, east, or west from this point.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A brightly wrapped Christmas gift rests here.",
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_17@yamruins": {
+   "title": "Isawa Way",
+   "desc": "You are standing at the northernmost part of Isawa Way. It is the easternmost roadway in Old Yamato. Small birds start to sing in the background, but stop instantly. You may travel north or south from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_18@yamruins": {
+   "title": "Hoseki Way",
+   "desc": "You are on the westernmost road in Old Yamato. Like most of the roadway, a sense of destruction is about. Yet at the same time, you can't help but wonder why the roadway looks to be used still with no life around. Travel may be done either north or south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_19@yamruins": {
+   "title": "Yotsu Way",
+   "desc": "Standing on Yotsu Way, you begin to notice just how much this city is in shambles. You haven't seen any sign of life in your adventure yet, leading you to wonder what has happened to all the citizens and townsfolk. East leads to a bunkhouse of some sort while north and south continue to be Yotsu Way.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here."
+   ]
+  },
+  "room_20@yamruins": {
+   "title": "A Citizen Bunkhouse",
+   "desc": "This is a building where many citizens of Yamato sleep. All along the walls are beds with a dresser beside each. Right next to the doorway is a mat where the citizens leave their sandals when they enter the house. As you look over the walls you see all kinds of paintings, mostly of cranes and such. In the middle of the room is a low table at which the people that live here may eat. The only exit is to the west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_21@yamruins": {
+   "title": "Shrine of Neutrality",
+   "desc": "This is the shrine of neutrality. There is a large altar against the back wall with artifacts of neutrality resting upon it. All along the walls are statues of gods of neutrality. Along the walls are paintings of battles in which all men died. The only exit is south, back to the Temple of Yamato.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_22@yamruins": {
+   "title": "A Samurai Bunkhouse",
+   "desc": "This building is for the samurai to live in. Many samurai share this as you can tell by all the beds and dressers. Along the east wall is a rack for the samurai to place weapons and belongings on. There is a mat beside the door for the sandals they remove as they enter the house. All along the walls are paintings of famous samurai. Next to each bed is a mat on which the samurai can rest as he meditates. The only exit is to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_23@yamruins": {
+   "title": "Seiki Way",
+   "desc": "You are standing on Seiki Way, the second most eastern road in Old Yamato. Small rats scurry about, looking for food. There is a slight smell in the air that you can't get a grip on. To the west is a bunkhouse of some sort. The road continues to the north and south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_24@yamruins": {
+   "title": "Isawa Way",
+   "desc": "You find yourself standing on the easternmost roadway in Old Yamato. Weeds cover the road well in this area, making it hard to tell if it has been traveled on recently. Travel may be done to the north or south from this point.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_25@yamruins": {
+   "title": "Hoseki Way",
+   "desc": "Not much has changed as you have walked this road. Looking around you begin to wonder, what could have caused all this destruction. Judging from the way the roads were built, this city was once a great, powerful city. You may travel either north or south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here."
+   ]
+  },
+  "room_26@yamruins": {
+   "title": "Yotsu Way",
+   "desc": "You find yourself on Yotsu Way, just outside a bunkhouse. This section of the road has seen much travel, being so close to village road and one of the houses for the citizens of Old Yamato. You may travel to the house by moving east, moving north to continue on Yotsu Way, or moving south to an intersection.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_27@yamruins": {
+   "title": "The Elder's House",
+   "desc": "This is the house of the village elder. He has paintings all along the walls from the years of past. In the center of the room is a small table and chair. A dresser and bed rest against the back wall. Next to the doorway is a small rocker for him to rest in. The exit to the city is west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "The village elder rocks here in his rocking chair."
+   ]
+  },
+  "room_28@yamruins": {
+   "title": "Shrine of Evil",
+   "desc": "This is the shrine of evil. There is a large altar against the back wall with artifacts of evil resting upon it. All along the walls are statues of gods of evil. Paintings line the walls of the shrine. You hear some noises coming from somewhere, but you can't quite find it. The only exit is to the east, back to the Temple of Yamato.",
+   "flags": "no-summon no-mobile no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An evil object is here.",
+    "A soul of a temple guard is here, keeping an eye out for bad news."
+   ]
+  },
+  "room_29@yamruins": {
+   "title": "Temple of Yamato",
+   "desc": "You find yourself standing in the temple of Yamato. This seems to be the only place where the destruction has not reached. There is beautiful artwork all over the temple. A stone tablet lies atop a pedestal, giving information out. There are four exits in which you can take. The exits are north, south, east, or west.",
+   "flags": "no-summon sacred no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large, swirling gateway is here.",
+    "A soul of a citizen is standing here.",
+    "A soul of a temple guard is here, keeping an eye out for bad news."
+   ]
+  },
+  "room_30@yamruins": {
+   "title": "Shrine of Good",
+   "desc": "This is the shrine of good. There is a large altar against the back wall with artifacts of good resting upon it. All along the walls are statues of gods of good. Paintings of the ten great ancestors line the shrine walls. There is a very calm feeling in this room. The only exit is west, back to the Temple of Yamato.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A metal object is here.",
+    "A soul of a temple guard is here, keeping an eye out for bad news."
+   ]
+  },
+  "room_31@yamruins": {
+   "title": "A Samurai Bunkhouse",
+   "desc": "This building is for the samurai to live in. Many samurai share this as you can tell by all the beds and dressers. Along the east wall is a rack for the samurai to place weapons and belongings on. There is a mat beside the door for the sandals they remove as they enter the house. All along the walls are paintings of famous samurai. Next to each bed is a mat on which the samurai can rest as he meditates. The only exit is to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_32@yamruins": {
+   "title": "Seiki Way",
+   "desc": "You find yourself standing on Seiki Way. Small birds swoop by your head as you look around, taking in the sights. You begin to wonder why birds would want to hang around such a place. Travel may be done to the north or south along Seiki Way. You may also travel west into a bunkhouse.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato.",
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_33@yamruins": {
+   "title": "Isawa Way",
+   "desc": "Standing on Isawa Way, you begin to want to leave the city. How could anyone want to live in such a place? Perhaps that's why you haven't seen any sign of life yet. You begin to wonder what could have driven everyone away...You may travel north or south from this point.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_34@yamruins": {
+   "title": "Intersection of Hoseki Way and Village Road",
+   "desc": "You find yourself standing at the intersection of Hoseki Way and Village Road. Small animals cross the roadway as you think about which way to travel. You can travel to the east on the main road of the city, or travel north and south to stay on Hoseki Way.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here."
+   ]
+  },
+  "room_35@yamruins": {
+   "title": "Village Road",
+   "desc": "You find yourself standing on the main road in Old Yamato. Out of all the roads you have traveled in the city, this is by far the most well kept. You get a sense of calm as you look around. East or west are the directions in which you may travel.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_36@yamruins": {
+   "title": "Intersection of Village Road and Yotsu Way",
+   "desc": "Standing at the intersection of Village Road and Yotsu Way, you begin to ponder which direction in which to travel. Looking at the roadways, you figure staying on Village Road would probably be the best idea. To go on Yotsu Way, travel either north or south. To stay on Village Road, move either east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato."
+   ]
+  },
+  "room_37@yamruins": {
+   "title": "Village Road",
+   "desc": "You are standing on the main road through the city of Old Yamato. Many footprints in the ground catch your eye, even though signs of life are few. You get the feeling that this road was once traveled greatly. Travel may be done to the east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_38@yamruins": {
+   "title": "Village Road",
+   "desc": "You are just west of the village square. A few insects start to make noise in the background, causing you to turn your head. You notice some red eyes glow in a shadow and fade away. With the hair standing on your back, you decide to move on. East and west are the only directions in which you may travel.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_39@yamruins": {
+   "title": "Village Square",
+   "desc": "You find yourself standing in the village square of old Yamato. Although the city seems to be in shambles, you get the feeling that this square used to look great. You can still see the footprints of the townsfolk, which you feel should have been washed away long ago with the weather. Perhaps there is still life around after all. Travel may be done to the north, south, east, and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato."
+   ]
+  },
+  "room_40@yamruins": {
+   "title": "Village Road",
+   "desc": "You are just east of the village square. A large rat starts to make noise in the background, causing you to turn your head. You notice some red eyes glow in a shadow and fade away. Yikes! Jumping in terror, you decide to move on. East and west are the only directions in which you may travel.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_41@yamruins": {
+   "title": "Village Road",
+   "desc": "You are standing on the main road through Old Yamato. Perhaps the cleanest road in the city, it still does not do it justice. You have the feeling this city used to be one of the greats of Valhalla. After looking around for a while, you decide to move along. You may travel east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_42@yamruins": {
+   "title": "Intersection of Village Road and Seiki Way",
+   "desc": "You find yourself standing at the intersection of Village Road and Seiki Way. Suddenly you hear a noise and look around unable to find anything in sight. After doing a bit more searching you hear the noise again. You decide to move on. Four directions may be traveled. North and south go onto Seiki Way, and east and west go onto Village Road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_43@yamruins": {
+   "title": "Village Road",
+   "desc": "You are standing on the main road in the city. Very few weeds grow around this area, teasing your mind on who might have pulled them. A strange sense of calm comes over you as you look around, quickly changed to fear as you see a set of eyes glow and fade away. You decide to move on. East and west are the directions in which you may travel.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_44@yamruins": {
+   "title": "Intersection of Village Road and Isawa Way",
+   "desc": "You find yourself standing at the intersection of Village Road and Isawa Way. You can't seem to see anything special about this area. In fact you mostly see destruction from a great evil. You may travel north or south on the easternmost road, or back west on Village Road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato.",
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_45@yamruins": {
+   "title": "Hoseki Way",
+   "desc": "You are standing on Hoseki Way, the westernmost road in the city. It looks like this road hasn't been traveled on in a long time. You notice some rat prints in the ground. The weeds in the road make travel hard. You can trudge to the north or south from this point.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato.",
+    "A large rat moves about here."
+   ]
+  },
+  "room_46@yamruins": {
+   "title": "Yotsu Way",
+   "desc": "You find yourself standing on the second most western road in Old Yamato. This is probably one of the more pleasant areas of the city you have been in. A small chipmunk scatters as you start to step. You may travel east to the jewelry shop or go north and south on Yotsu Way.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here.",
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_47@yamruins": {
+   "title": "The Jewelry Shop",
+   "desc": "You are standing inside a small jewelry shop. The shopkeeper seems to be a bit messy, leaving piles of jewelry on the floor. Looking around the store, you notice she has a good selection to sell to you. Your purse starts to get a hole in it, so you decide to move on. The only exit is to the west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A jewelry object is here.",
+    "A large rat moves about here.",
+    "The soul of Uona sells jewelry here."
+   ]
+  },
+  "room_48@yamruins": {
+   "title": "The Post Office",
+   "desc": "You are standing in the post office for Old Yamato. There are tons of letters in the out box, and none in the in box. You notice a sign hanging on the wall. Looking around at the messy office a bit more, you decide to move on. The only exit is to the north.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "The soul of a postman is here, sorting letters."
+   ]
+  },
+  "room_49@yamruins": {
+   "title": "The Blacksmith Shop",
+   "desc": "You stand in Unari's blacksmith shop. Hanging along the walls are all kinds of weapons, armor, and horse shoes. In the center of the shop is a very large anvil. The only exit is to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "The soul of Unari is here, making a sword."
+   ]
+  },
+  "room_50@yamruins": {
+   "title": "Seiki Way",
+   "desc": "You are standing on Seiki Way, the second most eastern road in the city. You can see some horse shoe prints in the ground here. You have not seen these anywhere else in the city. To the west is the village blacksmith and to the east is a stable. North and south keep you on Seiki Way.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_51@yamruins": {
+   "title": "Isawa Way",
+   "desc": "You are on Isawa Way, the easternmost road in Old Yamato. Along the roadway are some bushes, making travel impossible to the east or west. After looking around for a while, you decide there is nothing here for you. You may travel to the north or south on Isawa Way.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_52@yamruins": {
+   "title": "Intersection of Hoseki Way and Mamoru Road",
+   "desc": "You are standing at the intersection of Hoseki Way and Mamoru Road. Small rats scurry about, seemingly looking for food. A few weeds cover the roadway, making it a bit difficult to track anyone. You may travel north or south on Hoseki Way, or go east onto Mamoru Road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here.",
+    "A soul of a samurai stands guard here.",
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_53@yamruins": {
+   "title": "Mamoru Road",
+   "desc": "You find yourself standing on Mamoru Road. Out of all the roadways you have seen, this one seems to have seen lots of destruction. What could have done this? Why would someone do this? After thinking to yourself for a while, you decide to move on. East and west are the directions in which you can travel.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_54@yamruins": {
+   "title": "Intersection of Mamoru Road and Yotsu Way",
+   "desc": "You find yourself standing at the intersection of Mamoru Road and Yotsu Way. This is one of the larger intersections in the city. It gives you four directions in which you may choose to travel. Following your feet to the north or south will lead you onto Yotsu Way. Traveling east or west and you will be walking along Mamoru Road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a samurai stands guard here.",
+    "A large rat moves about here."
+   ]
+  },
+  "room_55@yamruins": {
+   "title": "Mamoru Road",
+   "desc": "You find yourself standing on Mamoru Road. There is still destruction all about. A small building stands next to the road. You can't quite figure out what it used to be. A nice cool breeze blows your hair as you ponder which way to travel. You may leave east or west from this point.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_56@yamruins": {
+   "title": "Mamoru Road",
+   "desc": "You are on Mamoru Road, the second most southern roadway in Old Yamato. You notice some footprints through the destruction on the road. But what could have left them? You can not see any soul in sight. After scratching your head for a while you decide to move on. Travel may be done to the east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here.",
+    "An angry soul of a samurai stands here looking after the city of Yamato."
+   ]
+  },
+  "room_57@yamruins": {
+   "title": "Mamoru Road",
+   "desc": "You are standing in the middle of Mamoru Road. You can't decide which way to travel on the road, no matter what way you look, destruction is all you see. A snake slithers across the roadway after a small mouse. You may travel east or west along Mamoru Road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_58@yamruins": {
+   "title": "Mamoru Road",
+   "desc": "Standing on Mamoru Road, you can't help but stare at all of the destruction. How could anyone live like this? Perhaps that is why you haven't seen a single soul yet. The flow of the destruction leads east and west along Mamoru Road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_59@yamruins": {
+   "title": "Mamoru Road",
+   "desc": "You find yourself standing on Mamoru Road, the second most southern road in the city. Weeds are popping out of the ground along the road, from such little use. Oddly enough, you can still see a few footprints however. You can't seem to find anything else interesting so decide to move on. Travel may be done to the east and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_60@yamruins": {
+   "title": "Intersection of Mamoru Road and Seiki Way",
+   "desc": "You stand at the intersection of Mamoru Road and Seiki Way. Small rats play off the side of the road, biting each other. A noise from behind you makes your head dart in the other direction. After looking around for a while you plan to travel some more. Movement may be done to the north, east, south and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_61@yamruins": {
+   "title": "Mamoru Road",
+   "desc": "A slight breeze hits you as you look around on Mamoru Road. You haven't seen destruction like this anywhere in your lifetime. There is a feeling of great evil about the city, an evil that you wish not to encounter. You may continue on Mamoru Road by traveling east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_62@yamruins": {
+   "title": "Intersection of Mamoru Road and Isawa Way",
+   "desc": "You are standing at the intersection of Mamoru Road and Isawa Way. Glancing over the choices of roadways, you can't seem to find one better than the other. The feeling flows inside you that this was once a great city ruined by someone or something. The directions in which you may travel are north, south, and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_63@yamruins": {
+   "title": "Hoseki Way",
+   "desc": "You stand on Hoseki Way, the westernmost road in Old Yamato. On this section of the road, there are many pot holes. There isn't much to see here, being how the city seems dead. Travel may be done to the north or south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_64@yamruins": {
+   "title": "Yotsu Way",
+   "desc": "You find yourself standing on Yotsu Way. This, like most places around shops, seems to be pretty clean compared to the rest of the city. Directly to the east is the leather shop. And Yotsu Way continues to the north and south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_65@yamruins": {
+   "title": "Ashan's Leather Shop",
+   "desc": "You find yourself standing in Ashan's leather shop. Hanging along the walls are objects from her work. Leather saddles are piled in the back of the room. Looking around at the shop, you get the feeling that she does not let many people down when called upon. Travel may be done to the west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "The soul of Ashan is here, selling leather."
+   ]
+  },
+  "room_66@yamruins": {
+   "title": "Ichiin's General Goods",
+   "desc": "This store is cluttered with piles of junk. Looking at the store, you get the feeling that Ichiin is a pack rat. After glancing about for a while, you notice nothing special. You may go east from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "The soul of Ichiin is here, peddling his goods."
+   ]
+  },
+  "room_67@yamruins": {
+   "title": "Seiki Way",
+   "desc": "You are standing on Seiki Way, the second most eastern road in the city of Old Yamato. As you look around you can see buildings ruined by some kind of evil. The only building you can see standing is a single shop. You may travel to that shop by moving west, or you may stay on Seiki Way by moving north or south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_68@yamruins": {
+   "title": "Isawa Way",
+   "desc": "You find yourself standing on Isawa Way, the easternmost road in the city. There is a strange calm about this place. You are not sure what to make of it. Jumping at a slight sound, you decide to move on before you start to go crazy. Movement may be done to the north and south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_69@yamruins": {
+   "title": "Intersection of Hoseki Way and Shiba Lane",
+   "desc": "You are standing at the intersection of Hoseki Way and Shiba Lane. It connects the westernmost road and the southernmost road together. There isn't much to see here, other than a few rats that scurry about looking for food and shelter. Moving north will take you on Hoseki Way and moving east will take you along Shiba Lane.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here.",
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_70@yamruins": {
+   "title": "Shiba Lane",
+   "desc": "You are standing on Shiba Lane, the southernmost road in Old Yamato. Small weeds grow alongside the road, giving you the feeling that it hasn't been kept well. Although you do notice some footprints that look fairly fresh. You may travel east or west along Shiba Lane.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a samurai stands guard here."
+   ]
+  },
+  "room_71@yamruins": {
+   "title": "Intersection of Shiba Lane and Yotsu Way",
+   "desc": "You are standing at the intersection of Shiba Lane and Yotsu Way. A large gust of wind almost knocks you off your feet as you glance the area over. You are not sure why that happened, but you get the feeling it was an attack against you. Movement may be done to the north, east, and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_72@yamruins": {
+   "title": "Shiba Lane",
+   "desc": "You are standing on Shiba Lane, the southernmost road in the city. More and more of the same destruction is about here. You feel that you hear a slight cry for help, but it goes away when you listen closer. Travel may be done to the east and west along Shiba Lane.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_73@yamruins": {
+   "title": "Shiba Lane",
+   "desc": "You are standing on Shiba Lane. This road is the southernmost road in the city of Old Yamato. Looking the road over, you get the feeling it was once a great road, despite the destruction that has happened to this fair city. To keep traveling on the road, move east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here."
+   ]
+  },
+  "room_74@yamruins": {
+   "title": "Shiba Lane",
+   "desc": "Standing on Shiba Lane, you get the feeling that you are being watched over. Glancing over your shoulder you see a pair of eyes that suddenly vanish. Rubbing your eyes, you decide that it really did not happen. You may continue to travel on Shiba Lane by moving east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large rat moves about here."
+   ]
+  },
+  "room_75@yamruins": {
+   "title": "Shiba Lane",
+   "desc": "You find yourself standing on the southernmost road in Old Yamato, Shiba Lane. To your left you see a snake chasing after a rat, trying to make him his meal. To your right you notice a few buildings which look like they were once nice. You may travel either east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_76@yamruins": {
+   "title": "Shiba Lane",
+   "desc": "You are standing on Shiba Lane, the southernmost road in Old Yamato. As you look around, you only notice the same old destruction that you have seen in the rest of the city. If you ever were to find life in this city, you would surely like to listen to what has happened. Movement may be done to the east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato."
+   ]
+  },
+  "room_77@yamruins": {
+   "title": "Intersection of Shiba Lane and Seiki Way",
+   "desc": "You are standing at the intersection of Shiba Lane and Seiki Way. This intersection connects the southernmost road and the second easternmost road together. A slight breeze pushes your hair to the side as you take in the view. You may travel to the north, east, or west from this point.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "An angry soul of a samurai stands here looking after the city of Yamato.",
+    "A soul of a citizen is standing here."
+   ]
+  },
+  "room_78@yamruins": {
+   "title": "Shiba Lane",
+   "desc": "You are standing at the easternmost section of Shiba Lane. Looking around, you notice lots of rat prints. How could anyone live with so many rats? But then you remember, something has gone wrong with this city, but what could it be...You may travel east or west from this point.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_79@yamruins": {
+   "title": "Intersection of Shiba Lane and Isawa Way",
+   "desc": "You are standing at the intersection of Shiba Lane and Isawa Way. This intersection connects the southern and easternmost roads together. You notice a few pot holes in the roadway, making travel semi difficult. There isn't much to see around this area, so you decide to move on. Travel may be done to the north or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_80@yamruins": {
+   "title": "Outside a Stable",
+   "desc": "You are standing outside a stable in the city of Old Yamato. As you look the stable over you wonder what kind of horses he keeps inside. It stands very high and is painted white and purple. The hinges on the door are made from solid gold with silver bolts. The only exit leads to the west.",
+   "flags": "no-summon no-summon-from no-save no-teleport no-teleport-to",
+   "seen": [
+    "A stable object is here.",
+    "The soul of the stable master is here, watching over his stable."
+   ]
+  },
+  "room_81@yamruins": {
+   "title": "The Healer's Shop",
+   "desc": "You stand in Hanoshi's healing shop. Small healing potions line the shelves throughout the shop. A few scrolls have been dropped on the ground in the corner. A small brewing pot is in the middle of the store. The only exit from the store is to the west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "The soul of Hanoshi is here, healing those in need."
+   ]
+  },
+  "room_83@yamruins": {
+   "title": "Path of Evil",
+   "desc": "You are on the path of destruction. Very few people have traveled it and lived. All around you, you see red. The rocks on the path are hot to the touch. There is a sign stuck in the ground. It seems to go on and on forever, with no end. North and south are the directions in which you can travel.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A movement object is here.",
+    "A mujena is here, sizing you up."
+   ]
+  },
+  "room_84@yamruins": {
+   "title": "Path of Evil",
+   "desc": "You are on the path of destruction. Very few people have traveled it and lived. All around you, you see red. The rocks on the path are hot to the touch. It seems to go on and on forever, with no end. The entrance to the throne room is here. North and south are the directions in which you can travel.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A throne object is here.",
+    "A mujena is here, sizing you up."
+   ]
+  },
+  "room_86@yamruins": {
+   "title": "On a Small Path",
+   "desc": "You are on a small path out of the Imperial Forest. The path is littered with weeds and rocks. In fact, you have trouble keeping your eyes on the path as you walk. You can make out what seems to be rubble to the south. You may either travel north or south from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "room_87@yamruins": {
+   "title": "Some Ruins",
+   "desc": "You are standing next to some ruins which look to be very, very old. Stones lie all over the place, forming lots of rubble. Perhaps it hides something. The only exit is to the north.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large, swirling gateway is here.",
+    "Some rubble was formed here from the destruction."
+   ]
+  }
+ },
+ "dot": {
+  "room_1@yamruins": {
+   "e": "room_2@yamruins",
+   "s": "room_12@yamruins"
+  },
+  "room_2@yamruins": {
+   "e": "room_3@yamruins",
+   "w": "room_1@yamruins"
+  },
+  "room_3@yamruins": {
+   "e": "room_4@yamruins",
+   "s": "room_13@yamruins",
+   "w": "room_2@yamruins"
+  },
+  "room_4@yamruins": {
+   "e": "room_5@yamruins",
+   "w": "room_3@yamruins"
+  },
+  "room_5@yamruins": {
+   "e": "room_6@yamruins",
+   "w": "room_4@yamruins"
+  },
+  "room_6@yamruins": {
+   "e": "room_7@yamruins",
+   "w": "room_5@yamruins"
+  },
+  "room_7@yamruins": {
+   "e": "room_8@yamruins",
+   "w": "room_6@yamruins"
+  },
+  "room_8@yamruins": {
+   "e": "room_9@yamruins",
+   "w": "room_7@yamruins"
+  },
+  "room_9@yamruins": {
+   "e": "room_10@yamruins",
+   "s": "room_16@yamruins",
+   "w": "room_8@yamruins"
+  },
+  "room_10@yamruins": {
+   "e": "room_11@yamruins",
+   "w": "room_9@yamruins"
+  },
+  "room_11@yamruins": {
+   "s": "room_17@yamruins",
+   "w": "room_10@yamruins"
+  },
+  "room_12@yamruins": {
+   "s": "room_18@yamruins",
+   "n": "room_1@yamruins"
+  },
+  "room_13@yamruins": {
+   "e": "room_14@yamruins",
+   "s": "room_19@yamruins",
+   "n": "room_3@yamruins"
+  },
+  "room_14@yamruins": {
+   "w": "room_13@yamruins"
+  },
+  "room_15@yamruins": {
+   "e": "room_16@yamruins"
+  },
+  "room_16@yamruins": {
+   "e": "room_81@yamruins",
+   "w": "room_15@yamruins",
+   "s": "room_23@yamruins",
+   "n": "room_9@yamruins"
+  },
+  "room_17@yamruins": {
+   "s": "room_24@yamruins",
+   "n": "room_11@yamruins"
+  },
+  "room_18@yamruins": {
+   "s": "room_25@yamruins",
+   "n": "room_12@yamruins"
+  },
+  "room_19@yamruins": {
+   "e": "room_20@yamruins",
+   "s": "room_26@yamruins",
+   "n": "room_13@yamruins"
+  },
+  "room_20@yamruins": {
+   "w": "room_19@yamruins"
+  },
+  "room_21@yamruins": {
+   "s": "room_29@yamruins"
+  },
+  "room_22@yamruins": {
+   "e": "room_23@yamruins"
+  },
+  "room_23@yamruins": {
+   "w": "room_22@yamruins",
+   "s": "room_32@yamruins",
+   "n": "room_16@yamruins"
+  },
+  "room_24@yamruins": {
+   "s": "room_33@yamruins",
+   "n": "room_17@yamruins"
+  },
+  "room_25@yamruins": {
+   "s": "room_34@yamruins",
+   "n": "room_18@yamruins"
+  },
+  "room_26@yamruins": {
+   "e": "room_27@yamruins",
+   "s": "room_36@yamruins",
+   "n": "room_19@yamruins"
+  },
+  "room_27@yamruins": {
+   "w": "room_26@yamruins"
+  },
+  "room_28@yamruins": {
+   "e": "room_29@yamruins"
+  },
+  "room_29@yamruins": {
+   "e": "room_30@yamruins",
+   "w": "room_28@yamruins",
+   "s": "room_39@yamruins",
+   "n": "room_21@yamruins"
+  },
+  "room_30@yamruins": {
+   "w": "room_29@yamruins"
+  },
+  "room_31@yamruins": {
+   "e": "room_32@yamruins"
+  },
+  "room_32@yamruins": {
+   "w": "room_31@yamruins",
+   "s": "room_42@yamruins",
+   "n": "room_23@yamruins"
+  },
+  "room_33@yamruins": {
+   "s": "room_44@yamruins",
+   "n": "room_24@yamruins"
+  },
+  "room_34@yamruins": {
+   "e": "room_35@yamruins",
+   "s": "room_45@yamruins",
+   "n": "room_25@yamruins"
+  },
+  "room_35@yamruins": {
+   "e": "room_36@yamruins",
+   "w": "room_34@yamruins"
+  },
+  "room_36@yamruins": {
+   "e": "room_37@yamruins",
+   "w": "room_35@yamruins",
+   "s": "room_46@yamruins",
+   "n": "room_26@yamruins"
+  },
+  "room_37@yamruins": {
+   "e": "room_38@yamruins",
+   "w": "room_36@yamruins"
+  },
+  "room_38@yamruins": {
+   "e": "room_39@yamruins",
+   "w": "room_37@yamruins"
+  },
+  "room_39@yamruins": {
+   "e": "room_40@yamruins",
+   "w": "room_38@yamruins",
+   "s": "room_48@yamruins",
+   "n": "room_29@yamruins"
+  },
+  "room_40@yamruins": {
+   "e": "room_41@yamruins",
+   "w": "room_39@yamruins"
+  },
+  "room_41@yamruins": {
+   "e": "room_42@yamruins",
+   "w": "room_40@yamruins"
+  },
+  "room_42@yamruins": {
+   "e": "room_43@yamruins",
+   "w": "room_41@yamruins",
+   "s": "room_50@yamruins",
+   "n": "room_32@yamruins"
+  },
+  "room_43@yamruins": {
+   "e": "room_44@yamruins",
+   "w": "room_42@yamruins"
+  },
+  "room_44@yamruins": {
+   "w": "room_43@yamruins",
+   "s": "room_51@yamruins",
+   "n": "room_33@yamruins"
+  },
+  "room_45@yamruins": {
+   "s": "room_52@yamruins",
+   "n": "room_34@yamruins"
+  },
+  "room_46@yamruins": {
+   "e": "room_47@yamruins",
+   "s": "room_54@yamruins",
+   "n": "room_36@yamruins"
+  },
+  "room_47@yamruins": {
+   "w": "room_46@yamruins"
+  },
+  "room_48@yamruins": {
+   "n": "room_39@yamruins"
+  },
+  "room_49@yamruins": {
+   "e": "room_50@yamruins"
+  },
+  "room_50@yamruins": {
+   "e": "room_80@yamruins",
+   "w": "room_49@yamruins",
+   "s": "room_60@yamruins",
+   "n": "room_42@yamruins"
+  },
+  "room_51@yamruins": {
+   "s": "room_62@yamruins",
+   "n": "room_44@yamruins"
+  },
+  "room_52@yamruins": {
+   "e": "room_53@yamruins",
+   "s": "room_63@yamruins",
+   "n": "room_45@yamruins"
+  },
+  "room_53@yamruins": {
+   "e": "room_54@yamruins",
+   "w": "room_52@yamruins"
+  },
+  "room_54@yamruins": {
+   "e": "room_55@yamruins",
+   "w": "room_53@yamruins",
+   "s": "room_64@yamruins",
+   "n": "room_46@yamruins"
+  },
+  "room_55@yamruins": {
+   "e": "room_56@yamruins",
+   "w": "room_54@yamruins"
+  },
+  "room_56@yamruins": {
+   "e": "room_57@yamruins",
+   "w": "room_55@yamruins"
+  },
+  "room_57@yamruins": {
+   "e": "room_58@yamruins",
+   "w": "room_56@yamruins"
+  },
+  "room_58@yamruins": {
+   "e": "room_59@yamruins",
+   "w": "room_57@yamruins"
+  },
+  "room_59@yamruins": {
+   "e": "room_60@yamruins",
+   "w": "room_58@yamruins"
+  },
+  "room_60@yamruins": {
+   "e": "room_61@yamruins",
+   "w": "room_59@yamruins",
+   "s": "room_67@yamruins",
+   "n": "room_50@yamruins"
+  },
+  "room_61@yamruins": {
+   "e": "room_62@yamruins",
+   "w": "room_60@yamruins"
+  },
+  "room_62@yamruins": {
+   "w": "room_61@yamruins",
+   "s": "room_68@yamruins",
+   "n": "room_51@yamruins"
+  },
+  "room_63@yamruins": {
+   "s": "room_69@yamruins",
+   "n": "room_52@yamruins"
+  },
+  "room_64@yamruins": {
+   "e": "room_65@yamruins",
+   "s": "room_71@yamruins",
+   "n": "room_54@yamruins"
+  },
+  "room_65@yamruins": {
+   "w": "room_64@yamruins"
+  },
+  "room_66@yamruins": {
+   "e": "room_67@yamruins"
+  },
+  "room_67@yamruins": {
+   "w": "room_66@yamruins",
+   "s": "room_77@yamruins",
+   "n": "room_60@yamruins"
+  },
+  "room_68@yamruins": {
+   "s": "room_79@yamruins",
+   "n": "room_62@yamruins"
+  },
+  "room_69@yamruins": {
+   "e": "room_70@yamruins",
+   "n": "room_63@yamruins"
+  },
+  "room_70@yamruins": {
+   "e": "room_71@yamruins",
+   "w": "room_69@yamruins"
+  },
+  "room_71@yamruins": {
+   "e": "room_72@yamruins",
+   "w": "room_70@yamruins",
+   "n": "room_64@yamruins"
+  },
+  "room_72@yamruins": {
+   "e": "room_73@yamruins",
+   "w": "room_71@yamruins"
+  },
+  "room_73@yamruins": {
+   "e": "room_74@yamruins",
+   "w": "room_72@yamruins"
+  },
+  "room_74@yamruins": {
+   "e": "room_75@yamruins",
+   "w": "room_73@yamruins"
+  },
+  "room_75@yamruins": {
+   "e": "room_76@yamruins",
+   "w": "room_74@yamruins"
+  },
+  "room_76@yamruins": {
+   "e": "room_77@yamruins",
+   "w": "room_75@yamruins"
+  },
+  "room_77@yamruins": {
+   "e": "room_78@yamruins",
+   "w": "room_76@yamruins",
+   "n": "room_67@yamruins"
+  },
+  "room_78@yamruins": {
+   "e": "room_79@yamruins",
+   "w": "room_77@yamruins"
+  },
+  "room_79@yamruins": {
+   "w": "room_78@yamruins",
+   "n": "room_68@yamruins"
+  },
+  "room_80@yamruins": {
+   "w": "room_50@yamruins"
+  },
+  "room_81@yamruins": {
+   "w": "room_16@yamruins"
+  },
+  "room_83@yamruins": {
+   "s": "room_28@yamruins",
+   "n": "room_83@yamruins"
+  },
+  "room_84@yamruins": {
+   "s": "room_28@yamruins",
+   "n": "room_83@yamruins"
+  },
+  "room_86@yamruins": {
+   "s": "room_87@yamruins",
+   "n": "imp38@mt_chen"
+  },
+  "room_87@yamruins": {
+   "n": "room_86@yamruins"
+  }
+ },
+ "notes": {},
+ "pos": {
+  "room_1@yamruins": [
+   0,
+   8,
+   0
+  ],
+  "room_2@yamruins": [
+   1,
+   8,
+   0
+  ],
+  "room_3@yamruins": [
+   2,
+   8,
+   0
+  ],
+  "room_4@yamruins": [
+   3,
+   8,
+   0
+  ],
+  "room_5@yamruins": [
+   4,
+   8,
+   0
+  ],
+  "room_6@yamruins": [
+   5,
+   8,
+   0
+  ],
+  "room_7@yamruins": [
+   6,
+   8,
+   0
+  ],
+  "room_8@yamruins": [
+   7,
+   8,
+   0
+  ],
+  "room_9@yamruins": [
+   8,
+   8,
+   0
+  ],
+  "room_10@yamruins": [
+   9,
+   8,
+   0
+  ],
+  "room_11@yamruins": [
+   10,
+   8,
+   0
+  ],
+  "room_12@yamruins": [
+   0,
+   7,
+   0
+  ],
+  "room_13@yamruins": [
+   2,
+   7,
+   0
+  ],
+  "room_14@yamruins": [
+   3,
+   7,
+   0
+  ],
+  "room_15@yamruins": [
+   7,
+   7,
+   0
+  ],
+  "room_16@yamruins": [
+   8,
+   7,
+   0
+  ],
+  "room_17@yamruins": [
+   10,
+   7,
+   0
+  ],
+  "room_18@yamruins": [
+   0,
+   6,
+   0
+  ],
+  "room_19@yamruins": [
+   2,
+   6,
+   0
+  ],
+  "room_20@yamruins": [
+   3,
+   6,
+   0
+  ],
+  "room_21@yamruins": [
+   5,
+   6,
+   0
+  ],
+  "room_22@yamruins": [
+   7,
+   6,
+   0
+  ],
+  "room_23@yamruins": [
+   8,
+   6,
+   0
+  ],
+  "room_24@yamruins": [
+   10,
+   6,
+   0
+  ],
+  "room_25@yamruins": [
+   0,
+   5,
+   0
+  ],
+  "room_26@yamruins": [
+   2,
+   5,
+   0
+  ],
+  "room_27@yamruins": [
+   3,
+   5,
+   0
+  ],
+  "room_28@yamruins": [
+   4,
+   5,
+   0
+  ],
+  "room_29@yamruins": [
+   5,
+   5,
+   0
+  ],
+  "room_30@yamruins": [
+   6,
+   5,
+   0
+  ],
+  "room_31@yamruins": [
+   7,
+   5,
+   0
+  ],
+  "room_32@yamruins": [
+   8,
+   5,
+   0
+  ],
+  "room_33@yamruins": [
+   10,
+   5,
+   0
+  ],
+  "room_34@yamruins": [
+   0,
+   4,
+   0
+  ],
+  "room_35@yamruins": [
+   1,
+   4,
+   0
+  ],
+  "room_36@yamruins": [
+   2,
+   4,
+   0
+  ],
+  "room_37@yamruins": [
+   3,
+   4,
+   0
+  ],
+  "room_38@yamruins": [
+   4,
+   4,
+   0
+  ],
+  "room_39@yamruins": [
+   5,
+   4,
+   0
+  ],
+  "room_40@yamruins": [
+   6,
+   4,
+   0
+  ],
+  "room_41@yamruins": [
+   7,
+   4,
+   0
+  ],
+  "room_42@yamruins": [
+   8,
+   4,
+   0
+  ],
+  "room_43@yamruins": [
+   9,
+   4,
+   0
+  ],
+  "room_44@yamruins": [
+   10,
+   4,
+   0
+  ],
+  "room_45@yamruins": [
+   0,
+   3,
+   0
+  ],
+  "room_46@yamruins": [
+   2,
+   3,
+   0
+  ],
+  "room_47@yamruins": [
+   3,
+   3,
+   0
+  ],
+  "room_48@yamruins": [
+   5,
+   3,
+   0
+  ],
+  "room_49@yamruins": [
+   7,
+   3,
+   0
+  ],
+  "room_50@yamruins": [
+   8,
+   3,
+   0
+  ],
+  "room_51@yamruins": [
+   10,
+   3,
+   0
+  ],
+  "room_52@yamruins": [
+   0,
+   2,
+   0
+  ],
+  "room_53@yamruins": [
+   1,
+   2,
+   0
+  ],
+  "room_54@yamruins": [
+   2,
+   2,
+   0
+  ],
+  "room_55@yamruins": [
+   3,
+   2,
+   0
+  ],
+  "room_56@yamruins": [
+   4,
+   2,
+   0
+  ],
+  "room_57@yamruins": [
+   5,
+   2,
+   0
+  ],
+  "room_58@yamruins": [
+   6,
+   2,
+   0
+  ],
+  "room_59@yamruins": [
+   7,
+   2,
+   0
+  ],
+  "room_60@yamruins": [
+   8,
+   2,
+   0
+  ],
+  "room_61@yamruins": [
+   9,
+   2,
+   0
+  ],
+  "room_62@yamruins": [
+   10,
+   2,
+   0
+  ],
+  "room_63@yamruins": [
+   0,
+   1,
+   0
+  ],
+  "room_64@yamruins": [
+   2,
+   1,
+   0
+  ],
+  "room_65@yamruins": [
+   3,
+   1,
+   0
+  ],
+  "room_66@yamruins": [
+   7,
+   1,
+   0
+  ],
+  "room_67@yamruins": [
+   8,
+   1,
+   0
+  ],
+  "room_68@yamruins": [
+   10,
+   1,
+   0
+  ],
+  "room_69@yamruins": [
+   0,
+   0,
+   0
+  ],
+  "room_70@yamruins": [
+   1,
+   0,
+   0
+  ],
+  "room_71@yamruins": [
+   2,
+   0,
+   0
+  ],
+  "room_72@yamruins": [
+   3,
+   0,
+   0
+  ],
+  "room_73@yamruins": [
+   4,
+   0,
+   0
+  ],
+  "room_74@yamruins": [
+   5,
+   0,
+   0
+  ],
+  "room_75@yamruins": [
+   6,
+   0,
+   0
+  ],
+  "room_76@yamruins": [
+   7,
+   0,
+   0
+  ],
+  "room_77@yamruins": [
+   8,
+   0,
+   0
+  ],
+  "room_78@yamruins": [
+   9,
+   0,
+   0
+  ],
+  "room_79@yamruins": [
+   10,
+   0,
+   0
+  ],
+  "room_80@yamruins": [
+   9,
+   3,
+   0
+  ],
+  "room_81@yamruins": [
+   9,
+   7,
+   0
+  ],
+  "room_83@yamruins": [
+   -2,
+   6,
+   0
+  ],
+  "room_84@yamruins": [
+   -2,
+   4,
+   0
+  ],
+  "room_86@yamruins": [
+   5,
+   -3,
+   0
+  ],
+  "room_87@yamruins": [
+   5,
+   -4,
+   0
+  ]
+ },
+ "beyond": {
+  "imp38@mt_chen": {
+   "title": "The Imperial Forest",
+   "desc": "The Imperial Forest stands upon what was once a thriving community inhabited by the citizens of Yamato. Since that empire's decline, the trees and woodland creatures have laid claim to the land. The forest extends to the north and west. A much smaller and more dangerous path leads southward.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "pos": [
+    5,
+    -2
+   ],
+   "dir": "s",
+   "from": "room_86@yamruins"
+  }
+ }
+}

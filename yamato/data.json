@@ -1,0 +1,1336 @@
+{
+ "rooms": {
+  "field1@yamato": {
+   "title": "A Field Outside Yamato",
+   "desc": "This large field was once part of a grand farm, but has fallen into disrepair over the last several decades. While some farming can be seen to the north, mostly it is weeds and bramble. Rising to the south is the large wall that surrounds the Celestial City, Yamato. To the north, a small road travels into the field.",
+   "flags": "no-summon no-mobile no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field2@yamato": {
+   "title": "Out on the Prairie",
+   "desc": "This is a large tract of land that was once home to many farmers outside the city of Yamato. Now it is nothing but grasslands as far as the eyes can see. A small road that once was a mighty highway runs from the south to the west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field3@yamato": {
+   "title": "Out on the Prairie",
+   "desc": "The plains roll on forever to the horizon. To the east can be seen the ocean far off. A highway runs from the east and heads west towards some small hills.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field4@yamato": {
+   "title": "Near Some Hills on the Plain",
+   "desc": "To the west, several small hills climb out of the plains. The highway goes over one of these mounds. To the east, the road heads out into the plains, with the ocean visible on the far horizon.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field5@yamato": {
+   "title": "On a Small Hill on the Plains",
+   "desc": "This hill rises out of the prairie among several other hills that run from the north to the south. They seem odd out here on the plain, totally out of place. In the center of the hill, about two yards north of the highway is a large standing stone that rises out of the hill.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field6@yamato": {
+   "title": "Before a Small Hill on the Prairie",
+   "desc": "To the east, a small hill rises out of the plain. It is one of several hills that run in a straight line from north to south. The highway runs up the center hill and also turns north here running alongside the hills.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field7@yamato": {
+   "title": "On the Prairie",
+   "desc": "The prairie runs for as far as the eye can see, only broken by some hills to the southwest and a large forest that appears on the horizon to the north. The highway is nothing more than a worn trail now, having not been used heavily for some years.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field8@yamato": {
+   "title": "On the Plains",
+   "desc": "These plains were once massive farmlands for the Yamato Empire. But in the last few centuries, they have fallen into disuse, and have gone back to nature. There is an old highway that runs from the north to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field9@yamato": {
+   "title": "On the Prairie",
+   "desc": "This large prairie is what is left of the massive farms that once fed the mighty city of Yamato. However, they have not been used in many generations as that once mighty city fell into decadence. To the north a large forest can be seen while the old highway heads back to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "field10@yamato": {
+   "title": "Inside the Forest of Hoshisai",
+   "desc": "Here the forest gets thicker and the trees taller. A trail heads from the south and turns to the west into the forest. To the south, the plains open up, large empty lands of flowing grasses.",
+   "flags": "NOBITS",
+   "seen": []
+  },
+  "yam1@yamato": {
+   "title": "A Dock on the Great Bay of Yamato",
+   "desc": "You are standing on a wet and slimy dock that has fallen into disrepair. Once a major seaport, Yamato has fallen into decline over the last two centuries, though its inhabitants would tell you that it is more powerful than ever. The only way off of the pier is to head back south to the main dock.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam2@yamato": {
+   "title": "Main Dock of Yamato",
+   "desc": "This is the western end of the main pier. Water laps up onto the dock, as it has sunken quite low, approaching the water's level. No one has bothered to repair it, as these docks are no longer used to their capacity. There is an access pier to the north and the main dock continues to the east. To the west, the City gate can be seen.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam3@yamato": {
+   "title": "A Dock on the Great Bay of Yamato",
+   "desc": "This is the middle pier of the three piers that ships wishing to drop off goods to Yamato would dock at. However, ships do not frequent this port much anymore, as the trade between Yamato and the rest of the world has all but stopped. The dock is in need of repair, but is still useable.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A woman stands here, gazing at her lovely city."
+   ]
+  },
+  "yam4@yamato": {
+   "title": "Main Dock of Yamato",
+   "desc": "The main dock is large, for it was designed to hold goods coming from other ports and goods to be shipped out. However, today, most of the dock is empty save for the few goods that come and go. Yamato, once the gem of the sea, has fallen into disrepair, decadent and dark. To the south of here can be seen the vile tavern, The Dark Crescent. Once a great inn, it has fallen into the hands of the crime lords of Yamato and is now nothing more than a den of thieves.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam5@yamato": {
+   "title": "A Pier on the Great Bay of Yamato",
+   "desc": "This one pier is the only pier on the whole dock that is useable by ships docking in the bay. Kept up by the Kasagara shipping company, it is the dock where ships from the West put in.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam6@yamato": {
+   "title": "Main Dock of Yamato",
+   "desc": "You are at the eastern end of the main dock of the City of Yamato. Once a grand port, Yamato has declined over the last two centuries. Ships no longer frequent its ports nor does the city mind, for it still believes that the world holds it in awe. However, the world has practically forgotten about Yamato, as it is in decay and is on the verge of collapse.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam7@yamato": {
+   "title": "Entrance to the Celestial City of Yamato",
+   "desc": "The docks to the east have given way to the paved roads of the Celestial City of Yamato. The road runs to the west with houses and buildings for business lining its entire way. Above the city's skyline to the south can be seen the majestic mountain, Mt. Chen.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city.",
+    "A woman stands here, gazing at her lovely city."
+   ]
+  },
+  "yam8@yamato": {
+   "title": "Northern End of the Celestial Road",
+   "desc": "The Celestial Road is the main road in Yamato. Many businesses and houses line its sides, with small gardens on many corners. However, it pales in comparison to when it was the major trade capital of the world, with cherry trees lining the roads and many people coming to and from the docks. Most of the cherry trees have died due to neglect and the shops only have goods that the local population wants. The main shop on this section of road is the Kasagara Shipping Company, whose warehouse is located to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city."
+   ]
+  },
+  "yam9@yamato": {
+   "title": "On the Celestial Road",
+   "desc": "You are standing along the Celestial Road, the main highway that runs through Yamato. Once a bustling city of trade, Yamato is now a city in decline, its people moving away and its powerbase eroding. Along the western side of the street is the famous Three Sun Inn, once a proud structure that welcomed princes and kings from far away lands, now an empty building that only holds the local populace. Celestial Road continues to the south and the Dragon Way runs to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A town guard is here guarding the town."
+   ]
+  },
+  "yam10@yamato": {
+   "title": "Along the Dragon Way",
+   "desc": "The Dragon Way, once the road where villas and magnificent mansions were laid, is now nothing more than a dark alley. Boarded up windows and doors line the streets, the cobbling of the road is in disrepair and the odor of garbage fills your nostrils.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands in the shadows here.",
+    "A woman stands here, gazing at her lovely city."
+   ]
+  },
+  "yam11@yamato": {
+   "title": "Along the Dragon Way",
+   "desc": "The street here is dark and smells of rotten food. Once a grand avenue of homes and palaces, it is now in decay, housing only homeless and thieves. The road continues to the west and to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A bloodstone stone is lying here. -=It has a slight glow=- A man stands in the shadows here."
+   ]
+  },
+  "yam12@yamato": {
+   "title": "Northern End of Sun Street",
+   "desc": "Sun Street, once an important street of commerce, is now in ruin, with few shops still open. People still live here, but the throngs that would once fill the streets are now down to just a few people. With the trading near death, people have been forced to leave the city in search of work and food. Along the eastern side of the street is an old warehouse that is in ruin. The dark Dragon Way goes to the west and Sun Street continues to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam13@yamato": {
+   "title": "Along the Sun Street",
+   "desc": "Sun Street moves from the north to the south and is the eastern most street in the city of Yamato. Once a center of commerce, the street is now in ruin and disrepair. Boarded up shops and homes line the east and west sides of the road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A woman stands here, gazing at her lovely city."
+   ]
+  },
+  "yam14@yamato": {
+   "title": "Along the Sun Street",
+   "desc": "This is the center of Sun Street. Still used by the local peoples as a means to get to the docks to the east of the city, the street here is still fairly busy. The gate that leads out of the city can be seen to the east. Sun Street continues to the north and south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city."
+   ]
+  },
+  "yam15@yamato": {
+   "title": "Approaching the Eastern Gate of Yamato",
+   "desc": "This area of Yamato is still well used, as the people that come and go by the docks use this area to go to market and sell their goods. Through the gate to the east can be seen the road to the docks.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam16@yamato": {
+   "title": "Eastern Gate of Yamato",
+   "desc": "This is the eastern gate into the city of Yamato. Once one of the busiest and most majestic cities in all of the Land, Yamato has fallen into decay as its ancient people have become complacent and decadent. Still, the hard working people move through this gate every day on their way to and from the docks to the east of the city. There is an archway to the south that leads into the guard room.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam17@yamato": {
+   "title": "Guard Room in the Eastern Gate of Yamato",
+   "desc": "Once, a strong and proud army guarded the gates to the city of Yamato. None would dare go against her strength. However, since the fall of the Hashiro dynasty some two centuries ago and the rise of the Chensuan dynasty, the city has fallen into decadence. The army is a mere shadow of its former self. Cities such as Midgaard have risen to take its place as the center of the Land. This room reflects these changes. Once full of arms and soldiers, it is now home to a limited crew that is needed to operate the great gate that protects the eastern edge of the city. Cots and bunks stand empty and unused. Great stores of food once filled its larder, but now it sits empty.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam18@yamato": {
+   "title": "Along the Sun Street",
+   "desc": "This is nearing the southern end of Sun Street. Once full of business people and merchants as well as customers buying their goods, it is now nothing more than a through-way for the peasants leaving their fields to the east of the city and coming into the city to go to the market to sell their goods and pay their taxes to the Emperor.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A town guard is here guarding the town."
+   ]
+  },
+  "yam19@yamato": {
+   "title": "Southern End of Sun Street",
+   "desc": "This is the southern most end of Sun Street. All of its shops have been closed and are boarded up. Once proud homes also lined this street, but now they are in ruin and stand mostly empty save for those that have stayed to witness the last days of their great city. To the west, Moon Street runs, with its still open shops and businesses.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam20@yamato": {
+   "title": "Eastern End of Moon Street",
+   "desc": "Moon Street is the only other roadway in Yamato that is still in use by the peasants and peoples of Yamato. Its shops have survived only due to the needs of the local population, with trade with foreign cities almost non-existent now. Along the northern side of the street can be seen a bank, while the southern side of the road is dominated by a large armor shop.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A woman stands here, gazing at her lovely city.",
+    "A man stands here, gazing at his lovely city."
+   ]
+  },
+  "yam21@yamato": {
+   "title": "Along Moon Street",
+   "desc": "This is a busy part of town. Unlike the rest of the city, Moon Street has escaped the total collapse of decay. The local populace still use the street as its main place of commerce, though the ancient days of trade with other cities is nearly over. Along the street to the north is the Imperial Post Office. The road, still cobbled and maintained, heads to the west towards the Market and to the east towards the end of Moon Street.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam22@yamato": {
+   "title": "Along the Celestial Road",
+   "desc": "Once the center of commerce in the world, Yamato is now in decay. Celestial Road shows this more than anything else. Once lined with gardens full of cherry trees, Celestial Road is now nothing more than a bland lane, with dead gardens and empty houses. The people that still live here dream of days when the Imperial Dynasties were strong and commanded respect from the rest of the world. The only shop still open on this part of Celestial Road is the weaponsmith along the eastern side of the road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A woman stands here, gazing at her lovely city.",
+    "A town guard is here guarding the town."
+   ]
+  },
+  "yam23@yamato": {
+   "title": "Along the Celestial Road",
+   "desc": "This part of Celestial Road, once the center of the city, is the only section of town that still resembles some of its former glory. The gardens here are still lush with vegetation and the ancient cherry trees still blossom in the spring. To the west, the Imperial Palace can be seen rising in the sky. Along the east side of the street, the Imperial Weaponsmith has a repair shop where the warriors in the Emperor's army come to get their weapons and armor repaired. Celestial Road continues to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city."
+   ]
+  },
+  "yam24@yamato": {
+   "title": "Leading to the Imperial Palace",
+   "desc": "This part of Yamato appears as it did 400 years ago, when the world trembled at the warships of the Imperial Navy and the Imperial Army destroyed all who opposed the Emperor's will. Cherry trees, azaleas and the rare Heaven's Light flower grow here. The road heads west up to the palace and east back out onto the main street, Celestial Road.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A woman stands here, gazing at her lovely city."
+   ]
+  },
+  "yam25@yamato": {
+   "title": "Along the Imperial Road",
+   "desc": "The Imperial Road leads westward towards the Imperial Palace that fills the sky. Cherry trees line the road, making the place one of the most beautiful places in all the city. The citizens of Yamato come here during the day and dream of days gone by when the city was at its height. Unfortunately, the citizens still believe that Yamato is the world power it once was, not seeing its fall coming.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam26@yamato": {
+   "title": "End of the Imperial Road",
+   "desc": "This is the end of the Imperial Road. Cherry trees, azaleas and other flowering bushes surround the road in lush gardens, harking back to the days when Yamato was the most powerful city in all the Land. The Imperial Palace looms above the garden to the west, while the Imperial Road heads east down into the city.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam27@yamato": {
+   "title": "Along the Celestial Road",
+   "desc": "The Celestial Road was once the center of commerce in the city of Yamato. Now, it is primarily used as a way to get to the market at the intersection of the Celestial Road and Moon Avenue to the south. Once, cherry trees crowded the streets, but now the road is bland and full of dead trees. The houses and shops along the road have all been closed down and are no longer used.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam28@yamato": {
+   "title": "The Market Square of Yamato",
+   "desc": "This is now the heart and soul of what is left of Yamato. Farmers and other peasants come here to sell their wares, while merchants try to sell to the farmers. Also, thieves frequent the streets, looking to help themselves to free goods. Bins, carts and various little stands line the streets, with people selling their goods. Celestial Road heads to the north, Moon Avenue leads away to the east and the gates to the city can be seen to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city.",
+    "A woman stands here, gazing at her lovely city."
+   ]
+  },
+  "yam29@yamato": {
+   "title": "Southern Gates of the City of Yamato",
+   "desc": "This is the southern most gate of the city of Yamato. Once, caravans would lead south to the cities that lined the majestic Mt. Chen-sing. However, now few merchants leave the safety of the walls of Yamato, as the patrols that once kept the lands clear of marauding monsters are now weak and are incapable of doing its job. No one farms south of Yamato anymore, only to its east where the land is still clear of danger.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam30@yamato": {
+   "title": "Northern Gates of the City of Yamato",
+   "desc": "This is the northern most gate to the city of Yamato. The wall of the city runs to the east and west. The walls are as strong as ever, but the wooden gate is wide open and appears to have not been used in some time, falling into disrepair. To the north, a large plain opens up with some old farmland visible.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam_road1@yamato": {
+   "title": "Outside the Southern Gates of Yamato",
+   "desc": "The Imperial Highway, or what is left of it, runs south from here towards the large mountain to the south. Forest can be seen to the south, as it has claimed the once mighty farms of the Yamatoan Empire. To the north, the gate to the Imperial City can be seen.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yam_road2@yamato": {
+   "title": "Along the Imperial Highway",
+   "desc": "The highway here is broken and nearly taken over by weeds and brush. The cobble that was laid long ago has been upturned and broken. To the west, a small trail leads up a hill. The Imperial highway continues towards the mountains to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "trail1@yamato": {
+   "title": "Along an Old Trail",
+   "desc": "The trail leads west, up a small hill with a clearing at its top. Large bamboo shoots block your way to the north and south, with a small trail heading back towards the Imperial Highway to the east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "trail2@yamato": {
+   "title": "End of the Old Trail",
+   "desc": "The trail has climbed a small hill and has ended in front of an old temple that lies to the north. The temple is made of wood and has a pitched roof and carvings of small lions and goldfish. A large gong once stood here at the entrance, but it is gone and just the mount for it is left, nearly decayed.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "ancient_temp@yamato": {
+   "title": "Ancient Temple of the Ancestors",
+   "desc": "This large temple has a hard wood floor and a raised ceiling. Old incense burners hang from the ceiling at the center and a large statue of a man squatting with his hands on his knees lies along the northern wall. Old rice paper banners hang from the ceiling along the east and west wall, torn and nearly un-readable. The only exit is to the south.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yama@yamato": {
+   "title": "Imperial Weaponsmith of Yamato",
+   "desc": "This shop is the officially sanctioned weaponsmith of the Imperial Army of Yamato. Once, when the city was at its height, its forges bellowed and produced the most advanced swords in all the world. Now, the forges are quiet, save for the few weapons that are commissioned for the city's ever shrinking military power.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A town guard is here guarding the town.",
+    "Ho Shin, the Imperial Weaponsmith, is here ready to serve you."
+   ]
+  },
+  "yamb@yamato": {
+   "title": "Imperial Armorer of Yamato",
+   "desc": "Unlike the rest of the city, the armorer of Yamato is still well-kept, for its family is proud and has not let its shop degrade as has the rest of the city's civilians. Commissioned by the Emperor to maintain the armor for the Imperial Army, many fine pieces of armor can be found here, though it pales to the armor made in the West, as metal is rare here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city.",
+    "A woman stands here, gazing at her lovely city.",
+    "Chey, the Imperial Armorer, is standing here."
+   ]
+  },
+  "yamc@yamato": {
+   "title": "Imperial Weaponsmith of Yamato",
+   "desc": "This is the little used section of the weaponsmith of Yamato. Here, what is left of the Imperial Army comes and has its armor and weapons repaired by the weaponsmiths that still work its forges. Bellows, hammers and forges line the walls. There is a small door to the north that leads to the main shop.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yamd@yamato": {
+   "title": "Imperial Herbalist Shop",
+   "desc": "This shop deals out small herbs and spices to the populace of the city. Once famed for its grand herbs, the gardens of Yamato have fallen into disrepair much like the rest of the city, with only the main garden in front of the Imperial Palace maintained by the herbalists at behest of the Imperial staff.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "Toh, the reagent seller of Yamato, stands here amidst his reagents."
+   ]
+  },
+  "yame@yamato": {
+   "title": "The Three Sun Inn of Yamato",
+   "desc": "This was once a proud Inn, hosting kings and princes from all over the Land. Now, with trade virtually non-existent with other cities, the Inn has become nothing more than a tavern for the local citizens to come and tell stories of the city when it was in its prime. Tables line the room with a small bar along the west wall.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A large bulletin board is mounted on a wall here.",
+    "A man stands here, gazing at his lovely city.",
+    "Aito stands here, ready to serve you."
+   ]
+  },
+  "postoffice@yamato": {
+   "title": "Imperial Post Office of Yamato",
+   "desc": "This is the Imperial Post Office, the place where the citizens of the city can send mail all over the world. Now seldom used, the bins stand empty and the mail rarely leaves the city. The Imperial emblem of the Heaven's Light flower is blazoned on a tapestry that hangs along the back of the Post Office.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city.",
+    "Soko is here, ready to help you in your postal needs."
+   ]
+  },
+  "yamg@yamato": {
+   "title": "Imperial Bank of Yamato",
+   "desc": "Like much of the city, the bank has seen better days. Once, merchants and local citizens flocked to its doors, keeping their money safe in the Imperial treasuries, paying their taxes and generally enjoying their wealth. Now, with the fall of the city's power, the merchants no longer come and the citizens only come to pay their taxes.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city.",
+    "A woman stands here, gazing at her lovely city.",
+    "Morito is here, helping his customers with their banking needs."
+   ]
+  },
+  "yamh@yamato": {
+   "title": "Imperial Storage Shop",
+   "desc": "The Imperial Storage shop is a new building, only a few decades old. Commissioned by the late Emperor Shamito, the citizens can now keep their goods and valuables safe from thieves in magical containers held in the shop. However, after opening, the shop did not see much business, as the people of the city had fled to the surrounding lands looking for work. Those that stayed were too busy remembering the days of glory to bother creating new works. There is a sign on the south wall.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "Henshin the storage clerk of Yamato stands here overlooking his store."
+   ]
+  },
+  "yami@yamato": {
+   "title": "The Dark Crescent Inn",
+   "desc": "Once a favorite inn of sailors all over the lands of Valhalla, the Dark Crescent has over the last century become a place of thieves and assassins. Its proud room has rotted, its lanterns gone out save for the few that are needed for the dimmest illumination. A bar lines the western wall, with tables and chairs populating the rest of the room.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A chat board is mounted on a wall here.",
+    "A woman stands here, gazing at her lovely city.",
+    "Rok, a big, ugly half-ogre, is standing here picking his teeth.",
+    "Lo Chen is here cleaning a glass with a dirty rag."
+   ]
+  },
+  "yamj@yamato": {
+   "title": "Kasagara Shipping Company",
+   "desc": "This is one of the few buildings along the docks that is still in good shape. Once a small shipping company, Kasagara has taken advantage of the limited competition in the city to help build a small shipping empire that reaches out into the west. Working with the Emperor's son, Yoshimaro, the Kasagara family is endeavoring to bring Honor back to Yamato, as well as the greatness that she once was.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "Mishi, Dato's sister, is here taking orders to ship goods and people.",
+    "Dato, the harbor master, is standing here planning his shipping routes."
+   ]
+  },
+  "yamk@yamato": {
+   "title": "Abandoned Warehouse",
+   "desc": "Once a grand warehouse where goods from all over Valhalla would fill it to the rafters, the building is now nearly falling down. The room is dark and you have the eerie feeling that someone is watching you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yaml@yamato": {
+   "title": "Stables of Yamato",
+   "desc": "This large building is the stables for the Celestial City. Once, it produced some of the greatest horses in all of the Land. However, with the decline of the Yamato civilization, so too have its horse training abilities degraded. Yet, some fine steeds can still be bought here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "yamm@yamato": {
+   "title": "Tack Shop",
+   "desc": "This small area is where those who wish to buy a horse can also purchase equipment for it. Large saddles, small saddles, stirrups and other tack can be seen hanging on the walls or from the ceiling.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A man stands here, gazing at his lovely city.",
+    "Kiko, Miyato's daughter, is here, ready to sell you items for your horses."
+   ]
+  },
+  "yamn@yamato": {
+   "title": "Stable Area",
+   "desc": "You are in a large stable with stalls as far as can be seen. Once full of majestic horses, now it is mostly empty, with horses that pale in comparison to their sires. Large bales of hay line an area along the northern wall, used to feed the horses and maintain sanitary conditions for the horses.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal1@yamato": {
+   "title": "Entrance to the Imperial Palace of Yamato",
+   "desc": "This room is one of the most extraordinary rooms in all of Valhalla. The ceiling vaults overhead, supported by a large wooden arch that spans the room from north to south. A mosaic of tiles covers the floor, showing the founding of Yamato during the Yang-shui dynasty over 2000 years ago. Two doors, one to the north and one to the south, are cleverly hidden by some trees, but are plainly visible when looked at directly. The main hall continues to the west.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal2@yamato": {
+   "title": "Guard Room in the Palace of Yamato",
+   "desc": "This small room contains areas for guards to stand discreetly out of the way of the main chamber, allowing them to spring on invaders with surprise. There are two cots and a table for resting, as well as a rack to hold weapons and armor.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A palace guard is here protecting his Emperor."
+   ]
+  },
+  "pal3@yamato": {
+   "title": "Guard Room in the Palace of Yamato",
+   "desc": "This small room contains areas for guards to stand discreetly out of the way of the main chamber, allowing them to spring on invaders with surprise. There are two cots and a table for resting, as well as a rack to hold weapons and armor.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal4@yamato": {
+   "title": "Main Hall of the Palace of Yamato",
+   "desc": "This is the main hall of Yamato Castle. Once, great kings and princes would come here to make treaty with the Emperor, fearing the power of the Yamato army. Now, the hall stays empty save for the servants going back and forth from their quarters to the throne room to the west. Tapestries hang from the north and south walls, depicting great battles that the Yamato army waged over its long history. The entrance to the castle is to the east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A young samurai stands here contemplating his future."
+   ]
+  },
+  "pal5@yamato": {
+   "title": "Entrance to the Imperial Throne Room",
+   "desc": "This room is large, being circular in shape. Four doors exit the room, one in each of the cardinal directions. Along the circular walls between each door is a large tree planted in a large stone pot. Light reaches the plants from a glass window that is made into the ceiling.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal6@yamato": {
+   "title": "Throne Room of the Emperor of Yamato",
+   "desc": "This large room, once the seat of power through-out the known world, is now nothing more than an illusion held up to keep the Emperor happy. A large dais is raised along the west wall with a large throne on its top. Tapestries line the north and south walls and a large rug leads from the doors to the dais. Two large fig trees line each side of the dais on the north and south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A palace guard is here protecting his Emperor.",
+    "The Emperor Shiyashi is here, surveying his domain."
+   ]
+  },
+  "pal7@yamato": {
+   "title": "Entrance to Personal Quarters",
+   "desc": "This small hall leads to the personal quarters of the Emperor and his family. In years past, this part of the palace would be full of children and family members. However, with the decline of the city of Yamato, so has the family declined. Now, only the Emperor himself and his only child, his son Yoshimaro, live here. There is a stair that leads up to the Imperial level, where the Emperor lives. To the east, the hall leads to his son's chambers.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal8@yamato": {
+   "title": "Hallway in the Imperial Castle",
+   "desc": "You have entered the Imperial Suite. Rugs line the hall, from wall to wall, and the walls are paneled with mahogany wood, stained a dark red color. The floor creaks under your weight, an alarm of approaching ninjas attempting to assassinate the Emperor. The hall heads to the west, with the stairs leading back down to the main level of the castle.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal9@yamato": {
+   "title": "Hallway in the Imperial Castle",
+   "desc": "Here, the hall turns south, with a window looking over the main estate of the castle. A river flows behind the castle down into a small wood that protects its rear. Rugs line the floor, which creaks as you walk on it. The walls are paneled with a red- stained mahogany wood.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal10@yamato": {
+   "title": "Outside the Imperial Bedchamber",
+   "desc": "This area of the hall is well lit, with a door on its west wall. A guard station along the south wall is intended to be manned at all times to prevent assassins from entering the Emperor's chambers and attempting to kill him. Unlike the other rooms in this hall, the floor is not covered with rugs, but has the bare wood showing. The floor, intentionally made creaky, squeaks and moans as you walk on it, keeping ninjas from quietly sneaking into the Emperor's chambers.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A palace guard is here protecting his Emperor."
+   ]
+  },
+  "pal11@yamato": {
+   "title": "The Imperial Bedchambers",
+   "desc": "This room is one of the most well furnished rooms in all of Valhalla. Along the west wall, a large window looks over the Imperial Estate, with its woods and river flowing behind it. A large bed is against the northern wall, with a large chest sitting next to it. Along the south wall, a desk sits that is made of red-stained mahogany. Rugs cover the floor and a large chandelier hangs from the ceiling, flooding the room with light.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal12@yamato": {
+   "title": "South Hall of the Imperial Castle",
+   "desc": "This small hallway leads into the training area, where the Emperor's troops are trained in the ways of battle. In the glory days of Yamato, this part of the castle would be filled with the sounds of its soldiers yelling and screaming, as they tuned their bodies into fighting machines of utmost ferocity. Now, all is silent, save for the one or two students that still come to learn from the war masters of Yamato.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A young samurai stands here contemplating his future."
+   ]
+  },
+  "pal13@yamato": {
+   "title": "Training Room of the Imperial Army of Yamato",
+   "desc": "This large room has a well finished wooden floor with bamboo mats covering much of it. Along the north wall are large weapons that decorate the room, reminding the students that they are here to learn the way of the warrior. Along the southern wall is a large painting of the Battle of Yam Soo, a battle in the war with the draconian armies of Lin Shang during the 5th Dynasty of Woo. Long regarded as the most epic battle of all time, it is a constant reminder to hopeful samurai who enter this hall.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A young samurai stands here contemplating his future.",
+    "Master Yi is here, training his few students."
+   ]
+  },
+  "pal14@yamato": {
+   "title": "Entrance to the Dungeons",
+   "desc": "This small room is dark and leads down into the dungeons below the castle. Most who enter this room as a prisoner never see it again, as they have earned a life sentence in the dungeons below. There is a stair leading down into the darkness below.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal15@yamato": {
+   "title": "The Dungeons of Yamato",
+   "desc": "This is the lowest spot in the castle, the dungeon. Those who have done unspeakable acts against the people of Yamato are placed here for all time. In years past, the dungeon was seldom needed, as the people were content and its Emperors benign. However, in the last 100 years, the Emperors have become more and more decadent and more and more paranoid. Now, the dungeons are filled and more room is needed.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "A palace guard is here protecting his Emperor."
+   ]
+  },
+  "pal16@yamato": {
+   "title": "The Dungeons of Yamato",
+   "desc": "This is the dark dungeons of Yamato. The floor is covered with water and dirt, the air reeking of bile and human waste. A large cell door is built into the northern wall and the hall continues to the east and west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal17@yamato": {
+   "title": "A Dark Cell in the Dungeons of Yamato",
+   "desc": "This small cell is dark and wet, full of decaying hay, water and human waste. This is the place of horrors that most people would shy from, but with the current regime in Yamato, too many citizens find themselves locked in here for speaking against the Emperor or his policies.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal18@yamato": {
+   "title": "In the Dungeons of Yamato",
+   "desc": "This corridor has reached its end, with two cell doors, one on the north wall and one along the eastern wall. The one on the eastern wall seems to be swelled shut and the locks rusted in place. The north door seems well used and the lock in good shape. The floor is covered with an inch of water and slime, with the stench of human sweat and waste filling the air.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal19@yamato": {
+   "title": "A Dark Cell in the Dungeons of Yamato",
+   "desc": "This small cell is dark and wet, full of decaying hay, water and human waste. This is the place of horrors that most people would shy from, but with the current regime in Yamato, too many citizens find themselves locked in here for speaking against the Emperor or his policies.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal20@yamato": {
+   "title": "A Dark Cell in the Dungeons of Yamato",
+   "desc": "This small cell is dark and cold with an inch of water on the ground. The room reeks of human sweat and waste, the air choking your lungs. Along the back wall, there is a skeleton of a human slumped over in a sitting position. Other than the skeleton, the room is basically empty.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal22@yamato": {
+   "title": "Northern Hallway in the Celestial Palace",
+   "desc": "This hallway leads off into the smaller rooms that are in the castle. Less luxurious than the room that the Emperor himself sleeps in, these rooms give plenty of rest to those that stay in them. A small lantern hangs from the ceiling, lighting the hall.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": []
+  },
+  "pal23@yamato": {
+   "title": "Room of Yoshimaro",
+   "desc": "This small room is well groomed, unlike much of the rest of the city. The walls have bamboo tapestries hanging from them with writings on them. A small mattress lies on the northern part of the floor and a small shrine is located on the east wall.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "seen": [
+    "Yoshimaro, son of the Emperor, is standing here."
+   ]
+  }
+ },
+ "dot": {
+  "field1@yamato": {
+   "s": "yam30@yamato",
+   "n": "field2@yamato"
+  },
+  "field2@yamato": {
+   "s": "field1@yamato",
+   "w": "field3@yamato"
+  },
+  "field3@yamato": {
+   "e": "field2@yamato",
+   "w": "field4@yamato"
+  },
+  "field4@yamato": {
+   "e": "field3@yamato",
+   "w": "field5@yamato"
+  },
+  "field5@yamato": {
+   "e": "field4@yamato",
+   "w": "field6@yamato"
+  },
+  "field6@yamato": {
+   "e": "field5@yamato",
+   "n": "field7@yamato"
+  },
+  "field7@yamato": {
+   "s": "field6@yamato",
+   "n": "field8@yamato"
+  },
+  "field8@yamato": {
+   "s": "field7@yamato",
+   "n": "field9@yamato"
+  },
+  "field9@yamato": {
+   "s": "field8@yamato",
+   "n": "field10@yamato"
+  },
+  "field10@yamato": {
+   "s": "field9@yamato",
+   "w": "for7@hoy_mts"
+  },
+  "yam1@yamato": {
+   "s": "yam2@yamato"
+  },
+  "yam2@yamato": {
+   "e": "yam4@yamato",
+   "w": "yam7@yamato",
+   "n": "yam1@yamato"
+  },
+  "yam3@yamato": {
+   "s": "yam4@yamato"
+  },
+  "yam4@yamato": {
+   "e": "yam6@yamato",
+   "w": "yam2@yamato",
+   "s": "yami@yamato",
+   "n": "yam3@yamato"
+  },
+  "yam5@yamato": {
+   "s": "yam6@yamato"
+  },
+  "yam6@yamato": {
+   "w": "yam4@yamato",
+   "n": "yam5@yamato"
+  },
+  "yam7@yamato": {
+   "e": "yam2@yamato",
+   "w": "yam16@yamato"
+  },
+  "yam8@yamato": {
+   "e": "yamj@yamato",
+   "s": "yam9@yamato",
+   "n": "yam30@yamato"
+  },
+  "yam9@yamato": {
+   "e": "yam10@yamato",
+   "w": "yame@yamato",
+   "s": "yam22@yamato",
+   "n": "yam8@yamato"
+  },
+  "yam10@yamato": {
+   "e": "yam11@yamato",
+   "w": "yam9@yamato"
+  },
+  "yam11@yamato": {
+   "e": "yam12@yamato",
+   "w": "yam10@yamato"
+  },
+  "yam12@yamato": {
+   "e": "yamk@yamato",
+   "s": "yam13@yamato",
+   "w": "yam11@yamato"
+  },
+  "yam13@yamato": {
+   "s": "yam14@yamato",
+   "n": "yam12@yamato"
+  },
+  "yam14@yamato": {
+   "e": "yam15@yamato",
+   "s": "yam18@yamato",
+   "n": "yam13@yamato"
+  },
+  "yam15@yamato": {
+   "e": "yam16@yamato",
+   "w": "yam14@yamato"
+  },
+  "yam16@yamato": {
+   "e": "yam7@yamato",
+   "s": "yam17@yamato",
+   "w": "yam15@yamato"
+  },
+  "yam17@yamato": {
+   "n": "yam16@yamato"
+  },
+  "yam18@yamato": {
+   "s": "yam19@yamato",
+   "n": "yam14@yamato"
+  },
+  "yam19@yamato": {
+   "w": "yam20@yamato",
+   "n": "yam18@yamato"
+  },
+  "yam20@yamato": {
+   "e": "yam19@yamato",
+   "w": "yam21@yamato",
+   "s": "yamb@yamato",
+   "n": "yamg@yamato"
+  },
+  "yam21@yamato": {
+   "e": "yam20@yamato",
+   "w": "yam28@yamato",
+   "n": "postoffice@yamato"
+  },
+  "yam22@yamato": {
+   "e": "yama@yamato",
+   "s": "yam23@yamato",
+   "n": "yam9@yamato"
+  },
+  "yam23@yamato": {
+   "e": "yamc@yamato",
+   "w": "yam24@yamato",
+   "s": "yam27@yamato",
+   "n": "yam22@yamato"
+  },
+  "yam24@yamato": {
+   "e": "yam23@yamato",
+   "w": "yam25@yamato"
+  },
+  "yam25@yamato": {
+   "e": "yam24@yamato",
+   "w": "yam26@yamato",
+   "s": "yamh@yamato",
+   "n": "yamd@yamato"
+  },
+  "yam26@yamato": {
+   "e": "yam25@yamato",
+   "w": "pal1@yamato"
+  },
+  "yam27@yamato": {
+   "w": "yaml@yamato",
+   "s": "yam28@yamato",
+   "n": "yam23@yamato"
+  },
+  "yam28@yamato": {
+   "e": "yam21@yamato",
+   "s": "yam29@yamato",
+   "n": "yam27@yamato"
+  },
+  "yam29@yamato": {
+   "s": "yam_road1@yamato",
+   "n": "yam28@yamato"
+  },
+  "yam30@yamato": {
+   "s": "yam8@yamato",
+   "n": "field1@yamato"
+  },
+  "yam_road1@yamato": {
+   "s": "yam_road2@yamato",
+   "n": "yam29@yamato"
+  },
+  "yam_road2@yamato": {
+   "s": "imp01@mt_chen",
+   "w": "trail1@yamato",
+   "n": "yam_road1@yamato"
+  },
+  "trail1@yamato": {
+   "e": "yam_road2@yamato",
+   "w": "trail2@yamato"
+  },
+  "trail2@yamato": {
+   "e": "trail1@yamato",
+   "n": "ancient_temp@yamato"
+  },
+  "ancient_temp@yamato": {
+   "s": "trail2@yamato"
+  },
+  "yama@yamato": {
+   "s": "yamc@yamato",
+   "w": "yam22@yamato"
+  },
+  "yamb@yamato": {
+   "n": "yam20@yamato"
+  },
+  "yamc@yamato": {
+   "w": "yam23@yamato",
+   "n": "yama@yamato"
+  },
+  "yamd@yamato": {
+   "s": "yam25@yamato"
+  },
+  "yame@yamato": {
+   "e": "yam9@yamato"
+  },
+  "postoffice@yamato": {
+   "s": "yam21@yamato"
+  },
+  "yamg@yamato": {
+   "s": "yam20@yamato"
+  },
+  "yamh@yamato": {
+   "n": "yam25@yamato"
+  },
+  "yami@yamato": {
+   "n": "yam4@yamato"
+  },
+  "yamj@yamato": {
+   "w": "yam8@yamato"
+  },
+  "yamk@yamato": {
+   "w": "yam12@yamato"
+  },
+  "yaml@yamato": {
+   "e": "yam27@yamato",
+   "s": "yamm@yamato",
+   "w": "yamn@yamato"
+  },
+  "yamm@yamato": {
+   "n": "yaml@yamato"
+  },
+  "yamn@yamato": {
+   "e": "yaml@yamato"
+  },
+  "pal1@yamato": {
+   "e": "yam26@yamato",
+   "w": "pal4@yamato",
+   "s": "pal3@yamato",
+   "n": "pal2@yamato"
+  },
+  "pal2@yamato": {
+   "s": "pal1@yamato"
+  },
+  "pal3@yamato": {
+   "n": "pal1@yamato"
+  },
+  "pal4@yamato": {
+   "e": "pal1@yamato",
+   "w": "pal5@yamato"
+  },
+  "pal5@yamato": {
+   "e": "pal4@yamato",
+   "w": "pal6@yamato",
+   "s": "pal12@yamato",
+   "n": "pal7@yamato"
+  },
+  "pal6@yamato": {
+   "e": "pal5@yamato"
+  },
+  "pal7@yamato": {
+   "e": "pal22@yamato",
+   "s": "pal5@yamato",
+   "u": "pal8@yamato"
+  },
+  "pal8@yamato": {
+   "w": "pal9@yamato",
+   "d": "pal7@yamato"
+  },
+  "pal9@yamato": {
+   "e": "pal8@yamato",
+   "s": "pal10@yamato"
+  },
+  "pal10@yamato": {
+   "w": "pal11@yamato",
+   "n": "pal9@yamato"
+  },
+  "pal11@yamato": {
+   "e": "pal10@yamato"
+  },
+  "pal12@yamato": {
+   "e": "pal14@yamato",
+   "w": "pal13@yamato",
+   "n": "pal5@yamato"
+  },
+  "pal13@yamato": {
+   "e": "pal12@yamato"
+  },
+  "pal14@yamato": {
+   "w": "pal12@yamato",
+   "d": "pal15@yamato"
+  },
+  "pal15@yamato": {
+   "e": "pal16@yamato",
+   "u": "pal14@yamato"
+  },
+  "pal16@yamato": {
+   "e": "pal18@yamato",
+   "w": "pal15@yamato",
+   "n": "pal17@yamato"
+  },
+  "pal17@yamato": {
+   "s": "pal16@yamato"
+  },
+  "pal18@yamato": {
+   "e": "pal20@yamato",
+   "w": "pal16@yamato",
+   "n": "pal19@yamato"
+  },
+  "pal19@yamato": {
+   "s": "pal18@yamato"
+  },
+  "pal20@yamato": {
+   "w": "pal18@yamato"
+  },
+  "pal22@yamato": {
+   "w": "pal7@yamato",
+   "n": "pal23@yamato"
+  },
+  "pal23@yamato": {
+   "s": "pal22@yamato"
+  }
+ },
+ "notes": {},
+ "pos": {
+  "field1@yamato": [
+   9,
+   10,
+   0
+  ],
+  "field2@yamato": [
+   9,
+   11,
+   0
+  ],
+  "field3@yamato": [
+   8,
+   11,
+   0
+  ],
+  "field4@yamato": [
+   6,
+   11,
+   0
+  ],
+  "field5@yamato": [
+   5,
+   11,
+   0
+  ],
+  "field6@yamato": [
+   4,
+   11,
+   0
+  ],
+  "field7@yamato": [
+   4,
+   12,
+   0
+  ],
+  "field8@yamato": [
+   4,
+   13,
+   0
+  ],
+  "field9@yamato": [
+   4,
+   14,
+   0
+  ],
+  "field10@yamato": [
+   4,
+   15,
+   0
+  ],
+  "yam1@yamato": [
+   16,
+   6,
+   0
+  ],
+  "yam2@yamato": [
+   16,
+   5,
+   0
+  ],
+  "yam3@yamato": [
+   17,
+   6,
+   0
+  ],
+  "yam4@yamato": [
+   17,
+   5,
+   0
+  ],
+  "yam5@yamato": [
+   18,
+   6,
+   0
+  ],
+  "yam6@yamato": [
+   18,
+   5,
+   0
+  ],
+  "yam7@yamato": [
+   15,
+   5,
+   0
+  ],
+  "yam8@yamato": [
+   9,
+   8,
+   0
+  ],
+  "yam9@yamato": [
+   9,
+   7,
+   0
+  ],
+  "yam10@yamato": [
+   10,
+   7,
+   0
+  ],
+  "yam11@yamato": [
+   11,
+   7,
+   0
+  ],
+  "yam12@yamato": [
+   12,
+   7,
+   0
+  ],
+  "yam13@yamato": [
+   12,
+   6,
+   0
+  ],
+  "yam14@yamato": [
+   12,
+   5,
+   0
+  ],
+  "yam15@yamato": [
+   13,
+   5,
+   0
+  ],
+  "yam16@yamato": [
+   14,
+   5,
+   0
+  ],
+  "yam17@yamato": [
+   14,
+   4,
+   0
+  ],
+  "yam18@yamato": [
+   12,
+   4,
+   0
+  ],
+  "yam19@yamato": [
+   12,
+   3,
+   0
+  ],
+  "yam20@yamato": [
+   11,
+   3,
+   0
+  ],
+  "yam21@yamato": [
+   10,
+   3,
+   0
+  ],
+  "yam22@yamato": [
+   9,
+   6,
+   0
+  ],
+  "yam23@yamato": [
+   9,
+   5,
+   0
+  ],
+  "yam24@yamato": [
+   8,
+   5,
+   0
+  ],
+  "yam25@yamato": [
+   6,
+   5,
+   0
+  ],
+  "yam26@yamato": [
+   5,
+   5,
+   0
+  ],
+  "yam27@yamato": [
+   9,
+   4,
+   0
+  ],
+  "yam28@yamato": [
+   9,
+   3,
+   0
+  ],
+  "yam29@yamato": [
+   9,
+   2,
+   0
+  ],
+  "yam30@yamato": [
+   9,
+   9,
+   0
+  ],
+  "yam_road1@yamato": [
+   9,
+   1,
+   0
+  ],
+  "yam_road2@yamato": [
+   9,
+   0,
+   0
+  ],
+  "trail1@yamato": [
+   8,
+   0,
+   0
+  ],
+  "trail2@yamato": [
+   6,
+   0,
+   0
+  ],
+  "ancient_temp@yamato": [
+   6,
+   1,
+   0
+  ],
+  "yama@yamato": [
+   10,
+   6,
+   0
+  ],
+  "yamb@yamato": [
+   11,
+   2,
+   0
+  ],
+  "yamc@yamato": [
+   10,
+   5,
+   0
+  ],
+  "yamd@yamato": [
+   6,
+   6,
+   0
+  ],
+  "yame@yamato": [
+   8,
+   7,
+   0
+  ],
+  "postoffice@yamato": [
+   10,
+   4,
+   0
+  ],
+  "yamg@yamato": [
+   11,
+   4,
+   0
+  ],
+  "yamh@yamato": [
+   6,
+   4,
+   0
+  ],
+  "yami@yamato": [
+   17,
+   4,
+   0
+  ],
+  "yamj@yamato": [
+   10,
+   8,
+   0
+  ],
+  "yamk@yamato": [
+   13,
+   7,
+   0
+  ],
+  "yaml@yamato": [
+   8,
+   4,
+   0
+  ],
+  "yamm@yamato": [
+   8,
+   3,
+   0
+  ],
+  "yamn@yamato": [
+   7,
+   4,
+   0
+  ],
+  "pal1@yamato": [
+   4,
+   5,
+   0
+  ],
+  "pal2@yamato": [
+   4,
+   6,
+   0
+  ],
+  "pal3@yamato": [
+   4,
+   4,
+   0
+  ],
+  "pal4@yamato": [
+   3,
+   5,
+   0
+  ],
+  "pal5@yamato": [
+   2,
+   5,
+   0
+  ],
+  "pal6@yamato": [
+   1,
+   5,
+   0
+  ],
+  "pal7@yamato": [
+   2,
+   6,
+   0
+  ],
+  "pal8@yamato": [
+   2,
+   6,
+   1
+  ],
+  "pal9@yamato": [
+   1,
+   6,
+   1
+  ],
+  "pal10@yamato": [
+   1,
+   5,
+   1
+  ],
+  "pal11@yamato": [
+   0,
+   5,
+   1
+  ],
+  "pal12@yamato": [
+   2,
+   4,
+   0
+  ],
+  "pal13@yamato": [
+   1,
+   4,
+   0
+  ],
+  "pal14@yamato": [
+   3,
+   4,
+   0
+  ],
+  "pal15@yamato": [
+   3,
+   4,
+   -1
+  ],
+  "pal16@yamato": [
+   4,
+   4,
+   -1
+  ],
+  "pal17@yamato": [
+   4,
+   5,
+   -1
+  ],
+  "pal18@yamato": [
+   5,
+   4,
+   -1
+  ],
+  "pal19@yamato": [
+   5,
+   5,
+   -1
+  ],
+  "pal20@yamato": [
+   6,
+   4,
+   -1
+  ],
+  "pal22@yamato": [
+   3,
+   6,
+   0
+  ],
+  "pal23@yamato": [
+   3,
+   7,
+   0
+  ]
+ },
+ "beyond": {
+  "for7@hoy_mts": {
+   "title": "Deep Into Hoshiwood",
+   "desc": "The forest is so dark that the floor doesn't even have that many ferns growing on it. The trees are tight together, blocking movement except in the east or west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "pos": [
+    3,
+    15
+   ],
+   "dir": "e",
+   "from": "field10@yamato"
+  },
+  "imp01@mt_chen": {
+   "title": "Along the Imperial Highway",
+   "desc": "The Imperial Highway extends north to Yamato and south to Mt Chen. The once heavily traveled road has fallen into disrepair and is now covered with weeds.",
+   "flags": "no-summon no-mobile no-summon-from no-teleport no-teleport-to",
+   "pos": [
+    9,
+    -1
+   ],
+   "dir": "n",
+   "from": "yam_road2@yamato"
+  }
+ }
+}
