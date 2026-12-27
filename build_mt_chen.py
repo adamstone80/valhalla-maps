@@ -41,7 +41,7 @@ ZONES = {"yamato": "Yamato", "yamruins": "Yamato Ruins"}
 for i, ex in D["dot"].items():
     for d, t in ex.items():
         if t in D["dot"] or any(r["id"] == t for r in rooms): continue
-        add(t, "Beyond: Mt Chen", {BACK[d]: i}, sign=ZONES[t.split("@")[1]])
+        add(t, "Beyond: Mt Chen", {BACK[d]: i}, sign=ZONES[t.split("@")[1]], link=f"../{t.split('@')[1]}/")
 with tempfile.TemporaryDirectory() as tmp:
     json.dump({"rooms": rooms, "levels": [{"z": 0, "name": "Mt Chen"}], "focus": "imp01@mt_chen", "wrap2d": True,
                "regions": {k: {"c": c, "note": n} for k, (c, n) in REGIONS.items()}}, open(f"{tmp}/map.json", "w"), ensure_ascii=False)
