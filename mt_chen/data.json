@@ -1,0 +1,1433 @@
+{
+ "rooms": {
+  "imp01@mt_chen": {
+   "title": "Along the Imperial Highway",
+   "desc": "The Imperial Highway extends north to Yamato and south to Mt Chen. The once heavily traveled road has fallen into disrepair and is now covered with weeds.",
+   "flags": "no-summon no-mobile no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A brightly wrapped Christmas gift rests here."
+   ],
+   "pos": [
+    2,
+    0
+   ]
+  },
+  "imp02@mt_chen": {
+   "title": "In the Underbrush",
+   "desc": "Upon leaving the main road, the terrain shifts to a tangle of thorns and brambles. The undergrowth is very dense, making the going tough. The main path lies to the east, while more of the forest extends to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -1
+   ]
+  },
+  "imp03@mt_chen": {
+   "title": "The Remains of the Imperial Highway",
+   "desc": "The road becomes noticeably worse the further one travels from Yamato. It is obvious that the pilgrims that once traveled to the sacred mountain in droves are no longer making the effort. The road continues to the north and south while the forest extends both east and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A forest monkey plays happily here.",
+    "A ferocious tiger moves about silently. (hidden)"
+   ],
+   "pos": [
+    2,
+    -1
+   ]
+  },
+  "imp04@mt_chen": {
+   "title": "A Tranquil Patch of Forest",
+   "desc": "The ground here forms a small rise and as a result, the mist covered base of Mt. Chen can be made out in the distance. The base of the mountain is peppered with evergreen trees and dotted with boulders. The forest continues both to the south and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A bull elephant looks ready to charge."
+   ],
+   "pos": [
+    3,
+    -1
+   ]
+  },
+  "imp05@mt_chen": {
+   "title": "The Imperial Forest",
+   "desc": "The forest floor is covered with a blanket of pine needles that makes a pleasant crunch beneath the weight of your armored boot. However, the covering of needles also serves to muffle the approach of any predators. The expansive forest stretches to the south and east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    -2
+   ]
+  },
+  "imp06@mt_chen": {
+   "title": "Deeper Into the Woods",
+   "desc": "The vegetation grows more dense as you begin to penetrate the depths of the forest. The scurrying of a small woodland creature catches the corner of your eye. The forest continues in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A ferocious tiger moves about silently. (hidden)",
+    "A leopard stalks its prey.",
+    "A large gorilla lumbers about."
+   ],
+   "pos": [
+    1,
+    -2
+   ]
+  },
+  "imp07@mt_chen": {
+   "title": "The Imperial Highway",
+   "desc": "The road becomes more and more difficult to follow. It has almost digressed into a game trail, although the path is still quite visible. The highway continues north and south while the east and west offer quick exits into the forest in case of an attack.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -2
+   ]
+  },
+  "imp08@mt_chen": {
+   "title": "A Briar Patch",
+   "desc": "This is a most inhospitable patch of thorns and briars. The tiny needles grab at clothing and tear flesh as you attempt to press forward. Small stones on the forest floor pose numerous trip hazards. The forest extends in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A ferocious tiger moves about silently. (hidden)",
+    "A leopard stalks its prey."
+   ],
+   "pos": [
+    3,
+    -2
+   ]
+  },
+  "imp09@mt_chen": {
+   "title": "North Eastern Section of the Forest",
+   "desc": "The muffled sounds of wildlife can be heard not far away. The dense foliage lowers visibility to a few meters. Perhaps it would be wise to prepare to defend oneself in case of an attack. The forest continues both west and south from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    4,
+    -2
+   ]
+  },
+  "imp10@mt_chen": {
+   "title": "A Group of Tracks",
+   "desc": "As you walk along, you notice a number of animal tracks in the still moist earth. A closer inspection reveals that the tracks were formed by very large, padded feet. Not unlike those of a cat. The forest seems to continue in all directions, except west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s"
+   ],
+   "seen": [
+    "A large gorilla lumbers about.",
+    "A ferocious tiger moves about silently. (hidden)"
+   ],
+   "pos": [
+    0,
+    -3
+   ]
+  },
+  "imp11@mt_chen": {
+   "title": "A Nameless Section of Forest",
+   "desc": "The trees here look remarkably similar to those in other sections of this forest. There is nothing here that could serve as a landmark for navigation, only trees and sky. The trees continue in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A ferocious tiger moves about silently. (hidden)"
+   ],
+   "pos": [
+    1,
+    -3
+   ]
+  },
+  "imp12@mt_chen": {
+   "title": "Continuing Along the Road",
+   "desc": "The road, although it is now little more than a foot path, continues south to Mt Chen and to the north to Yamato. To the east and west, there is a dense forest. The forest is rumored to be inhabited by ferocious beasts.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -3
+   ]
+  },
+  "imp13@mt_chen": {
+   "title": "An Ambush",
+   "desc": "The ground here slopes sharply upward to the east. This provides an elevated position to ambush would-be pilgrims on the Imperial Highway. The dense undergrowth hides your position, but allows visibility of the road to the west. The trees also continue to the north, south, and east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A leopard stalks its prey."
+   ],
+   "pos": [
+    3,
+    -3
+   ]
+  },
+  "imp14@mt_chen": {
+   "title": "Inside the Forest",
+   "desc": "The trees here are large evergreens. The air has a refreshing smell to it and the sound of birds singing makes a pleasant melody. The forest continues north, south, and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A forest monkey plays happily here."
+   ],
+   "pos": [
+    4,
+    -3
+   ]
+  },
+  "imp15@mt_chen": {
+   "title": "Deep Within the Trees",
+   "desc": "The roar of a large cat can be heard in the distance. The trees muffle the sound, but it is discernable none the less. This area is marked only by its similarity to the rest of the forest. The trees extend south and east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    -4
+   ]
+  },
+  "imp16@mt_chen": {
+   "title": "A Stand of Trees",
+   "desc": "This patch of trees resembles the countless others that populate this forest. It would be quite simple for one to lose their way in a place such as this. The forest stretches in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A large gorilla lumbers about.",
+    "A bull elephant looks ready to charge."
+   ],
+   "pos": [
+    0,
+    -4
+   ]
+  },
+  "imp17@mt_chen": {
+   "title": "The Imperial Forest",
+   "desc": "Rumors abound at the local taverns that this forest was at one time a fertile farmland inhabited by the people of Yamato. The dense forest that now exists here makes that rumor seem unlikely to be true. The forest unfolds before you in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A ferocious tiger moves about silently. (hidden)",
+    "A leopard stalks its prey."
+   ],
+   "pos": [
+    1,
+    -4
+   ]
+  },
+  "imp18@mt_chen": {
+   "title": "An Impasse in the Highway",
+   "desc": "An enormous tree has fallen across the road and prevents travel to the south. Should you wish to follow the Highway in that direction, you have no choice but to detour to the east or west. The road continues north to Yamato.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -4
+   ]
+  },
+  "imp19@mt_chen": {
+   "title": "A Small Rise",
+   "desc": "The ground here forms a small mound, not enough to classify it a 'hill', but high enough to allow a good view of Mt Chen to the distant south. The forest can be seen in all directions from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A large gorilla lumbers about."
+   ],
+   "pos": [
+    3,
+    -4
+   ]
+  },
+  "imp20@mt_chen": {
+   "title": "Deep Within the Forest",
+   "desc": "Something large and gray moving in the distance catches your eye. It is gone by the time your eyes focus, but the sheer size of the beast makes you wary. The forest extends before you in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    4,
+    -4
+   ]
+  },
+  "imp21@mt_chen": {
+   "title": "A Natural Spring",
+   "desc": "An underground spring bubbles to the surface forming a small pool of sparkling water. This would be a fine place to pause a moment and enjoy the sounds of the forest coupled with the babbling of the water. The forest continues to the south and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A pool of water sparkles here."
+   ],
+   "pos": [
+    5,
+    -4
+   ]
+  },
+  "imp22@mt_chen": {
+   "title": "A Circle of Stones",
+   "desc": "This spot is marked by a number of enormous boulders that have somehow been arranged in a circle. As you step to the center of the circle, you feel a sense of calm wash over you. This must be an ancient holy place. The forest extends north and east from here.",
+   "flags": "no-summon sacred no-mobile no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    -5
+   ]
+  },
+  "imp23@mt_chen": {
+   "title": "The Central Forest",
+   "desc": "The dim light here makes it difficult to distinguish shapes. The boughs of the trees are tightly interwoven and form a natural screen that prevents sunlight from penetrating to the forest floor. As near as you can tell, the forest continues in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A hollow log lies here."
+   ],
+   "pos": [
+    0,
+    -5
+   ]
+  },
+  "imp24@mt_chen": {
+   "title": "Dense Undergrowth",
+   "desc": "The large number of shrubs and bushes force you to hack your way forward from here. Numerous thorny bushes and vines pose a natural hazard to the well being of adventurers. The forest stretches endlessly in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A bull elephant looks ready to charge.",
+    "A forest monkey plays happily here."
+   ],
+   "pos": [
+    1,
+    -5
+   ]
+  },
+  "imp25@mt_chen": {
+   "title": "An Impassable Deadfall",
+   "desc": "An ancient tree that has fallen across the road prevents travel to the north from here. Perhaps a detour through the forest to the east or west would get you back on track.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -5
+   ]
+  },
+  "imp26@mt_chen": {
+   "title": "Deep Inside the Imperial Forest",
+   "desc": "No trace can be seen of the prosperous homesteads that once populated this valley. The trees and woodland creatures have now claimed it as their domain. As such, it can be seen to extend in every direction.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A ferocious tiger moves about silently. (hidden)"
+   ],
+   "pos": [
+    3,
+    -5
+   ]
+  },
+  "imp27@mt_chen": {
+   "title": "A Section of Forest",
+   "desc": "This section of forest looks like every other. It would be easy to lose one's way in such a place as this. The trees and underbrush form an endless maze of greenery. The prudent adventurer would have brought a map.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A forest monkey plays happily here."
+   ],
+   "pos": [
+    4,
+    -5
+   ]
+  },
+  "imp28@mt_chen": {
+   "title": "A Lush Section of Trees",
+   "desc": "The foliage here consists of the typical underbrush and evergreen trees. The distinguishing quality is the density of its growth, and the brightness of its color. Perhaps there is a water source nearby that provides nourishment to the vegetation. The forest stretches west and north.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    5,
+    -5
+   ]
+  },
+  "imp29@mt_chen": {
+   "title": "Another Patch of Trees",
+   "desc": "The fresh smell of a recent rainfall fills the air, while a large pine tree provides a tempting place for a short rest. A light mist is hanging just below the tree tops, giving the impression that the boughs extend into the heavens. All in all, a beautiful place. The trees continue north, south, and east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    -6
+   ]
+  },
+  "imp30@mt_chen": {
+   "title": "A Dark Area",
+   "desc": "The trees here are particularly dense, hardly letting any light through at all. Occasionally, a slender beam of sunlight has the luck to slip in through some opening in the leaves far above, and still more luck in not being caught in the tangled vines and matted twigs beneath.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A bull elephant looks ready to charge."
+   ],
+   "pos": [
+    1,
+    -6
+   ]
+  },
+  "imp31@mt_chen": {
+   "title": "On the Imperial Highway",
+   "desc": "It is quite obvious that this section of road has not been traversed in a long while. It takes a concerted effort to make out the way. The best guess is that the road continues north and south, while forest lies to the east and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A leopard stalks its prey."
+   ],
+   "pos": [
+    2,
+    -6
+   ]
+  },
+  "imp32@mt_chen": {
+   "title": "A Patch of Briars",
+   "desc": "The soil here must be conducive to growing briars and thorn bushes, for they are thriving. The brambles make scraping sounds as the thorns scratch your armor. Also, the forest floor here is littered with small stones that make walking difficult. The forest sprawls in all directions from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A forest monkey plays happily here.",
+    "A ferocious tiger moves about silently. (hidden)"
+   ],
+   "pos": [
+    3,
+    -6
+   ]
+  },
+  "imp33@mt_chen": {
+   "title": "Even More Trees",
+   "desc": "Tall evergreens and dense underbrush mark this area as a typical forest. There is no single feature that distinguishes it from the surrounding area. Many species of creatures call this place home and several of them should be approached with caution. The forest extends north and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A leopard stalks its prey.",
+    "A bull elephant looks ready to charge."
+   ],
+   "pos": [
+    4,
+    -6
+   ]
+  },
+  "imp34@mt_chen": {
+   "title": "Inside the Forest",
+   "desc": "The forest floor is covered with pine needles that might muffle the sound of an approaching predator. It would be wise to scan the terrain for signs of danger, but visibility is limited by the dense undergrowth. The forest continues to the north and east from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    -7
+   ]
+  },
+  "imp35@mt_chen": {
+   "title": "The Deep Dark Forest",
+   "desc": "The dense boughs overhead threaten to block out all sunlight. The vegetation has a stranglehold upon this place. Even with the relative lack of sunlight, the native plants are flourishing. The forest stretches forward in all directions from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A leopard stalks its prey."
+   ],
+   "pos": [
+    1,
+    -7
+   ]
+  },
+  "imp36@mt_chen": {
+   "title": "Following the Highway",
+   "desc": "The once dense trees that dominated this area begin to thin. It is also considerably more rocky as the terrain shifts from the lush forests of the north to the rocky foothills of the southern mountains. The road stretches north to Yamato while Mt Chen looms on the horizon to the south. To the east and west lie trees.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -7
+   ]
+  },
+  "imp37@mt_chen": {
+   "title": "The Peaceful Forest",
+   "desc": "This forest looks like any other: full of trees, brush, and woodland creatures. The vegetation sprawls before you in all four cardinal directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A large gorilla lumbers about."
+   ],
+   "pos": [
+    3,
+    -7
+   ]
+  },
+  "imp38@mt_chen": {
+   "title": "The Imperial Forest",
+   "desc": "The Imperial Forest stands upon what was once a thriving community inhabited by the citizens of Yamato. Since that empire's decline, the trees and woodland creatures have laid claim to the land. The forest extends to the north and west. A much smaller and more dangerous path leads southward.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [
+    "A bull elephant looks ready to charge."
+   ],
+   "pos": [
+    4,
+    -7
+   ]
+  },
+  "imp39@mt_chen": {
+   "title": "Within the Forest",
+   "desc": "You find yourself deep within the confines of the forest. Evergreens dominate the landscape, while the forest floor is peppered with briars and brambles. The forest continues to the north and east.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -8
+   ]
+  },
+  "imp40@mt_chen": {
+   "title": "The Highway Continues",
+   "desc": "The grade of the road here falls to the south as it approaches the mountain, making travel in that direction more difficult. Scrub brush and boulders extend to the east and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -8
+   ]
+  },
+  "imp41@mt_chen": {
+   "title": "In the Briars",
+   "desc": "This area is covered with a heavy growth of briars and brambles. The large thorns threaten to tear the flesh from your body. The ground is also littered with varying sizes of stones. The forest extends to the north and west.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    -8
+   ]
+  },
+  "imp42@mt_chen": {
+   "title": "The Imperial Highway",
+   "desc": "The once proud Imperial Highway has been reduced by time and neglect to little more than a common cow path. Mt Chen rises sharply to the south while the road continues north to Yamato.",
+   "flags": "no-summon no-mobile no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -9
+   ]
+  },
+  "out_temple@mt_chen": {
+   "title": "The Steps Leading to the Temple of the Celestial Dragon",
+   "desc": "The Imperial Highway ends here at the north end of Mt Chen. Long a holy mountain of the peoples of Yamato, it has since become a place of fear and superstition. The mountain itself looms high into the sky, the tallest object for 100 miles. A large set of stairs rise up the side of the mountain, ending in a large doorway that leads into the heart of the mountain itself. The ancient Imperial Highway heads to the north.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -10
+   ]
+  },
+  "temple1@mt_chen": {
+   "title": "Northern Hall of the Temple of the Celestial Dragon",
+   "desc": "This large temple was built into the side of Mt Chen itself, fashioned out of the hard rock that comprises the core of the mountain. Large pillars line the east and west walls, rising 100 feet to meet the domed ceiling overhead. To the north, a large doorway leads to the outside steps. The main temple hall continues to the south.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -11
+   ]
+  },
+  "temple2@mt_chen": {
+   "title": "Southern Hall of the Temple of the Celestial Dragon",
+   "desc": "The southern end of the Hall looks much the same as the northern section, with large pillars rising 100 feet into the air, holding up the arched ceiling. Along the southern wall, a 3-tiered dais rises up, 1 foot per section, ending in a large platform. Along the south wall at the platform is a small archway that leads deeper into the mountain. To the north, the hall continues to its exit.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [
+    "A large Ki-rin stands here, his mane flowing in the wind."
+   ],
+   "pos": [
+    2,
+    -12
+   ]
+  },
+  "temple3@mt_chen": {
+   "title": "Temple of the Four Seasons",
+   "desc": "This is the innermost temple of the Celestial Dragon. Legend speaks of how the Dragon looped itself over, becoming the Wheel of Time, bringing the Four Seasons to the world. The hall runs from north to south, with large pillars lining the east and west walls, supporting the ceiling that cannot be seen overhead.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -18
+   ]
+  },
+  "temple4@mt_chen": {
+   "title": "Temple of the Four Seasons",
+   "desc": "This is the northern section of the innermost part of the temple to the Celestial Dragon. Large pillars line the east and west walls, rising high above, supporting a ceiling that cannot be seen. There is a large painting of the Celestial Dragon on the floor, showing it curled into a loop and spinning, making Time go forward.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "A large dragon's head is carved on the northern wall, its mouth closed."
+   ],
+   "pos": [
+    1,
+    -17
+   ]
+  },
+  "north_sect1@mt_chen": {
+   "title": "Hall of the Summer Solstice",
+   "desc": "This narrow corridor has large murals painted on the stone walls, depicting the lands around Yamato as they appear in the summer. Green trees sway in gentle sea breezes, farmers plant their crops and the soldiers of Yamato defend its borders. The northern wall is blank, appearing to be nothing but a normal stone wall. The corridor continues to the south.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s"
+   ],
+   "seen": [
+    "A large statue painted in dark green colors stands here."
+   ],
+   "pos": [
+    1,
+    -13
+   ]
+  },
+  "north_sect2@mt_chen": {
+   "title": "Hall of the Summer Solstice",
+   "desc": "This small corridor forms a T-intersection with a hall to the south. The walls close in tight, giving little room to maneuver, leading to a larger chamber to the north. The sound of a slight wind comes from the hallway to the south.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -14
+   ]
+  },
+  "south_sect1@mt_chen": {
+   "title": "Hall of the Winter Solstice",
+   "desc": "This narrow hall has paintings on its east and west walls depicting life around Yamato as it is during the winter time. Snow blankets the land, covering all vegetation. Families huddle near fires in their homes, keeping warm, while celebrating the winter renewal. The south wall has no paintings, being simple stone. The hall continues to the north.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n"
+   ],
+   "seen": [
+    "A large statue painted in blue and white colors stands here."
+   ],
+   "pos": [
+    1,
+    -21
+   ]
+  },
+  "south_sect2@mt_chen": {
+   "title": "Hall of the Winter Solstice",
+   "desc": "This narrow corridor comes off of the main hallway to the north. The breeze that fills that corridor finds its way into this alcove, though it does not fill it as it does in the main hall. The corridor is small, barely enough room to move around in it. There is a larger chamber to the south.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -20
+   ]
+  },
+  "east_sect1@mt_chen": {
+   "title": "Hall of the Spring Equinox",
+   "desc": "This narrow room has murals painted on the north and south walls, depicting life around the city of Yamato as it is during the Spring. Farmers are planting their crops, the cherry trees are blossoming and the birds fly in the blue skies. The soldiers of Yamato can be seen fighting back the hordes of monsters that lie in the mountains that border the southern part of their empire. The eastern wall is blank, simply made of the same stone as the rest of the temple.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "w"
+   ],
+   "seen": [
+    "A large statue painted in green colors stands here."
+   ],
+   "pos": [
+    5,
+    -17
+   ]
+  },
+  "east_sect2@mt_chen": {
+   "title": "Hall of the Spring Equinox",
+   "desc": "This narrow corridor heads off of the main hall to the west. The corridor is tight, with not much room to turn or be comfortable. The hall opens into a larger room to the east, while heading back out to the main hallway to the west.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    4,
+    -17
+   ]
+  },
+  "west_sect1@mt_chen": {
+   "title": "Hall of the Autumn Equinox",
+   "desc": "This narrow hall has large murals painted on the north and south walls, depicting life as it is in Yamato during the Autumn. Farmers are in the fields harvesting their crops, the leaves of the trees are turning to their vibrant colors of the fall and the markets in the city are full of people trading their goods. The west wall is blank, made simply of the stone that makes up the rest of the temple.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e"
+   ],
+   "seen": [
+    "A large statue painted in earthen colors stands here."
+   ],
+   "pos": [
+    -3,
+    -17
+   ]
+  },
+  "west_sect2@mt_chen": {
+   "title": "Hall of the Autumn Equinox",
+   "desc": "This narrow hall forms a T-section with the hallway to the east. It is very tight, preventing all but the simplest of movements. The hall opens into a wider room to the west, while the sounds of the constant wind in the hall to the east fill this part of the hall.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    -2,
+    -17
+   ]
+  },
+  "wheel1@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "This narrow hallway heads from east to west, with a small corridor heading to the north. The hall is made of stone carved out of the mountain's heart. No decoration can be seen, other than the fact that the surfaces of the stone have been scratched and scarred by the constant wind that blows sand and dirt around the Wheel. You can head north into a small corridor or continue to the east or west along the Wheel.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -15
+   ]
+  },
+  "wheel2@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hallway starts to curve from east to south in a long arch, as if the whole hall was forming a giant circle. The walls are made of stone, with no distinguishing marks other than the scratches in the stone from the constant wind that blows counter- clockwise in the tunnels. You can head west or southeast.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "w",
+    "se"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -15
+   ]
+  },
+  "wheel3@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hallway starts to curve from east to south in a long arch, as if the whole hall was forming a giant circle. The walls are made of stone, with no distinguishing marks other than the scratches in the stone from the constant wind that blows counter- clockwise in the tunnels. You can head south or northwest.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "nw"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    -16
+   ]
+  },
+  "wheel4@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hallway is narrow here, with another corridor branching off to the east. The stone that makes up the hallway is dark and scratched, as if the constant wind in the tunnel is wearing away at the walls. You can head north or south along the Wheel, or east into the narrow corridor.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    -17
+   ]
+  },
+  "wheel5@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hallway starts to curve from north to west in a long arch, as if the whole hall was forming a giant circle. The walls are made of stone, with no distinguishing marks other than the scratches in the stone from the constant wind that blows counter- clockwise in the tunnels. You can head north or southwest.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "sw"
+   ],
+   "seen": [],
+   "pos": [
+    3,
+    -18
+   ]
+  },
+  "wheel6@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hallway starts to curve from north to west in a long arch, as if the whole hall was forming a giant circle. The walls are made of stone, with no distinguishing marks other than the scratches in the stone from the constant wind that blows counter- clockwise in the tunnels. You can head west or northeast.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "w",
+    "ne"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    -19
+   ]
+  },
+  "wheel7@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hall intersects with another corridor that leads south off of the wheel. The stone is extremely pitted here, with pebbles and sand blowing from the west as it circles the Wheel of Time. The main hall continues to the east or west, while the small corridor branches off to the south.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "e",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    1,
+    -19
+   ]
+  },
+  "wheel8@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hall starts to turn back to the north from the east here, continuing in its eternal motion. Wind howls from the northwest, blowing sand and dust around the hall, causing scratches and pits to appear in the stone walls from years of wear. You can head northwest or east.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "nw"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    -19
+   ]
+  },
+  "wheel9@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The hall arches from the north to the east, its stone walls forming a large Wheel in the heart of the mountain. Wind blows in from the north and heads to the southeast, with dirt and sand slowly eroding the walls, making them appear to have been scratched by a large dragon's claws. The patterns are quite beautiful, drawing your eyes to them. You can head north or southeast.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "se"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    -18
+   ]
+  },
+  "wheel10@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "A small corridor juts off of the main Wheel towards the west, while the main hall continues to the north and south. A wind blows in from the north, its continual howl carrying small rocks and sand, wearing the stone so that the walls appear to have been clawed by a million small dragons.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    -17
+   ]
+  },
+  "wheel11@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The Wheel turns from the south to the east here, continuing in its eternal motion. Wind howls along the hall from the northeast, carrying sand and smaller pebbles along. The walls are scarred and pitted from untold years of wear on the stone from the sand and rocks that travel around the Wheel. The hall continues to the northeast or the south.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "s",
+    "ne"
+   ],
+   "seen": [],
+   "pos": [
+    -1,
+    -16
+   ]
+  },
+  "wheel12@mt_chen": {
+   "title": "The Wheel of Time",
+   "desc": "The stone walls of the Wheel are worn, as the wind that blows in from the east continually carries dirt and sand through here, wearing away the stone. The hall slowly turns in a large circle from east to south, continuing its eternal motion. East and southwest are the only ways to go from here.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "e",
+    "sw"
+   ],
+   "seen": [],
+   "pos": [
+    0,
+    -15
+   ]
+  },
+  "yam_road2@yamato": {
+   "title": "Along the Imperial Highway",
+   "desc": "The highway here is broken and nearly taken over by weeds and brush. The cobble that was laid long ago has been upturned and broken. To the west, a small trail leads up a hill. The Imperial highway continues towards the mountains to the south.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s",
+    "w"
+   ],
+   "seen": [],
+   "pos": [
+    2,
+    1
+   ]
+  },
+  "room_86@yamruins": {
+   "title": "On a Small Path",
+   "desc": "You are on a small path out of the Imperial Forest. The path is littered with weeds and rocks. In fact, you have trouble keeping your eyes on the path as you walk. You can make out what seems to be rubble to the south. You may either travel north or south from here.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "listed": [
+    "n",
+    "s"
+   ],
+   "seen": [],
+   "pos": [
+    4,
+    -8
+   ]
+  }
+ },
+ "dot": {
+  "imp01@mt_chen": {
+   "n": "yam_road2@yamato",
+   "s": "imp03@mt_chen"
+  },
+  "imp02@mt_chen": {
+   "e": "imp03@mt_chen",
+   "s": "imp06@mt_chen"
+  },
+  "imp03@mt_chen": {
+   "n": "imp01@mt_chen",
+   "e": "imp04@mt_chen",
+   "s": "imp07@mt_chen",
+   "w": "imp02@mt_chen"
+  },
+  "imp04@mt_chen": {
+   "s": "imp08@mt_chen",
+   "w": "imp03@mt_chen"
+  },
+  "imp05@mt_chen": {
+   "e": "imp06@mt_chen",
+   "s": "imp10@mt_chen"
+  },
+  "imp06@mt_chen": {
+   "n": "imp02@mt_chen",
+   "e": "imp07@mt_chen",
+   "s": "imp11@mt_chen",
+   "w": "imp05@mt_chen"
+  },
+  "imp07@mt_chen": {
+   "n": "imp03@mt_chen",
+   "e": "imp08@mt_chen",
+   "s": "imp12@mt_chen",
+   "w": "imp06@mt_chen"
+  },
+  "imp08@mt_chen": {
+   "n": "imp04@mt_chen",
+   "e": "imp09@mt_chen",
+   "s": "imp13@mt_chen",
+   "w": "imp07@mt_chen"
+  },
+  "imp09@mt_chen": {
+   "s": "imp14@mt_chen",
+   "w": "imp08@mt_chen"
+  },
+  "imp10@mt_chen": {
+   "n": "imp05@mt_chen",
+   "e": "imp11@mt_chen",
+   "s": "imp16@mt_chen"
+  },
+  "imp11@mt_chen": {
+   "n": "imp06@mt_chen",
+   "e": "imp12@mt_chen",
+   "s": "imp17@mt_chen",
+   "w": "imp10@mt_chen"
+  },
+  "imp12@mt_chen": {
+   "n": "imp07@mt_chen",
+   "e": "imp13@mt_chen",
+   "s": "imp18@mt_chen",
+   "w": "imp11@mt_chen"
+  },
+  "imp13@mt_chen": {
+   "n": "imp08@mt_chen",
+   "e": "imp14@mt_chen",
+   "s": "imp19@mt_chen",
+   "w": "imp12@mt_chen"
+  },
+  "imp14@mt_chen": {
+   "n": "imp09@mt_chen",
+   "s": "imp20@mt_chen",
+   "w": "imp13@mt_chen"
+  },
+  "imp15@mt_chen": {
+   "e": "imp16@mt_chen",
+   "s": "imp22@mt_chen"
+  },
+  "imp16@mt_chen": {
+   "n": "imp10@mt_chen",
+   "e": "imp17@mt_chen",
+   "s": "imp23@mt_chen",
+   "w": "imp15@mt_chen"
+  },
+  "imp17@mt_chen": {
+   "n": "imp11@mt_chen",
+   "e": "imp18@mt_chen",
+   "s": "imp24@mt_chen",
+   "w": "imp16@mt_chen"
+  },
+  "imp18@mt_chen": {
+   "n": "imp12@mt_chen",
+   "e": "imp19@mt_chen",
+   "w": "imp17@mt_chen"
+  },
+  "imp19@mt_chen": {
+   "n": "imp13@mt_chen",
+   "e": "imp20@mt_chen",
+   "s": "imp26@mt_chen",
+   "w": "imp18@mt_chen"
+  },
+  "imp20@mt_chen": {
+   "n": "imp14@mt_chen",
+   "e": "imp21@mt_chen",
+   "s": "imp27@mt_chen",
+   "w": "imp19@mt_chen"
+  },
+  "imp21@mt_chen": {
+   "s": "imp28@mt_chen",
+   "w": "imp20@mt_chen"
+  },
+  "imp22@mt_chen": {
+   "n": "imp15@mt_chen",
+   "e": "imp23@mt_chen"
+  },
+  "imp23@mt_chen": {
+   "n": "imp16@mt_chen",
+   "e": "imp24@mt_chen",
+   "s": "imp29@mt_chen",
+   "w": "imp22@mt_chen"
+  },
+  "imp24@mt_chen": {
+   "n": "imp17@mt_chen",
+   "e": "imp25@mt_chen",
+   "s": "imp30@mt_chen",
+   "w": "imp23@mt_chen"
+  },
+  "imp25@mt_chen": {
+   "e": "imp26@mt_chen",
+   "s": "imp31@mt_chen",
+   "w": "imp24@mt_chen"
+  },
+  "imp26@mt_chen": {
+   "n": "imp19@mt_chen",
+   "e": "imp27@mt_chen",
+   "s": "imp32@mt_chen",
+   "w": "imp25@mt_chen"
+  },
+  "imp27@mt_chen": {
+   "n": "imp20@mt_chen",
+   "e": "imp28@mt_chen",
+   "s": "imp33@mt_chen",
+   "w": "imp26@mt_chen"
+  },
+  "imp28@mt_chen": {
+   "n": "imp21@mt_chen",
+   "w": "imp27@mt_chen"
+  },
+  "imp29@mt_chen": {
+   "n": "imp23@mt_chen",
+   "e": "imp30@mt_chen",
+   "s": "imp34@mt_chen"
+  },
+  "imp30@mt_chen": {
+   "n": "imp24@mt_chen",
+   "e": "imp31@mt_chen",
+   "s": "imp35@mt_chen",
+   "w": "imp29@mt_chen"
+  },
+  "imp31@mt_chen": {
+   "n": "imp25@mt_chen",
+   "e": "imp32@mt_chen",
+   "s": "imp36@mt_chen",
+   "w": "imp30@mt_chen"
+  },
+  "imp32@mt_chen": {
+   "n": "imp26@mt_chen",
+   "e": "imp33@mt_chen",
+   "s": "imp37@mt_chen",
+   "w": "imp31@mt_chen"
+  },
+  "imp33@mt_chen": {
+   "n": "imp27@mt_chen",
+   "s": "imp38@mt_chen",
+   "w": "imp32@mt_chen"
+  },
+  "imp34@mt_chen": {
+   "n": "imp29@mt_chen",
+   "e": "imp35@mt_chen"
+  },
+  "imp35@mt_chen": {
+   "n": "imp30@mt_chen",
+   "e": "imp36@mt_chen",
+   "s": "imp39@mt_chen",
+   "w": "imp34@mt_chen"
+  },
+  "imp36@mt_chen": {
+   "n": "imp31@mt_chen",
+   "e": "imp37@mt_chen",
+   "s": "imp40@mt_chen",
+   "w": "imp35@mt_chen"
+  },
+  "imp37@mt_chen": {
+   "n": "imp32@mt_chen",
+   "e": "imp38@mt_chen",
+   "s": "imp41@mt_chen",
+   "w": "imp36@mt_chen"
+  },
+  "imp38@mt_chen": {
+   "n": "imp33@mt_chen",
+   "s": "room_86@yamruins",
+   "w": "imp37@mt_chen"
+  },
+  "imp39@mt_chen": {
+   "n": "imp35@mt_chen",
+   "e": "imp40@mt_chen"
+  },
+  "imp40@mt_chen": {
+   "n": "imp36@mt_chen",
+   "e": "imp41@mt_chen",
+   "s": "imp42@mt_chen",
+   "w": "imp39@mt_chen"
+  },
+  "imp41@mt_chen": {
+   "n": "imp37@mt_chen",
+   "w": "imp40@mt_chen"
+  },
+  "imp42@mt_chen": {
+   "n": "imp40@mt_chen",
+   "s": "out_temple@mt_chen"
+  },
+  "out_temple@mt_chen": {
+   "n": "imp42@mt_chen",
+   "s": "temple1@mt_chen"
+  },
+  "temple1@mt_chen": {
+   "n": "out_temple@mt_chen",
+   "s": "temple2@mt_chen"
+  },
+  "temple2@mt_chen": {
+   "n": "temple1@mt_chen",
+   "s": "wheel2@mt_chen"
+  },
+  "temple3@mt_chen": {
+   "n": "temple4@mt_chen",
+   "s": "wheel7@mt_chen"
+  },
+  "temple4@mt_chen": {
+   "s": "temple3@mt_chen"
+  },
+  "north_sect1@mt_chen": {
+   "s": "north_sect2@mt_chen"
+  },
+  "north_sect2@mt_chen": {
+   "n": "north_sect1@mt_chen",
+   "s": "wheel1@mt_chen"
+  },
+  "south_sect1@mt_chen": {
+   "n": "south_sect2@mt_chen"
+  },
+  "south_sect2@mt_chen": {
+   "n": "wheel7@mt_chen",
+   "s": "south_sect1@mt_chen"
+  },
+  "east_sect1@mt_chen": {
+   "w": "east_sect2@mt_chen"
+  },
+  "east_sect2@mt_chen": {
+   "e": "east_sect1@mt_chen",
+   "w": "wheel4@mt_chen"
+  },
+  "west_sect1@mt_chen": {
+   "e": "west_sect2@mt_chen"
+  },
+  "west_sect2@mt_chen": {
+   "e": "wheel10@mt_chen",
+   "w": "west_sect1@mt_chen"
+  },
+  "wheel1@mt_chen": {
+   "n": "north_sect2@mt_chen",
+   "e": "wheel2@mt_chen",
+   "w": "wheel12@mt_chen"
+  },
+  "wheel2@mt_chen": {
+   "w": "wheel1@mt_chen",
+   "se": "wheel3@mt_chen"
+  },
+  "wheel3@mt_chen": {
+   "s": "wheel4@mt_chen",
+   "nw": "wheel2@mt_chen"
+  },
+  "wheel4@mt_chen": {
+   "n": "wheel3@mt_chen",
+   "e": "east_sect2@mt_chen",
+   "s": "wheel5@mt_chen"
+  },
+  "wheel5@mt_chen": {
+   "n": "wheel4@mt_chen",
+   "sw": "wheel6@mt_chen"
+  },
+  "wheel6@mt_chen": {
+   "w": "wheel7@mt_chen",
+   "ne": "wheel5@mt_chen"
+  },
+  "wheel7@mt_chen": {
+   "n": "temple3@mt_chen",
+   "e": "wheel6@mt_chen",
+   "s": "south_sect2@mt_chen",
+   "w": "wheel8@mt_chen"
+  },
+  "wheel8@mt_chen": {
+   "e": "wheel7@mt_chen",
+   "nw": "wheel9@mt_chen"
+  },
+  "wheel9@mt_chen": {
+   "n": "wheel10@mt_chen",
+   "se": "wheel8@mt_chen"
+  },
+  "wheel10@mt_chen": {
+   "n": "wheel11@mt_chen",
+   "s": "wheel9@mt_chen",
+   "w": "west_sect2@mt_chen"
+  },
+  "wheel11@mt_chen": {
+   "s": "wheel10@mt_chen",
+   "ne": "wheel12@mt_chen"
+  },
+  "wheel12@mt_chen": {
+   "e": "wheel1@mt_chen",
+   "sw": "wheel11@mt_chen"
+  }
+ },
+ "notes": {
+  "temple2@mt_chen": [
+   "The Ki-rin bars the way south: 'Seek ye more Honor!'"
+  ],
+  "north_sect1@mt_chen": [
+   "Summer statue: dark greens, a large green gem in its forehead."
+  ],
+  "south_sect1@mt_chen": [
+   "Winter statue: blues and whites, a large icy gem in its forehead."
+  ],
+  "east_sect1@mt_chen": [
+   "Spring statue: greens and bright yellows, a giant stone in its forehead."
+  ],
+  "west_sect1@mt_chen": [
+   "Autumn statue: browns and yellows, a large earthen gem in its forehead."
+  ],
+  "imp23@mt_chen": [
+   "The hollow log holds a small pouch."
+  ]
+ }
+}

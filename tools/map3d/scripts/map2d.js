@@ -67,7 +67,9 @@ function draw(){
       el('line',{x1:v[0]*BOX/2,y1:v[1]*BOX/2,x2:v[0]*S*0.5,y2:v[1]*S*0.5,stroke:'#ff5fd2','stroke-width':2.4,'stroke-dasharray':'3 3'},g);
       el('circle',{cx:v[0]*S*0.5,cy:v[1]*S*0.5,r:3.2,fill:'#ff5fd2'},g)}
     if(r.sign){const t=el('text',{x:0,y:-BOX/2-5,'text-anchor':'middle',class:'rname'},g);t.style.fill='#ff8fe0';t.textContent='→ '+r.sign}
-    if(names()){const t=el('text',{x:0,y:BOX/2+9,'text-anchor':'middle',class:'rname'},g);t.textContent=r.name.length>22?r.name.slice(0,21)+'…':r.name}
+    if(names()){if(D.wrap2d){const w=[''];for(const s of r.name.split(' ')){const l=w[w.length-1];if(l&&(l+' '+s).length>15)w.push(s);else w[w.length-1]=l?l+' '+s:s}  // packed grids: two short lines
+        w.slice(0,2).forEach((s,i)=>{const t=el('text',{x:0,y:BOX/2+7+i*7,'text-anchor':'middle',class:'rname'},g);t.style.fontSize='6px';t.textContent=i===1&&w.length>2?s.slice(0,13)+'…':s})}
+      else{const t=el('text',{x:0,y:BOX/2+9,'text-anchor':'middle',class:'rname'},g);t.textContent=r.name.length>22?r.name.slice(0,21)+'…':r.name}}
     g.addEventListener('click',e=>{e.stopPropagation();if(!dragged)onSelect(r.id)});
     g.addEventListener('mousemove',e=>tip.show(e,r));g.addEventListener('mouseleave',()=>tipEl.style.display='none');
   });
