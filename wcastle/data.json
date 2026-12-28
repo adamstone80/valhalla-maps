@@ -1,0 +1,1796 @@
+{
+ "title": "The White Castle",
+ "rooms": {
+  "wcastle_wall@wcastle": {
+   "title": "Entrance to the Courtyard",
+   "desc": "You are standing along side the walls that protect the castle from enemies. The drawbridge is directly to the west of you, and two doors lead into the wall towers to the north and south. You can see a large courtyard to the east.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wwall3@wcastle",
+    "e": "wcastle_1@wcastle",
+    "s": "wwall4@wcastle",
+    "w": "wmoat_15@forest"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "White Gatehouse"
+  },
+  "wcastle_1@wcastle": {
+   "title": "White Courtyard",
+   "desc": "The courtyard is very large with white cobble stones in decorative patterns around the yard. A small garden is growing on the north side of the courtyard, in it almost every version of white flowers known to mankind grows. The only odd flower out is a beautiful white rose that has what looks like blood droplets on its petals. The path leads east into the castle or north and south around the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpath_1@wcastle",
+    "e": "wcastle_ent@wcastle",
+    "s": "wpath_4@wcastle",
+    "w": "wcastle_wall@wcastle"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "White Gatehouse"
+  },
+  "wwall1@wcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, stone steps lead up to the top of the wall and down to the ground. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "w_in2@wcastle",
+    "s": "w_in1@wcastle",
+    "u": "wtop1@wcastle",
+    "d": "wwall3@wcastle"
+   },
+   "pos": [
+    0,
+    1,
+    1
+   ],
+   "region": "White Gatehouse"
+  },
+  "wwall2@wcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, stone steps leading up to the top of the wall and down to the ground. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A white castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "w_in1@wcastle",
+    "e": "w_in6@wcastle",
+    "u": "wtop3@wcastle",
+    "d": "wwall4@wcastle"
+   },
+   "pos": [
+    0,
+    -1,
+    1
+   ],
+   "region": "White Gatehouse"
+  },
+  "wwall3@wcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wcastle_wall@wcastle",
+    "u": "wwall1@wcastle"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "White Gatehouse"
+  },
+  "wwall4@wcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wcastle_wall@wcastle",
+    "u": "wwall2@wcastle"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "White Gatehouse"
+  },
+  "w_in1@wcastle": {
+   "title": "Inside the Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wwall1@wcastle",
+    "s": "wwall2@wcastle"
+   },
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "region": "White Walls"
+  },
+  "w_in2@wcastle": {
+   "title": "Inside the Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "w_in3@wcastle",
+    "w": "wwall1@wcastle"
+   },
+   "pos": [
+    1,
+    1,
+    1
+   ],
+   "region": "White Walls"
+  },
+  "w_in3@wcastle": {
+   "title": "Inside the Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wtower_1@wcastle",
+    "w": "w_in2@wcastle"
+   },
+   "pos": [
+    2,
+    1,
+    1
+   ],
+   "region": "White Walls"
+  },
+  "w_in4@wcastle": {
+   "title": "Inside the Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wtower_1@wcastle",
+    "s": "wtower_2@wcastle"
+   },
+   "pos": [
+    3,
+    0,
+    1
+   ],
+   "region": "White Walls"
+  },
+  "w_in5@wcastle": {
+   "title": "Inside the Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel for the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wtower_2@wcastle",
+    "w": "w_in6@wcastle"
+   },
+   "pos": [
+    2,
+    -1,
+    1
+   ],
+   "region": "White Walls"
+  },
+  "w_in6@wcastle": {
+   "title": "Inside the Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "w_in5@wcastle",
+    "w": "wwall2@wcastle"
+   },
+   "pos": [
+    1,
+    -1,
+    1
+   ],
+   "region": "White Walls"
+  },
+  "wtower_1@wcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "w_in4@wcastle",
+    "w": "w_in3@wcastle",
+    "u": "wtop6@wcastle",
+    "d": "wbottom_1@wcastle"
+   },
+   "pos": [
+    3,
+    1,
+    1
+   ],
+   "region": "White Gatehouse"
+  },
+  "wtower_2@wcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "w_in4@wcastle",
+    "w": "w_in5@wcastle",
+    "u": "wtop8@wcastle",
+    "d": "wbottom_2@wcastle"
+   },
+   "pos": [
+    3,
+    -1,
+    1
+   ],
+   "region": "White Gatehouse"
+  },
+  "wtop1@wcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the north and west walls that surround the castle. Windows allow you to look out over the killing fields to the west. Doors lead to a fairly wide walk way along the walls to the south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wtop4@wcastle",
+    "s": "wtop2@wcastle",
+    "d": "wwall1@wcastle"
+   },
+   "pos": [
+    0,
+    1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop2@wcastle": {
+   "title": "On Top of the Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles over the killing fields. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary. The wall continues to the north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wtop1@wcastle",
+    "s": "wtop3@wcastle"
+   },
+   "pos": [
+    0,
+    0,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop3@wcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the south and west walls that surround the castle. Windows allow you to look out over the killing fields to the west. Doors to the north and east lead to a fairly wide walk way along the outer walls.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wtop2@wcastle",
+    "e": "wtop10@wcastle",
+    "d": "wwall2@wcastle"
+   },
+   "pos": [
+    0,
+    -1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop4@wcastle": {
+   "title": "On Top of the Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles over the killing fields to the west. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary. You notice some scratching in the wall that are barely readable.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A white castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wtop5@wcastle",
+    "w": "wtop1@wcastle"
+   },
+   "pos": [
+    1,
+    1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop5@wcastle": {
+   "title": "On Top of the Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles over the killing fields to the west. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary. The wall continues to the east and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wtop6@wcastle",
+    "w": "wtop4@wcastle"
+   },
+   "pos": [
+    2,
+    1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop6@wcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the north and east walls that surround the castle. Doors lead south and west to a fairly wide walk way.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wtop7@wcastle",
+    "w": "wtop5@wcastle",
+    "d": "wtower_1@wcastle"
+   },
+   "pos": [
+    3,
+    1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop7@wcastle": {
+   "title": "On Top of the Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles east, with the killing fields to the west of you. The wall itself forms a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wtop6@wcastle",
+    "s": "wtop8@wcastle"
+   },
+   "pos": [
+    3,
+    0,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop8@wcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the south and east walls that surround the castle. Two doors lead to a fairly wide walk way along the walls to the north and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A white castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "wtop7@wcastle",
+    "w": "wtop9@wcastle",
+    "d": "wtower_2@wcastle"
+   },
+   "pos": [
+    3,
+    -1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop9@wcastle": {
+   "title": "On Top of the Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles around the castle, with the killing fields to the west of you. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A white castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wtop8@wcastle",
+    "w": "wtop10@wcastle"
+   },
+   "pos": [
+    2,
+    -1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wtop10@wcastle": {
+   "title": "On Top of the Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles around the castle, with the killing fields to the west of you. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wtop9@wcastle",
+    "w": "wtop3@wcastle"
+   },
+   "pos": [
+    1,
+    -1,
+    2
+   ],
+   "region": "White Walls"
+  },
+  "wcastle_ent@wcastle": {
+   "title": "Castle Entrance",
+   "desc": "The entrance to the castle has two stations for guards to be positioned. From this location the guards can clearly see the courtyard and the drawbridge. There are huge stone arches over the large path into the castle at the top of which resides a huge stone dragon, its tail curling down the north side of the arch. The arches house the two huge wooden doors that allow entrance into the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wfoyer@wcastle",
+    "w": "wcastle_1@wcastle"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "White Gatehouse"
+  },
+  "wfoyer@wcastle": {
+   "title": "White Foyer",
+   "desc": "The foyer is a large hall with a royal red carpet running the length of it. Along the west wall stands the most spectacular suit of armor you have ever seen. Small torches line the walls, providing light to the room. Doors lead off in all directions and a deep red carpet contrasts the white of the room majestically. To the west you notice the door out into the courtyard has two metal hooks so that a huge wooden beam can be slid into place to lock the castle in event of attack.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wrecieve_2@wcastle",
+    "e": "whall_1@wcastle",
+    "s": "wrecieve_1@wcastle",
+    "w": "wcastle_ent@wcastle"
+   },
+   "pos": [
+    3,
+    0,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wrecieve_1@wcastle": {
+   "title": "White Receiving Room",
+   "desc": "The room is large with all the comforts one could desire. Visitors to the castle are left here to wait while the person they came to see is sought out. Very regal looking tapestries hang on the wall, each depicting a great battle. The chairs are all hand embroidered with such designs as can be pleasing to most eyes. A large picture window with a wooden seat padded in the finest silk allows one to sit and look out over the castle gardens. A large arched door leads north to the foyer and a smaller door leads east, out of the receiving room.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wfoyer@wcastle",
+    "e": "wsitting_1@wcastle"
+   },
+   "pos": [
+    3,
+    -1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wrecieve_2@wcastle": {
+   "title": "White Receiving Room",
+   "desc": "The room is large with all the comforts one could desire. Visitors to the castle are left here to wait while the person they came to see is sought out. Very regal looking tapestries hang on the wall, each depicting a great battle. The chairs are all hand embroidered with such designs as can be pleasing to most eyes. A large picture window with a wooden seat padded in the finest silk allows one to sit and look out over a huge fountain. A large arched door leads south to the foyer and a smaller door leads east, out of the receiving room.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wsitting_2@wcastle",
+    "s": "wfoyer@wcastle"
+   },
+   "pos": [
+    3,
+    1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wsitting_1@wcastle": {
+   "title": "Sitting Room",
+   "desc": "The room is smaller than the previous one you were in. It has a fireplace at one end and various chairs placed about the room. In the center of the room are two special looking chairs with a table in the center. A window looks out over the gardens and portraits of the king and queen hang on the wall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A maid is here cleaning.",
+    "Drasnia is sitting here waiting for a visitor."
+   ],
+   "items": [],
+   "ex": {
+    "e": "whall_3@wcastle",
+    "w": "wrecieve_1@wcastle"
+   },
+   "pos": [
+    4,
+    -1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wsitting_2@wcastle": {
+   "title": "Sitting Room",
+   "desc": "The room is smaller than the previous one you were in. It has a fireplace at one end and various chairs placed about the room. In the center of the room are two special looking chairs with a table in the center. A window looks out over a huge fountain and portraits of the king and queen hang on the wall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "whall_5@wcastle",
+    "w": "wrecieve_2@wcastle"
+   },
+   "pos": [
+    4,
+    1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "whall_1@wcastle": {
+   "title": "A Large Hall",
+   "desc": "The hall is a fair size, big enough for a large party to proceed through. There is a suit of armor displayed in the hall. A deep red carpet contrasts the white of the room beautifully.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wgr_hall@wcastle",
+    "w": "wfoyer@wcastle"
+   },
+   "pos": [
+    4,
+    0,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wstair_1@wcastle": {
+   "title": "Top of the Stairs",
+   "desc": "You are at the top of a grand flight of stairs made from a dark red wood. They are wide and well lit with royal red carpeting leading up them. Below you can see the grand hall where people wait for an audience with the king.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "whall_4@wcastle",
+    "w": "whall_2@wcastle",
+    "d": "wgr_hall@wcastle"
+   },
+   "pos": [
+    5,
+    0,
+    1
+   ],
+   "region": "White Keep"
+  },
+  "wstair_2@wcastle": {
+   "title": "A Stair Well",
+   "desc": "The stairs lead down into the castle basement.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "whall_6@wcastle",
+    "d": "wbot_stair@wcastle"
+   },
+   "pos": [
+    6,
+    2,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wwater_cl@wcastle": {
+   "title": "Water Closet",
+   "desc": "The royal water closet looks much the same as any other water closet that one has seen except that the royal seats are covered in a soft padding to provide its user with the utmost comfort, and the room has a small wood stove to provide heat on those chilly mornings.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Leandra is sitting here with her stockings down about her knees."
+   ],
+   "items": [],
+   "ex": {
+    "s": "whall_3@wcastle"
+   },
+   "pos": [
+    5,
+    2,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wroyal_ch@wcastle": {
+   "title": "Royal Sleeping Chamber",
+   "desc": "In the center of this huge room is a large four poster bed with netting draped around it and royal red curtains over the netting. At the foot of the bed is a large cedar hope chest covered with an angora rug. The floor is covered in plush carpeting and along one wall is an elegant wash basin and pitcher. A huge fire blazes in the fireplace in front of which are two comfortable looking chairs.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Amy the human Savant is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "whall_2@wcastle"
+   },
+   "pos": [
+    4,
+    1,
+    1
+   ],
+   "region": "White Keep"
+  },
+  "wguest_ch@wcastle": {
+   "title": "Guest Chambers",
+   "desc": "The room is large with a comfortable looking four poster bed which is enclosed in netting. Two chairs sit on a braided rug in front of a crackling fire. Well painted pictures hang on the wall, depicting a peasant girl running bare foot through a field of flowers.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "whall_2@wcastle"
+   },
+   "pos": [
+    4,
+    -1,
+    1
+   ],
+   "region": "White Keep"
+  },
+  "wball_room@wcastle": {
+   "title": "Ball Room",
+   "desc": "The ball room is huge with ceilings that seem to be a mile high, royal red curtains cover the walls of the room and torches hang along the walls providing light for the room. The floors are polished to a shine and at the east end of the hall is a large stage for the royal orchestra.",
+   "flags": "no-weather",
+   "mobs": [
+    "[x2] A woman is here practicing her dance steps."
+   ],
+   "items": [],
+   "ex": {
+    "s": "whall_4@wcastle"
+   },
+   "pos": [
+    6,
+    1,
+    1
+   ],
+   "region": "White Keep"
+  },
+  "wport_room@wcastle": {
+   "title": "Portrait Room",
+   "desc": "The room is fairly large, spaced closely together along the walls are portraits of past kings and queens of the castle.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "whall_4@wcastle"
+   },
+   "pos": [
+    6,
+    -1,
+    1
+   ],
+   "region": "White Keep"
+  },
+  "whall_2@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues east from here, a deep royal red carpet leading the way. A window at the west end of the hall lets in some light during the day and hanging on the walls, the large torches provide light for the people who travel the halls at night. There are doors to the north and south, they look like they may be some sort of sleeping chambers.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wroyal_ch@wcastle",
+    "e": "wstair_1@wcastle",
+    "s": "wguest_ch@wcastle"
+   },
+   "pos": [
+    4,
+    0,
+    1
+   ],
+   "region": "White Keep"
+  },
+  "whall_3@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues east and west from here, a deep royal red carpet leading the way. There are doors in all directions except south. Hanging on the walls, the large torches provide light for the people who walk this way.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wwater_cl@wcastle",
+    "e": "whall_7@wcastle",
+    "w": "wsitting_1@wcastle"
+   },
+   "pos": [
+    5,
+    -1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "whall_4@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues west from here, a deep royal red carpet leading the way. A window at the east end of the hall lets in some light during the day and hanging on the walls, the large torches provide light for the people who travel the halls at night. There are doors to the north and south.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wball_room@wcastle",
+    "s": "wport_room@wcastle",
+    "w": "wstair_1@wcastle"
+   },
+   "pos": [
+    6,
+    0,
+    1
+   ],
+   "region": "White Keep"
+  },
+  "whall_5@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues east and west from here, a deep royal red carpet leading the way. There are doors in all directions except north. Hanging on the walls, the large torches provide light for the people who walk this way.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "whall_6@wcastle",
+    "s": "wwater_cl2@wcastle",
+    "w": "wsitting_2@wcastle"
+   },
+   "pos": [
+    5,
+    1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "whall_6@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues to the west from here, a deep royal red carpet leading the way. Large torches provide light for the people who walk this way. There is a small door to the south and a set of stairs to the north.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wstair_2@wcastle",
+    "s": "wthrone@wcastle",
+    "w": "whall_5@wcastle"
+   },
+   "pos": [
+    6,
+    1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "whall_7@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues to the west and south from here, a deep royal red carpet leading the way. Large torches provide light for the people who walk this way. A door leads north to the throne room.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wthrone@wcastle",
+    "s": "whall_8@wcastle",
+    "w": "whall_3@wcastle"
+   },
+   "pos": [
+    6,
+    -1,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "whall_8@wcastle": {
+   "title": "A Servants' Hall",
+   "desc": "The hall continues to the north from here. Large torches provide light for the people who walk this way. A door leads east to the kitchens.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A white mare is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "whall_7@wcastle",
+    "e": "wkitchen@wcastle"
+   },
+   "pos": [
+    6,
+    -2,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wkitchen@wcastle": {
+   "title": "White Kitchen",
+   "desc": "The kitchen is huge with many workers scurrying about preparing for the next meal. Pots and pans hang from the roof on long hooks and large wooden spoons line the walls. Wood stoves continually burn making the room almost unbearably warm. Large ice closets keep the perishable foods from going bad. One head servant is very obviously in charge of the whole kitchen as she walks around checking everything and barking orders to those around her.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The cook for the white castle is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "whall_8@wcastle"
+   },
+   "pos": [
+    7,
+    -2,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "casket_room@wcastle": {
+   "title": "The Shrine of Sorrow",
+   "desc": "The room is fairly bright, lit by scented candles. On the floor is a plush red carpet. The windows are covered with thick royal red curtains. There is a feeling of sorrow that seems to cover every inch of the room.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "The princess is lying here and looks to be frozen."
+   ],
+   "ex": {},
+   "pos": [
+    11,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "wthrone@wcastle": {
+   "title": "The Throne Room",
+   "desc": "Huge thrones take up pride of position in this room, accessible to the rest of the room by going up a few steps, obviously made this way to set their owners a bit above the rest. The chairs are each a royal red with a white dove on the back of each, the crest of the castle. Hanging behind the throne is a thick curtain of the richest red fabric you have ever seen, on each side of the curtain is a huge dove, exquisitely embroidered so that each and every feather is visible. Huge double doors lead out into the grand hall and two smaller doors are hardly noticeable to the north and south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The White Queen is sitting on her throne.",
+    "The white king is sitting on his throne."
+   ],
+   "items": [],
+   "ex": {
+    "n": "whall_6@wcastle",
+    "s": "whall_7@wcastle",
+    "w": "wgr_hall@wcastle"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wgr_hall@wcastle": {
+   "title": "Grand Hall",
+   "desc": "A very large room with many seats. This is the place that the people sit and wait for their audience with the king and queen. Tapestries line the walls and a deep red carpet cushions your step beneath your feet. Huge double doors to the east lead to the throne room while the hall leads back to the west and a grand staircase twirls up to the second floor of the castle.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wthrone@wcastle",
+    "w": "whall_1@wcastle",
+    "u": "wstair_1@wcastle"
+   },
+   "pos": [
+    5,
+    0,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wwater_cl2@wcastle": {
+   "title": "Water Closet",
+   "desc": "The royal water closet looks much the same as any other water closet that one has seen except that the royal seats are covered in a soft padding to provide its user with the utmost comfort, and the room has a small wood stove to provide heat on those chilly mornings.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "whall_5@wcastle"
+   },
+   "pos": [
+    7,
+    0,
+    0
+   ],
+   "region": "White Keep"
+  },
+  "wpath_1@wcastle": {
+   "title": "A Path Around the Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads along side the castle front. Trees provide shade from the scorching daytime sun for those who stroll the path during the day and torches line the path to provide light for night time strollers. To the south a large courtyard is visible, the path continues north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpath_2@wcastle",
+    "s": "wcastle_1@wcastle"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_2@wcastle": {
+   "title": "A Path Around the Castle",
+   "desc": "The path curves here, you can follow it south or east and torches line the path providing light for evening strollers. In the corner of the curve someone has planted a small rose garden. The roses are very beautiful but you notice they have tiny red spots marring the pure white of the rose. Weeping willows cover the path and the mournful swaying of their leaves seems to cry for some lost love.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A maid is here cleaning."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wpath_3@wcastle",
+    "s": "wpath_1@wcastle"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_3@wcastle": {
+   "title": "Fountain",
+   "desc": "The path opens up here to a large clearing. In the clearing is a fountain with a statue of a dove. The fountain is very large and has stone seats carved into it. Sitting on these seats you can feel a gentle spray of water as the wind gently lifts it and sprays it through the air. Oddly enough, for the beauty of this place very few people actually come here, maybe because although beautiful in every way, it is filled with a grief so strong one can feel it. You notice a small plaque on one of the stone seats around the fountain.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Darshevia is standing here."
+   ],
+   "items": [
+    "A fountain with a large statue is here."
+   ],
+   "ex": {
+    "w": "wpath_2@wcastle"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_4@wcastle": {
+   "title": "A Path Around the Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads along side the castle front. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. To the north a large courtyard is visible, the path continues south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wcastle_1@wcastle",
+    "s": "wpath_5@wcastle"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_5@wcastle": {
+   "title": "A Path Around the Castle",
+   "desc": "The path curves here, you can follow it north or east. Weeping willows cover the path and the mournful swaying of their leaves seems to cry for some lost love. You can follow the path north and east from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpath_4@wcastle",
+    "e": "wpath_6@wcastle"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_6@wcastle": {
+   "title": "Royal Gardens",
+   "desc": "The royal gardens are kept up with the utmost pride. A multitude of spectacular flowers shine forth, their spray of colors trying to add some gaiety to the bleak, bleary world of war and destruction. Benches around the gardens provide places for people to sit under the weeping willows that provide a shady respite from the blazing sun. In the middle of the gardens is a small pond, stocked with silver and gold fish that glimmer when the sun hits them in the right way. The path leads back to the west or you can follow it to the stables to the east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Lasnoff is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wpath_7@wcastle",
+    "w": "wpath_5@wcastle"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_7@wcastle": {
+   "title": "A Path Around the Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads along side the side of the castle. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. To the west is a large garden and pond, to the east a stable.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wout_stable@wcastle",
+    "s": "wpath_8@wcastle",
+    "w": "wpath_6@wcastle"
+   },
+   "pos": [
+    3,
+    -2,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_8@wcastle": {
+   "title": "A Path Around the Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads along side the side of the castle. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. The path leads north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A white mare is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "wpath_7@wcastle",
+    "s": "wpath_9@wcastle"
+   },
+   "pos": [
+    3,
+    -3,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "wpath_9@wcastle": {
+   "title": "A Path Around the Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads along side the side of the castle. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. The path leads off to the north and a square is to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpath_8@wcastle",
+    "s": "went_square@wcastle"
+   },
+   "pos": [
+    3,
+    -4,
+    0
+   ],
+   "region": "White Gardens"
+  },
+  "went_square@wcastle": {
+   "title": "Path Before the Square",
+   "desc": "Two paths meet here and lead on as one to the square. A large building to the east is the stables with many fine riding animals. To the north a path leads off on a nice quiet walkway and to the west a small square provides the necessities of life to the people who live within the castle walls.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpath_9@wcastle",
+    "e": "wout_stable2@wcastle",
+    "w": "wsquare_se@wcastle"
+   },
+   "pos": [
+    2,
+    -5,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wout_stable@wcastle": {
+   "title": "Outside a Stable",
+   "desc": "A huge building to the south is obviously the royal stables. Neighs can be heard as horses talk to each other. Surprisingly the smell here is not as bad as one would expect. You may enter the stables to the south or follow the path back to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A white mare is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "wstable_1@wcastle",
+    "w": "wpath_7@wcastle"
+   },
+   "pos": [
+    5,
+    -2,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wout_stable2@wcastle": {
+   "title": "Castle Yards",
+   "desc": "The royal stables are to the east and a large square that is the center of life in the castle is to the west. On the ground is a huge pile of hay, looking up you see the hay loft above you.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wstable_4@wcastle",
+    "w": "went_square@wcastle"
+   },
+   "pos": [
+    4,
+    -5,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstable_1@wcastle": {
+   "title": "White Castle Stables",
+   "desc": "The stables are clean and well kept. There is none of that 'barnyard' smell one has come to expect from a barn. Bales of hay are stacked neatly along the walls. To the east is a tack room and to the west is the home of the stable boy. Further to the south you can see some stalls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wout_stable@wcastle",
+    "e": "wtack_room@wcastle",
+    "s": "wstable_2@wcastle",
+    "w": "wstable_3@wcastle",
+    "u": "whay_loft@wcastle"
+   },
+   "pos": [
+    5,
+    -3,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstable_2@wcastle": {
+   "title": "White Castle Stables",
+   "desc": "Stalls are to the east and west from here. Bales of hay line the walls and the stables continue to the south and north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Branik is standing here tending to the tack."
+   ],
+   "items": [],
+   "ex": {
+    "n": "wstable_1@wcastle",
+    "e": "wstall_2@wcastle",
+    "s": "wstable_4@wcastle",
+    "w": "wstall_1@wcastle"
+   },
+   "pos": [
+    5,
+    -4,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstable_3@wcastle": {
+   "title": "Stable Boy's Home",
+   "desc": "This room is where the stable boy lives. A single bed takes up most of this small room. A small wood heater provides warmth for the cold nights.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wstable_1@wcastle"
+   },
+   "pos": [
+    4,
+    -3,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstable_4@wcastle": {
+   "title": "White Castle Stables",
+   "desc": "Bales of hay line the south wall. You see a half door which leads into a stall to the east. You may leave to the north or west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wstable_2@wcastle",
+    "e": "wstall_3@wcastle",
+    "w": "wout_stable2@wcastle"
+   },
+   "pos": [
+    5,
+    -5,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wtack_room@wcastle": {
+   "title": "Tack Room",
+   "desc": "The tack room has every imaginable type of tack perfectly cleaned and hanging neatly on the wall. Saddles are stacked along one wall, all oiled to a gleaming shine. There is a bench for riders to sit on while they prepare for their ride. One end of the room has every imaginable barding available for the horses that go to battle. The door leads out to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "wstable_1@wcastle"
+   },
+   "pos": [
+    6,
+    -3,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstall_1@wcastle": {
+   "title": "In a Stall",
+   "desc": "You are standing in a large stall. The floor is covered with clean straw and a water trough. The door to the east is a half door that allows the horse to look out into the stables.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wstable_2@wcastle"
+   },
+   "pos": [
+    4,
+    -4,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstall_2@wcastle": {
+   "title": "In a Stall",
+   "desc": "You are standing in a large stall. The floor is covered with clean straw and a water trough. The door to the west is a half door that allows the horse to look out into the stables.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "wstable_2@wcastle"
+   },
+   "pos": [
+    6,
+    -4,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstall_3@wcastle": {
+   "title": "In a Stall",
+   "desc": "You are standing in a large stall. The floor is covered with clean straw and a water trough. The door to the west is a half door that allows the horse to look out into the stables.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "wstable_4@wcastle"
+   },
+   "pos": [
+    6,
+    -5,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "whay_loft@wcastle": {
+   "title": "A Hay Loft",
+   "desc": "The hay loft is a large room the size of the entire barn. There is hay piled all over the place and you hear a faint rustling making you think there must be some small creature that has made its home up here. The south end of the hay loft opens up so that the hay can be thrown out to the ground below. Looking down you notice a large pile of hay below you.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A maid is here cleaning."
+   ],
+   "items": [],
+   "ex": {
+    "d": "wstable_1@wcastle"
+   },
+   "pos": [
+    5,
+    -3,
+    1
+   ],
+   "region": "White Yards"
+  },
+  "wsquare_se@wcastle": {
+   "title": "White Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. To the south you see a large building that looks like it may house soldiers. The square continues to the north and west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wsquare_ne@wcastle",
+    "e": "went_square@wcastle",
+    "s": "wbunk1@wcastle",
+    "w": "wsquare_sw@wcastle"
+   },
+   "pos": [
+    1,
+    -5,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wsquare_sw@wcastle": {
+   "title": "White Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. To the south is the castle store house and to the west is another bunk house.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wsquare_nw@wcastle",
+    "e": "wsquare_se@wcastle",
+    "s": "wstores@wcastle",
+    "w": "wbunk2@wcastle"
+   },
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wsquare_ne@wcastle": {
+   "title": "White Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. The blacksmith is to the north and the square continues to the south and west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wblacksmith@wcastle",
+    "s": "wsquare_se@wcastle",
+    "w": "wsquare_nw@wcastle"
+   },
+   "pos": [
+    1,
+    -4,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wsquare_nw@wcastle": {
+   "title": "White Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. To the north is an armorer shop and a food store is to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "warmor@wcastle",
+    "e": "wsquare_ne@wcastle",
+    "s": "wsquare_sw@wcastle",
+    "w": "wfood@wcastle"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wstores@wcastle": {
+   "title": "White Stores Room",
+   "desc": "The stores room has everything needed to run the castle from blankets to plates and silverware. The goods here are not for sale to the general population and are only available to the people within the castle walls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Harnot is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "wsquare_sw@wcastle"
+   },
+   "pos": [
+    1,
+    -6,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wbunk1@wcastle": {
+   "title": "Bunk House",
+   "desc": "The bunk house is a large room with bunk beds 6 high to the ceiling. Between each set of bunks stand cubbies for those living in this hall to store personal items. In the center of the room is a long table that the residents use to do everything from gambling to just sitting around talking. A large pot bellied stove provides heat for the room when they remember to stoke the fire. The square is to the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wsquare_se@wcastle"
+   },
+   "pos": [
+    2,
+    -6,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wbunk2@wcastle": {
+   "title": "Bunk House",
+   "desc": "The bunk house is a large room with bunk beds 6 high to the ceiling. Between each set of bunks stand cubbies for those living in this hall to store personal items. In the center of the room is a long table that the residents use to do everything from gambling to just sitting around talking. A large pot bellied stove provides heat for the room when they remember to stoke the fire. The square is to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wsquare_sw@wcastle"
+   },
+   "pos": [
+    -1,
+    -5,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wfood@wcastle": {
+   "title": "White Food Store",
+   "desc": "This is where the castle food stores are kept. It is exclusively for use by those living within the castle walls. Boxes of non-perishable foods line shelves to the ceiling.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Tilley is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wsquare_nw@wcastle"
+   },
+   "pos": [
+    -1,
+    -4,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "warmor@wcastle": {
+   "title": "White Armor",
+   "desc": "The armor has suits of every kind of armor imaginable ready to be given out at a moment's notice. The shop however is for exclusive use by those from within the castle walls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wsquare_nw@wcastle"
+   },
+   "pos": [
+    0,
+    -3,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wblacksmith@wcastle": {
+   "title": "White Blacksmith",
+   "desc": "The blacksmith shop is kind of sooty due to the hot fires that must be kept burning. Along the building you see a couple of horses tethered, patiently waiting for new horseshoes. The 'ting ting' of hammer hitting hot metal tells you that it is being worked on at this moment. There is all manner of metal objects hanging from the walls and ceiling but most of them you have no idea what they are. A huge anvil sits in the center of the shop next to the fire. You can leave to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Drenik is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "wsquare_ne@wcastle"
+   },
+   "pos": [
+    1,
+    -3,
+    0
+   ],
+   "region": "White Yards"
+  },
+  "wbot_stair@wcastle": {
+   "title": "Bottom of the Stairs",
+   "desc": "It is kind of dark and dreary down here. Torches hang on the walls giving off a low light due to the moisture in the air. There is a hall to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wbas_hall1@wcastle",
+    "u": "wstair_2@wcastle"
+   },
+   "pos": [
+    6,
+    2,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wbas_hall1@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs east to west from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wbot_stair@wcastle",
+    "e": "wbas_hall3@wcastle",
+    "w": "wbas_hall2@wcastle"
+   },
+   "pos": [
+    6,
+    1,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wbas_hall2@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs east from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wcell_1@wcastle",
+    "e": "wbas_hall1@wcastle",
+    "w": "wcell_2@wcastle"
+   },
+   "pos": [
+    5,
+    1,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wbas_hall3@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs north and west from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wbas_hall4@wcastle",
+    "e": "wcell_4@wcastle",
+    "s": "wcell_3@wcastle",
+    "w": "wbas_hall1@wcastle"
+   },
+   "pos": [
+    7,
+    1,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wbas_hall4@wcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs to the south from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A white castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "wcell_6@wcastle",
+    "e": "wcell_5@wcastle",
+    "s": "wbas_hall3@wcastle",
+    "w": "wcell_7@wcastle"
+   },
+   "pos": [
+    7,
+    2,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wcell_1@wcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wbas_hall2@wcastle"
+   },
+   "pos": [
+    5,
+    2,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wcell_2@wcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wbas_hall2@wcastle"
+   },
+   "pos": [
+    4,
+    1,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wcell_3@wcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A night gaunt is chained to the wall here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "wbas_hall3@wcastle"
+   },
+   "pos": [
+    7,
+    0,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wcell_4@wcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "wbas_hall3@wcastle"
+   },
+   "pos": [
+    8,
+    1,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wcell_5@wcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time on the already cracked walls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "wbas_hall4@wcastle"
+   },
+   "pos": [
+    8,
+    2,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wcell_6@wcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wbas_hall4@wcastle"
+   },
+   "pos": [
+    7,
+    3,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wcell_7@wcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wbas_hall4@wcastle"
+   },
+   "pos": [
+    6,
+    3,
+    -1
+   ],
+   "region": "White Dungeon"
+  },
+  "wbottom_1@wcastle": {
+   "title": "Bottom of the Stairs",
+   "desc": "You are standing at the bottom of a flight of stairs. The air down here is old and stale with a definite dampness. You can follow the passage to the north or go up the stairs.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpassage_3@wcastle",
+    "u": "wtower_1@wcastle"
+   },
+   "pos": [
+    3,
+    -7,
+    0
+   ],
+   "region": "White Dungeon"
+  },
+  "wbottom_2@wcastle": {
+   "title": "Bottom of the Stairs",
+   "desc": "You are standing at the bottom of a flight of stairs. The air down here is old and stale with a definite dampness. You can follow the passage to the south or go up the stairs.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wpassage_5@wcastle",
+    "u": "wtower_2@wcastle"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "White Dungeon"
+  },
+  "wpassage_1@wcastle": {
+   "title": "A Dark Passage",
+   "desc": "You are in a dark passage way inside the castle wall. The air is stale and seems to just hang there. You hear a rat scurry by and think it may be a good idea to leave quickly.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpassage_4@wcastle",
+    "s": "wpassage_2@wcastle"
+   },
+   "pos": [
+    2,
+    -4,
+    0
+   ],
+   "region": "White Dungeon"
+  },
+  "wpassage_2@wcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passage way is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A white castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "wpassage_1@wcastle",
+    "s": "wpassage_3@wcastle"
+   },
+   "pos": [
+    3,
+    -5,
+    0
+   ],
+   "region": "White Dungeon"
+  },
+  "wpassage_3@wcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passage way is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpassage_2@wcastle",
+    "s": "wbottom_1@wcastle"
+   },
+   "pos": [
+    3,
+    -6,
+    0
+   ],
+   "region": "White Dungeon"
+  },
+  "wpassage_4@wcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passage way is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wpassage_5@wcastle",
+    "s": "wpassage_1@wcastle"
+   },
+   "pos": [
+    2,
+    -3,
+    0
+   ],
+   "region": "White Dungeon"
+  },
+  "wpassage_5@wcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passage way is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wbottom_2@wcastle",
+    "s": "wpassage_4@wcastle"
+   },
+   "pos": [
+    4,
+    -2,
+    0
+   ],
+   "region": "White Dungeon"
+  },
+  "wmoat_15@forest": {
+   "title": "On the moat.",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "wcastle_wall@wcastle"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Beyond: The White Castle",
+   "sign": "The Forest Moats"
+  }
+ }
+}

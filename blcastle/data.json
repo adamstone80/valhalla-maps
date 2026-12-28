@@ -1,0 +1,1773 @@
+{
+ "title": "The Black Castle",
+ "rooms": {
+  "bcastle_wall@blcastle": {
+   "title": "Entrance To The Courtyard",
+   "desc": "You are standing alongside the walls that protect the castle from enemies. The drawbridge is directly to the east of you, and two doors lead into the wall towers to the north and south. You can see a large courtyard to the west.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bwall3@blcastle",
+    "e": "bmoat_7@forest",
+    "s": "bwall4@blcastle",
+    "w": "bcastle_1@blcastle"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Black Gatehouse"
+  },
+  "bcastle_1@blcastle": {
+   "title": "Black Courtyard",
+   "desc": "The courtyard is very large with ebony black cobble stones in decorative patterns around the yard. In the center of the courtyard is a huge rose bush with silky black roses. The path leads west into the castle or north and south around the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpath_1@blcastle",
+    "e": "bcastle_wall@blcastle",
+    "s": "bpath_4@blcastle",
+    "w": "bcastle_ent@blcastle"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Black Gatehouse"
+  },
+  "bwall1@blcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, stone steps lead up to the top of the wall and down to the ground. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "b_in1@blcastle",
+    "w": "b_in2@blcastle",
+    "u": "btop1@blcastle",
+    "d": "bwall3@blcastle"
+   },
+   "pos": [
+    0,
+    1,
+    1
+   ],
+   "region": "Black Gatehouse"
+  },
+  "bwall2@blcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, stone steps leading up to the top of the wall and down to the ground. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "b_in1@blcastle",
+    "w": "b_in6@blcastle",
+    "u": "btop3@blcastle",
+    "d": "bwall4@blcastle"
+   },
+   "pos": [
+    0,
+    -1,
+    1
+   ],
+   "region": "Black Gatehouse"
+  },
+  "bwall3@blcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bcastle_wall@blcastle",
+    "u": "bwall1@blcastle"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "Black Gatehouse"
+  },
+  "bwall4@blcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bcastle_wall@blcastle",
+    "u": "bwall2@blcastle"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Black Gatehouse"
+  },
+  "b_in1@blcastle": {
+   "title": "Inside The Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bwall1@blcastle",
+    "s": "bwall2@blcastle"
+   },
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "region": "Black Walls"
+  },
+  "b_in2@blcastle": {
+   "title": "Inside The Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bwall1@blcastle",
+    "w": "b_in3@blcastle"
+   },
+   "pos": [
+    -1,
+    1,
+    1
+   ],
+   "region": "Black Walls"
+  },
+  "b_in3@blcastle": {
+   "title": "Inside The Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "b_in2@blcastle",
+    "w": "btower_1@blcastle"
+   },
+   "pos": [
+    -2,
+    1,
+    1
+   ],
+   "region": "Black Walls"
+  },
+  "b_in4@blcastle": {
+   "title": "Inside The Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A black castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "btower_1@blcastle",
+    "s": "btower_2@blcastle"
+   },
+   "pos": [
+    -3,
+    0,
+    1
+   ],
+   "region": "Black Walls"
+  },
+  "b_in5@blcastle": {
+   "title": "Inside The Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel for the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "b_in6@blcastle",
+    "w": "btower_2@blcastle"
+   },
+   "pos": [
+    -2,
+    -1,
+    1
+   ],
+   "region": "Black Walls"
+  },
+  "b_in6@blcastle": {
+   "title": "Inside The Castle Wall",
+   "desc": "You are inside the castle walls. Small holes allow you to peer through them and see the killing fields but they are by no means big enough to put a weapon through. The passages look like they were made to provide safe travel to the soldiers when the castle was under siege.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bwall2@blcastle",
+    "w": "b_in5@blcastle"
+   },
+   "pos": [
+    -1,
+    -1,
+    1
+   ],
+   "region": "Black Walls"
+  },
+  "btower_1@blcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A black castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "b_in3@blcastle",
+    "s": "b_in4@blcastle",
+    "u": "btop6@blcastle",
+    "d": "bbottom_1@blcastle"
+   },
+   "pos": [
+    -3,
+    1,
+    1
+   ],
+   "region": "Black Gatehouse"
+  },
+  "btower_2@blcastle": {
+   "title": "Tower",
+   "desc": "You are standing in a small dreary circular room. Little light gets in here, you can see a flight of stone steps leading up to the top of the wall. There is a small hole that is well covered over. It can be opened up so that people in the castle can get a clear view of those approaching the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "b_in4@blcastle",
+    "e": "b_in5@blcastle",
+    "u": "btop8@blcastle",
+    "d": "bbottom_2@blcastle"
+   },
+   "pos": [
+    -3,
+    -1,
+    1
+   ],
+   "region": "Black Gatehouse"
+  },
+  "btop1@blcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the north and west walls that surround the castle. Windows allow you to look out over the killing fields to the north. Doors lead to a fairly wide walk way along the walls to the south and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "btop2@blcastle",
+    "w": "btop4@blcastle",
+    "d": "bwall1@blcastle"
+   },
+   "pos": [
+    0,
+    1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop2@blcastle": {
+   "title": "On Top Of The Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles over the killing fields. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary. The wall continues to the north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "btop1@blcastle",
+    "s": "btop3@blcastle"
+   },
+   "pos": [
+    0,
+    0,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop3@blcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the north and east walls that surround the castle. Windows allow you to look out over the killing fields to the north. Doors to the north and west lead to a fairly wide walk way along the outer walls.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A black castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "btop2@blcastle",
+    "w": "btop10@blcastle",
+    "d": "bwall2@blcastle"
+   },
+   "pos": [
+    0,
+    -1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop4@blcastle": {
+   "title": "On Top Of The Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles over the killing fields to the east. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary. You notice some scratches in the wall that are barely readable.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "btop1@blcastle",
+    "w": "btop5@blcastle"
+   },
+   "pos": [
+    -1,
+    1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop5@blcastle": {
+   "title": "On Top Of The Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles over the killing fields to the east. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary. The wall continues to the west and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "btop4@blcastle",
+    "w": "btop6@blcastle"
+   },
+   "pos": [
+    -2,
+    1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop6@blcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the north and west walls that surround the castle. Windows allow you to look out over the killing fields to the north. Doors lead south and east to a fairly wide walk way along the walls.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "btop5@blcastle",
+    "s": "btop7@blcastle",
+    "d": "btower_1@blcastle"
+   },
+   "pos": [
+    -3,
+    1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop7@blcastle": {
+   "title": "On Top Of The Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles west. With the killing fields to the east of you. The wall itself forms a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "btop6@blcastle",
+    "s": "btop8@blcastle"
+   },
+   "pos": [
+    -3,
+    0,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop8@blcastle": {
+   "title": "Tower",
+   "desc": "You are at the top of the tower which serves as a junction between the south and east walls that surround the castle. Windows allow you to look out over the killing fields to the north. Two doors lead to a fairly wide walk way along the walls to the north and east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A black castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "btop7@blcastle",
+    "e": "btop9@blcastle",
+    "d": "btower_2@blcastle"
+   },
+   "pos": [
+    -3,
+    -1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop9@blcastle": {
+   "title": "On Top Of The Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles around the castle. With the killing fields to the east of you. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A black castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "btop10@blcastle",
+    "w": "btop8@blcastle"
+   },
+   "pos": [
+    -2,
+    -1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "btop10@blcastle": {
+   "title": "On Top Of The Castle Wall",
+   "desc": "Walking along the top of the wall you can see for miles around the castle. With the killing fields to the east of you. The wall itself has a stone barrier on either side to prevent falling off. There are large cauldrons positioned along the outer wall, used to pour boiling oil onto attacking forces if and when necessary.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A black castle guard is standing here.",
+    "Ann the human Savant is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "btop3@blcastle",
+    "w": "btop9@blcastle"
+   },
+   "pos": [
+    -1,
+    -1,
+    2
+   ],
+   "region": "Black Walls"
+  },
+  "bcastle_ent@blcastle": {
+   "title": "Castle Entrance",
+   "desc": "The entrance to the castle has two stations for guards to be positioned. From this location the guards can clearly see the courtyard and the drawbridge. There are huge stone arches over the large path into the castle at the top of which resides a huge stone dragon, its tail curling down the north side of the arch. The arches house the two huge wooden doors that allow entrance into the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bcastle_1@blcastle",
+    "w": "bfoyer@blcastle"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "Black Gatehouse"
+  },
+  "bfoyer@blcastle": {
+   "title": "Black Foyer",
+   "desc": "The foyer is a large hall with a snow white carpet running the length of it. Along the east wall stands the most spectacular suit of armor you have ever seen. Small torches line the walls, providing light to the room. Doors lead off in all directions and the white of the carpet contrasts the black of the room majestically. To the west you notice the door out into the courtyard has two metal hooks so that a huge wooden beam can be slid into place to lock the castle in event of attack.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "brecieve_2@blcastle",
+    "e": "bcastle_ent@blcastle",
+    "s": "brecieve_1@blcastle",
+    "w": "bhall_1@blcastle"
+   },
+   "pos": [
+    -3,
+    0,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "brecieve_1@blcastle": {
+   "title": "Black Receiving Room",
+   "desc": "The room is large with all the comforts one could desire. Visitors to the castle are left here to wait while the person they came to see is sought out. Very regal looking tapestries hang on the wall, each depicting a great battle. The chairs are all hand embroidered with such designs as can be pleasing to most eyes. A large picture window with a wooden seat padded in the finest silk allows one to sit and look out over the castle gardens. A large arched door leads north to the foyer and a smaller door leads west, out of the receiving room.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bfoyer@blcastle",
+    "w": "bsitting_1@blcastle"
+   },
+   "pos": [
+    -3,
+    -1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "brecieve_2@blcastle": {
+   "title": "Black Receiving Room",
+   "desc": "The room is large with all the comforts one could desire. Visitors to the castle are left here to wait while the person they came to see is sought out. Very regal looking tapestries hang on the wall, each depicting a great battle. The chairs are all hand embroidered with such designs as can be pleasing to most eyes. A large picture window with a wooden seat padded in the finest black silk allows one to sit and look out over a huge fountain. A large arched door leads south to the foyer and a smaller door leads west, out of the receiving room.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bfoyer@blcastle",
+    "w": "bsitting_2@blcastle"
+   },
+   "pos": [
+    -3,
+    1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bsitting_1@blcastle": {
+   "title": "Sitting Room",
+   "desc": "The room is smaller than the previous one you were in. It has a fireplace at one end and various chairs placed about the room. In the center of the room are two special looking chairs with a table in the center. A window looks out over the gardens and portraits of the king and queen hang on the wall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Lasanora is sitting here waiting for a visitor."
+   ],
+   "items": [],
+   "ex": {
+    "e": "brecieve_1@blcastle",
+    "w": "bhall_3@blcastle"
+   },
+   "pos": [
+    -4,
+    -1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bsitting_2@blcastle": {
+   "title": "Sitting Room",
+   "desc": "The room is smaller than the previous one you were in. It has a fireplace at one end and various chairs placed about the room. In the center of the room are two special looking chairs with a table in the center. A window looks out over a huge fountain and portraits of the king and queen hang on the wall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Lanfor is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "brecieve_2@blcastle",
+    "w": "bhall_5@blcastle"
+   },
+   "pos": [
+    -4,
+    1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_1@blcastle": {
+   "title": "A Large Hall",
+   "desc": "The hall is a fair size, big enough for a large party to proceed through. There is a suit of armor displayed in the hall. A pure white carpet contrasts the black of the room beautifully.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bfoyer@blcastle",
+    "w": "bgr_hall@blcastle"
+   },
+   "pos": [
+    -4,
+    0,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bstair_1@blcastle": {
+   "title": "Top Of The Stairs",
+   "desc": "You are at the top of a grand flight of stairs made from a dark red wood. They are wide and well-lit with pure white carpeting leading up them. Below you can see the grand hall where people wait for an audience with the king.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bhall_2@blcastle",
+    "w": "bhall_4@blcastle",
+    "d": "bgr_hall@blcastle"
+   },
+   "pos": [
+    -5,
+    0,
+    1
+   ],
+   "region": "Black Keep"
+  },
+  "bstair_2@blcastle": {
+   "title": "A Stair Well",
+   "desc": "The stairs lead down into the castle basement.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bhall_6@blcastle",
+    "d": "bbot_stair@blcastle"
+   },
+   "pos": [
+    -6,
+    2,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bwater_cl@blcastle": {
+   "title": "Water Closet",
+   "desc": "The royal water closet looks much the same as any other water closet that one has seen except that the royal seats are covered in a soft padding to provide its user with the utmost comfort, and the room has a small wood stove to provide heat on those chilly mornings.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Nek is standing here using the facilities."
+   ],
+   "items": [],
+   "ex": {
+    "s": "bhall_3@blcastle"
+   },
+   "pos": [
+    -7,
+    0,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "broyal_ch@blcastle": {
+   "title": "Royal Sleeping Chamber",
+   "desc": "In the center of this huge room is a large four poster bed with netting draped around it and royal red curtains over the netting. At the foot of the bed is a large cedar hope chest. The floor is covered in plush carpeting and along one wall is an elegant wash basin and pitcher. A huge fire blazes in the fireplace in front of which are two comfortable looking chairs.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bhall_2@blcastle"
+   },
+   "pos": [
+    -4,
+    1,
+    1
+   ],
+   "region": "Black Keep"
+  },
+  "bguest_ch@blcastle": {
+   "title": "Guest Chambers",
+   "desc": "The room is large with a comfortable looking four poster bed which is enclosed in netting. Two chairs sit on a braided rug in front of a crackling fire.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bhall_2@blcastle"
+   },
+   "pos": [
+    -4,
+    -1,
+    1
+   ],
+   "region": "Black Keep"
+  },
+  "bball_room@blcastle": {
+   "title": "Ball Room",
+   "desc": "The ball room is huge with ceilings that seem to be a mile high, royal red curtains cover the walls of the room and torches hang along the walls providing light for the room. The floors are polished to a shine and at the east end of the hall is a large stage for the royal orchestra.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bhall_4@blcastle"
+   },
+   "pos": [
+    -6,
+    1,
+    1
+   ],
+   "region": "Black Keep"
+  },
+  "bport_room@blcastle": {
+   "title": "Portrait Room",
+   "desc": "The room is fairly large, spaced closely together along the walls are portraits of past kings and queens of the castle.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bhall_4@blcastle"
+   },
+   "pos": [
+    -6,
+    -1,
+    1
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_2@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues west from here, a deep pure white carpet leading the way. A window at the east end of the hall lets in some light during the day and hanging on the walls, the large torches provide light for the people who travel the halls at night. There are doors to the north and south, they look like they may be some sort of sleeping chambers.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A black stallion is pawing the ground."
+   ],
+   "items": [],
+   "ex": {
+    "n": "broyal_ch@blcastle",
+    "s": "bguest_ch@blcastle",
+    "w": "bstair_1@blcastle"
+   },
+   "pos": [
+    -4,
+    0,
+    1
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_3@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues west and east from here, a pure white carpet leading the way. There are doors in all directions except south. Hanging on the walls, the large torches provide light for the people who walk this way.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bwater_cl@blcastle",
+    "e": "bsitting_1@blcastle",
+    "w": "bhall_7@blcastle"
+   },
+   "pos": [
+    -5,
+    -1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_4@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues east from here, a pure white carpet leading the way. A window at the west end of the hall lets in some light during the day and hanging on the walls, the large torches provide light for the people who travel the halls at night. There are doors to the north and south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bball_room@blcastle",
+    "e": "bstair_1@blcastle",
+    "s": "bport_room@blcastle"
+   },
+   "pos": [
+    -6,
+    0,
+    1
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_5@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues west and east from here, a pure white carpet leading the way. There are doors in all directions except north. Hanging on the walls, the large torches provide light for the people who walk this way.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bsitting_2@blcastle",
+    "s": "bwater_cl2@blcastle",
+    "w": "bhall_6@blcastle"
+   },
+   "pos": [
+    -5,
+    1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_6@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues to the east from here, a pure white carpet leading the way. Large torches provide light for the people who walk this way. There is a small door to the south and a flight of stairs to the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bstair_2@blcastle",
+    "e": "bhall_5@blcastle",
+    "s": "bthrone@blcastle"
+   },
+   "pos": [
+    -6,
+    1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_7@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall continues to the east and south from here, a pure white carpet leading the way. Large torches provide light for the people who walk this way. A door leads north to the throne room.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bthrone@blcastle",
+    "e": "bhall_3@blcastle",
+    "s": "bhall_8@blcastle"
+   },
+   "pos": [
+    -6,
+    -1,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bhall_8@blcastle": {
+   "title": "A Servants' Hall",
+   "desc": "The hall continues to the north from here. Large torches provide light for the people who walk this way. A door leads west to the kitchens.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A maid is here cleaning."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bhall_7@blcastle",
+    "w": "bkitchen@blcastle"
+   },
+   "pos": [
+    -6,
+    -2,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bkitchen@blcastle": {
+   "title": "Black Kitchen",
+   "desc": "The kitchen is huge with many workers scurrying about preparing for the next meal. Pots and pans hang from the roof on long hooks and large wooden spoons line the walls. Wood stoves continually burn making the room almost unbearably warm. Large ice closets keep the perishable foods from going bad. One head servant is very obviously in charge of the whole kitchen as she walks around checking everything and barking orders to those around her.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The cook for the black castle is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "bhall_8@blcastle"
+   },
+   "pos": [
+    -7,
+    -2,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bthrone@blcastle": {
+   "title": "The Throne Room",
+   "desc": "Huge thrones take up pride of position in this room, accessible to the rest of the room by going up a few steps, obviously made this way to set their owners a bit above the rest. The chairs are each a royal red with a black raven on the back of each, the crest of the castle. Hanging behind the throne is a thick curtain of the richest red fabric you have ever seen, on each side of the curtain is a huge raven, exquisitely embroidered so that each and every feather is visible. Huge double doors lead out into the grand hall and two smaller doors are hardly noticeable to the north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bhall_6@blcastle",
+    "e": "bgr_hall@blcastle",
+    "s": "bhall_7@blcastle"
+   },
+   "pos": [
+    -6,
+    0,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bgr_hall@blcastle": {
+   "title": "Grand Hall",
+   "desc": "A very large room with many seats. This is the place that the people sit and wait for their audience with the king and queen. Tapestries line the walls and a pure white carpet cushions your step beneath your feet. Huge double doors to the west lead to the throne room while the hall leads back to the east and a grand staircase twirls up to the second floor of the castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bhall_1@blcastle",
+    "w": "bthrone@blcastle",
+    "u": "bstair_1@blcastle"
+   },
+   "pos": [
+    -5,
+    0,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bwater_cl2@blcastle": {
+   "title": "Water Closet",
+   "desc": "The royal water closet looks much the same as any other water closet that one has seen except that the royal seats are covered in a soft padding to provide its user with the utmost comfort, and the room has a small wood stove to provide heat on those chilly mornings.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bhall_5@blcastle"
+   },
+   "pos": [
+    -5,
+    2,
+    0
+   ],
+   "region": "Black Keep"
+  },
+  "bpath_1@blcastle": {
+   "title": "A Path Around The Castle",
+   "desc": "The path, which is composed of crushed black rocks, leads alongside the castle front. Trees provide shade from the scorching daytime sun for those who stroll the path during the day and torches line the path to provide light for nighttime strollers. To the south a large courtyard is visible, the path continues north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpath_2@blcastle",
+    "s": "bcastle_1@blcastle"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_2@blcastle": {
+   "title": "A Path Around The Castle",
+   "desc": "The path curves here, you can follow it south or west and torches line the path providing light for evening strollers. In the corner of the curve someone has planted a small rose garden. The roses are a pure night black with tiny droplets of dew clinging to the silky petals. Weeping willows cover the path, mournfully swaying in the gentle breeze.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bpath_1@blcastle",
+    "w": "bpath_3@blcastle"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_3@blcastle": {
+   "title": "Fountain",
+   "desc": "The path opens up here to a large clearing. In the clearing is a fountain with a statue of a raven. The fountain is very large and has stone seats carved into it. Sitting on these seats you can feel a gentle spray of water as the wind gently lifts it and sprays it through the air. Oddly enough, for the beauty of this place very few people actually come here, maybe because although beautiful in every way, it is filled with a grief so strong one can feel it. You notice a small plaque on one of the stone seats around the fountain.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Carleen is standing here."
+   ],
+   "items": [
+    "A fountain with a large statue is here."
+   ],
+   "ex": {
+    "e": "bpath_2@blcastle"
+   },
+   "pos": [
+    -2,
+    2,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_4@blcastle": {
+   "title": "A Path Around The Castle",
+   "desc": "The path, which is composed of crushed black rocks, leads alongside the castle front. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. To the north a large courtyard is visible, the path continues south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bcastle_1@blcastle",
+    "s": "bpath_5@blcastle"
+   },
+   "pos": [
+    -1,
+    -1,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_5@blcastle": {
+   "title": "A Path Around The Castle",
+   "desc": "The path curves here, you can follow it north or west. Weeping willows cover the path and the mournful swaying of their leaves seems to cry for some lost love. You can follow the path north and west from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Falnoff is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bpath_4@blcastle",
+    "w": "bpath_6@blcastle"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_6@blcastle": {
+   "title": "Royal Gardens",
+   "desc": "The royal gardens are kept up with the utmost pride. A multitude of spectacular flowers shine forth, their spray of colors trying to add some gaiety to the bleak, bleary world of war and destruction. Benches around the gardens provide places for people to sit under the weeping willows that provide a shady respite from the blazing sun. In the middle of the gardens is a small pond, stocked with silver and gold fish that glimmer when the sun hits them in the right way. The path can be followed to the east or on to the stables to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bpath_5@blcastle",
+    "w": "bpath_7@blcastle"
+   },
+   "pos": [
+    -2,
+    -2,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_7@blcastle": {
+   "title": "A Path Around The Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads alongside the side of the castle. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. To the east is a large garden and pond, to the west a stable and the path continues to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bpath_6@blcastle",
+    "s": "bpath_8@blcastle",
+    "w": "bout_stable@blcastle"
+   },
+   "pos": [
+    -3,
+    -2,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_8@blcastle": {
+   "title": "A Path Around The Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads alongside the side of the castle. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. The path leads north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpath_7@blcastle",
+    "s": "bpath_9@blcastle"
+   },
+   "pos": [
+    -3,
+    -3,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bpath_9@blcastle": {
+   "title": "A Path Around The Castle",
+   "desc": "The path, which is composed of crushed white rocks, leads alongside the side of the castle. Trees provide shade from the scorching daytime sun for those who stroll the path and torches line the path to provide light for evening strollers. The path leads off to the north and a square is to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpath_8@blcastle",
+    "s": "bent_square@blcastle"
+   },
+   "pos": [
+    -3,
+    -4,
+    0
+   ],
+   "region": "Black Gardens"
+  },
+  "bent_square@blcastle": {
+   "title": "Path Before The Square",
+   "desc": "Two paths meet here and lead on as one to the square. A large building to the west is the stables with many fine riding animals. To the north a path leads off on a nice quiet walkway and to the east a small square provides the necessities of life to the people who live within the castle walls.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpath_9@blcastle",
+    "e": "bsquare_sw@blcastle",
+    "w": "bout_stable2@blcastle"
+   },
+   "pos": [
+    -3,
+    -5,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bout_stable@blcastle": {
+   "title": "Outside A Stable",
+   "desc": "A huge building to the south is obviously the royal stables. Neighs can be heard as horses talk to each other. Surprisingly the smell here is not as bad as one would expect. You may enter the stables to the south or follow the path back to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bpath_7@blcastle",
+    "s": "bstable_1@blcastle"
+   },
+   "pos": [
+    -5,
+    -2,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bout_stable2@blcastle": {
+   "title": "Castle Yards",
+   "desc": "The royal stables are to the west and a large square that is the center of life in the castle is to the east. On the ground is a huge pile of hay, looking up you see the hay loft above you.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bent_square@blcastle",
+    "w": "bstable_4@blcastle"
+   },
+   "pos": [
+    -4,
+    -5,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstable_1@blcastle": {
+   "title": "Black Castle Stables",
+   "desc": "The stables are clean and well kept. There is none of that 'barnyard' smell one has come to expect from a barn. Bales of hay are stacked neatly along the walls. To the west is a tack room and to the east is the home of the stable boy. Further to the south you can see some stalls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A black mare is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bout_stable@blcastle",
+    "e": "bstable_3@blcastle",
+    "s": "bstable_2@blcastle",
+    "w": "btack_room@blcastle",
+    "u": "bhay_loft@blcastle"
+   },
+   "pos": [
+    -5,
+    -3,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstable_2@blcastle": {
+   "title": "Black Castle Stables",
+   "desc": "The stable continues to the north and south and stall doors can be seen to the east and west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bstable_1@blcastle",
+    "e": "bstall_1@blcastle",
+    "s": "bstable_4@blcastle",
+    "w": "bstall_2@blcastle"
+   },
+   "pos": [
+    -5,
+    -4,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstable_3@blcastle": {
+   "title": "Stable Boy's Home",
+   "desc": "This room is where the stable boy lives. A single bed takes up most of this small room. A small wood heater provides warmth for the cold nights.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bstable_1@blcastle"
+   },
+   "pos": [
+    -4,
+    -3,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstable_4@blcastle": {
+   "title": "Black Castle Stables",
+   "desc": "Bales of hay line the south wall. You see a half door which leads into a stall to the west. You may leave to the north or east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bstable_2@blcastle",
+    "e": "bout_stable2@blcastle",
+    "w": "bstall_3@blcastle"
+   },
+   "pos": [
+    -5,
+    -5,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "btack_room@blcastle": {
+   "title": "Tack Room",
+   "desc": "The tack room has every imaginable type of tack perfectly cleaned and hanging neatly on the wall. Saddles are stacked along one wall, all oiled to a gleaming shine. There is a bench for riders to sit on while they prepare for their ride. One end of the room has every imaginable barding available for the horses that go to battle. The door leads out to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A black mare is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "bstable_1@blcastle"
+   },
+   "pos": [
+    -6,
+    -3,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstall_1@blcastle": {
+   "title": "In A Stall",
+   "desc": "You are standing in a large stall. The floor is covered with clean straw and a water trough. The door to the west is a half door that allows the horse to look out into the stables.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bstable_2@blcastle"
+   },
+   "pos": [
+    -4,
+    -4,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstall_2@blcastle": {
+   "title": "In A Stall",
+   "desc": "You are standing in a large stall. The floor is covered with clean straw and a water trough. The door to the east is a half door that allows the horse to look out into the stables.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bstable_2@blcastle"
+   },
+   "pos": [
+    -6,
+    -4,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstall_3@blcastle": {
+   "title": "In A Stall",
+   "desc": "You are standing in a large stall. The floor is covered with clean straw and a water trough. The door to the east is a half door that allows the horse to look out into the stables.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bstable_4@blcastle"
+   },
+   "pos": [
+    -6,
+    -5,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bhay_loft@blcastle": {
+   "title": "A Hay Loft",
+   "desc": "The hay loft is a large room the size of the entire barn. There is hay piled all over the place and you hear a faint rustling making you think there must be some small creature that has made its home up here. The south end of the hay loft opens up so that the hay can be thrown out to the ground below. Looking down you notice a large pile of hay below you.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "bstable_1@blcastle"
+   },
+   "pos": [
+    -5,
+    -3,
+    1
+   ],
+   "region": "Black Yards"
+  },
+  "bsquare_sw@blcastle": {
+   "title": "Black Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. To the south you see a large building that looks like it may house soldiers. The square continues to the north and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bsquare_nw@blcastle",
+    "e": "bsquare_se@blcastle",
+    "s": "bbunk1@blcastle",
+    "w": "bent_square@blcastle"
+   },
+   "pos": [
+    -2,
+    -5,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bsquare_se@blcastle": {
+   "title": "Black Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. To the south is the castle store house and to the east is another bunk house.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bsquare_ne@blcastle",
+    "e": "bbunk2@blcastle",
+    "s": "bstores@blcastle",
+    "w": "bsquare_sw@blcastle"
+   },
+   "pos": [
+    -1,
+    -5,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bsquare_nw@blcastle": {
+   "title": "Black Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. The blacksmith is to the north and the square continues to the south and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A black stallion is pawing the ground."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bblacksmith@blcastle",
+    "e": "bsquare_ne@blcastle",
+    "s": "bsquare_sw@blcastle"
+   },
+   "pos": [
+    -2,
+    -4,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bsquare_ne@blcastle": {
+   "title": "Black Castle Square",
+   "desc": "The square is very large and has most of the stuff one would need to live within the castle walls. To the north is an armorer shop and a food store is to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A maid is here cleaning."
+   ],
+   "items": [],
+   "ex": {
+    "n": "barmor@blcastle",
+    "e": "bfood@blcastle",
+    "s": "bsquare_se@blcastle",
+    "w": "bsquare_nw@blcastle"
+   },
+   "pos": [
+    -1,
+    -4,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bstores@blcastle": {
+   "title": "Black Stores Room",
+   "desc": "The stores room has everything needed to run the castle from blankets to plates and silverware. The goods here are not for sale to the general population and are only available to the people within the castle walls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Sharno is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bsquare_se@blcastle"
+   },
+   "pos": [
+    -1,
+    -6,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bbunk1@blcastle": {
+   "title": "Bunk House",
+   "desc": "The bunk house is a large room with bunk beds 6 high to the ceiling. Between each set of bunks stand cubbies for those living in this hall to store personal items. In the center of the room is a long table that the residents use to do everything from gambling to just sitting around talking. A large potbellied stove provides heat for the room when they remember to stoke the fire. The square is to the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bsquare_sw@blcastle"
+   },
+   "pos": [
+    -2,
+    -6,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bbunk2@blcastle": {
+   "title": "Bunk House",
+   "desc": "The bunk house is a large room with bunk beds 6 high to the ceiling. Between each set of bunks stand cubbies for those living in this hall to store personal items. In the center of the room is a long table that the residents use to do everything from gambling to just sitting around talking. A large potbellied stove provides heat for the room when they remember to stoke the fire. The square is to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bsquare_se@blcastle"
+   },
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bfood@blcastle": {
+   "title": "Black Food Store",
+   "desc": "This is where the castle food stores are kept. It is exclusively for use by those living within the castle walls. Boxes of non-perishable foods line shelves to the ceiling.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Talne is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "bsquare_ne@blcastle"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "barmor@blcastle": {
+   "title": "Black Armorer",
+   "desc": "The armorer has suits of every kind of armor imaginable ready to be given out at a moment's notice. The shop however is for exclusive use by those from within the castle walls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Nitotemak is here checking over his armor."
+   ],
+   "items": [],
+   "ex": {
+    "s": "bsquare_ne@blcastle"
+   },
+   "pos": [
+    -1,
+    -3,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bblacksmith@blcastle": {
+   "title": "Black Blacksmith",
+   "desc": "The blacksmith shop is kind of sooty due to the hot fires that must be kept burning. Along the building you see a couple of horses tethered, patiently waiting for new horseshoes. The 'ting ting' of hammer hitting hot metal telling you that it is being worked on at this moment. There is all manner of metal objects hanging from the walls and ceiling but most of them you have no idea what they are. A huge anvil sits in the center of the shop next to the fire. You can leave to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bsquare_nw@blcastle"
+   },
+   "pos": [
+    -2,
+    -3,
+    0
+   ],
+   "region": "Black Yards"
+  },
+  "bbot_stair@blcastle": {
+   "title": "Bottom Of The Stairs",
+   "desc": "It is kind of dark and dreary down here. Torches hang on the walls giving off a low light due to the moisture in the air. There is a hall to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bbas_hall1@blcastle",
+    "u": "bstair_2@blcastle"
+   },
+   "pos": [
+    -6,
+    2,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bbas_hall1@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs west to east from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bbot_stair@blcastle",
+    "e": "bbas_hall2@blcastle",
+    "w": "bbas_hall3@blcastle"
+   },
+   "pos": [
+    -6,
+    1,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bbas_hall2@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs west from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bcell_1@blcastle",
+    "e": "bcell_2@blcastle",
+    "w": "bbas_hall1@blcastle"
+   },
+   "pos": [
+    -5,
+    1,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bbas_hall3@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs north and east from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bbas_hall4@blcastle",
+    "e": "bbas_hall1@blcastle",
+    "s": "bcell_3@blcastle",
+    "w": "bcell_4@blcastle"
+   },
+   "pos": [
+    -7,
+    1,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bbas_hall4@blcastle": {
+   "title": "A Hall",
+   "desc": "The hall runs to the south from here. Torches hang on the walls to provide what little light is down here. Listening very closely you hear what sounds like rats or mice running around probably sharing the cells with the prisoners.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bcell_6@blcastle",
+    "e": "bcell_7@blcastle",
+    "s": "bbas_hall3@blcastle",
+    "w": "bcell_5@blcastle"
+   },
+   "pos": [
+    -7,
+    2,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bcell_1@blcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bbas_hall2@blcastle"
+   },
+   "pos": [
+    -5,
+    2,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bcell_2@blcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bbas_hall2@blcastle"
+   },
+   "pos": [
+    -4,
+    1,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bcell_3@blcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Some light filters in from the hall but not much.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bbas_hall3@blcastle"
+   },
+   "pos": [
+    -7,
+    0,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bcell_4@blcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bbas_hall3@blcastle"
+   },
+   "pos": [
+    -8,
+    1,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bcell_5@blcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bbas_hall4@blcastle"
+   },
+   "pos": [
+    -8,
+    2,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bcell_6@blcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bbas_hall4@blcastle"
+   },
+   "pos": [
+    -7,
+    3,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bcell_7@blcastle": {
+   "title": "A Dirty Cell",
+   "desc": "The cell is small and dirty with filthy straw on the floor. The prisoners live in their own feces with the rats and mice. Light filters in from the hall to show scratching some prisoner has made at some time.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bbas_hall4@blcastle"
+   },
+   "pos": [
+    -6,
+    3,
+    -1
+   ],
+   "region": "Black Dungeon"
+  },
+  "bbottom_1@blcastle": {
+   "title": "Bottom Of The Stairs",
+   "desc": "You are standing at the bottom of a flight of stairs. The air down here is old and stale with a definite dampness. You can follow the passage to the north or go up the stairs.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpassage_3@blcastle",
+    "u": "btower_1@blcastle"
+   },
+   "pos": [
+    -3,
+    2,
+    0
+   ],
+   "region": "Black Dungeon"
+  },
+  "bbottom_2@blcastle": {
+   "title": "Bottom Of The Stairs",
+   "desc": "You are standing at the bottom of a flight of stairs. The air down here is old and stale with a definite dampness. You can follow the passage to the south or go up the stairs.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bpassage_5@blcastle",
+    "u": "btower_2@blcastle"
+   },
+   "pos": [
+    -3,
+    7,
+    0
+   ],
+   "region": "Black Dungeon"
+  },
+  "bpassage_1@blcastle": {
+   "title": "A Dark Passage",
+   "desc": "You are in a dark passageway inside the castle wall. The air is stale and seems to just hang there. You hear a rat scurry by and think it may be a good idea to leave quickly.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A black castle guard is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bpassage_4@blcastle",
+    "s": "bpassage_2@blcastle"
+   },
+   "pos": [
+    -3,
+    4,
+    0
+   ],
+   "region": "Black Dungeon"
+  },
+  "bpassage_2@blcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passageway is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpassage_1@blcastle",
+    "s": "bpassage_3@blcastle"
+   },
+   "pos": [
+    -3,
+    3,
+    0
+   ],
+   "region": "Black Dungeon"
+  },
+  "bpassage_3@blcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passageway is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpassage_2@blcastle",
+    "s": "bbottom_1@blcastle"
+   },
+   "pos": [
+    -4,
+    2,
+    0
+   ],
+   "region": "Black Dungeon"
+  },
+  "bpassage_4@blcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passageway is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bpassage_5@blcastle",
+    "s": "bpassage_1@blcastle"
+   },
+   "pos": [
+    -3,
+    5,
+    0
+   ],
+   "region": "Black Dungeon"
+  },
+  "bpassage_5@blcastle": {
+   "title": "A Dark Passage",
+   "desc": "The passageway is dark, dreary and damp. The sounds of some rodents out looking for supper offer little comfort to those who pass by this way. You may continue to the north or south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bbottom_2@blcastle",
+    "s": "bpassage_4@blcastle"
+   },
+   "pos": [
+    -3,
+    6,
+    0
+   ],
+   "region": "Black Dungeon"
+  },
+  "bmoat_7@forest": {
+   "title": "On the bridge.",
+   "desc": "The drawbridge consists of a large wooden platform that can be lowered down to allow people access in and out of the castle. When in the upright position the bridge effectively cuts the castle off from the rest of the world. The bridge spans a large moat that seems to be filled with alligators and other frightening animals.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bcastle_wall@blcastle"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Beyond: The Black Castle",
+   "sign": "The Forest Moats"
+  }
+ }
+}

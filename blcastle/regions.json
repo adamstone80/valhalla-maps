@@ -1,0 +1,30 @@
+{
+ "Black Gatehouse": [
+  "#504858",
+  "The courtyard, gate towers and entrance."
+ ],
+ "Black Walls": [
+  "#3c3448",
+  "Passages inside the walls and the walk on top of them."
+ ],
+ "Black Keep": [
+  "#7a3040",
+  "The royal rooms and halls of the castle."
+ ],
+ "Black Gardens": [
+  "#2a5a3c",
+  "Paths, fountain and gardens around the keep."
+ ],
+ "Black Yards": [
+  "#6a5a40",
+  "The square, stables, bunk houses and shops."
+ ],
+ "Black Dungeon": [
+  "#2c4040",
+  "Cells and dark passages below and inside the walls."
+ ],
+ "Beyond: The Black Castle": [
+  "#8a8a6a",
+  "Next zone: the first room through each exit."
+ ]
+}

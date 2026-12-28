@@ -1,0 +1,34 @@
+{
+ "White Gatehouse": [
+  "#e8e4d8",
+  "The courtyard, gate towers and entrance."
+ ],
+ "White Walls": [
+  "#c8c4b8",
+  "Passages inside the walls and the walk on top of them."
+ ],
+ "White Keep": [
+  "#d8b088",
+  "The royal rooms and halls of the castle."
+ ],
+ "White Gardens": [
+  "#8ac070",
+  "Paths, fountain and gardens around the keep."
+ ],
+ "White Yards": [
+  "#e0c890",
+  "The square, stables, bunk houses and shops."
+ ],
+ "White Dungeon": [
+  "#8a9a8a",
+  "Cells and dark passages below and inside the walls."
+ ],
+ "Beyond: The White Castle": [
+  "#8a8a6a",
+  "Next zone: the first room through each exit."
+ ],
+ "Secret Rooms": [
+  "#c060c0",
+  "Rooms behind hidden exits; the way in is not drawn."
+ ]
+}
