@@ -1,0 +1,1417 @@
+{
+ "title": "Warntz",
+ "rooms": {
+  "warntz_ent@warntz": {
+   "title": "On the bank of the mountain lake",
+   "desc": "A gorgeous mountain lake lies to your south, while northwards the ominous Warntz Forest seems to blot out the sun. The forest is deep and dangerous in appearance, and the lake is calm and peaceful. Such a contrast makes you feel uneasy. You can enter the lake southwards, or enter the forest to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path1@warntz",
+    "s": "path_und@neptune"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Lakeshore & Forest Edge"
+  },
+  "path1@warntz": {
+   "title": "Entrance to the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female owl bear stands here, glaring at you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "path2@warntz",
+    "s": "warntz_ent@warntz"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "path2@warntz": {
+   "title": "Path leading into the Warntz Forest",
+   "desc": "As you progress along this roughshod path, littered with stones and foliage, you notice a decline in the amount of light surrounding you. You had heard fables of the effects this forest had upon the strongest warriors, and begin to wonder if these fables are true. This path continues west and east. And to the north you can enter the western part of the forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for2@warntz",
+    "e": "path3@warntz",
+    "w": "path1@warntz"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "path3@warntz": {
+   "title": "Bend in the path",
+   "desc": "The path takes a sudden turn here, the only directions you can travel are north and west. To the north the forest becomes extremely dangerous in appearance. Every single tree appears to have fought a battle, each is scarred and gnarled with abuse.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path4@warntz",
+    "w": "path2@warntz"
+   },
+   "pos": [
+    2,
+    1,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "for1@warntz": {
+   "title": "Outskirts of Warntz Forest",
+   "desc": "It is ironic that the outskirts of this forest are so deep and dense that they only allow passage to the east and north, all other directions are blocked by thick forest.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An immature owl bear stands here, looking for her mother."
+   ],
+   "items": [],
+   "ex": {
+    "n": "for4@warntz",
+    "e": "for2@warntz"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for2@warntz": {
+   "title": "Outskirts of Warntz Forest",
+   "desc": "The forest is ominously quiet here. No longer can you hear the piercing cries, and tortured screams. You almost feel safe, however the trees around you are scarred and clawed. And the smell of death clouds the air. You can see a path leading off to the south or you may enter the forest to the north and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for5@warntz",
+    "s": "path2@warntz",
+    "w": "for1@warntz"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "path4@warntz": {
+   "title": "Path through the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "An owl bear stands here, staring at you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "path5@warntz",
+    "s": "path3@warntz"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "for3@warntz": {
+   "title": "Outskirts of the Warntz Forest",
+   "desc": "The forest here, despite the fact that this is the so-called outskirts, seems to be as deep, as dark and twice as dense as you have seen. You're surprised you can actually move anywhere. You can see all sorts of animal remains. It dawns on you, that this would be an excellent spot for an ambush. You can squeeze through two trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for6@warntz"
+   },
+   "pos": [
+    3,
+    2,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for4@warntz": {
+   "title": "Inside the Warntz Forest",
+   "desc": "The deeper you go into the forest, the more intimidating the forest becomes. You can hear the cries of the predators of the forest which are very frightening. Near the edge of the forest, although you cannot see anything, you think you hear breathing and you feel eyes boring into your body. You may continue on in all directions except west which is blocked by thick trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An immature owl bear stands here, looking for his mother."
+   ],
+   "items": [],
+   "ex": {
+    "n": "for9@warntz",
+    "e": "for5@warntz",
+    "s": "for1@warntz"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for5@warntz": {
+   "title": "Inside the Warntz Forest",
+   "desc": "The cries of the beasts of this forest have been somewhat subdued, maybe they have moved further away. Far to the south, lies a path however the forest still lies between you and the path. You may follow the path to the south or continue in the forest to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "for2@warntz",
+    "w": "for4@warntz"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "path5@warntz": {
+   "title": "Path leading through the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path6@warntz",
+    "e": "for6@warntz",
+    "s": "path4@warntz"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "for6@warntz": {
+   "title": "Clearing in the Warntz Forest",
+   "desc": "This is not exactly your normal clearing. This 'clearing' is still densely wooded, and quite intimidating. A brook runs north to south through this clearing, and the grass in many places is stomped down. You can continue in all directions except west further into the forest, to the west you exit the forest onto a path.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for11@warntz",
+    "e": "for7@warntz",
+    "s": "for3@warntz",
+    "w": "path5@warntz"
+   },
+   "pos": [
+    3,
+    3,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for7@warntz": {
+   "title": "Dead end in the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "for6@warntz"
+   },
+   "pos": [
+    4,
+    3,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for8@warntz": {
+   "title": "Dead end in the Warntz Forest",
+   "desc": "This happens to be yet another dead end in the ever confusing Warntz Forest. The forest in the directions of west, south, and east is blocked off by the towering trees. The only way you can get out of this portion of the forest is to travel north. A terrible smell wafts from the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for13@warntz"
+   },
+   "pos": [
+    5,
+    3,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for9@warntz": {
+   "title": "Inside the Warntz Forest",
+   "desc": "The cries refuse to cease, they only grow louder and closer. The forest is only darker and darker as you progress through it, in fact you fear that soon you may have to use your light to be able to see. But whether or not you want to see what surrounds you is questionable. To the North, the forest is impassable, to the west the same. You can barely manage to travel east and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "for10@warntz",
+    "s": "for4@warntz"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for10@warntz": {
+   "title": "Inside the Warntz Forest",
+   "desc": "The forest seems to break up here, instead of the towering trees, they are closer to the smaller sized Cypress tree. To the east you can travel on the path. And you can continue in the forest to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path6@warntz",
+    "w": "for9@warntz"
+   },
+   "pos": [
+    1,
+    4,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "path6@warntz": {
+   "title": "A path through the Warntz Forest",
+   "desc": "The path here seems to be well travelled, you can see ashes from old fires, and the ground seems to be level and flat. It would seem that previous adventurers had found that this location was good to set up camp for the night. Many tree stumps are scattered about, and the tree trunks chopped for firewood. For some reason this location feels safe. You can travel north, south on a path, west into the forest, or down into a hole in the ground.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female owl bear stands here, glaring at you."
+   ],
+   "items": [
+    "A scientist's notebook is here, forgotten.",
+    "An immature owl bear stands here."
+   ],
+   "ex": {
+    "n": "path7@warntz",
+    "s": "path5@warntz",
+    "w": "for10@warntz",
+    "d": "store@warntz"
+   },
+   "pos": [
+    2,
+    4,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "store@warntz": {
+   "title": "General Store beneath the Warntz Forest",
+   "desc": "This store is no more than a large burrow. The builder of this store hollowed out a large section of earth and reinforced it with wooden tree trunks, from the nearby forest. The hole above you is fairly small, large enough to grant you access, but not to the beasts. The hole is scarred with claw marks.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Kilnar the multi-purpose shopkeeper stands here."
+   ],
+   "items": [],
+   "ex": {
+    "u": "path6@warntz"
+   },
+   "pos": [
+    2,
+    4,
+    -1
+   ],
+   "region": "The Burrow Store"
+  },
+  "for11@warntz": {
+   "title": "The Warntz Forest",
+   "desc": "The forest seems especially dense here, preventing passage north and west. Despite the threat of danger, you think that this certain location would make a wonderful place for you to enjoy yourself after your adventuring days. It's very secluded and no one would know how to find you. The cries of the beasts are quieter here, and the stench of death seems to have waned.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "for12@warntz",
+    "s": "for6@warntz"
+   },
+   "pos": [
+    3,
+    4,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for12@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "From what you have seen thus far this portion of the forest is the darkest. The air is heavy with humidity. And every shadow you see seems to belong to a lurking beast. You decide it would be best to continue to travel on, travel is possible west and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "for13@warntz",
+    "w": "for11@warntz"
+   },
+   "pos": [
+    4,
+    4,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for13@warntz": {
+   "title": "Bend in the Forest",
+   "desc": "The dense forest prevents one from telling how much further north it continues. Due to the fact that the trees are not quite as thick you can travel to the south and to the west. The forest is foreboding around you, encouraging you to travel quickly.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "for8@warntz",
+    "w": "for12@warntz"
+   },
+   "pos": [
+    5,
+    4,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for14@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "This is what seems to be the middle of the forest. However you cannot be sure, because the forest surrounding you blocks all vision. However you are certain, that travel from here to the outskirts of the forest would be near impossible, and very perilous. You can travel through the forest to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for21@warntz"
+   },
+   "pos": [
+    -1,
+    5,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for15@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "This is seemingly the heart of the forest. The cries continue to fill the air. These cries continue to be frightening and intimidating. The forest is as dense as ever, blocking out almost all sunlight, you have no idea what time it is, or even how long you have been in the forest. The forest allows passage only to the east and north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for22@warntz",
+    "e": "for16@warntz"
+   },
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for16@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "Through the forest to the east you can make out what you believe is a path, however there seems to be no possible way to get there. Perhaps travelling north would help you get to the path, you can also travel to the west, deeper into this horrid forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for23@warntz",
+    "w": "for15@warntz"
+   },
+   "pos": [
+    1,
+    5,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "path7@warntz": {
+   "title": "Path through the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path8@warntz",
+    "e": "for17@warntz",
+    "s": "path6@warntz"
+   },
+   "pos": [
+    2,
+    5,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "for17@warntz": {
+   "title": "The Warntz Forest",
+   "desc": "This happens to be a slightly less dense area of this horrible forest. You can travel in not only one, but two directions; north through the forest, and west back to the path.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "for24@warntz",
+    "w": "path7@warntz"
+   },
+   "pos": [
+    3,
+    5,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for21@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "This forest has no end! The forest has frustrated you beyond belief by its vastness. You yearn to feel the sun shine down, to see the blue sky and the clouds it contains. But you cannot. The canopy above blocks out all but a little of the light, and you cannot see the sky. Your focus returns to your local area, you notice a gnarled old tree standing to the west. This tree stands out from the others. You can travel south and east through the forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A grave digger stands here, looking for corpses."
+   ],
+   "ex": {
+    "e": "for22@warntz",
+    "s": "for14@warntz"
+   },
+   "pos": [
+    -1,
+    6,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for22@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "for15@warntz",
+    "w": "for21@warntz"
+   },
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for23@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "As you progress through this forest, you worry if you'll ever make it out. You have rarely heard of adventurers telling tales of surviving in this forest, maybe if you live, you'll write a book. But it's advisable that you don't worry about that at this moment. You notice that to your east you can return to the path, or venture further south into the forest.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An immature owl bear stands here, looking for her mother."
+   ],
+   "items": [],
+   "ex": {
+    "e": "path8@warntz",
+    "s": "for16@warntz"
+   },
+   "pos": [
+    1,
+    6,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "path8@warntz": {
+   "title": "Path through the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female owl bear stands here, defending her young."
+   ],
+   "items": [],
+   "ex": {
+    "n": "path9@warntz",
+    "s": "path7@warntz",
+    "w": "for23@warntz"
+   },
+   "pos": [
+    2,
+    6,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "for24@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female owl bear stands here, glaring at you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "for25@warntz",
+    "s": "for17@warntz"
+   },
+   "pos": [
+    3,
+    6,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for25@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "The forest continues to surround you, and block your view of the rest of the land. Your trip has begun to take its toll on your body, your nerves are frazzled, and what you really need is a big bottle of Tubrog and a nice long sleep. You can venture east or west through the forest, or north onto a path.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path11@warntz",
+    "e": "for26@warntz",
+    "w": "for24@warntz"
+   },
+   "pos": [
+    4,
+    6,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for26@warntz": {
+   "title": "Deep in the Warntz Forest",
+   "desc": "The forest continues, for how long you cannot tell. Looking up you see that the entire sun is blocked out by the canopy above you. The dense forest all around prevents any light from reaching the ground, which also explains why this location has no foliage or underbrush. You begin to wonder if rain even reaches the ground, for it is dry and dusty here. You can venture in only one direction, west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "for25@warntz"
+   },
+   "pos": [
+    5,
+    6,
+    0
+   ],
+   "region": "Warntz Forest"
+  },
+  "for28@warntz": {
+   "title": "Outskirts of Warntz Forest",
+   "desc": "Here it is, you have finally made it! The forest slowly wanes to just shrubs and small trees here. The ground has gotten especially rocky here, and you continue to lose your footing. The north and west passage is blocked by steep hills, you can continue through the edge of the forest to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "for29@warntz"
+   },
+   "pos": [
+    -2,
+    7,
+    0
+   ],
+   "region": "Lakeshore & Forest Edge"
+  },
+  "for29@warntz": {
+   "title": "Outskirts of Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "hill2@warntz",
+    "e": "for30@warntz",
+    "w": "for28@warntz"
+   },
+   "pos": [
+    -1,
+    7,
+    0
+   ],
+   "region": "Lakeshore & Forest Edge"
+  },
+  "for30@warntz": {
+   "title": "Outskirts of the Warntz Forest",
+   "desc": "The forest here has declined to just sparse shrubbery, it looks more like a field than a forest. You feel relieved, and safe to have finally exited the forest. To your north lies a series of steep hills, too steep for you to travel north here. You can move through the edge of the forest in the directions of east and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "for31@warntz",
+    "w": "for29@warntz"
+   },
+   "pos": [
+    0,
+    7,
+    0
+   ],
+   "region": "Lakeshore & Forest Edge"
+  },
+  "for31@warntz": {
+   "title": "End of the Warntz Forest",
+   "desc": "There no longer are dark ominous trees towering over you. No longer can you hear the cries of the forest, and no longer do you feel like you are being followed. The forest now is just sparse shrubbery, scattered with few trees. To your north are steep hills, beyond that mountains shoot straight up into the heavens. You can travel north into the hills, west back into the forest, or east onto a foot path.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "hill4@warntz",
+    "e": "path9@warntz",
+    "w": "for30@warntz"
+   },
+   "pos": [
+    1,
+    7,
+    0
+   ],
+   "region": "Lakeshore & Forest Edge"
+  },
+  "path9@warntz": {
+   "title": "A path outside the Warntz Forest",
+   "desc": "At the edge of the Warntz Forest, no longer can you hear the cries of the forest's beasts, and no longer do you live in fear with each step you take. As you pause and take a moment to survey your surroundings, you notice hills to the north. And beyond that mountains which seem to reach so high, that they tickle the gods' feet! You can enter the forest to the west or continue on this path either south or east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path10@warntz",
+    "s": "path8@warntz",
+    "w": "for31@warntz"
+   },
+   "pos": [
+    2,
+    7,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "path10@warntz": {
+   "title": "A path outside the Warntz Forest",
+   "desc": "The path seems to grow rockier as you travel. You glance at the forest and shudder, realizing that you will probably have to travel through that forest. You notice that this path continues east and west. The Zendar hills lie to your north, but you cannot travel that way, for the hills are too steep.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An immature owl bear stands here, looking for his mother.",
+    "A female owl bear stands here, defending her young."
+   ],
+   "items": [],
+   "ex": {
+    "e": "path11@warntz",
+    "w": "path9@warntz"
+   },
+   "pos": [
+    3,
+    7,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "path11@warntz": {
+   "title": "A path outside the Warntz Forest",
+   "desc": "The path seems to grow rockier as you travel. You glance at the forest and shudder realizing that you will probably have to travel through that forest. You notice that this path continues east and west. The Zendar hills lie to your north, but you cannot travel that way, for the hills are too steep. You can enter the forest to the south. There are footprints scattered about on the path around you.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female owl bear stands here, defending her young."
+   ],
+   "items": [],
+   "ex": {
+    "e": "path12@warntz",
+    "s": "for25@warntz",
+    "w": "path10@warntz"
+   },
+   "pos": [
+    4,
+    7,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "path12@warntz": {
+   "title": "A path outside the Warntz Forest",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female owl bear stands here, defending her young."
+   ],
+   "items": [],
+   "ex": {
+    "e": "path13@warntz",
+    "w": "path11@warntz"
+   },
+   "pos": [
+    5,
+    7,
+    0
+   ],
+   "region": "Forest Path"
+  },
+  "path13@warntz": {
+   "title": "Entrance to the Zendar Hills",
+   "desc": "Here the path abruptly turns north, and you find that instead of having the forest surrounding you, that now what surrounds you are these massive hills. You can travel north, further into the hills, or west back along the path.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path14@warntz",
+    "w": "path12@warntz"
+   },
+   "pos": [
+    6,
+    7,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "hill1@warntz": {
+   "title": "Zendar Hills",
+   "desc": "After a large amount of climbing you have reached the ridge of the Zendar Hills, the ridge is rocky, but manageable, to your north lies the path, however you cannot travel north, for the hills are too steep. The forest is south from here, but you cannot travel there for the hill is too steep. To your west the hill quickly grows into a mountain, and blocks passage to the west, you can continue to travel to the east, along the ridge.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Walker, the crafty old man is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "hill2@warntz"
+   },
+   "pos": [
+    -2,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "hill2@warntz": {
+   "title": "Zendar Hills",
+   "desc": "Upon reaching the ridge of this hill, you notice that this portion of the Zendar Hills is a little lower in elevation, and is not quite as steep as the hills surrounding it. The hills are barren of life, you haven't really seen much of anything other than rocks and moss. You can continue to travel this ridge either east or west. Or enter the forest to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "hill3@warntz",
+    "s": "for29@warntz",
+    "w": "hill1@warntz"
+   },
+   "pos": [
+    -1,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "hill3@warntz": {
+   "title": "Zendar Hills",
+   "desc": "You travel to the top of this hill, atop its ridge when you glance to the south, the Warntz Forest covers as far as your eye can see, to your north are the Tarceanian Mountains, and they reach into the sky as far as the eye can see. As you glance east and west you realize you can travel along this ridge only to the west, or you can travel north, onto a path.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Larry, the crafty old man is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "path21@warntz",
+    "w": "hill2@warntz"
+   },
+   "pos": [
+    0,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "hill4@warntz": {
+   "title": "Zendar Hills",
+   "desc": "After much work to reach this point, you find that the hills around you prevent travelling north and west, however you can exit to the south, back into the forest. Or east along the ridge. These hills are barren of life, the only life you can see is moss growing on rocks.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "hill5@warntz",
+    "s": "for31@warntz"
+   },
+   "pos": [
+    1,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "hill5@warntz": {
+   "title": "Zendar Hills",
+   "desc": "These hills are barren of life indeed, even the moss you had seen earlier has become rare. Rocks abound, and boulders make travel long and tedious. You often worry that a boulder will give way and cause you to slip to your death. Passage is impossible north and south, because the hill is far too steep. You can continue east and west along the ridge.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A swirling storm cloud is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "hill6@warntz",
+    "w": "hill4@warntz"
+   },
+   "pos": [
+    2,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "hill6@warntz": {
+   "title": "Zendar Hills",
+   "desc": "The farther you travel east, the more barren these hills begin to get. You have a hard time spotting even the smallest amount of moss. You begin to wonder if these hills are cursed, which is the only reasonable explanation you can come up with. You can continue along the ridge either west or east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x3] A swirling storm cloud is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "hill7@warntz",
+    "w": "hill5@warntz"
+   },
+   "pos": [
+    3,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "hill7@warntz": {
+   "title": "Plateau in the Zendar Hills",
+   "desc": "Oddly enough the Zendar Hills just flattened out, the lack of life from the hills seems to end here. The plateau is teeming with life. It's very green and it even seems warmer here. As you look around, hills surround you on every side but the east and west, preventing passage in other directions. However to the east is a large white building. And you can travel the ridge to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "justice@warntz",
+    "w": "hill6@warntz"
+   },
+   "pos": [
+    4,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "justice@warntz": {
+   "title": "The High Court of Tyr",
+   "desc": "Upon entering this sacred hall, gigantic pillars reach into the sky supporting the massive roof above you. Looking at the walls thousands of pages of law code have been carefully etched into the wall, and decorated with gold plating.",
+   "flags": "no-summon sacred no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "hill7@warntz"
+   },
+   "pos": [
+    5,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path14@warntz": {
+   "title": "A path through the Zendar Hills",
+   "desc": "You have progressed deep into the Zendar hills, the Zendar hills surround you on the west, and east, the path continues north and south. To the west you can see what seems to be a building, but you cannot travel to it, perhaps you can find a way around the hill to get to the building.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "n": "path15@warntz",
+    "s": "path13@warntz"
+   },
+   "pos": [
+    6,
+    8,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path23@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "The path bends here to the north and to the east. The path north seems to skirt around the edges of the towering Tarceanian mountains. To the east the path separates the mountains and the hills.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path24@warntz",
+    "e": "path22@warntz"
+   },
+   "pos": [
+    -2,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path22@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "The Tarceanian Mountains tower above you to the north, and prevent you from travelling in that direction. Lying to your south are the not nearly as impressive, Zendar hills. But they are equally impassable. You can travel east and west along this path.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "e": "path21@warntz",
+    "w": "path23@warntz"
+   },
+   "pos": [
+    -1,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path21@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "To your north the impressive Tarceanian Mountains tower above you. These mountains cast a shadow across the path. To the south you see the Zendar Hills, a path crawls up the hills to the south. The path also continues west and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path20@warntz",
+    "s": "hill3@warntz",
+    "w": "path22@warntz"
+   },
+   "pos": [
+    0,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path20@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "To the North you see the majestic Tarceanian Mountains, they cast a shadow all the way across the path. The Zendar Hills lie to the south, dwarfed by the Tarceanian Mountains. Travelling north or south is prevented by the mountains and hills, you can only travel east and west along the path.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path19@warntz",
+    "w": "path21@warntz"
+   },
+   "pos": [
+    1,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path19@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "The path runs through a valley, separating the Tarceanian Mountains, and the Zendar hills. The mountains and the hills prevent you from travelling north or south. But you can travel along the path east or west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path18@warntz",
+    "w": "path20@warntz"
+   },
+   "pos": [
+    2,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path18@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "The Tarceanian Mountains shoot straight into the sky to your north. The mountains reach so high, that they seem to touch the gods. The mountains are not as impressive and steep to the north allowing travel in that direction. You can also travel east and west on this path. The Zendar hills prevent travel to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mtn5@warntz",
+    "e": "path17@warntz",
+    "w": "path19@warntz"
+   },
+   "pos": [
+    3,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path17@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "The impressive Tarceanian Mountains lie north of your current position. They stand so high that the shadow they cast keeps this path perpetually dark. You feel fortunate to have your light. The Zendar hills lie to your south. Passage north and south is prevented, and this path continues east and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path16@warntz",
+    "w": "path18@warntz"
+   },
+   "pos": [
+    4,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path16@warntz": {
+   "title": "Path through the Zendar Hills",
+   "desc": "The Zendar Hills to the south are dwarfed by the magnificent Tarceanian Mountains. The path continues east and west but you find you cannot travel north or south because of the hills.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path15@warntz",
+    "w": "path17@warntz"
+   },
+   "pos": [
+    5,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path15@warntz": {
+   "title": "Bend in the path",
+   "desc": "The path continues south and west through the Zendar Hills. The Tarceanian mountains tower to your north and east preventing travel in those directions.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "s": "path14@warntz",
+    "w": "path16@warntz"
+   },
+   "pos": [
+    6,
+    9,
+    0
+   ],
+   "region": "Zendar Hills"
+  },
+  "path24@warntz": {
+   "title": "A path through the Tarceanian Mountains",
+   "desc": "The path is blocked to the north by the towering Tarceanian Mountains. Far to the south, beyond the Zendar Hills, you can see the vast expanses of the Warntz Forest. You can travel on this path either north and south or you can enter the mountains to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path25@warntz",
+    "e": "mtn1@warntz",
+    "s": "path23@warntz"
+   },
+   "pos": [
+    -2,
+    10,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn1@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "The Tarceanian Mountains reach into the depths of the sky. The air is considerably thinner in the mountains, making it difficult to breathe. Combined with the rocky terrain, travelling here is quite difficult. You can follow a path to the west or to the north and east you can go deeper into the mountains.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A male griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "n": "mtn6@warntz",
+    "e": "mtn2@warntz",
+    "w": "path24@warntz"
+   },
+   "pos": [
+    -1,
+    10,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn2@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "You have reached a peak in these glorious mountains. Looking down you realize that you cannot see the hills, nor the forest. The altitude is so high here, that you are above the clouds. You can travel east and west through the mountains, and the hills are too steep to travel south and north.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A male griffon is perched here on the mountain.",
+    "A female griffon is perched here on the mountain.",
+    "A forest thief stands here, looking over your possessions."
+   ],
+   "items": [],
+   "ex": {
+    "e": "mtn3@warntz",
+    "w": "mtn1@warntz"
+   },
+   "pos": [
+    0,
+    10,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn3@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "Progressing down from the eastern peak, you have entered a dead end in the mountains. To the north south and east passage is blocked by the towering Tarceanian Mountains. You can only return west where you came from.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "mtn2@warntz"
+   },
+   "pos": [
+    1,
+    10,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn4@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "The mountains surround you in all 4 directions, making you appear rather insignificant. The mountains are impassable west and south, however you can travel to the north and east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A male griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "n": "mtn9@warntz",
+    "e": "mtn5@warntz"
+   },
+   "pos": [
+    2,
+    10,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn5@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "The mountains here tower above you. You can travel south onto a path or west into the mountains. Travel is impossible to the north and to the east due to the fact that mountains are far too steep.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "path18@warntz",
+    "w": "mtn4@warntz"
+   },
+   "pos": [
+    3,
+    10,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "path25@warntz": {
+   "title": "A path through the Tarceanian Mountains",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path26@warntz",
+    "s": "path24@warntz"
+   },
+   "pos": [
+    -2,
+    11,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn6@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mtn10@warntz",
+    "s": "mtn1@warntz"
+   },
+   "pos": [
+    -1,
+    11,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn7@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "You enter what appears to be a valley within the mountains. Mountains tower above you in all directions. You can travel through the mountains to the north and to the east. Travel is impossible south and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "n": "mtn11@warntz",
+    "e": "mtn8@warntz"
+   },
+   "pos": [
+    0,
+    11,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn8@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "The valley continues from the west and east, you can continue in this valley east and west. But you cannot travel north or south, due to the fact that each direction is blocked by towering sheer cliffs.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A male griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "e": "mtn9@warntz",
+    "w": "mtn7@warntz"
+   },
+   "pos": [
+    1,
+    11,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn9@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "Right here, the valley bends suddenly. You can continue through the valley to the west, or to the south. Travel north and east is blocked off by the mountains. The rocks around you are scarred and pitted.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "mtn4@warntz",
+    "w": "mtn8@warntz"
+   },
+   "pos": [
+    2,
+    11,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "path26@warntz": {
+   "title": "A path through the Tarceanian Mountains",
+   "desc": "The path here continues north and south, travel to the east and west is impossible, due to the steep Tarceanian Mountains.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path27@warntz",
+    "s": "path25@warntz"
+   },
+   "pos": [
+    -2,
+    12,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn10@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "The ridge you are on runs north and south and you can travel along it. You find it much too steep to even consider traveling to the east and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mtn13@warntz",
+    "s": "mtn6@warntz"
+   },
+   "pos": [
+    -1,
+    12,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn11@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "You are high on a peak among the Tarceanian Mountains. To the south you can travel down into the valley. You can also travel east to another peak. The western and northern directions are impassable due to the fact that the mountains are far too steep to travel there.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "mtn12@warntz",
+    "s": "mtn7@warntz"
+   },
+   "pos": [
+    0,
+    12,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn12@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "You have reached the highest peak of the Tarceanian Mountains. You can see in all directions around you, for miles on end. You can only travel back west. All other directions are certain death, because the mountain is far too steep.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "mtn11@warntz"
+   },
+   "pos": [
+    1,
+    12,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "path27@warntz": {
+   "title": "End of the Tarceanian Mountains",
+   "desc": "Here at the Northern end of the Tarceanian mountains, the mountains begin to dwindle. Towering cliffs and rocks are replaced with smaller hills and rounded peaks. You can continue on this path to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "path26@warntz"
+   },
+   "pos": [
+    -2,
+    13,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn13@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A female griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "e": "mtn14@warntz",
+    "s": "mtn10@warntz"
+   },
+   "pos": [
+    -1,
+    13,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "mtn14@warntz": {
+   "title": "Tarceanian Mountains",
+   "desc": "You have reached a valley and a dead-end in the mountains. The mountains are far too steep to the north, east and south to be able to travel on. Your only choice for an exit is to the west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A male griffon is perched here on the mountain."
+   ],
+   "items": [],
+   "ex": {
+    "w": "mtn13@warntz"
+   },
+   "pos": [
+    0,
+    13,
+    0
+   ],
+   "region": "Tarceanian Mountains"
+  },
+  "path_und@neptune": {
+   "title": "A Path Leading into the Lake",
+   "desc": "You follow a small path, and upon arriving at the lake's edge see that it leads straight into the water. The shore of the lake is covered with pebbles. Exits lead south into the lake, and north to the path.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Markus stands here guarding the icy depths."
+   ],
+   "items": [],
+   "ex": {
+    "n": "warntz_ent@warntz"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Beyond: Warntz",
+   "sign": "Neptune"
+  }
+ }
+}

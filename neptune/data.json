@@ -1,0 +1,1846 @@
+{
+ "title": "Neptune",
+ "rooms": {
+  "path_und@neptune": {
+   "title": "A Path Leading into the Lake",
+   "desc": "You follow a small path, and upon arriving at the lake's edge see that it leads straight into the water. The shore of the lake is covered with pebbles. Exits lead south into the lake, and north to the path.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Markus stands here guarding the icy depths."
+   ],
+   "items": [],
+   "ex": {
+    "n": "warntz_ent@warntz",
+    "e": "room_1@faerie",
+    "s": "ent_und@neptune"
+   },
+   "pos": [
+    0,
+    0,
+    3
+   ],
+   "region": "The Lake Shore"
+  },
+  "ent_und@neptune": {
+   "title": "Entering the Lake",
+   "desc": "As you go into the icy water, you get a chill down your spine. You fear that you will never come back from this place. You are walking on sandy ground, and the way deeper into the lake is obscured by darkness. The water comes up to your neck here. The path back out of this lake lies to the north.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path_und@neptune",
+    "w": "river_3@outxiyang",
+    "d": "lake_8@neptune"
+   },
+   "pos": [
+    0,
+    -1,
+    3
+   ],
+   "region": "The Lake Shore"
+  },
+  "lake_1@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You go deeper into the lake, and you can only see darkness around you. The surface is right above you, but you can barely see your feet and some small fish darting around. Sandy banks block the way to the north and west. You can go east, south, up or down from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brave merman patrols the lake."
+   ],
+   "items": [],
+   "ex": {
+    "e": "lake_2@neptune",
+    "s": "lake_4@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_1@neptune"
+   },
+   "pos": [
+    -1,
+    0,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_2@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You swim into the northern part of the lake, and you can see a school of fish swimming around you. The darkness surrounds you here as it does throughout the lake. You can go in all directions except north, which is blocked by a huge black rock wall.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A homarid worker is here gathering food.",
+    "An innocent looking mermaid swims about.",
+    "A cunning mermaid patrols the lake."
+   ],
+   "items": [],
+   "ex": {
+    "e": "lake_3@neptune",
+    "s": "lake_5@neptune",
+    "w": "lake_1@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_2@neptune"
+   },
+   "pos": [
+    0,
+    0,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_3@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You swim into the northeast corner of the lake, and you can see darkness around you. You can make out some aquatic plant life, and small fish darting around. You can go west, south, up or down from here. Up is the exit from this icy grave.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "lake_6@neptune",
+    "w": "lake_2@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_3@neptune"
+   },
+   "pos": [
+    1,
+    0,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_4@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You seem lost in endless darkness somewhere near the center of the lake. You can make out some aquatic plant life below you, and small fish darting around. You can go in all directions except west, which is blocked by a large sand bank. Up is the exit from this icy grave.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "lake_1@neptune",
+    "e": "lake_5@neptune",
+    "s": "lake_7@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_4@neptune"
+   },
+   "pos": [
+    -1,
+    -1,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_5@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You swim into the center of the lake, and you can only see darkness and a few small fish darting around. You can go in all directions from here. Up is the exit from this icy grave.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "lake_2@neptune",
+    "e": "lake_6@neptune",
+    "s": "lake_8@neptune",
+    "w": "lake_4@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_5@neptune"
+   },
+   "pos": [
+    0,
+    -1,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_6@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You go into the east side of the lake, and you remain surrounded by darkness. You can make out some aquatic plant life below you, and small fish darting around. The feeling that something is watching you will not leave you. You can go in all directions except east from here. Up is the exit from this icy grave.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "lake_3@neptune",
+    "s": "lake_9@neptune",
+    "w": "lake_5@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_6@neptune"
+   },
+   "pos": [
+    1,
+    -1,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_7@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You go deeper into the lake, and you remain in silent darkness. You can barely see your feet, but you can make out some aquatic plant life below you, and some small fish darting around. You can go north and east from here. Up is the exit from this icy grave. To the west and south is a large sand bank blocking your travel.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] An innocent looking mermaid swims about.",
+    "[x3] A homarid worker is here gathering food."
+   ],
+   "items": [],
+   "ex": {
+    "n": "lake_4@neptune",
+    "e": "lake_8@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_7@neptune"
+   },
+   "pos": [
+    -1,
+    -2,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_8@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You go deeper into the lake, and you are surrounded by darkness. To the south you see a dark cave. You can go in all directions from here. Up is the exit from this icy grave.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A homarid worker is here gathering food.",
+    "An innocent looking mermaid swims about.",
+    "A cunning mermaid patrols the lake."
+   ],
+   "items": [
+    "The rotting corpse of a homarid warrior is lying here."
+   ],
+   "ex": {
+    "n": "lake_5@neptune",
+    "e": "lake_9@neptune",
+    "s": "cave_enter@neptune",
+    "w": "lake_7@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_8@neptune"
+   },
+   "pos": [
+    0,
+    -2,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "lake_9@neptune": {
+   "title": "Below the Surface of the Lake",
+   "desc": "You go to the southeast corner of the lake, and the unnatural darkness seems to close in on you. You can barely see your feet, but you can make out some aquatic plant life, and small fish darting around. You can go west and north from here. Up is the exit from this icy grave.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A homarid worker is here gathering food."
+   ],
+   "items": [],
+   "ex": {
+    "n": "lake_6@neptune",
+    "w": "lake_8@neptune",
+    "u": "ent_und@neptune",
+    "d": "lake2_9@neptune"
+   },
+   "pos": [
+    1,
+    -2,
+    2
+   ],
+   "region": "Below the Surface"
+  },
+  "cave_enter@neptune": {
+   "title": "Inside an Underwater Cave",
+   "desc": "You are almost blinded by the complete darkness in this cave, but you can still see a glimpse of light coming from above. The lack of fish in this cave strikes you as odd. The cave slopes down to the south. North is out of this cave.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "[x2] The decaying corpse of a homarid warrior is lying here."
+   ],
+   "ex": {
+    "n": "lake_8@neptune",
+    "s": "cave_1@neptune"
+   },
+   "pos": [
+    0,
+    -3,
+    2
+   ],
+   "region": "Underwater Caves"
+  },
+  "cave_1@neptune": {
+   "title": "An Underwater Cave",
+   "desc": "You are almost blinded by the complete darkness in this cave, but you can still see a glimpse of light coming from the entrance. Scattered about the cave are bones and rusted pieces of armor. The cave slopes down to the south. North is the entrance to the cave.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "cave_enter@neptune",
+    "s": "cave_2@neptune"
+   },
+   "pos": [
+    0,
+    -4,
+    2
+   ],
+   "region": "Underwater Caves"
+  },
+  "cave_2@neptune": {
+   "title": "A Hideous Lair",
+   "desc": "You can see reflections of your light on rusty armor and bones scattered about. You have to reach out to find the walls.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x3] A homarid warrior is patrolling here.",
+    "This giant crab doesn't look happy at your intrusion."
+   ],
+   "items": [
+    "The corpse of a merman warrior is lying here.",
+    "The corpse of a homarid warrior is lying here.",
+    "[x2] The smelly corpse of a homarid warrior is lying here."
+   ],
+   "ex": {
+    "n": "cave_1@neptune",
+    "s": "cave_3@neptune"
+   },
+   "pos": [
+    0,
+    -5,
+    2
+   ],
+   "region": "Underwater Caves"
+  },
+  "cave_nest@neptune": {
+   "title": "A Nest",
+   "desc": "This smaller room within the cave is coated with empty shells. This appears to be some sort of nest.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    9,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "cave_3@neptune": {
+   "title": "Deep within the Cave",
+   "desc": "The cave opens up into a huge room here. You are astounded by the vastness of this cave. Above you is an air pocket. Other exits lead north and south deeper into the cave.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x10] A homarid warrior is patrolling here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "cave_2@neptune",
+    "s": "cave_4@neptune",
+    "u": "cave_air@neptune"
+   },
+   "pos": [
+    0,
+    -6,
+    2
+   ],
+   "region": "Underwater Caves"
+  },
+  "cave_air@neptune": {
+   "title": "A Pool in the Cave",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A homarid warrior is patrolling here.",
+    "A homarid worker is here gathering food.",
+    "An air elemental hovers here."
+   ],
+   "items": [],
+   "ex": {
+    "d": "cave_3@neptune"
+   },
+   "pos": [
+    0,
+    -6,
+    3
+   ],
+   "region": "Underwater Caves"
+  },
+  "cave_4@neptune": {
+   "title": "An Intersection in the Cave",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x8] A homarid warrior is patrolling here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "cave_3@neptune",
+    "e": "cave_6@neptune",
+    "w": "cave_5@neptune"
+   },
+   "pos": [
+    0,
+    -7,
+    2
+   ],
+   "region": "Underwater Caves"
+  },
+  "cave_5@neptune": {
+   "title": "A Branch of the Cave",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "cave_4@neptune"
+   },
+   "pos": [
+    -1,
+    -7,
+    2
+   ],
+   "region": "Underwater Caves"
+  },
+  "cave_6@neptune": {
+   "title": "The Source",
+   "desc": "You are amazed as you walk into this room. The walls are lined with some kind of crystals, glowing and amplifying the light, which is coming from an orb embedded in the wall. You wonder how it got here and who created it...",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "cave_4@neptune"
+   },
+   "pos": [
+    1,
+    -7,
+    2
+   ],
+   "region": "Underwater Caves"
+  },
+  "lake2_1@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "You are swimming near the bottom of the lake. The water here is a dark shade of red, and very little light reaches here from the surface. Some aquatic plants are growing on the mucky ground below you. To the west and north a large rock wall blocks your way. You can go east, south, or up from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "lake2_2@neptune",
+    "s": "lake2_4@neptune",
+    "u": "lake_1@neptune"
+   },
+   "pos": [
+    -1,
+    0,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_2@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "You go deeper into the lake, and you can only see darkness around you. You can barely see your feet, but you can make out some aquatic plant life growing below you. Treacherous rocks block the northern side of the lake. You can go in all directions except north and down from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "lake2_3@neptune",
+    "s": "lake2_5@neptune",
+    "w": "lake2_1@neptune",
+    "u": "lake_2@neptune"
+   },
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_3@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "You go deeper into the lake, and you can only see darkness around you. You can barely see your feet, but you can make out some aquatic plant life growing from the mucky ground. To the north is a large rock wall, and to the east is a steep sandy bank. You can go west, south, or up from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "lake2_6@neptune",
+    "w": "lake2_2@neptune",
+    "u": "lake_3@neptune"
+   },
+   "pos": [
+    1,
+    0,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_4@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "You go deeper into the lake, and you can only see darkness around you. You can barely see your feet, but you can make out some aquatic plant life, and small fish darting around. To the west is a large formation of coral. You can go in all directions except west and down from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A homarid worker is here gathering food.",
+    "A merman is here going about his own business.",
+    "A brave merman patrols the lake.",
+    "[x2] A lightning fast shark swims about looking for some food."
+   ],
+   "items": [],
+   "ex": {
+    "n": "lake2_1@neptune",
+    "e": "lake2_5@neptune",
+    "s": "lake2_7@neptune",
+    "u": "lake_4@neptune"
+   },
+   "pos": [
+    -1,
+    -1,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_5@neptune": {
+   "title": "Entrance to Terantis",
+   "desc": "You go deeper into the lake, and you sense danger here. The water here is particularly dark and bloody. A massive crack in the rock leads down into Terantis.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "lake2_2@neptune",
+    "e": "lake2_6@neptune",
+    "s": "lake2_8@neptune",
+    "w": "lake2_4@neptune",
+    "u": "lake_5@neptune",
+    "d": "merfolk_enter@neptune"
+   },
+   "pos": [
+    0,
+    -1,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_6@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A homarid worker is here gathering food.",
+    "A merman is here going about his own business.",
+    "A brave merman patrols the lake.",
+    "[x2] A lightning fast shark swims about looking for some food."
+   ],
+   "items": [],
+   "ex": {
+    "n": "lake2_3@neptune",
+    "s": "lake2_9@neptune",
+    "w": "lake2_5@neptune",
+    "u": "lake_6@neptune"
+   },
+   "pos": [
+    1,
+    -1,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_7@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "You go deeper into the lake, and you can only see darkness around you. You can barely see your feet, but you can make out some aquatic plant life, and small fish darting around. You can go north, up, and east from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "lake2_4@neptune",
+    "e": "lake2_8@neptune",
+    "u": "lake_7@neptune"
+   },
+   "pos": [
+    -1,
+    -2,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_8@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "You go deeper into the lake, and you can only see darkness around you. You can barely see your feet, but you can make out some aquatic plant life, and small fish darting around. You can go in all directions except south and down from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "lake2_5@neptune",
+    "e": "lake2_9@neptune",
+    "w": "lake2_7@neptune",
+    "u": "lake_8@neptune"
+   },
+   "pos": [
+    0,
+    -2,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "lake2_9@neptune": {
+   "title": "Deep Under the Lake",
+   "desc": "You go deeper into the lake, and you can only see darkness around you. You can barely see your feet, but you can make out some aquatic plant life, and small fish darting around. You can go west, north, and up from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "lake2_6@neptune",
+    "w": "lake2_8@neptune",
+    "u": "lake_9@neptune"
+   },
+   "pos": [
+    1,
+    -2,
+    1
+   ],
+   "region": "The Lake Depths"
+  },
+  "merfolk_enter@neptune": {
+   "title": "Terantis Square",
+   "desc": "This place is well lit by glowing pyramids along the road. To the north is the majestic castle. Streets lead west, east and south. Merfolk swim by gracefully, giving you strange glances as they do so. You see a large rock with writing chiseled into it.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "castle_ent@neptune",
+    "e": "road_1@neptune",
+    "s": "guard_hall@neptune",
+    "w": "roadw_1@neptune",
+    "u": "lake2_5@neptune"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "roadw_1@neptune": {
+   "title": "A Road",
+   "desc": "A nice peaceful road lit by small glowing stones along the sides of the road. There are houses to the north and south. To the east is Terantis Square, and the road to the mines continues to the west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A homarid worker is here gathering food."
+   ],
+   "items": [],
+   "ex": {
+    "n": "house_1@neptune",
+    "e": "merfolk_enter@neptune",
+    "s": "house_2@neptune",
+    "w": "roadw_2@neptune"
+   },
+   "pos": [
+    -1,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "house_1@neptune": {
+   "title": "Inside a House",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "roadw_1@neptune"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "house_2@neptune": {
+   "title": "Inside a House",
+   "desc": "This house is decorated with several spears from previous generations, perhaps as a land-dweller would hang a portrait of an honored ancestor on a wall. There are several sponge beds, and some coral formations growing here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "roadw_1@neptune"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "roadw_2@neptune": {
+   "title": "A Road",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "house_3@neptune",
+    "e": "roadw_1@neptune",
+    "w": "roadw_3@neptune"
+   },
+   "pos": [
+    -2,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "house_3@neptune": {
+   "title": "Inside a House",
+   "desc": "A small, sparse room with several sponge beds on the floor, and a large glowing stone built into the ceiling of the room. The only exit is back south to the road.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "roadw_2@neptune"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "roadw_3@neptune": {
+   "title": "A Road",
+   "desc": "The walls of stone on each side of the road are only about 10 feet apart here. Further on to the west is the entrance into the mine. Back to the east is Terantis Square.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "roadw_2@neptune",
+    "w": "mine_1@neptune"
+   },
+   "pos": [
+    -3,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "mine_1@neptune": {
+   "title": "Entrance into the Mines",
+   "desc": "The walls here are only about 7 feet apart. The entrance into the mine is before you. Inside the mine you can see small glowing stones placed to light your way.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "roadw_3@neptune",
+    "w": "mine_2@neptune"
+   },
+   "pos": [
+    -4,
+    -1,
+    0
+   ],
+   "region": "Merfolk Mines"
+  },
+  "mine_2@neptune": {
+   "title": "Inside the Mines",
+   "desc": "The mine is just the right size for you to swim about freely inside. The walls are rough and cold. The valuable metal that is mined here is well worth the hard work to the merfolk though.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A homarid worker is here gathering food."
+   ],
+   "items": [],
+   "ex": {
+    "n": "mine_3@neptune",
+    "e": "mine_1@neptune"
+   },
+   "pos": [
+    -5,
+    -1,
+    0
+   ],
+   "region": "Merfolk Mines"
+  },
+  "mine_3@neptune": {
+   "title": "Inside the Mines",
+   "desc": "The mine turns to the west here, and you can almost make out the end of the mine. Obviously this mine isn't very old as the walls are still covered with some metal, just waiting to be pounded into tools and weapons.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "mine_2@neptune",
+    "w": "mine_4@neptune"
+   },
+   "pos": [
+    -5,
+    0,
+    0
+   ],
+   "region": "Merfolk Mines"
+  },
+  "mine_4@neptune": {
+   "title": "Deep inside the Mines",
+   "desc": "The glowing stones that light the mine end here and the mine to the west is in darkness. Towards the east is the entrance of the mines.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "mine_3@neptune",
+    "w": "mine_5@neptune"
+   },
+   "pos": [
+    -6,
+    0,
+    0
+   ],
+   "region": "Merfolk Mines"
+  },
+  "mine_5@neptune": {
+   "title": "A Turn in the Mine",
+   "desc": "Through the darkness you can see the walls glimmer from your light. You seem to make out exits to the south and east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "mine_4@neptune",
+    "s": "mine_6@neptune"
+   },
+   "pos": [
+    -7,
+    0,
+    0
+   ],
+   "region": "Merfolk Mines"
+  },
+  "mine_6@neptune": {
+   "title": "Dead End in the Mines",
+   "desc": "You almost run into the wall as you walk into a dead end in the mine. It doesn't look like the merfolk have mined very deep here yet. Back to the north is the way to the entrance.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mine_5@neptune"
+   },
+   "pos": [
+    -7,
+    -1,
+    0
+   ],
+   "region": "Merfolk Mines"
+  },
+  "guard_hall@neptune": {
+   "title": "Guard Hall",
+   "desc": "This large hall reminds you of the ancient days of legend. There are statues of the greatest merfolk warriors lining the walls here, and seemingly there were many great heroes. This room looks well used. The merfolk warriors gather here before entering battle against the homarids.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "merfolk_enter@neptune",
+    "e": "armory@neptune",
+    "s": "mess_hall@neptune",
+    "w": "hall_4@neptune"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "mess_hall@neptune": {
+   "title": "Mess Hall",
+   "desc": "This looks surprisingly like a large tavern. There are tables scattered about and there is a bar along one wall. The room is decorated with the proud banners of the merfolk, and the atmosphere is friendly.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A merman is here going about his own business.",
+    "A brave merman patrols the lake."
+   ],
+   "items": [],
+   "ex": {
+    "n": "guard_hall@neptune",
+    "e": "kitchen@neptune"
+   },
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "kitchen@neptune": {
+   "title": "Kitchens",
+   "desc": "The kitchen is quite a mess. Several large tables used for preparation of fish are covered with the guts, scales, and various other nasty parts of seafood. Baskets of fish and other sea creatures are everywhere. There is certainly no lack of food here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A homarid worker is here gathering food."
+   ],
+   "items": [],
+   "ex": {
+    "w": "mess_hall@neptune"
+   },
+   "pos": [
+    1,
+    -5,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "armory@neptune": {
+   "title": "Armory",
+   "desc": "The armory is massively understocked. It seems that the merfolk can't produce steel weaponry very efficiently. Most of the weapons here are spears with steel tips.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "guard_hall@neptune"
+   },
+   "pos": [
+    1,
+    -4,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "hall_4@neptune": {
+   "title": "A Large Hallway",
+   "desc": "A long hallway with little decoration. This is definitely a military installation. There are doors on the north and south walls and the hallway goes east and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A merman is here going about his own business."
+   ],
+   "items": [],
+   "ex": {
+    "n": "train_room@neptune",
+    "e": "guard_hall@neptune",
+    "s": "capt_room@neptune",
+    "w": "hall_3@neptune"
+   },
+   "pos": [
+    -1,
+    -4,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "train_room@neptune": {
+   "title": "Training Room",
+   "desc": "A large training room built to accommodate about a dozen troops. There are various targets and dummies about the room for practice.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "hall_4@neptune"
+   },
+   "pos": [
+    -1,
+    -3,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "capt_room@neptune": {
+   "title": "The Captain's Office",
+   "desc": "This room is nicely decorated with weapons and armor. A large stone desk sits in the middle of the room. The banner of the merfolk hangs from the ceiling. The room looks practical and comfortable.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "An innocent looking mermaid swims about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "hall_4@neptune"
+   },
+   "pos": [
+    -1,
+    -5,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "hall_3@neptune": {
+   "title": "A Large Hallway",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "barrack_3@neptune",
+    "e": "hall_4@neptune",
+    "s": "barrack_6@neptune",
+    "w": "hall_2@neptune"
+   },
+   "pos": [
+    -2,
+    -4,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "hall_2@neptune": {
+   "title": "A Large Hallway",
+   "desc": "A long hallway with little decoration. This is definitely a military installation. There are doors on the north and south walls and the hallway goes east and west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "barrack_2@neptune",
+    "e": "hall_3@neptune",
+    "s": "barrack_5@neptune",
+    "w": "hall_1@neptune"
+   },
+   "pos": [
+    -3,
+    -4,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "hall_1@neptune": {
+   "title": "A Large Hallway",
+   "desc": "The end of the hall, there are barracks to the north and south, and the hall goes back to the entrance to the east. There are doors on the north and south walls and the hallway back east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A brave merman patrols the lake.",
+    "A cunning mermaid patrols the lake."
+   ],
+   "items": [],
+   "ex": {
+    "n": "barrack_1@neptune",
+    "e": "hall_2@neptune",
+    "s": "barrack_4@neptune"
+   },
+   "pos": [
+    -4,
+    -4,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "barrack_1@neptune": {
+   "title": "Barracks",
+   "desc": "This room is designed with only necessity in mind. The beds are made from some kind of sponge. The room is otherwise empty. There is a door on the south wall into the hallway, and a corridor to the east joins this with the other barracks.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brave merman warrior watches for intruders."
+   ],
+   "items": [],
+   "ex": {
+    "e": "barrack_2@neptune",
+    "s": "hall_1@neptune"
+   },
+   "pos": [
+    -4,
+    -3,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "barrack_2@neptune": {
+   "title": "Barracks",
+   "desc": "This room is designed with only necessity in mind. The beds are made from some kind of sponge. The room is otherwise empty. There is a door on the south wall into the hallway, and corridors to the east and west join this with the other barracks.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A merman is here going about his own business.",
+    "An innocent looking mermaid swims about.",
+    "A brave merman patrols the lake.",
+    "A brave merman warrior watches for intruders."
+   ],
+   "items": [],
+   "ex": {
+    "e": "barrack_3@neptune",
+    "s": "hall_2@neptune",
+    "w": "barrack_1@neptune"
+   },
+   "pos": [
+    -3,
+    -3,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "barrack_3@neptune": {
+   "title": "Barracks",
+   "desc": "This room is designed with only necessity in mind. The beds are made from some kind of sponge. The room is otherwise empty. There is a door on the south wall into the hallway, and a corridor to the west joins this with the other barracks.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "hall_3@neptune",
+    "w": "barrack_2@neptune"
+   },
+   "pos": [
+    -2,
+    -3,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "barrack_4@neptune": {
+   "title": "Barracks",
+   "desc": "This room is designed with only necessity in mind. The beds are made from some kind of sponge. The room is otherwise empty. There is a door on the north wall into the hallway, and a corridor to the east joins this with the other barracks.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "hall_1@neptune",
+    "e": "barrack_5@neptune"
+   },
+   "pos": [
+    -4,
+    -5,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "barrack_5@neptune": {
+   "title": "Barracks",
+   "desc": "This room is designed with only necessity in mind. The beds are made from some kind of sponge. The room is otherwise empty. There is a door on the north wall into the hallway, and the corridors to the east and west join this with the other barracks.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "hall_2@neptune",
+    "e": "barrack_6@neptune",
+    "w": "barrack_4@neptune"
+   },
+   "pos": [
+    -3,
+    -5,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "barrack_6@neptune": {
+   "title": "Barracks",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [
+    "A homarid worker is here gathering food.",
+    "A cunning mermaid keeps watch here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "hall_3@neptune",
+    "w": "barrack_5@neptune"
+   },
+   "pos": [
+    -2,
+    -5,
+    0
+   ],
+   "region": "Guard Barracks"
+  },
+  "road_1@neptune": {
+   "title": "A Road",
+   "desc": "The gentle currents of the ocean rock you with a relaxing sway as you walk down the road towards the stone tower. You seem to be in a kind of open marketplace where all sorts of trinkets are being traded. To the north is a small stone building with a waterskin on the sign above the door. South there is a sturdy stone building, the bank, you figure.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A homarid worker is here gathering food."
+   ],
+   "items": [],
+   "ex": {
+    "n": "drink@neptune",
+    "e": "road_2@neptune",
+    "s": "bank@neptune",
+    "w": "merfolk_enter@neptune"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "drink@neptune": {
+   "title": "A Tavern",
+   "desc": "Several large stones lie on the seafloor inside this tavern as tables. The bar looks well stocked. Many different shells of all shapes and sizes hang on the wall filled with different drinks.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "road_1@neptune"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "bank@neptune": {
+   "title": "Terantis Bank",
+   "desc": "The vault is made out of the strange black rock you have seen in various places in this village. The bank otherwise looks like a normal merfolk building. The walls are made of stone, and there are some coral formations growing from the sea floor here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "road_1@neptune"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "road_2@neptune": {
+   "title": "A Road",
+   "desc": "The water shimmers with light from the stones placed along the road. The water actually seems a bit warmer here, and the current is barely noticeable. To the south you see a strange sight indeed, a tall building carved from a single massive stone. On the north side of the street is a small building bearing a sign with a fish on it.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "fish_store@neptune",
+    "e": "road_3@neptune",
+    "s": "sanctuary@neptune",
+    "w": "road_1@neptune"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "sanctuary@neptune": {
+   "title": "An Air-Filled Room",
+   "desc": "As you walk into this room, your lungs fill with air again. It feels good to be back in your natural habitat. The building is made from an odd black stone, and it is carved out from a single huge stone. There are a few chairs and a wooden table in here for you to sit at.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "road_2@neptune"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "fish_store@neptune": {
+   "title": "Seafood Store",
+   "desc": "The store contains many baskets of fish and other sea creatures. There is a large flat stone on the floor, which is used as the counter.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "road_2@neptune"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "road_3@neptune": {
+   "title": "A Road",
+   "desc": "The muffled clang of hammers is present both to the north and south of here. The sign on the northern building is a dull metal breastplate. To the south there hangs a sign with a spear on it. The road ends to the east of here and beyond that is a tower.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A homarid worker is here gathering food.",
+    "A cunning mermaid patrols the lake.",
+    "A merman is here going about his own business.",
+    "An innocent looking mermaid swims about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "armorer@neptune",
+    "e": "entrance_mage@neptune",
+    "s": "weapons@neptune",
+    "w": "road_2@neptune"
+   },
+   "pos": [
+    3,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "armorer@neptune": {
+   "title": "An Armor Shop",
+   "desc": "You find to your amazement that the merfolk do not use metal much in their armor. Instead shells, coral, and stone are the main materials used. The quality and workmanship of the armor here is excellent, considering the materials.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "road_3@neptune"
+   },
+   "pos": [
+    3,
+    0,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "weapons@neptune": {
+   "title": "A Weapon Shop",
+   "desc": "Hammering cold steel is a hard task indeed. There are several smiths towards the back of the shop working away slowly on weapons. At the front of the shop is an array of different spears and polearms.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "road_3@neptune"
+   },
+   "pos": [
+    3,
+    -2,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "entrance_mage@neptune": {
+   "title": "A Guard Post",
+   "desc": "A massive black tower lies beyond the black stone gates before you. You wonder how the seamless black walls were ever created here, obviously the craftsmen were far superior to any you have seen. The walls are untouched despite the many battles that took place at their very gates.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "courtyard@neptune",
+    "w": "road_3@neptune"
+   },
+   "pos": [
+    4,
+    -1,
+    0
+   ],
+   "region": "The Black Tower"
+  },
+  "courtyard@neptune": {
+   "title": "A Beautiful Courtyard",
+   "desc": "The courtyard stands before a massive black tower, created aeons ago, not by these mermen, but something much older. In the center of the courtyard stands a fountain created from bones. Flowing from the fountain and staining the water is blood. Still the courtyard lacks life as it did centuries ago, and nothing but the strange black rock can be seen here.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "north_mage@neptune",
+    "e": "tower_mage@neptune",
+    "s": "south_mage@neptune",
+    "w": "entrance_mage@neptune"
+   },
+   "pos": [
+    5,
+    -1,
+    0
+   ],
+   "region": "Terantis Village"
+  },
+  "tower_mage@neptune": {
+   "title": "Inside the Tower",
+   "desc": "The tower reminds you of a crypt. You get the eerie feeling that this place may be the last thing you will ever see. In the east wall there is a door with a strange sigil marked upon it. You get the feeling that whatever is behind the door could surely destroy you.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "courtyard@neptune"
+   },
+   "pos": [
+    6,
+    -1,
+    0
+   ],
+   "region": "The Black Tower"
+  },
+  "north_mage@neptune": {
+   "title": "Northern Courtyard",
+   "desc": "The courtyard extends some distance until it comes to the ancient black wall here. You observe a dark green moss growing near the wall, almost reaching for it. This seems odd as no other plant life is present in the courtyard.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "courtyard@neptune"
+   },
+   "pos": [
+    5,
+    0,
+    0
+   ],
+   "region": "The Black Tower"
+  },
+  "south_mage@neptune": {
+   "title": "Southern Courtyard",
+   "desc": "You realize nothing seems to inhabit this courtyard as you carefully observe the black wall before you. You are certain the wall has some story to tell, but could your mortal magic unlock its secret?",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "courtyard@neptune"
+   },
+   "pos": [
+    5,
+    -2,
+    0
+   ],
+   "region": "The Black Tower"
+  },
+  "castle_ent@neptune": {
+   "title": "Entrance to the Castle",
+   "desc": "A majestic castle enclosed on all sides to repel attacks. The walls of the castle are lined with glowing stones. To the north is a hallway, to the south is the city square.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A cunning mermaid keeps watch here.",
+    "A brave merman warrior watches for intruders."
+   ],
+   "items": [],
+   "ex": {
+    "n": "mc_int@neptune",
+    "s": "merfolk_enter@neptune"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "mc_int@neptune": {
+   "title": "An Intersection in the Castle",
+   "desc": "Two hallways meet here. The hallway to the north continues towards the throne room. To the west the hallway leads to the banquet hall, and to the east the hallway leads to stairs going up. To the south is the entrance to the castle.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "castle_throne@neptune",
+    "e": "castle_e_hall@neptune",
+    "s": "castle_ent@neptune",
+    "w": "castle_w_hall@neptune"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_throne@neptune": {
+   "title": "The Throne Room of the Castle",
+   "desc": "This room is decorated with an assortment of shells and fine weapons. The throne is made from a large clam shell, several other smaller thrones are placed about the room. The room seems to be filled with magic.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "mc_int@neptune"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_w_hall@neptune": {
+   "title": "West Hall",
+   "desc": "This hall goes west to the banquet hall, and east back to an intersection in the castle.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "mc_int@neptune",
+    "w": "castle_banq@neptune"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_banq@neptune": {
+   "title": "Banquet Hall",
+   "desc": "This hall contains many long tables for banquets. It looks to be very well used. The walls are decorated with shells and banners.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "castle_w_hall@neptune"
+   },
+   "pos": [
+    -2,
+    1,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_e_hall@neptune": {
+   "title": "East Hall",
+   "desc": "This hall leads further east towards some stairs upward. An exit to the north leads into the library. To the south is another set of stairs leading down.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A merman is here going about his own business.",
+    "A brave merman patrols the lake.",
+    "A cunning mermaid patrols the lake."
+   ],
+   "items": [],
+   "ex": {
+    "n": "castle_library@neptune",
+    "e": "castle_east_up@neptune",
+    "s": "castle_dun@neptune",
+    "w": "mc_int@neptune"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_dun@neptune": {
+   "title": "The Dungeon",
+   "desc": "These are the stairs down to the dreaded dungeons of the merfolk castle. It is said once you are put in the dungeon you will never come out alive again. Of course they do allow visitors to leave, right?",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "castle_e_hall@neptune",
+    "d": "dun_4@neptune"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "Castle Dungeon"
+  },
+  "dun_4@neptune": {
+   "title": "Dark Hallway",
+   "desc": "A dark hallway leading north to the guard post or west towards the cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "guard_room@neptune",
+    "w": "dun_3@neptune",
+    "u": "castle_dun@neptune"
+   },
+   "pos": [
+    1,
+    0,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "guard_room@neptune": {
+   "title": "Guard Room",
+   "desc": "A dimly lit room where the guards keep watch over the prisoners. There is nothing here but a large flat stone used as a table.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "dun_4@neptune"
+   },
+   "pos": [
+    1,
+    1,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "dun_3@neptune": {
+   "title": "Dark Hallway",
+   "desc": "A small cramped hallway with cells to the north and south. It continues to the west, and east is back out of the dungeons.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brave merman patrols the lake."
+   ],
+   "items": [],
+   "ex": {
+    "n": "cell_3@neptune",
+    "e": "dun_4@neptune",
+    "s": "cell_7@neptune",
+    "w": "dun_2@neptune"
+   },
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "dun_2@neptune": {
+   "title": "Dark Hallway",
+   "desc": "A small cramped hallway with cells to the north and south. It continues to the west, and east is back out of the dungeons.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "cell_2@neptune",
+    "e": "dun_3@neptune",
+    "s": "cell_6@neptune",
+    "w": "dun_1@neptune"
+   },
+   "pos": [
+    -1,
+    0,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "dun_1@neptune": {
+   "title": "Dark Hallway",
+   "desc": "A small cramped hallway with cells to the north, south and west. East is back out of the dungeons.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brave merman patrols the lake."
+   ],
+   "items": [],
+   "ex": {
+    "n": "cell_1@neptune",
+    "e": "dun_2@neptune",
+    "s": "cell_5@neptune",
+    "w": "cell_4@neptune"
+   },
+   "pos": [
+    -2,
+    0,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "cell_1@neptune": {
+   "title": "Cell 1",
+   "desc": "The cell is small, cramped and murky. There is very little water circulation here. You would not like to be locked in one of these tiny cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "dun_1@neptune"
+   },
+   "pos": [
+    -2,
+    1,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "cell_2@neptune": {
+   "title": "Cell 2",
+   "desc": "The cell is small, cramped and murky. There is very little water circulation here. You would not like to be locked in one of these tiny cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "dun_2@neptune"
+   },
+   "pos": [
+    -1,
+    1,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "cell_3@neptune": {
+   "title": "Cell 3",
+   "desc": "The cell is small, cramped and murky. There is very little water circulation here. You would not like to be locked in one of these tiny cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "dun_3@neptune"
+   },
+   "pos": [
+    0,
+    1,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "cell_4@neptune": {
+   "title": "Cell 4",
+   "desc": "The cell is small, cramped and murky. There is very little water circulation here. You would not like to be locked in one of these tiny cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "dun_1@neptune"
+   },
+   "pos": [
+    -3,
+    0,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "cell_5@neptune": {
+   "title": "Cell 5",
+   "desc": "The cell is small, cramped and murky. There is very little water circulation here. You would not like to be locked in one of these tiny cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "dun_1@neptune"
+   },
+   "pos": [
+    -2,
+    -1,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "cell_6@neptune": {
+   "title": "Cell 6",
+   "desc": "The cell is small, cramped and murky. There is very little water circulation here. You would not like to be locked in one of these tiny cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "dun_2@neptune"
+   },
+   "pos": [
+    -1,
+    -1,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "cell_7@neptune": {
+   "title": "Cell 7",
+   "desc": "The cell is small, cramped and murky. There is very little water circulation here. You would not like to be locked in one of these tiny cells.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "dun_3@neptune"
+   },
+   "pos": [
+    0,
+    -1,
+    -1
+   ],
+   "region": "Castle Dungeon"
+  },
+  "castle_library@neptune": {
+   "title": "The Library",
+   "desc": "The library is filled with bookshelves and peculiar looking books. There are several tables to sit and study at, with the glowing pyramids to provide light.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "castle_e_hall@neptune"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_east_up@neptune": {
+   "title": "Stairway",
+   "desc": "Solid stone stairs spiral upwards into the tower. Hanging on the walls here as in many other rooms within the castle are banners of the merfolk kingdom. The craftsmanship of the walls and stairs is utterly amazing.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] An innocent looking mermaid swims about."
+   ],
+   "items": [],
+   "ex": {
+    "w": "castle_e_hall@neptune",
+    "u": "castle_tower_1@neptune"
+   },
+   "pos": [
+    2,
+    1,
+    0
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_tower_1@neptune": {
+   "title": "On the Stairs",
+   "desc": "After the first turn of stairs you come to a landing. The door here looks worn and battered as if someone were trying to break it down. It still stands strong as ever against whomever might next try to destroy it.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An innocent looking mermaid swims about.",
+    "A merman is here going about his own business."
+   ],
+   "items": [],
+   "ex": {
+    "n": "castle_tower_d@neptune",
+    "u": "castle_tower_2@neptune",
+    "d": "castle_east_up@neptune"
+   },
+   "pos": [
+    2,
+    1,
+    1
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_tower_d@neptune": {
+   "title": "A Messy Room",
+   "desc": "The room looks a mess. There is a coral bed on the stone floor, and drinking shells and various tools lie scattered about the room. This place needs a good cleaning.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "castle_tower_1@neptune"
+   },
+   "pos": [
+    2,
+    2,
+    1
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_tower_2@neptune": {
+   "title": "In the Tower",
+   "desc": "You stand before a mighty door barring your passage into the room at the top of the tower. You are compelled to continue after climbing all these damn stairs. The craftsmanship of this place is as good as the entire tower. It seems that this tower may have been built separately from the rest of this castle.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "castle_tower_3@neptune",
+    "d": "castle_tower_1@neptune"
+   },
+   "pos": [
+    2,
+    1,
+    2
+   ],
+   "region": "Merfolk Castle"
+  },
+  "castle_tower_3@neptune": {
+   "title": "The Tower Laboratory",
+   "desc": "",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "castle_tower_2@neptune"
+   },
+   "pos": [
+    2,
+    2,
+    2
+   ],
+   "region": "Merfolk Castle"
+  },
+  "warntz_ent@warntz": {
+   "title": "On the bank of the mountain lake",
+   "desc": "A gorgeous mountain lake lies to your south, while northwards the ominous Warntz Forest seems to blot out the sun. The forest is deep and dangerous in appearance, and the lake is calm and peaceful. Such a contrast makes you feel uneasy. You can enter the lake southwards, or enter the forest to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "path_und@neptune"
+   },
+   "pos": [
+    0,
+    1,
+    3
+   ],
+   "region": "Beyond: Neptune",
+   "sign": "Warntz"
+  },
+  "room_1@faerie": {
+   "title": "A Small Pathway",
+   "desc": "This is a very narrow pathway that runs east to west. To the north stands a large rock wall that gives way to an even larger mountain range. To the south a cliff drops away into an ocean below, the waves can be heard crashing upon the rocky shoreline.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "path_und@neptune"
+   },
+   "pos": [
+    1,
+    0,
+    3
+   ],
+   "region": "Beyond: Neptune",
+   "sign": "Faerie"
+  },
+  "river_3@outxiyang": {
+   "title": "End of the River",
+   "desc": "The river weakens here as it widens into a lake. To the east you see the lake surrounded by mountains.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "ent_und@neptune"
+   },
+   "pos": [
+    -1,
+    -1,
+    3
+   ],
+   "region": "Beyond: Neptune",
+   "sign": "The River"
+  }
+ }
+}

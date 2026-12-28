@@ -23,6 +23,8 @@
 | Ogre Lands (in-game survey) | `/ogre/` | 2D and 3D map: 87 rooms plus 3 over the border, data in `ogre/data.json`; `build_haon.py` |
 | The White Castle (in-game survey) | `/wcastle/` | 2D and 3D map: 100 rooms plus 1 over the border, data in `wcastle/data.json`; `build_haon.py` |
 | The Black Castle (in-game survey) | `/blcastle/` | 2D and 3D map: 99 rooms plus 1 over the border, data in `blcastle/data.json`; `build_haon.py` |
+| Warntz (in-game survey) | `/warntz/` | 2D and 3D map: 78 rooms plus 1 over the border, data in `warntz/data.json`; `build_haon.py` |
+| Neptune (in-game survey) | `/neptune/` | 2D and 3D map: 97 rooms plus 3 over the border, data in `neptune/data.json`; `build_haon.py` |
 | Udgaard (in-game survey) | `/udgaard/` | 2D and 3D map of the village rooms players can reach, plus the boundary rooms, data in `udgaard/data.json`; `build_udgaard.py` |
 | Sanctuary End (in-game survey) | `/deathlink/` | 2D and 3D map: 76 rooms plus the first room of each neighbouring zone, data in `deathlink/data.json`; `build_deathlink.py` (needs scipy, three, esbuild) |
 | Isle of the Dead (in-game survey) | `/isledead/` | 3D and 2D views of the survey in `isledead/data.json`; `build_isle3d.py` (needs scipy, and `npm i three esbuild` in the repo root) |
