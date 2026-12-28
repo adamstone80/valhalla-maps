@@ -1385,8 +1385,7 @@
    "ex": {
     "n": "wmoat_6@forest",
     "e": "forest_19@forest",
-    "s": "wmoat_8@forest",
-    "w": "wpassage_1@wcastle"
+    "s": "wmoat_8@forest"
    },
    "pos": [
     11,
@@ -1886,8 +1885,7 @@
    "ex": {
     "n": "bmoat_16@forest",
     "s": "bmoat_14@forest",
-    "w": "bforest_19@forest",
-    "e": "bpassage_1@blcastle"
+    "w": "bforest_19@forest"
    },
    "pos": [
     -5,
@@ -2109,21 +2107,6 @@
    "region": "Beyond: The Forest Moats",
    "sign": "The Killing Fields"
   },
-  "wpassage_1@wcastle": {
-   "title": "A Dark Passage",
-   "desc": "You are in a dark passage way inside the castle wall. The air is stale and seems to just hang there. You hear a rat scurry by and think it may be a good idea to leave quickly.",
-   "flags": "NOBITS",
-   "mobs": [],
-   "items": [],
-   "ex": {},
-   "pos": [
-    10,
-    2,
-    0
-   ],
-   "region": "Beyond: The Forest Moats",
-   "sign": "The White Castle"
-  },
   "field_14@fields": {
    "title": "The Killing Fields.",
    "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Bones from slain soldiers litter the area, a head that has been chopped off, with a spear poking through what was once an eye socket lies on the ground. The moat that surrounds the white castle is to the east.",
@@ -2265,21 +2248,6 @@
    ],
    "region": "Beyond: The Forest Moats",
    "sign": "The Killing Fields"
-  },
-  "bpassage_1@blcastle": {
-   "title": "A Dark Passage",
-   "desc": "You are in a dark passageway inside the castle wall. The air is stale and seems to just hang there. You hear a rat scurry by and think it may be a good idea to leave quickly.",
-   "flags": "NOBITS",
-   "mobs": [],
-   "items": [],
-   "ex": {},
-   "pos": [
-    -4,
-    2,
-    0
-   ],
-   "region": "Beyond: The Forest Moats",
-   "sign": "The Black Castle"
   }
  }
 }
