@@ -23,6 +23,7 @@
 | Ogre Lands (in-game survey) | `/ogre/` | 2D and 3D map: 87 rooms plus 3 over the border, data in `ogre/data.json`; `build_haon.py` |
 | The White Castle (in-game survey) | `/wcastle/` | 2D and 3D map: 100 rooms plus 1 over the border, data in `wcastle/data.json`; `build_haon.py` |
 | The Black Castle (in-game survey) | `/blcastle/` | 2D and 3D map: 99 rooms plus 1 over the border, data in `blcastle/data.json`; `build_haon.py` |
+| Gremlin (in-game survey) | `/gremlin/` | 2D and 3D map: 41 rooms plus 2 over the border, data in `gremlin/data.json`; `build_haon.py` |
 | Warntz (in-game survey) | `/warntz/` | 2D and 3D map: 78 rooms plus 1 over the border, data in `warntz/data.json`; `build_haon.py` |
 | Neptune (in-game survey) | `/neptune/` | 2D and 3D map: 97 rooms plus 3 over the border, data in `neptune/data.json`; `build_haon.py` |
 | Udgaard (in-game survey) | `/udgaard/` | 2D and 3D map of the village rooms players can reach, plus the boundary rooms, data in `udgaard/data.json`; `build_udgaard.py` |

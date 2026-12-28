@@ -1,0 +1,38 @@
+{
+ "Barnham's Farm": [
+  "#b8955a",
+  "The farmhouse and yard"
+ ],
+ "Corn Field": [
+  "#c8b040",
+  "South of the farm"
+ ],
+ "Carrot Field": [
+  "#d08040",
+  "North of the farm, and it twists"
+ ],
+ "Trail & Outcropping": [
+  "#a89878",
+  "The way in"
+ ],
+ "Shrine Cave": [
+  "#80708a",
+  "A quiet place to rest"
+ ],
+ "Hill Path": [
+  "#8a9a50",
+  "Up into the hills"
+ ],
+ "Gremlin Caves": [
+  "#607080",
+  "Cold, acrid air"
+ ],
+ "Beyond: Barbarian": [
+  "#888888",
+  "The next zone"
+ ],
+ "Beyond: Cypress": [
+  "#888888",
+  "The next zone"
+ ]
+}

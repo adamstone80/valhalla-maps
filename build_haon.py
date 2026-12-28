@@ -9,7 +9,8 @@ Needs scipy, and `npm i three esbuild` in the repo root.
 """
 import json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
-ZONES = {"warntz": ("The Warntz Forest, the Zendar Hills and the Tarceanian Mountains", "warntz_ent@warntz"),
+ZONES = {"gremlin": ("Barnham's farm, overrun by gremlins and grumpkins, and the caves above it", "farm_01@gremlin"),
+         "warntz": ("The Warntz Forest, the Zendar Hills and the Tarceanian Mountains", "warntz_ent@warntz"),
          "neptune": ("Beneath the mountain lake: the merfolk town, castle and black tower", "path_und@neptune"),
          "haon_dor": ("The light, dense and deep forests of Haon Dor", "forest_edge@haon_dor"),
          "toy": ("A cottage in the woods, a giant's house, mouse holes and a wild river", "yard4@toy"),
@@ -42,8 +43,8 @@ for zone in sys.argv[1:] or list(ZONES):
             elif d in ("u", "d"): ok = (dx, dy) == (0, 0)
             elif len(d) == 2 and d != "in": ok = dx * (1 if "e" in d else -1) > 0 and dy * (1 if d[0] == "n" else -1) > 0
             else: ok = False
-            if not ok: bent += ["--bent", f"{i}:{d}"]
-        o = {"id": i, "short": i, "name": r["title"], "desc": r["desc"], "x": x, "y": y, "z": z, "region": r["region"],
+            if not ok: bent += ["--bent", f"{i.split('@')[0] if zone == 'gremlin' else i}:{d}"]
+        o = {"id": i, "short": i.split("@")[0] if zone == "gremlin" else i, "name": r["title"], "desc": r["desc"], "x": x, "y": y, "z": z, "region": r["region"],
              "ex": r["ex"], "out": {}, "flags": flags(r["flags"]), "guards": [], "boss": "", "mobs": r["mobs"], "items": r["items"]}
         if "sign" in r:
             o["sign"] = r["sign"]
@@ -58,5 +59,5 @@ for zone in sys.argv[1:] or list(ZONES):
                    "regions": {k: {"c": REG[k][0], "note": REG[k][1]} for k in used}}, open(f"{tmp}/map.json", "w"), ensure_ascii=False)
         subprocess.run([sys.executable, f"{HERE}/tools/map3d/scripts/build_3d.py", f"{tmp}/map.json", f"{HERE}/{zone}/index.html",
                         "--keep", "--zone", D["title"], "--short", D["title"], "--subtitle", sub,
-                        "--note", "Unofficial fan map from an in-game survey of 28 December 2026. Monsters wander. The game is the final word.", *bent],
+                        "--note", "Unofficial fan map from an in-game survey of " + ("29" if zone == "gremlin" else "28") + " December 2026. Monsters wander. The game is the final word.", *bent],
                        check=True, env={**os.environ, "NODE_DIR": HERE})
