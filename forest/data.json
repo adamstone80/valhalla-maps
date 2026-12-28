@@ -1,0 +1,2285 @@
+{
+ "title": "The Forest Moats",
+ "rooms": {
+  "forest_1@forest": {
+   "title": "White Grove",
+   "desc": "A very distinct line of trees separates the forest to the north and east from the killing fields to the south. For some reason the forests are untouched by the ravages of the war a few meager steps to the south. Birds can be heard singing away in the forest and a path of sorts winds its way off to the east dodging in and out amongst the closely spaced trunks of the tall white birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_9@forest",
+    "e": "forest_2@forest",
+    "s": "field_35@fields",
+    "w": "field_41@fields"
+   },
+   "pos": [
+    6,
+    5,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_2@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat, it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. The forest continues in all directions except south which is where the moat of the castle is.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_10@forest",
+    "e": "forest_3@forest",
+    "s": "wmoat_1@forest",
+    "w": "forest_1@forest"
+   },
+   "pos": [
+    7,
+    5,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_3@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing one to reenter the trees for a ways. The forest continues in all directions, however a boat is needed to travel south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_12@forest",
+    "e": "forest_4@forest",
+    "s": "wmoat_2@forest",
+    "w": "forest_2@forest"
+   },
+   "pos": [
+    8,
+    5,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_4@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A very large su-monster is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "forest_12@forest",
+    "e": "forest_5@forest",
+    "s": "wmoat_3@forest",
+    "w": "forest_3@forest"
+   },
+   "pos": [
+    9,
+    5,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_5@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. A large moat is to the south, forest in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A large evil wolf is lurking here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "forest_13@forest",
+    "e": "forest_6@forest",
+    "s": "wmoat_4@forest",
+    "w": "forest_4@forest"
+   },
+   "pos": [
+    10,
+    5,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_6@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing one either to reenter the trees for a ways or use a boat and travel down the moat.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_14@forest",
+    "e": "forest_7@forest",
+    "s": "wmoat_5@forest",
+    "w": "forest_5@forest"
+   },
+   "pos": [
+    11,
+    5,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_7@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. It leads to the south and west from here. The forest leads off in all directions but it is impossible to push past the thickly spaced trees to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_15@forest",
+    "s": "forest_17@forest",
+    "w": "forest_6@forest"
+   },
+   "pos": [
+    12,
+    5,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_9@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one must dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_10@forest",
+    "s": "forest_1@forest",
+    "w": "field_46@fields"
+   },
+   "pos": [
+    6,
+    6,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_10@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north. The clash of battle can be heard plainly to the southwest.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A large evil wolf is lurking here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "forest_11@forest",
+    "s": "forest_2@forest",
+    "w": "forest_9@forest"
+   },
+   "pos": [
+    7,
+    6,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_11@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. The forest is very peaceful here although it is possible to vaguely hear the clash of battle to the southwest. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_12@forest",
+    "s": "forest_3@forest",
+    "w": "forest_10@forest"
+   },
+   "pos": [
+    8,
+    6,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_12@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north though travel is possible in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A kenku is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "forest_13@forest",
+    "s": "forest_4@forest",
+    "w": "forest_11@forest"
+   },
+   "pos": [
+    9,
+    6,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_13@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. A faint rustling can be heard in one of the bunches of trees, it appears a family of rabbits have taken up residence there. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_14@forest",
+    "s": "forest_5@forest",
+    "w": "forest_12@forest"
+   },
+   "pos": [
+    10,
+    6,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_14@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves and mosses. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_15@forest",
+    "s": "forest_6@forest",
+    "w": "forest_13@forest"
+   },
+   "pos": [
+    11,
+    6,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_15@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "forest_7@forest",
+    "w": "forest_14@forest"
+   },
+   "pos": [
+    12,
+    6,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_17@forest": {
+   "title": "White Grove",
+   "desc": "The forest is very thick here, travel is only possible to the north and south along a faint path or enter the moat to the west. The east is blocked by a very thick grove of birch trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A kenku is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "forest_7@forest",
+    "s": "forest_18@forest",
+    "w": "wmoat_5@forest"
+   },
+   "pos": [
+    12,
+    4,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_18@forest": {
+   "title": "White Grove",
+   "desc": "The forest is very thick here, travel is only possible to the north and south along the faint path or enter the moat to the west. The forest is teeming with wildlife that all seems to watch as one walks through the trees. The east is blocked by a very thick grove of birch trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_17@forest",
+    "s": "forest_19@forest",
+    "w": "wmoat_6@forest"
+   },
+   "pos": [
+    12,
+    3,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_19@forest": {
+   "title": "White Grove",
+   "desc": "The forest is very thick here. Paths coming in from the north and south meet here and veer off towards the moat. The east is blocked by a very thick grove of birch trees that seem to reach to the sky.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_18@forest",
+    "s": "forest_20@forest",
+    "w": "wmoat_7@forest"
+   },
+   "pos": [
+    12,
+    2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_20@forest": {
+   "title": "White Grove",
+   "desc": "The forest is very thick here, travel is only possible to the north and south along the faint path or enter the moat to the west. The east is blocked by a very thick grove of huge birch trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A large evil wolf is lurking here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "forest_19@forest",
+    "s": "forest_21@forest",
+    "w": "wmoat_8@forest"
+   },
+   "pos": [
+    12,
+    1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_21@forest": {
+   "title": "White Grove",
+   "desc": "The forest is very thick here, travel is possible to the north and south along the faint path or enter the moat to the west. The east is blocked by a very thick grove of very large, close birch trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_20@forest",
+    "s": "forest_28@forest",
+    "w": "wmoat_9@forest"
+   },
+   "pos": [
+    12,
+    0,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_22@forest": {
+   "title": "White Grove",
+   "desc": "A very distinct line of trees separates the forest to the south and east from the killing fields to the north. For some reason the forests are untouched by the ravages of the war a few meager steps to the north. Birds can be heard singing away in the forest and a path of sorts winds its way off to the east dodging in and out amongst the closely spaced trunks of the tall white birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_7@fields",
+    "e": "forest_23@forest",
+    "s": "forest_30@forest",
+    "w": "field_56@fields"
+   },
+   "pos": [
+    6,
+    -1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_23@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. The forest continues in all directions except north which is where the moat of the castle is.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wmoat_13@forest",
+    "e": "forest_24@forest",
+    "s": "forest_31@forest",
+    "w": "forest_22@forest"
+   },
+   "pos": [
+    7,
+    -1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_24@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. The forest continues in all directions, however a boat is needed to travel north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wmoat_12@forest",
+    "e": "forest_25@forest",
+    "s": "forest_32@forest",
+    "w": "forest_23@forest"
+   },
+   "pos": [
+    8,
+    -1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_25@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wmoat_11@forest",
+    "e": "forest_26@forest",
+    "s": "forest_33@forest",
+    "w": "forest_24@forest"
+   },
+   "pos": [
+    9,
+    -1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_26@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. A large moat is to the north, forest in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wmoat_10@forest",
+    "e": "forest_27@forest",
+    "s": "forest_34@forest",
+    "w": "forest_25@forest"
+   },
+   "pos": [
+    10,
+    -1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_27@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways or use a boat and travel down the moat.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wmoat_9@forest",
+    "e": "forest_28@forest",
+    "s": "forest_35@forest",
+    "w": "forest_26@forest"
+   },
+   "pos": [
+    11,
+    -1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_28@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. It leads to the north and west from here. The forest leads off in all directions but it is impossible to push past the thickly spaced trees to the east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A very large su-monster is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "forest_21@forest",
+    "s": "forest_36@forest",
+    "w": "forest_27@forest"
+   },
+   "pos": [
+    12,
+    -1,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_30@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_22@forest",
+    "e": "forest_31@forest",
+    "w": "field_56@fields"
+   },
+   "pos": [
+    6,
+    -2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_31@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south. The clash of battle can be heard plainly to the northwest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_23@forest",
+    "e": "forest_32@forest",
+    "w": "forest_30@forest"
+   },
+   "pos": [
+    7,
+    -2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_32@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. The forest is very peaceful here although the clash of battle can be vaguely heard to the north west. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_25@forest",
+    "e": "forest_33@forest",
+    "w": "forest_31@forest"
+   },
+   "pos": [
+    8,
+    -2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_33@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south although travel is possible in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_25@forest",
+    "e": "forest_34@forest",
+    "w": "forest_32@forest"
+   },
+   "pos": [
+    9,
+    -2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_34@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. A faint rustling can be heard in one of the bunches of trees, it appears a family of rabbits have taken up residence there. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_26@forest",
+    "e": "forest_35@forest",
+    "w": "forest_33@forest"
+   },
+   "pos": [
+    10,
+    -2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_35@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves and mosses. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_27@forest",
+    "e": "forest_36@forest",
+    "w": "forest_34@forest"
+   },
+   "pos": [
+    11,
+    -2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "forest_36@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_28@forest",
+    "w": "forest_35@forest"
+   },
+   "pos": [
+    12,
+    -2,
+    0
+   ],
+   "region": "White Grove"
+  },
+  "bforest_1@forest": {
+   "title": "Black Grove",
+   "desc": "A very distinct line of trees separates the forest to the north and west from the killing fields to the south. For some reason the forests are untouched by the ravages of the war a few meager steps to the south. Birds can be heard singing away in the forest and a path of sorts winds its way off to the west dodging in and out amongst the closely spaced trunks of the tall black birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_9@forest",
+    "e": "field_37@fields",
+    "s": "field_29@fields",
+    "w": "bforest_2@forest"
+   },
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_2@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. The forest continues in all directions except south which is where the moat of the castle is.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_10@forest",
+    "e": "bforest_1@forest",
+    "s": "bmoat_5@forest",
+    "w": "bforest_3@forest"
+   },
+   "pos": [
+    -1,
+    5,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_3@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. The forest continues in all directions, however a boat is needed to travel south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_12@forest",
+    "e": "bforest_2@forest",
+    "s": "bmoat_4@forest",
+    "w": "bforest_4@forest"
+   },
+   "pos": [
+    -2,
+    5,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_4@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A very large su-monster is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bforest_12@forest",
+    "e": "bforest_3@forest",
+    "s": "bmoat_3@forest",
+    "w": "bforest_5@forest"
+   },
+   "pos": [
+    -3,
+    5,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_5@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. A large moat is to the south, forest in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A large evil wolf is lurking here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bforest_13@forest",
+    "e": "bforest_4@forest",
+    "s": "bmoat_2@forest",
+    "w": "bforest_6@forest"
+   },
+   "pos": [
+    -4,
+    5,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_6@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing one to either reenter the trees for a ways or use a boat and travel down the moat.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_14@forest",
+    "e": "bforest_5@forest",
+    "s": "bmoat_1@forest",
+    "w": "bforest_7@forest"
+   },
+   "pos": [
+    -5,
+    5,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_7@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. The forest leads off in all directions but it is impossible to push past the thickly spaced trees to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_15@forest",
+    "e": "bforest_6@forest",
+    "s": "bforest_17@forest"
+   },
+   "pos": [
+    -6,
+    5,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_9@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "field_42@fields",
+    "s": "bforest_1@forest",
+    "w": "bforest_10@forest"
+   },
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_10@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is pretty much impossible to push past the thickly spaced trees to the north. The clash of battle can be heard clearly to the southeast.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A large evil wolf is lurking here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "bforest_9@forest",
+    "s": "bforest_2@forest",
+    "w": "bforest_11@forest"
+   },
+   "pos": [
+    -1,
+    6,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_11@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. The forest is very peaceful here although the clash of battle can be heard vaguely to the southeast. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bforest_10@forest",
+    "s": "bforest_3@forest",
+    "w": "bforest_12@forest"
+   },
+   "pos": [
+    -2,
+    6,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_12@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north, though travel is possible in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A kenku is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "bforest_11@forest",
+    "s": "bforest_4@forest",
+    "w": "bforest_13@forest"
+   },
+   "pos": [
+    -3,
+    6,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_13@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. A faint rustling can be heard in one of the bunches of trees, it appears a family of rabbits have taken up residence there. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bforest_12@forest",
+    "s": "bforest_5@forest",
+    "w": "bforest_14@forest"
+   },
+   "pos": [
+    -4,
+    6,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_14@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves and mosses. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is very much impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bforest_13@forest",
+    "s": "bforest_6@forest",
+    "w": "bforest_15@forest"
+   },
+   "pos": [
+    -5,
+    6,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_15@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A moss-covered chest lies half hidden among the roots of a black tree."
+   ],
+   "ex": {
+    "e": "bforest_14@forest",
+    "s": "bforest_7@forest"
+   },
+   "pos": [
+    -6,
+    6,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_17@forest": {
+   "title": "Black Grove",
+   "desc": "The forest is very thick here, travel is only possible to the north and south along a faint path or enter the moat to the east. The west is blocked by a very thick grove of birch trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A kenku is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bforest_7@forest",
+    "e": "bmoat_1@forest",
+    "s": "bforest_18@forest"
+   },
+   "pos": [
+    -6,
+    4,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_18@forest": {
+   "title": "Black Grove",
+   "desc": "The forest is very thick here, travel is only possible to the north and south along a faint path or enter the moat to the east. The forest is teeming with wildlife that all seems to watch as one walks past. The west is blocked by a very thick grove of birch trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_17@forest",
+    "e": "bmoat_16@forest",
+    "s": "bforest_19@forest"
+   },
+   "pos": [
+    -6,
+    3,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_19@forest": {
+   "title": "Black Grove",
+   "desc": "The forest is very thick here. Paths from the north and south meet here and turn towards the moat. The west is blocked by a very thick grove of birch trees that seem to reach to the sky.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_18@forest",
+    "e": "bmoat_15@forest",
+    "s": "bforest_20@forest"
+   },
+   "pos": [
+    -6,
+    2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_20@forest": {
+   "title": "Black Grove",
+   "desc": "The forest is very thick here, travel is only possible north and south along a faint path or by entering the moat to the east. The west is blocked by a very thick grove of huge birch trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brightly wrapped Christmas gift rests here.",
+    "[x2] A large evil wolf is lurking here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bforest_19@forest",
+    "e": "bmoat_14@forest",
+    "s": "bforest_21@forest"
+   },
+   "pos": [
+    -6,
+    1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_21@forest": {
+   "title": "Black Grove",
+   "desc": "The forest is very thick here, travel is only possible to the north and south along a faint path or by entering the moat to the east. The west is blocked by a very thick grove of very large, close birch trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A large kirre is here eyeing you for its next meal."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bforest_20@forest",
+    "e": "bmoat_13@forest",
+    "s": "bforest_28@forest"
+   },
+   "pos": [
+    -6,
+    0,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_22@forest": {
+   "title": "Black Grove",
+   "desc": "A very distinct line of trees separates the forest to the south and west from the killing fields to the north. For some reason the forests are untouched by the ravages of the war a few meager steps to the north. Birds can be heard singing away in the forest and a path of sorts winds its way off to the west dodging in and out amongst the closely spaced trunks of the tall black birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_1@fields",
+    "e": "field_47@fields",
+    "s": "bforest_30@forest",
+    "w": "bforest_23@forest"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_23@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. The forest continues in all directions except north which is where the moat of the castle is.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bmoat_9@forest",
+    "e": "bforest_22@forest",
+    "s": "bforest_31@forest",
+    "w": "bforest_24@forest"
+   },
+   "pos": [
+    -1,
+    -1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_24@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. The forest continues in all directions, however a boat is needed to travel north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bmoat_10@forest",
+    "e": "bforest_23@forest",
+    "s": "bforest_32@forest",
+    "w": "bforest_25@forest"
+   },
+   "pos": [
+    -2,
+    -1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_25@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bmoat_11@forest",
+    "e": "bforest_24@forest",
+    "s": "bforest_33@forest",
+    "w": "bforest_26@forest"
+   },
+   "pos": [
+    -3,
+    -1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_26@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing reentry into the trees for a ways. A large moat is to the north, forest in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bmoat_12@forest",
+    "e": "bforest_25@forest",
+    "s": "bforest_34@forest",
+    "w": "bforest_27@forest"
+   },
+   "pos": [
+    -4,
+    -1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_27@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. If one walks close to the moat it is possible to make it past most of the trees, although in spots the trees grow right up to the edge of the moat forcing one either to reenter the trees for a ways or use a boat and travel down the moat.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bmoat_13@forest",
+    "e": "bforest_26@forest",
+    "s": "bforest_35@forest",
+    "w": "bforest_28@forest"
+   },
+   "pos": [
+    -5,
+    -1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_28@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, the path that runs through here was obviously made by someone or something that is used to moving about in small spaces. The forest leads off in all directions but it is impossible to push past the thickly spaced trees to the west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A very large su-monster is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bforest_21@forest",
+    "e": "bforest_27@forest",
+    "s": "bforest_36@forest"
+   },
+   "pos": [
+    -6,
+    -1,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_30@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_22@forest",
+    "e": "field_52@fields",
+    "w": "bforest_31@forest"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_31@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south. The clash of battle can be heard to the northeast.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_23@forest",
+    "e": "bforest_30@forest",
+    "w": "bforest_32@forest"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_32@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about, one needs to dodge the tree trunks and this can sometimes be no easy task. The forest is very peaceful here although the sound of battle to the northeast is present. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A large kirre is here eyeing you for its next meal."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bforest_25@forest",
+    "e": "bforest_31@forest",
+    "w": "bforest_33@forest"
+   },
+   "pos": [
+    -2,
+    -2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_33@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south although travel is possible in all other directions.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_25@forest",
+    "e": "bforest_32@forest",
+    "w": "bforest_34@forest"
+   },
+   "pos": [
+    -3,
+    -2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_34@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. A faint rustling can be heard in one of the bunches of trees, it appears a family of rabbits have taken up residence there. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_26@forest",
+    "e": "bforest_33@forest",
+    "w": "bforest_35@forest"
+   },
+   "pos": [
+    -4,
+    -2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_35@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves and mosses. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_27@forest",
+    "e": "bforest_34@forest",
+    "w": "bforest_36@forest"
+   },
+   "pos": [
+    -5,
+    -2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "bforest_36@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together and the ground is covered with a thick layer of leaves. To move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_28@forest",
+    "e": "bforest_35@forest"
+   },
+   "pos": [
+    -6,
+    -2,
+    0
+   ],
+   "region": "Black Grove"
+  },
+  "wmoat_1@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour boiling oil on those that dare to attack the castle. The moat continues to the east and south while the killing fields are to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "forest_2@forest",
+    "e": "wmoat_2@forest",
+    "s": "wmoat_16@forest",
+    "w": "field_35@fields"
+   },
+   "pos": [
+    7,
+    4,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_2@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour boiling oil down on the heads of those that dare to attack the castle. The moat continues east and west from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "forest_3@forest",
+    "e": "wmoat_3@forest",
+    "w": "wmoat_1@forest"
+   },
+   "pos": [
+    8,
+    4,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_3@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour boiling oil down onto the heads of the enemy. The moat continues east and west from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A crocodile is staring at you."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "forest_4@forest",
+    "e": "wmoat_4@forest",
+    "w": "wmoat_2@forest"
+   },
+   "pos": [
+    9,
+    4,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_4@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour boiling oil down onto the heads of the enemy. The moat continues east and west from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "forest_5@forest",
+    "e": "wmoat_5@forest",
+    "w": "wmoat_3@forest"
+   },
+   "pos": [
+    10,
+    4,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_5@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour boiling oil onto the heads of the enemy. The moat continues west and south from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A crocodile is staring at you."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "forest_6@forest",
+    "e": "forest_17@forest",
+    "s": "wmoat_6@forest",
+    "w": "wmoat_4@forest"
+   },
+   "pos": [
+    11,
+    4,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_6@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour boiling oil onto the heads of the enemy. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_5@forest",
+    "e": "forest_18@forest",
+    "s": "wmoat_7@forest"
+   },
+   "pos": [
+    11,
+    3,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_7@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall which is cracked in some places. Far above, on top of the wall, oil drums are positioned to pour out boiling oil onto the heads of the enemy. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_6@forest",
+    "e": "forest_19@forest",
+    "s": "wmoat_8@forest",
+    "w": "wpassage_1@wcastle"
+   },
+   "pos": [
+    11,
+    2,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_8@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_7@forest",
+    "e": "forest_20@forest",
+    "s": "wmoat_9@forest"
+   },
+   "pos": [
+    11,
+    1,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_9@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour boiling oil down onto the heads of the enemy. The moat continues north and west from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_8@forest",
+    "e": "forest_21@forest",
+    "s": "forest_27@forest",
+    "w": "wmoat_10@forest"
+   },
+   "pos": [
+    11,
+    0,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_10@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil onto the heads of the enemy. The moat continues west and east from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "wmoat_9@forest",
+    "s": "forest_26@forest",
+    "w": "wmoat_11@forest"
+   },
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_11@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues west and east from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A crocodile is staring at you."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "wmoat_10@forest",
+    "s": "forest_25@forest",
+    "w": "wmoat_12@forest"
+   },
+   "pos": [
+    9,
+    0,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_12@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues west and east from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "wmoat_11@forest",
+    "s": "forest_24@forest",
+    "w": "wmoat_13@forest"
+   },
+   "pos": [
+    8,
+    0,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_13@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and east from here while the killing fields are to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_14@forest",
+    "e": "wmoat_12@forest",
+    "s": "forest_23@forest",
+    "w": "field_7@fields"
+   },
+   "pos": [
+    7,
+    0,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_14@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here while the killing fields are to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_15@forest",
+    "s": "wmoat_13@forest",
+    "w": "field_14@fields"
+   },
+   "pos": [
+    7,
+    1,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_15@forest": {
+   "title": "On the moat.",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_16@forest",
+    "e": "wcastle_wall@wcastle",
+    "s": "wmoat_14@forest",
+    "w": "field_21@fields"
+   },
+   "pos": [
+    7,
+    2,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "wmoat_16@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here while the killing fields are to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "wmoat_1@forest",
+    "s": "wmoat_15@forest",
+    "w": "field_28@fields"
+   },
+   "pos": [
+    7,
+    3,
+    0
+   ],
+   "region": "White Moat"
+  },
+  "bmoat_1@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues to the east and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bforest_6@forest",
+    "e": "bmoat_2@forest",
+    "s": "bmoat_16@forest",
+    "w": "bforest_17@forest"
+   },
+   "pos": [
+    -5,
+    4,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_2@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues east and west from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bforest_5@forest",
+    "e": "bmoat_3@forest",
+    "w": "bmoat_1@forest"
+   },
+   "pos": [
+    -4,
+    4,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_3@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues east and west from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bforest_4@forest",
+    "e": "bmoat_4@forest",
+    "w": "bmoat_2@forest"
+   },
+   "pos": [
+    -3,
+    4,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_4@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues east and west from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bforest_3@forest",
+    "e": "bmoat_5@forest",
+    "w": "bmoat_3@forest"
+   },
+   "pos": [
+    -2,
+    4,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_5@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues west and south from here while the killing fields are to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bforest_2@forest",
+    "e": "field_29@fields",
+    "s": "bmoat_6@forest",
+    "w": "bmoat_4@forest"
+   },
+   "pos": [
+    -1,
+    4,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_6@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here while the fields are to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bmoat_5@forest",
+    "e": "field_22@fields",
+    "s": "bmoat_7@forest"
+   },
+   "pos": [
+    -1,
+    3,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_7@forest": {
+   "title": "On the bridge.",
+   "desc": "The drawbridge consists of a large wooden platform that can be lowered down to allow people access in and out of the castle. When in the upright position the bridge effectively cuts the castle off from the rest of the world. The bridge spans a large moat that seems to be filled with alligators and other frightening animals.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bmoat_6@forest",
+    "e": "field_15@fields",
+    "s": "bmoat_8@forest",
+    "w": "bcastle_wall@blcastle"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_8@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here while the killing fields are to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bmoat_7@forest",
+    "e": "field_8@fields",
+    "s": "bmoat_9@forest"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_9@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and west from here while the killing fields are to the east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bmoat_8@forest",
+    "e": "field_1@fields",
+    "s": "bforest_23@forest",
+    "w": "bmoat_10@forest"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_10@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues west and east from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "bmoat_9@forest",
+    "s": "bforest_24@forest",
+    "w": "bmoat_11@forest"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_11@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues west and east from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "bmoat_10@forest",
+    "s": "bforest_25@forest",
+    "w": "bmoat_12@forest"
+   },
+   "pos": [
+    -3,
+    0,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_12@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues west and east from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A leech is swimming here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "bmoat_11@forest",
+    "s": "bforest_26@forest",
+    "w": "bmoat_13@forest"
+   },
+   "pos": [
+    -4,
+    0,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_13@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and east from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bmoat_14@forest",
+    "e": "bmoat_12@forest",
+    "s": "bforest_27@forest",
+    "w": "bforest_21@forest"
+   },
+   "pos": [
+    -5,
+    0,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_14@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bmoat_15@forest",
+    "s": "bmoat_13@forest",
+    "w": "bforest_20@forest"
+   },
+   "pos": [
+    -5,
+    1,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_15@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bmoat_16@forest",
+    "s": "bmoat_14@forest",
+    "w": "bforest_19@forest",
+    "e": "bpassage_1@blcastle"
+   },
+   "pos": [
+    -5,
+    2,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "bmoat_16@forest": {
+   "title": "On The Moat",
+   "desc": "The water is murky and almost a blood red color, probably from the blood that runs into it off the killing fields. Mold and moss grow abundantly at the water line along the castle's wall. Far above, on top of the wall, oil drums are positioned to pour out boiling oil. The moat continues north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "bmoat_1@forest",
+    "s": "bmoat_15@forest",
+    "w": "bforest_18@forest"
+   },
+   "pos": [
+    -5,
+    3,
+    0
+   ],
+   "region": "Black Moat"
+  },
+  "field_35@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area except for the rats that scatter as you walk by. A moat to the east protects a huge white castle and a line of trees signifies the start of a forest to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_1@forest",
+    "e": "wmoat_1@forest"
+   },
+   "pos": [
+    6,
+    4,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_41@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. There is a decomposing corpse lying on the ground.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_1@forest"
+   },
+   "pos": [
+    5,
+    5,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_46@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. Bones from slain soldiers litter the area and large red splotches give testimony to the spilled blood of the people that fought and died here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_9@forest"
+   },
+   "pos": [
+    5,
+    6,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_7@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. Bones from slain soldiers litter the area and large red splotches give testimony to the spilled blood of the men and women who fought here. The moat of the white castle is to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wmoat_13@forest",
+    "s": "forest_22@forest"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_56@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with only dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Broken spear heads and sword hilts scatter the ground and bones from slain soldiers litter the area. Forests are to the south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_30@forest"
+   },
+   "pos": [
+    5,
+    -2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_37@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint almost ghostly wailing is in the air, calling out for an end to the pain and suffering. There is a line of trees to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bforest_1@forest"
+   },
+   "pos": [
+    1,
+    5,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_29@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. A decomposing corpse lies on the ground rotting. A castle is visible to the southwest protected by a large moat.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_1@forest",
+    "w": "bmoat_5@forest"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_42@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Oddly, small red flowers that seem to be dripping blood are growing here. Broken spear heads and sword hilts scatter the ground. Bones from slain soldiers litter the area.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bforest_9@forest"
+   },
+   "pos": [
+    1,
+    6,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_1@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with only dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Broken spear heads and sword hilts scatter the ground and bones from slain soldiers litter the area. To the west a moat protects a huge black castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "bforest_22@forest",
+    "w": "bmoat_9@forest"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_47@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Here stands a mighty Black Knight upon a black stallion."
+   ],
+   "items": [],
+   "ex": {
+    "w": "bforest_22@forest"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_52@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint almost ghostly wailing is in the air but it is hard to tell where it is coming from. Dense trees block travel to the south but the forest is passable to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bforest_30@forest"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "wpassage_1@wcastle": {
+   "title": "A Dark Passage",
+   "desc": "You are in a dark passage way inside the castle wall. The air is stale and seems to just hang there. You hear a rat scurry by and think it may be a good idea to leave quickly.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    10,
+    2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The White Castle"
+  },
+  "field_14@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Bones from slain soldiers litter the area, a head that has been chopped off, with a spear poking through what was once an eye socket lies on the ground. The moat that surrounds the white castle is to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wmoat_14@forest"
+   },
+   "pos": [
+    6,
+    1,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "wcastle_wall@wcastle": {
+   "title": "Entrance to the Courtyard",
+   "desc": "You are standing along side the walls that protect the castle from enemies. The drawbridge is directly to the west of you, and two doors lead into the wall towers to the north and south. You can see a large courtyard to the east.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "wmoat_15@forest"
+   },
+   "pos": [
+    8,
+    2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The White Castle"
+  },
+  "field_21@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A makeshift grave has been dug into the ground. Someone has hastily built a small cross on top of the simple dirt grave. To the east is a bridge leading to a white castle.",
+   "flags": "NOBITS",
+   "mobs": [
+    "The White Bishop is standing here.",
+    "A White Golem is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wmoat_15@forest"
+   },
+   "pos": [
+    6,
+    2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_28@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing like that of a woman crying for her lost love is carried on the four winds. The sound is eerie and sends a chill up one's spine. The shadow of a castle to the east across a moat rises up into the sky.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wmoat_16@forest"
+   },
+   "pos": [
+    6,
+    3,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_22@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The wind blowing through the area almost sounds like the weeping of generations. A moat protects the black castle to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bmoat_6@forest"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "field_15@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Bones from slain soldiers litter the area. What seems to be the leg of some poor soldier is lying on the ground. To the west is a bridge leading to a huge black castle.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Black Golem is standing here.",
+    "A peasant of the black castle is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "bmoat_7@forest"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "bcastle_wall@blcastle": {
+   "title": "Entrance To The Courtyard",
+   "desc": "You are standing alongside the walls that protect the castle from enemies. The drawbridge is directly to the east of you, and two doors lead into the wall towers to the north and south. You can see a large courtyard to the west.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "bmoat_7@forest"
+   },
+   "pos": [
+    -2,
+    2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Black Castle"
+  },
+  "field_8@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The flowers sway in the wind, almost like they are swaying back and forth in sorrow for the dead. A moat provides protection for a large black castle to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "bmoat_8@forest"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Killing Fields"
+  },
+  "bpassage_1@blcastle": {
+   "title": "A Dark Passage",
+   "desc": "You are in a dark passageway inside the castle wall. The air is stale and seems to just hang there. You hear a rat scurry by and think it may be a good idea to leave quickly.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    -4,
+    2,
+    0
+   ],
+   "region": "Beyond: The Forest Moats",
+   "sign": "The Black Castle"
+  }
+ }
+}

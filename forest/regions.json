@@ -1,0 +1,22 @@
+{
+ "White Grove": [
+  "#a8c890",
+  "Pale, crowded birch-like trees around the white castle."
+ ],
+ "Black Grove": [
+  "#3a5a4a",
+  "A dark, crowded forest around the black castle."
+ ],
+ "White Moat": [
+  "#a84a50",
+  "Blood-red water under the white castle wall. A raft is needed."
+ ],
+ "Black Moat": [
+  "#6a2030",
+  "Blood-red water under the black castle wall. A raft is needed."
+ ],
+ "Beyond: The Forest Moats": [
+  "#8a8a6a",
+  "Next zone: the first room through each exit."
+ ]
+}

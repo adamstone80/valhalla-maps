@@ -14,9 +14,11 @@ ZONES = {"haon_dor": ("The light, dense and deep forests of Haon Dor", "forest_e
          "clan_bus": ("The Business clan hall, west of Haon Dor (members only)", "clan_enter@clan_bus"),
          "fields": ("A burnt battlefield between the white and black castles", "path_8@fields"),
          "ogre1": ("Tandor Marsh and the tunnels of Moochan Tandor", "marsh_1@ogre1"),
+         "forest": ("The white and black groves and castle moats around the Killing Fields", "forest_1@forest"),
+         "ogre": ("Moochan Tandor, the ogre city, its slave pit and fungus farm", "city_1@ogre"),
          "elfdom": ("The elven kingdom: forest, river and tree village", "ent_elf@elfdom"),
          "halfzon": ("Tassel Grove, the halfling town", "firepit@halfzon")}
-LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon"}  # neighbour folders that have a map to link to
+LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre"}  # neighbour folders that have a map to link to
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
 def flags(s):
     f = set(s.split()) if s != "NOBITS" else set()

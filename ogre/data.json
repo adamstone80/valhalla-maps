@@ -1,0 +1,1665 @@
+{
+ "title": "Ogre Lands",
+ "rooms": {
+  "city_1@ogre": {
+   "title": "Inside the gates of Moochan Tandor",
+   "desc": "These are the gates of Moochan Tandor, the city of the ogres. The stench of rubbish and decaying waste pervades the place like a foul parasite. Pieces of waste matter have been strewn about and no effort has been made to dispose of it properly. The gates stand to your east, intimidating in their brutal simplicity. A tunnel lies beyond the gates. To the south what appears to be some form of guard post has been cut into the wall, like an after-thought, but it could just be a large alcove. The main square is to the west. The only light is provided by glowlights which have been mounted on the walls.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [
+    "[x2] A tall imposing ogre is standing watch here, trying to look busy."
+   ],
+   "items": [],
+   "ex": {
+    "e": "tunnel_15@ogre1",
+    "s": "city_2@ogre",
+    "w": "city_3@ogre"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_2@ogre": {
+   "title": "The gate guard's room",
+   "desc": "This must be the gate guard's room - it is beside the entrance to the city of Moochan Tandor. It's little more than a large alcove, and the remnants of the occupant's last meal lie around and about. There is a single glowlight on the south wall providing light to the room. The only exit is north to the gates.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is standing here, wondering what to do to pass the time."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_1@ogre"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_3@ogre": {
+   "title": "The south eastern corner of Mooch Square",
+   "desc": "Some paving slabs have been laid down in this part of the city, though they are better described as rubble, because they have been left to wear away. The square is lit by glowstones which have been mounted on the walls around it.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_4@ogre",
+    "e": "city_1@ogre",
+    "w": "city_17@ogre"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_4@ogre": {
+   "title": "The east side of Mooch Square",
+   "desc": "The air is quite cool, but there is a distinct draft coming from the north - there must be some warmer air in that direction. The glowstones provide just enough light to see by, but you find it hard to see any great distance.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_5@ogre",
+    "s": "city_3@ogre",
+    "w": "city_18@ogre"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_5@ogre": {
+   "title": "The north east corner of Mooch Square",
+   "desc": "The air is noticeably warmer than that elsewhere in the square. It seems to increase in temperature to the east, and a brightly-lit tunnel leads in that direction. The square is south and west from here. From time to time, sounds like gurgles come from the tunnel to the east, but they're barely discernible from the noise of the city.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "city_6@ogre",
+    "s": "city_4@ogre",
+    "w": "city_19@ogre"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_6@ogre": {
+   "title": "In a tunnel near Mooch Square",
+   "desc": "The ceiling is much higher than that of the square. The tunnel seems to generate its own heat, probably because of the shining fungus. The tunnel continues its progress northwards, and the fungus is so bright that it dazzles you, thus preventing you from seeing much further in that direction.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_7@ogre",
+    "w": "city_5@ogre"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_7@ogre": {
+   "title": "In the ogre spawning tunnel",
+   "desc": "It's not only warm, but very smelly, like someone has forgotten to clean under their arms and then bottled the smell - pew! The fungus shines very brightly all around you, and to the north it is just about possible to make out a widening in the tunnel where it becomes a great chamber.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_8@ogre",
+    "s": "city_6@ogre"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_8@ogre": {
+   "title": "At the Ogre Spawning Mound",
+   "desc": "A very strange sight lies before you. This chamber is quite wide and tall, hollowed out into a vaguely circular cavern. There is a huge mass of fungus, and what appears to be ogre flesh, on the ground before you. It seethes like a great blob with awful ogre groans emanating from it. This is the ogre spawning place, and that great blob is the ogre spawning mound. The ogres must be born, at least partly, from the fungus itself! The only exit from this chamber is to the south.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "city_7@ogre"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_9@ogre": {
+   "title": "The Ogre food repository",
+   "desc": "It is a struggle to keep your footing. This is a large alcove where large quantities of ogre food are piled. Fungus, animal flesh, pieces of bone, and the occasional arm or leg, probably from the slaves, can be seen. It has all been piled against the east wall in a disorderly mound of food. The only way out is west into Gahan way.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "city_12@ogre"
+   },
+   "pos": [
+    -1,
+    -5,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_10@ogre": {
+   "title": "A small hovel belonging to an ogre",
+   "desc": "This small off-shoot from Gahan way appears to be nothing more than an alcove. There is a variety of rubbish and bones lying around, and a worn patch on the ground against the east wall, probably from a great ogre sleeping there over a long period of time. The alcove is dimly lit by some fungus which manages to live in small patches on the walls. The only exit is west into Gahan way.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] An ogre citizen is standing here, wondering what to do to pass the time."
+   ],
+   "items": [],
+   "ex": {
+    "w": "city_14@ogre"
+   },
+   "pos": [
+    -1,
+    -3,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_11@ogre": {
+   "title": "The Ogre dump",
+   "desc": "The first thing that strikes you is the incredibly disgusting odour which emanates from and pervades this area of the town. All around you have been piled pieces of indescribable filth and detritus. It turns your stomach to even be here. It's not really possible to discern the identity of the waste because it is in such an advanced state of decay. This must be where the ogres put their waste. The only exit is north along Gahan way.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_12@ogre"
+   },
+   "pos": [
+    -2,
+    -6,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_12@ogre": {
+   "title": "On Gahan way",
+   "desc": "Gahan way is the main street which runs south from Mooch Square to the city dump. At intervals along the walls are mounted glowstones which provide that eerie green light of the fungus, giving the street a feeling of spookiness. To the south lies the city dump, east is where the ogres keep their food, and Gahan way runs north from here.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_13@ogre",
+    "e": "city_9@ogre",
+    "s": "city_11@ogre"
+   },
+   "pos": [
+    -2,
+    -5,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_13@ogre": {
+   "title": "On Gahan way",
+   "desc": "Gahan way widens along this stretch, as it runs north-south through the city. There is a strange unpleasant smell drifting in from the south which reminds you of rotting vegetation, only far more pungent. The light from the glowstones reflects off the pavement which has been polished from regular traffic. Gahan way runs north and south, and also west to what appears to be an ogre hovel.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A brightly wrapped Christmas gift rests here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_14@ogre",
+    "s": "city_12@ogre",
+    "w": "city_22@ogre"
+   },
+   "pos": [
+    -2,
+    -4,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_14@ogre": {
+   "title": "On Gahan way",
+   "desc": "The air is surprisingly warm, and the cooler air from the north causes a noticeable draft as it mingles with the air around you. Gahan way runs south from here, and north to the entrance of a side-tunnel near Mooch Square. A dimly-lit ogre hovel can be seen to the east, with its own unique and uninviting smell.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_15@ogre",
+    "e": "city_10@ogre",
+    "s": "city_13@ogre"
+   },
+   "pos": [
+    -2,
+    -3,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_15@ogre": {
+   "title": "On Gahan way",
+   "desc": "This tunnel is Gahan way, at the entrance of another tunnel, but this time the tunnel has been carved out of pure black crystal. It contrasts quite sharply with the other tunnels of Moochan Tandor because it is made from that magical type of obsidian which is most rare in the world. What could be so special to warrant such a beautiful feat of underground architecture? Gahan way runs south from here, and north towards Mooch Square. This tunnel leads west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_16@ogre",
+    "s": "city_14@ogre",
+    "w": "city_23@ogre"
+   },
+   "pos": [
+    -2,
+    -2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_16@ogre": {
+   "title": "On Gahan way",
+   "desc": "The street is quite straight and it runs directly south from Mooch Square. The way is lit by the glowstones which have been mounted at intervals along the walls. The ceiling is perhaps three metres tall, just enough for an ogre to walk under comfortably.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_17@ogre",
+    "s": "city_15@ogre"
+   },
+   "pos": [
+    -2,
+    -1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_17@ogre": {
+   "title": "The southern end of Mooch Square",
+   "desc": "Mooch Square is the heart of Moochan Tandor. This area endures regular traffic from great shambling ogres, and this has taken its toll on the pavement. To the north lies the centre of the Square, while to the east lies the town entrance.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_18@ogre",
+    "e": "city_3@ogre",
+    "s": "city_16@ogre",
+    "w": "city_24@ogre"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_18@ogre": {
+   "title": "The centre of Mooch Square",
+   "desc": "There is a diabolical smell permeating the air and you wish that whatever god controlled that sense had spared you this experience. This area is dimly-lit, because it is far from the walls of the square and the glowstones mounted upon them.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A disgusting black treacle fountain sits here, gurgling."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_19@ogre",
+    "e": "city_4@ogre",
+    "s": "city_17@ogre",
+    "w": "city_25@ogre"
+   },
+   "pos": [
+    -2,
+    1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_19@ogre": {
+   "title": "The northern end of Mooch Square",
+   "desc": "Mooch Square joins Troll head lane at this point, and it leads off to the north, where the pavement is in better repair than the rest of the town. The only light comes from the glowstones on the walls. The centre of the square lies to the south, while east and west are the north corners of the Square.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_20@ogre",
+    "e": "city_5@ogre",
+    "s": "city_18@ogre",
+    "w": "city_26@ogre"
+   },
+   "pos": [
+    -2,
+    2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_20@ogre": {
+   "title": "Troll head lane",
+   "desc": "Troll head lane runs directly north from Mooch Square a short distance and then bends to the west. The pavement here bears a lot fewer marks of travel than that elsewhere in the town. The ogres obviously don't come this way very often.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_21@ogre",
+    "s": "city_19@ogre"
+   },
+   "pos": [
+    -2,
+    3,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_21@ogre": {
+   "title": "Outside the Repair Shop",
+   "desc": "Troll head lane ends to the north. The air is quite still. The only sound is that of a hammer on an anvil coming from the west. There is an arch-way in that direction, and scrawled on the wall to the north is an arrow pointing westwards with the words 'Vilan's Repair Shop'. Troll head lane runs southwards, and west is Vilan's Repair Shop.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "city_20@ogre",
+    "w": "city_27@ogre"
+   },
+   "pos": [
+    -2,
+    4,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_22@ogre": {
+   "title": "The Ogre princess's room",
+   "desc": "This room is an absolute mess! There are toys strewn around the room, and lots of statues of the different gods of Valhalla. Whoever lives here doesn't seem to care how their home looks. Some of the toys have been broken, and their heads removed, probably out of frustration. The only light in this room is from a single glowstone mounted on the west wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A child ogre is throwing a tantrum here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "city_13@ogre"
+   },
+   "pos": [
+    -3,
+    -4,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_23@ogre": {
+   "title": "In a tunnel cut out of black crystal",
+   "desc": "The tunnel is almost perfectly circular - it is almost possible to picture a sphere of fire rolling through the rock, fusing it into crystal. Perhaps that really did happen, aeons ago. There is a low light level here, but it is constant, and seems to be from the walls. The light seems to be transmitted by the walls. It is a strange phenomenon you have not seen before. The tunnel leads almost straight west and it is perfectly level. Gahan way lies to the east.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A tall imposing ogre is standing watch here, trying to look busy."
+   ],
+   "items": [],
+   "ex": {
+    "e": "city_15@ogre",
+    "w": "city_28@ogre"
+   },
+   "pos": [
+    -3,
+    -2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_24@ogre": {
+   "title": "The south west corner of Mooch Square",
+   "desc": "The south west corner of Mooch Square is quite unremarkable in every way, other than the fact that it stinks like so much manure. There are piles of smelly green stuff heaped against the southern wall, almost up to the level of the glowstones which provide the only light there is to see by. Best stay clear of that dung.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_25@ogre",
+    "e": "city_17@ogre"
+   },
+   "pos": [
+    -3,
+    0,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_25@ogre": {
+   "title": "The west side of Mooch Square",
+   "desc": "The pavement is bare, and the slabs aren't in too bad a state of repair. There must not have been as much traffic here as elsewhere. A 'street' leads off to the west, and the dim glow of glowstones leads off into the distance in that direction.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_26@ogre",
+    "e": "city_18@ogre",
+    "s": "city_24@ogre",
+    "w": "city_29@ogre"
+   },
+   "pos": [
+    -3,
+    1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_26@ogre": {
+   "title": "The north west corner of Mooch Square",
+   "desc": "This corner of Mooch Square seems to be slightly sloped, being higher than the more southern parts of the square. The pavement underfoot has been distorted somehow, perhaps by the actions of the earth - this place might not be stable. The north wall seems a little distorted too.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "city_19@ogre",
+    "s": "city_25@ogre"
+   },
+   "pos": [
+    -3,
+    2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_27@ogre": {
+   "title": "Vilan's Repair Shop",
+   "desc": "By far the tidiest you have seen in this city, this room has furniture made of wood. There is a great anvil resting in the centre of the room, and it looks to have been put to much use. A tool rack has been mounted on the north wall, and against the south is a hard, but well kept bed. There is a variety of hammers, chisels and a variety of other weapon-smith's tools arranged in places around the room. Various pieces of armour and weaponry, and a great vat of water have been placed against the south wall, alongside a great furnace.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Vilan the Repair man stands here, ready to assist you."
+   ],
+   "items": [
+    "A large sign has been put on prominent display here."
+   ],
+   "ex": {
+    "e": "city_21@ogre"
+   },
+   "pos": [
+    -3,
+    4,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_28@ogre": {
+   "title": "In a tunnel through black crystal",
+   "desc": "There is no air movement, no noise, and no light, except the radiance which the crystal emits into the darkness. In the distance to the east a point of dim light is visible, tinged with that luminous green which only the glowstones emit.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "city_23@ogre",
+    "w": "city_36@ogre"
+   },
+   "pos": [
+    -4,
+    -2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_29@ogre": {
+   "title": "At the east end of Grobund Street",
+   "desc": "Grobund street runs east-west in the western part of Moochan Tandor. The street leads through a wide tunnel which has been cut out of solid granite. The only light which permeates the darkness is that emitted by the glowstones which have been mounted at intervals along the walls. The street runs east into Mooch Square, but it proceeds west as far as the eye can see.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "city_25@ogre",
+    "w": "city_30@ogre"
+   },
+   "pos": [
+    -4,
+    1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_30@ogre": {
+   "title": "On Grobund Street",
+   "desc": "This street runs east-west through this part of Moochan Tandor. There is a door to the north. An evil ogre face has been carved on it, and it stares menacingly out at you. Off to the east lies Mooch Square, while westwards, Grobund street continues into the darkness.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_31@ogre",
+    "e": "city_29@ogre",
+    "w": "city_33@ogre"
+   },
+   "pos": [
+    -5,
+    1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_31@ogre": {
+   "title": "An Ogre's home",
+   "desc": "This room is quite bare, with a fine layer of dust on the ground which has been disturbed only by the footprints of a large humanoid, and a dust-free place against the north wall. There are two glowstones lighting this room. The only exit from the room is an oak door set in the south wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is standing here, wondering what to do to pass the time."
+   ],
+   "items": [],
+   "ex": {
+    "s": "city_30@ogre"
+   },
+   "pos": [
+    -5,
+    2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_32@ogre": {
+   "title": "An Ogre's home",
+   "desc": "A low roof reminds you to watch your head in this room, which is lit by three glowstones, one mounted on each of the west, south and east walls. This is the home of an ogre, but it must be a small one if that is the case. The room is almost bare, except for a few bones which look old, but freshly gnawed. The only exit from the room is the door to the north which leads out onto Grobund Street.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An ogre citizen is standing here, wondering what to do to pass the time."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_33@ogre"
+   },
+   "pos": [
+    -6,
+    0,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_33@ogre": {
+   "title": "On Grobund Street",
+   "desc": "The west quarter of the city seems much quieter than elsewhere. There was probably a legend about an Ogre named Grobund, but the name doesn't ring any bells. Perhaps this street is named after that very ogre. It ends some way westwards, and it also leads eastwards. To the south is a wooden door.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] An ogre citizen is going about her business here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "city_30@ogre",
+    "s": "city_32@ogre",
+    "w": "city_34@ogre"
+   },
+   "pos": [
+    -6,
+    1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_34@ogre": {
+   "title": "The west end of Grobund Street",
+   "desc": "This is where Grobund Street ends. To the west is the bare granite of the tunnel wall. A single glowstone hangs there. To the north is a narrow doorway, too narrow for an ogre. Something else probably lives in that place. Grobund street runs east from here towards Mooch Square.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_35@ogre",
+    "e": "city_33@ogre"
+   },
+   "pos": [
+    -7,
+    1,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_35@ogre": {
+   "title": "A darkelf guard's room",
+   "desc": "The room is very sparse in its adornment. Unlike most of the city, it is lit by torches, one each on the west and east walls. They provide a warm glow to an otherwise cold room. There is a bed against the north wall, a table at its head, and a small chair near the table. There is a door out onto Grobund Street set in the south wall.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "city_34@ogre"
+   },
+   "pos": [
+    -7,
+    2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_36@ogre": {
+   "title": "A bend in the black crystal tunnel",
+   "desc": "The tunnel bends smoothly east-south. There isn't a single angle in the wall of the tunnel, even as it bends, it maintains its circular perfection. By the light which is transmitted by the crystal walls of the tunnel, it is possible to see a short distance south - there appears to be a doorway further south. To the east, the dim green glow from far off Gahan way permeates the blackness.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "city_28@ogre",
+    "s": "city_37@ogre"
+   },
+   "pos": [
+    -5,
+    -2,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_37@ogre": {
+   "title": "Outside Eldritch's Quarters",
+   "desc": "There are torches flickering against the black crystal walls, one on either side of a great oak door, which is set in the south wall. The ceiling melts into the south wall, and the door seems to have been cut into the black crystal.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "city_36@ogre",
+    "s": "city_38@ogre"
+   },
+   "pos": [
+    -5,
+    -3,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_38@ogre": {
+   "title": "Eldritch's Study",
+   "desc": "A great sense of cold evil hits you as you enter this room. It is like a lord's study, and in a sense, that's probably true. Eldritch, Darkelf prince and Lord of Moochan Tandor, lives and broadens his span of knowledge here. There is a tall bookcase set against the south wall, and a large desk and a great chair in the centre of the room. The room is lit by a torch on the south and east walls. There is a large oak door set in the north wall, and a smaller one in the east wall.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Eldritch the Darkelf Prince is here, working on his next conquest."
+   ],
+   "items": [],
+   "ex": {
+    "n": "city_37@ogre",
+    "e": "city_39@ogre"
+   },
+   "pos": [
+    -5,
+    -4,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "city_39@ogre": {
+   "title": "A small, but elegant bedroom",
+   "desc": "These rooms seem so alien to the rest of the city - no ogre would, or probably could, live here. There is a large bed with its head against the east wall. Two very regal torches are mounted on the north wall, and another two on the south one. There is even a plush carpet on the floor. The only exit is a door to the west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "city_38@ogre"
+   },
+   "pos": [
+    -4,
+    -4,
+    0
+   ],
+   "region": "Moochan Tandor"
+  },
+  "pit_1@ogre": {
+   "title": "At a gate in the slave pit",
+   "desc": "A magnificent sight, this great cavern has been cut out of sandstone. The gate stands here. It is tall and made from bars of metal. The moans and chatter of the voices of many different beings can be heard from inside. Some sounds are elfish, some human, yet others aren't as easy to identify. It is possible to proceed through the gate into the pit, or up onto the ledge at the mouth of the tunnels.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "pit_2@ogre",
+    "u": "tunnel_21@ogre1"
+   },
+   "pos": [
+    11,
+    0,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_2@ogre": {
+   "title": "Inside the slave pit gate",
+   "desc": "A long stretch of corridor runs directly eastwards through the pit. To the east there are cells either side of the corridor. To the west is the gate, beyond which the edge of the pit rises up to a tunnel opening far above the pit floor.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A muscular ogre casually patrols the prison here.",
+    "[x2] A tall ogre is here, trying to look busy."
+   ],
+   "items": [],
+   "ex": {
+    "e": "pit_3@ogre",
+    "w": "pit_1@ogre"
+   },
+   "pos": [
+    12,
+    0,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_3@ogre": {
+   "title": "In the main corridor",
+   "desc": "The corridor is quite wide at this point. The walls and floor have been cut so that they are quite square and angular. To the north and south are two barred cells. The smell here is a mixture of excrement, rubbish, and dust.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] A muscular ogre casually patrols the prison here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pit_7@ogre",
+    "e": "pit_4@ogre",
+    "s": "pit_6@ogre",
+    "w": "pit_2@ogre"
+   },
+   "pos": [
+    13,
+    0,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_4@ogre": {
+   "title": "West of a junction in the corridors",
+   "desc": "The corridor narrows ever so slightly. There are two cells, one to the north, one to the south. The air around you is filled with noise - some screaming, some chattering, and the occasional moan from someone, or something, which is in pain. The main corridor continues to the west, and there is a junction to the east.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A muscular ogre casually patrols the prison here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pit_9@ogre",
+    "e": "pit_5@ogre",
+    "s": "pit_8@ogre",
+    "w": "pit_3@ogre"
+   },
+   "pos": [
+    14,
+    0,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_5@ogre": {
+   "title": "A junction in the corridors",
+   "desc": "There is an unlocked door set in the east wall and the sounds of ugly laughter permeate the groans and moans of the slaves. To the north side of the door is scrawled in the common tongue 'Elves', while to the south of the door you can make out the word 'Humans'. The door to the east obviously leads into the ogre guard room.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A muscular ogre casually patrols the prison here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pit_10@ogre",
+    "e": "pit_14@ogre",
+    "s": "pit_15@ogre",
+    "w": "pit_4@ogre"
+   },
+   "pos": [
+    15,
+    0,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_6@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "Typical of the ogre philosophy, this room is devoid of furniture or decoration. The occupants obviously have nowhere to defecate because the room smells of excrement, and some bones are scattered about. There is a lot of dust on the ground. The only exit from the room is through the north door.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] A dwarf slave is here, standing resolutely in his cell.",
+    "[x2] An elf slave is cowering here, afraid of further torture.",
+    "[x2] A human slave is here, living in fear for her life."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pit_3@ogre"
+   },
+   "pos": [
+    13,
+    -1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_7@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "The state of this room is unbelievable. There is excrement smeared on almost everything. One must pity whoever lives here. The ogres are not renowned for their kindness and consideration for their prisoners. The only exit from the room is through the south door.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] A human slave is here, living in fear for her life.",
+    "A dwarf slave is here, standing resolutely in his cell.",
+    "An elf slave is cowering here, afraid of further torture."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pit_3@ogre"
+   },
+   "pos": [
+    13,
+    1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_8@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "This room is empty save for rubbish and excrement. It makes the room smell like who-knows-what, just be glad you don't have to live in it. The walls are about three metres tall. There are no lights, and the only exit from the room is a barred door which is set in the north wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A dwarf slave is here, standing resolutely in his cell.",
+    "An elf slave is cowering here, afraid of further torture.",
+    "A human slave is here, living in fear for her life."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pit_4@ogre"
+   },
+   "pos": [
+    14,
+    -1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_9@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "There is no light in this cell except for your own. The walls are smeared with what looks like (and smells like) excrement. The smell is overpowering and only one thought occurs to you - get out. There is only one exit from this cell, and that's through a door to the south.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A dwarf slave is here, standing resolutely in his cell.",
+    "An elf slave is cowering here, afraid of further torture.",
+    "A human slave is here, living in fear for her life."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pit_4@ogre"
+   },
+   "pos": [
+    14,
+    1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_10@ogre": {
+   "title": "A corridor in the elf quarter",
+   "desc": "The elf quarter of the pit is unsurprisingly populated by elves. Ogres seem to have a distinct dislike for other humanoid races, and they have separated most of them into different parts of the pit. This corridor ends some way north of here, while to the south is a junction in the corridors. There is a cell east of here.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "pit_11@ogre",
+    "e": "pit_20@ogre",
+    "s": "pit_5@ogre"
+   },
+   "pos": [
+    15,
+    1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_11@ogre": {
+   "title": "A corridor in the elf quarter",
+   "desc": "The corridor reaches a dead end to the north. The wall to the north has been partially excavated, but it looks like someone started the job and then changed their mind, leaving just an uneven wall. To the west and the east are two cells, each with barred doors. The corridor leads southwards.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A muscular ogre casually patrols the prison here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "pit_13@ogre",
+    "s": "pit_10@ogre",
+    "w": "pit_12@ogre"
+   },
+   "pos": [
+    15,
+    2,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_12@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "Devoid of furniture and decoration, this room is little more than bare walls and floor. The occupants obviously have nowhere to defecate because the room smells of excrement, and some bones are scattered about. There is a lot of dust on the ground. The only exit from the room is through the east door.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An old elf slave is here, waiting to die."
+   ],
+   "items": [],
+   "ex": {
+    "e": "pit_11@ogre"
+   },
+   "pos": [
+    14,
+    2,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_13@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "The state of this room is unbelievable. There is excrement smeared on almost everything. The ogres are not renowned for their kindness and consideration for their prisoners, as this room demonstrates. The only exit from the room is through the west door.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A human slave is here, living in fear for her life."
+   ],
+   "items": [],
+   "ex": {
+    "w": "pit_11@ogre"
+   },
+   "pos": [
+    16,
+    2,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_14@ogre": {
+   "title": "The ogre guards' room",
+   "desc": "The first thing that hits you when you enter this room is the fact that it smells like hell! This is the room in which the ogres who guard the slave pit stay when they're off-duty, which seems to be all the time. There is a large, crude stone table with some crude etchings in it sitting in the centre of the room. There is a sign on the wall. Only one exit leads from this room - a door in the west wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x4] A tall ogre is here, trying to look busy.",
+    "A particularly imposing black-skinned ogre stands here, grinning evilly."
+   ],
+   "items": [],
+   "ex": {
+    "w": "pit_5@ogre"
+   },
+   "pos": [
+    16,
+    0,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_15@ogre": {
+   "title": "A corridor in the human quarter",
+   "desc": "This area is predominately populated by humans, or what ogres think are human. There is a cell to the east, and the corridor continues southwards towards a closed door. There is a junction in the corridors to the north.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "pit_5@ogre",
+    "e": "pit_19@ogre",
+    "s": "pit_16@ogre"
+   },
+   "pos": [
+    15,
+    -1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_16@ogre": {
+   "title": "At the south end of the corridor",
+   "desc": "The corridor through the human quarter of the pit ends in a room to the south. The torch light dances on the walls, occasionally glinting off the metal in the cell doors. There are two cells, one to the east and one to the west. There is a large wooden door set in the south wall. Every once in a while, a scream comes from behind that door and startles you. The corridor runs north.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "pit_15@ogre",
+    "e": "pit_18@ogre",
+    "s": "pit_21@ogre",
+    "w": "pit_17@ogre"
+   },
+   "pos": [
+    15,
+    -2,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_17@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "Save for the rubbish and excrement which is scattered about, this room is quite empty. It makes the room smell like who-knows-what - it makes you glad that you don't have to live in it. The walls are about three metres tall. There are no lights, and the only exit from the room is a barred door which is set in the east wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An elf slave is cowering here, afraid of further torture."
+   ],
+   "items": [],
+   "ex": {
+    "e": "pit_16@ogre"
+   },
+   "pos": [
+    14,
+    -2,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_18@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "There is no light in this cell except for your own. The walls are smeared with what looks like (and smells like) excrement. The smell is overpowering and only one thought occurs to you - get out. There is only one exit from this cell, and that's through a door to the west.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An elf slave is cowering here, afraid of further torture."
+   ],
+   "items": [],
+   "ex": {
+    "w": "pit_16@ogre"
+   },
+   "pos": [
+    16,
+    -2,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_19@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "The occupants of this cell obviously have nowhere to defecate because the room smells of excrement, and some bones are scattered about. There is a lot of dust in here. The only exit from the room is through the west door.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An elf slave is cowering here, afraid of further torture."
+   ],
+   "items": [],
+   "ex": {
+    "w": "pit_15@ogre"
+   },
+   "pos": [
+    16,
+    -1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_20@ogre": {
+   "title": "A dark, disgusting cell",
+   "desc": "There is no light in this cell except for your own. The walls are smeared with what looks like (and smells like) excrement. The smell is overpowering and only one thought occurs to you - get out. There is only one exit from this cell, and that's through a door to the west.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A human slave is here, living in fear for her life."
+   ],
+   "items": [],
+   "ex": {
+    "w": "pit_10@ogre"
+   },
+   "pos": [
+    16,
+    1,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "pit_21@ogre": {
+   "title": "The Torture Chamber",
+   "desc": "The use to which this room is put is quite apparent - to cause agonising pain to the slaves who live their short lives within Moochan Tandor. The ogres are known as great torturers, and this room bears all the hallmarks of their evil skill. There are implements of torture all around, but the room is dominated by a great rack in its centre. The remains of a previous victim lie on the floor beside it - the ogres couldn't even be bothered to dispose of them. A large cage hangs from the ceiling nearby. The only exit from this room is through the door to the north.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An old elf slave is chained to the rack here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pit_16@ogre"
+   },
+   "pos": [
+    15,
+    -3,
+    0
+   ],
+   "region": "The Slave Pit"
+  },
+  "farm_1@ogre": {
+   "title": "The eastern edge of the fungus cavern",
+   "desc": "The fungus cavern is an awesome sight; it opens out to the west before you and the ceiling can be seen through the green light of the fungus as it towers far above you. The fungus is absolutely everywhere. It forms a deep carpet which extends in all directions, and even up the walls towards the top of the cavern. In places, it's a lot thicker, forming spongy clumps of disgusting green growth. Above and to the east is a large tunnel. It is possible to wade out into the fungus to the west, or enter the tunnel up above.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "farm_2@ogre",
+    "u": "tunnel_27@ogre1"
+   },
+   "pos": [
+    8,
+    0,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_2@ogre": {
+   "title": "Wading through a field of ripe fungus",
+   "desc": "It is a most disgusting feeling to move through this fungus field. Occasionally, you put your foot down only to find that it keeps going into some hole hidden beneath the fungus mass. The odour of fungus spores is overpowering and you try to breathe through your mouth so you don't have to endure that awful smell.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large ogre watches over the slaves here, brandishing a cruel-looking whip.",
+    "Lathalus the elf is here farming fungus."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_4@ogre",
+    "e": "farm_1@ogre",
+    "s": "farm_3@ogre",
+    "w": "farm_7@ogre"
+   },
+   "pos": [
+    7,
+    0,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_3@ogre": {
+   "title": "The south east corner of the fungus field",
+   "desc": "Unlike most conventional fields where the crop doesn't grow anywhere but on the ground, the fungus crop proceeds up the south and east walls here towards the ceiling, albeit not as thickly as on the floor of the cavern, but nonetheless, you have never seen anything like this before.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A dwarf slave is working in the fungus bed here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_2@ogre",
+    "w": "farm_6@ogre"
+   },
+   "pos": [
+    7,
+    -1,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_4@ogre": {
+   "title": "The north east corner of the fungus field",
+   "desc": "The cavern is more than comfortably warm - you feel your feet sweating under the fungus as it radiates heat out into the cavern. If you take a deep breath, the warm air and the spores from the fungus which float in it make you cough, and the hot liquid which squelches out from the fungus as you tread upon it steams vigorously into the air.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "farm_2@ogre",
+    "w": "farm_8@ogre"
+   },
+   "pos": [
+    7,
+    1,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_5@ogre": {
+   "title": "At the south wall of the cavern",
+   "desc": "The south wall of the cavern leads west, and in the other direction bends around north, then east. The fungus covers the walls, and the smell is almost overpowering. It is possible to see far up into the cavern - a ledge which seems to skirt the southern part of the cavern can be seen quite clearly.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] A large ogre watches over the slaves here, brandishing a cruel-looking whip.",
+    "An elf slave carefully harvests the fungus here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_6@ogre",
+    "w": "farm_10@ogre"
+   },
+   "pos": [
+    6,
+    -2,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_6@ogre": {
+   "title": "In a fungus patch",
+   "desc": "Fungus extends in all directions. It becomes tedious lifting your feet through the fungal mass which holds them. If you could get your feet above it, perhaps you could walk on it, but you know that your feet would just break the surface and you would sink down again.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A human slave toils here, cutting fungus for his ogre masters."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_7@ogre",
+    "e": "farm_3@ogre",
+    "s": "farm_5@ogre",
+    "w": "farm_11@ogre"
+   },
+   "pos": [
+    6,
+    -1,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_7@ogre": {
+   "title": "The centre of the fungus field",
+   "desc": "The relationship between the ogres and the fungus is very obscure. Some say that the ogres are actually spawned from the fungus, but you do know for certain that ogres farm this fungus for food, and they force slaves to tend the fields and to harvest the ripe fungus for them. All around you, the feeling of life is apparent, and the fungus seems to proliferate like nothing you've ever seen. What the fungus is feeding on escapes you, for it is growing on bare rock.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A dwarf slave is working in the fungus bed here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_8@ogre",
+    "e": "farm_2@ogre",
+    "s": "farm_6@ogre",
+    "w": "farm_12@ogre"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_8@ogre": {
+   "title": "In a fungus patch",
+   "desc": "The layer of fungus is even thicker than elsewhere in the field. It reaches above your knees, and as you wade through it, clumps occasionally rupture and spray the area with that disgusting green liquid. It would make some very nasty stains.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A human slave toils here, cutting fungus for his ogre masters.",
+    "An elf slave carefully harvests the fungus here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_9@ogre",
+    "e": "farm_4@ogre",
+    "s": "farm_7@ogre",
+    "w": "farm_13@ogre"
+   },
+   "pos": [
+    6,
+    1,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_9@ogre": {
+   "title": "At the north wall of the cavern",
+   "desc": "The north wall runs west, and in the other direction south, bending around to the east. The fungus runs up the walls, but in places it is patchy and the underlying granite rock on which the fungus seems to grow so readily can be quite clearly seen.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "farm_8@ogre",
+    "w": "farm_14@ogre"
+   },
+   "pos": [
+    6,
+    2,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_10@ogre": {
+   "title": "The south west corner of the cavern",
+   "desc": "The south west corner of the cavern is blanketed with fungus, like the rest of the cavern, but the west wall is inclined inwards sharply, and it rises to meet the domed ceiling far above. Maybe it's your imagination, but the fungus here doesn't seem to glow quite as brightly as the rest of the cavern, but it still dazzles you.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large ogre watches over the slaves here, brandishing a cruel-looking whip."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_11@ogre",
+    "e": "farm_5@ogre"
+   },
+   "pos": [
+    5,
+    -2,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_11@ogre": {
+   "title": "The west wall of the fungus cavern",
+   "desc": "To the west, that side of the cavern is marked by a fungus covered wall. Any sound you make seems to be absorbed by the surrounding fungus, like a sponge. The wall leads north to an alcove and it extends southwards to the south west corner of the cavern.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A dwarf slave is working in the fungus bed here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_12@ogre",
+    "e": "farm_6@ogre",
+    "s": "farm_10@ogre"
+   },
+   "pos": [
+    5,
+    -1,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_12@ogre": {
+   "title": "Outside an alcove in the west wall of the cavern",
+   "desc": "The fungus grows in great clumps to the north, south and east. The west wall dips in westwards and there is a large alcove there. The fungus seems to grow in a thinner layer in that direction. Sounds of laughing and grunting come from the west.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A human slave toils here, cutting fungus for his ogre masters."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_13@ogre",
+    "e": "farm_7@ogre",
+    "s": "farm_11@ogre",
+    "w": "farm_15@ogre"
+   },
+   "pos": [
+    5,
+    0,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_13@ogre": {
+   "title": "The west wall of the fungus cavern",
+   "desc": "The fungus underfoot is very soft indeed, and it seems to stretch and give way as you move, unlike the rest which seems to burst into green liquid as you walk through it. The fungus wafts a dust of spores out into the air as you pass through it, and it seems to be very ripe. There is an alcove in the west wall to the south.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "An elf slave carefully harvests the fungus here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "farm_14@ogre",
+    "e": "farm_8@ogre",
+    "s": "farm_12@ogre"
+   },
+   "pos": [
+    5,
+    1,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_14@ogre": {
+   "title": "The north west corner of the cavern",
+   "desc": "The west wall inclines sharply inwards, but the wall to the north runs almost vertically upwards, then curving to meet the centre of the domed ceiling. Both are blanketed with fungus like the rest of the cavern, but not quite as thickly as elsewhere.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large ogre watches over the slaves here, brandishing a cruel-looking whip."
+   ],
+   "items": [],
+   "ex": {
+    "e": "farm_9@ogre",
+    "s": "farm_13@ogre"
+   },
+   "pos": [
+    5,
+    2,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_15@ogre": {
+   "title": "The Ogre Farm master's alcove",
+   "desc": "The floor of this alcove has been almost cleared of fungus, and there is a large chair against the north wall. A weapon rack has been hung on the south wall, and the ceiling is about three metres above you. There is the stench of rotten food and fungus, and the sources of this smell can be seen lying around and about the place.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A huge bloated ogre sits here, lazing about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "farm_12@ogre"
+   },
+   "pos": [
+    4,
+    0,
+    0
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_1@ogre": {
+   "title": "On a ledge above the fungus farm",
+   "desc": "The ledge is quite narrow and care must be taken while walking along it for fear of losing your balance or your footing and falling off the ledge into the cavern below. It is possible to jump off the ledge, but would the fungus on the cavern floor be enough to cushion a fall? Only one way to find out...",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "tunnel_27@ogre1",
+    "s": "farm_ledge_2@ogre"
+   },
+   "pos": [
+    8,
+    -1,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_2@ogre": {
+   "title": "Along the southern ledge above the fungus farm",
+   "desc": "It bends around and goes westwards and northwards. There is movement on the fungus, and the light which the fungus emits seems to throb slowly. The ledge runs west around the cavern, and north towards its end.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_ledge_1@ogre",
+    "w": "farm_ledge_3@ogre"
+   },
+   "pos": [
+    8,
+    -2,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_3@ogre": {
+   "title": "On the southern ledge",
+   "desc": "The ledge bends again, south and east. The true size of the cavern becomes apparent - it may well stretch half a mile in width, and close to that in height, although the green light makes discerning distance quite tricky.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "farm_ledge_2@ogre",
+    "s": "farm_ledge_4@ogre"
+   },
+   "pos": [
+    7,
+    -2,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_4@ogre": {
+   "title": "Along the southern ledge",
+   "desc": "The ledge runs straight west. Far below you, figures of people move over the fungus, and every once in a while a particularly large figure stands over one of the smaller ones. There is an occasional howl of pain from below, though the fungus seems to deaden that noise. You could jump off the ledge into the cavern below from here if you wanted to.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_ledge_3@ogre",
+    "w": "farm_ledge_5@ogre"
+   },
+   "pos": [
+    7,
+    -3,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_5@ogre": {
+   "title": "On the southern ledge overlooking the cavern",
+   "desc": "As the ledge runs further west, it narrows, and it gets increasingly precarious to walk along it. To the east, it widens gradually, making it safer to go in that direction. As you make your way along the ledge, the occasional scream from below startles you and you have to think quickly so as not to lose your balance and fall off.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "farm_ledge_4@ogre",
+    "w": "farm_ledge_6@ogre"
+   },
+   "pos": [
+    6,
+    -3,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_6@ogre": {
+   "title": "The west end of the southern ledge",
+   "desc": "The ledge is extremely narrow and you take great care in walking along it. The west wall blocks your passage further west, and the only way it is possible to go is east, unless of course you decide to jump off the ledge into the cavern below.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "farm_ledge_5@ogre"
+   },
+   "pos": [
+    5,
+    -3,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_7@ogre": {
+   "title": "On a ledge above the fungus farm",
+   "desc": "The wall juts in and creates a ledge on which it is possible to walk. There is a good view out over the cavern floor below, which is carpeted in that green fungus which proliferates throughout Moochan Tandor. You could jump off the ledge, but you wonder if the fungus on the cavern floor would be enough to cushion your fall. The only way to find out is to jump.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_ledge_8@ogre",
+    "s": "tunnel_27@ogre1"
+   },
+   "pos": [
+    8,
+    1,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_8@ogre": {
+   "title": "Along the northern ledge above the fungus cavern",
+   "desc": "It is quite hot up on this ledge, and the only source of heat is probably the fungus in the cavern below. The ledge bends around, going westwards, and then southwards. There is movement on the fungus, and the light which the fungus emits seems to throb slowly.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "farm_ledge_7@ogre",
+    "w": "farm_ledge_9@ogre"
+   },
+   "pos": [
+    8,
+    2,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_9@ogre": {
+   "title": "On the northern ledge overlooking the fungus field",
+   "desc": "The ledge bends again, north and east. It is possible to make out the true expanse of the cavern - it is enormous and you wonder how any living creature but a giant could hollow it out, for you know this cavern has been cut from the stone by hand and hammer, and not by nature.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_ledge_10@ogre",
+    "e": "farm_ledge_8@ogre"
+   },
+   "pos": [
+    7,
+    2,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_10@ogre": {
+   "title": "Along the northern ledge above the fungus field",
+   "desc": "The north ledge leads in a westerly direction. There is an occasional howl of pain from below, and the shouts of ogres in their deep voices, though the fungus seems to deaden that noise. You could jump off the ledge into the cavern below from here if you wanted to.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "farm_ledge_9@ogre",
+    "w": "farm_ledge_11@ogre"
+   },
+   "pos": [
+    7,
+    3,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_11@ogre": {
+   "title": "On the northern ledge overlooking the cavern",
+   "desc": "The ledge narrows as it runs westwards. It makes it increasingly difficult to walk safely along it. To the east, it widens gradually, making it safer to go in that direction. As you make your way along the ledge, the occasional scream from below startles you and you have to think quickly so as not to lose your balance and fall off.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "farm_ledge_10@ogre",
+    "w": "farm_ledge_12@ogre"
+   },
+   "pos": [
+    6,
+    3,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "farm_ledge_12@ogre": {
+   "title": "The west end of the northern ledge",
+   "desc": "The ledge ends to the west, as the west wall blocks you from going any further in that direction. The ledge beneath your feet is quite narrow and you think it might be safer to go east, and indeed, this is the only way possible in which to go, unless of course you jump off the ledge into the cavern below.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "farm_ledge_11@ogre"
+   },
+   "pos": [
+    5,
+    3,
+    1
+   ],
+   "region": "The Fungus Farm"
+  },
+  "tunnel_15@ogre1": {
+   "title": "Outside the gates of Moochan Tandor",
+   "desc": "The gates of the Ogre town, Moochan Tandor, are to the west. They stand before you, guarding the passage to the west. An ugly ogre face has been carved into each gate, and these stare out at you. Beyond the gates lies the foul town of the ogres, ruled over by the darkelf lord.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "city_1@ogre"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Beyond: Ogre Lands",
+   "sign": "The Ogre Tunnels"
+  },
+  "tunnel_21@ogre1": {
+   "title": "Before the slave pit",
+   "desc": "This ledge overlooks the ogre slave pit, where they keep all the prisoners they use to harvest and farm the fungus. This place is devoid of fungus, and all light is provided by torches which hang at intervals from the walls below you. Cries of pain and anguish lilt up from below in the pit. Only by descending the steep steps can you enter the pit.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "pit_1@ogre"
+   },
+   "pos": [
+    11,
+    0,
+    1
+   ],
+   "region": "Beyond: Ogre Lands",
+   "sign": "The Ogre Tunnels"
+  },
+  "tunnel_27@ogre1": {
+   "title": "At the edge of the fungus cavern",
+   "desc": "There is a great view of the fungus cavern from here. That is where the ogres farm the fungus that not only sustains them, but lights their dark underground world. It is quite vast, and a ledge runs all around the cavern, which allows the ogre slave drivers to observe the operation from a bird's-eye view. The path descends into the farm, and it is possible to follow the ledge by going north or south. A fungus covered tunnel runs eastwards.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_ledge_7@ogre",
+    "s": "farm_ledge_1@ogre",
+    "d": "farm_1@ogre"
+   },
+   "pos": [
+    8,
+    0,
+    1
+   ],
+   "region": "Beyond: Ogre Lands",
+   "sign": "The Ogre Tunnels"
+  }
+ }
+}
