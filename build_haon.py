@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""Build the 2D and 3D maps of Haon Dor and the zones around it from each folder's data.json
+(the in-game survey of 28 December 2026, positions included).
+
+  python3 build_haon.py [zone folder ...]      default: every folder listed in ZONES
+
+Secret rooms are set apart and no connection to them is drawn or listed.
+Needs scipy, and `npm i three esbuild` in the repo root.
+"""
+import json, os, subprocess, sys, tempfile
+HERE = os.path.dirname(os.path.abspath(__file__))
+ZONES = {"haon_dor": ("The light, dense and deep forests of Haon Dor", "forest_edge@haon_dor")}
+LINKS = {"udgaard", "haon_dor"}  # neighbour folders that have a map to link to
+V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
+def flags(s):
+    f = set(s.split()) if s != "NOBITS" else set()
+    return {"tele": not f & {"no-teleport", "no-teleport-to"}, "summon": not f & {"no-summon", "no-summon-from"},
+            "sacred": "sacred" in f, "nomob": "no-mobile" in f, "indoors": "indoors" in f, "read": True}
+for zone in sys.argv[1:] or list(ZONES):
+    sub, focus = ZONES[zone]
+    D = json.load(open(f"{HERE}/{zone}/data.json"))
+    REG = json.load(open(f"{HERE}/{zone}/regions.json"))
+    R = D["rooms"]
+    rooms, bent = [], []
+    for i, r in R.items():
+        x, y, z = r["pos"]
+        for d, t in r["ex"].items():
+            dx, dy, dz = R[t]["pos"][0] - x, R[t]["pos"][1] - y, R[t]["pos"][2] - z
+            if d in V: ok = dx * V[d][1] == dy * V[d][0] and dx * V[d][0] + dy * V[d][1] > 0
+            elif d in ("u", "d"): ok = (dx, dy) == (0, 0)
+            elif len(d) == 2 and d != "in": ok = dx * (1 if "e" in d else -1) > 0 and dy * (1 if d[0] == "n" else -1) > 0
+            else: ok = False
+            if not ok: bent += ["--bent", f"{i}:{d}"]
+        o = {"id": i, "short": i, "name": r["title"], "desc": r["desc"], "x": x, "y": y, "z": z, "region": r["region"],
+             "ex": r["ex"], "out": {}, "flags": flags(r["flags"]), "guards": [], "boss": "", "mobs": r["mobs"], "items": r["items"]}
+        if "sign" in r:
+            o["sign"] = r["sign"]
+            n = i.split("@")[1]
+            if n in LINKS: o["link"] = f"../{n}/"
+        rooms.append(o)
+    zs = sorted({r["z"] for r in rooms})
+    names = {0: "Ground", 1: "Up", 2: "Higher", -1: "Below", -2: "Deeper"}
+    used = [k for k in REG if any(r["region"] == k for r in rooms)]
+    with tempfile.TemporaryDirectory() as tmp:
+        json.dump({"rooms": rooms, "levels": [{"z": z, "name": names.get(z, f"Level {z}")} for z in zs], "focus": focus, "wrap2d": True,
+                   "regions": {k: {"c": REG[k][0], "note": REG[k][1]} for k in used}}, open(f"{tmp}/map.json", "w"), ensure_ascii=False)
+        subprocess.run([sys.executable, f"{HERE}/tools/map3d/scripts/build_3d.py", f"{tmp}/map.json", f"{HERE}/{zone}/index.html",
+                        "--keep", "--zone", D["title"], "--short", D["title"], "--subtitle", sub,
+                        "--note", "Unofficial fan map from an in-game survey of 28 December 2026. Monsters wander. The game is the final word.", *bent],
+                       check=True, env={**os.environ, "NODE_DIR": HERE})

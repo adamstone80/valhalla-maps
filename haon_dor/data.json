@@ -1,0 +1,1665 @@
+{
+ "title": "Haon Dor",
+ "rooms": {
+  "lightriver@haon_dor": {
+   "title": "On the River in Haon-Dor",
+   "desc": "The river slowly flows east towards the village of Udgaard. North you see a landing spot in the light part of the forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "rn_6018@haon_dor",
+    "s": "river1@toy",
+    "w": "darkriver2@haon_dor"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "The River"
+  },
+  "darkriver1@haon_dor": {
+   "title": "On the Dark River",
+   "desc": "The ancient crowns of trees on both banks reach together forming a dense roof above you. On the northern river bank you see a place where landing is possible.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "rn_6123@haon_dor",
+    "e": "darkriver2@haon_dor",
+    "w": "mountriv@elfdom"
+   },
+   "pos": [
+    -9,
+    0,
+    0
+   ],
+   "region": "The River"
+  },
+  "darkriver2@haon_dor": {
+   "title": "On the Dark River",
+   "desc": "You are on the cold and dark river flowing eastwards through the forest. The ancient crowns of trees on both banks reach together forming a dense roof above you. On the northern river bank you see a place where landing is possible.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "rn_6121@haon_dor",
+    "e": "lightriver@haon_dor",
+    "w": "darkriver1@haon_dor"
+   },
+   "pos": [
+    -6,
+    0,
+    0
+   ],
+   "region": "The River"
+  },
+  "forest_edge@haon_dor": {
+   "title": "The Edge of the Forest",
+   "desc": "You are standing at the eastern edge of a big forest. To the east is the village of Udgaard and to the west is a narrow trail, leading in through the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "watch_tower2@udgaard",
+    "w": "rn_6001@haon_dor"
+   },
+   "pos": [
+    1,
+    7,
+    0
+   ],
+   "region": "Light Forest"
+  },
+  "rn_6001@haon_dor": {
+   "title": "A Trail Through the Light Forest",
+   "desc": "You are on a trail leading through the forest. To the east is the forest edge and to the west, the trail leads further into the forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_edge@haon_dor",
+    "w": "rn_6002@haon_dor"
+   },
+   "pos": [
+    0,
+    7,
+    0
+   ],
+   "region": "Light Forest"
+  },
+  "rn_6002@haon_dor": {
+   "title": "A Trail Through the Light Forest",
+   "desc": "You are on a narrow trail leading east and west through the forest. To the west, the forest gradually becomes more dense. A small forest path leads south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "John the Lumberjack is here, looking for some trees to chop down."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6001@haon_dor",
+    "s": "rn_6011@haon_dor",
+    "w": "rn_6003@haon_dor"
+   },
+   "pos": [
+    -1,
+    7,
+    0
+   ],
+   "region": "Light Forest"
+  },
+  "rn_6003@haon_dor": {
+   "title": "A Trail Through the Dense Forest",
+   "desc": "You are on a trail leading east and west through the dense forest. To the east, the forest gradually seems to become lighter. A small path leads north, away from the trail.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6024@haon_dor",
+    "e": "rn_6002@haon_dor",
+    "w": "rn_6004@haon_dor"
+   },
+   "pos": [
+    -2,
+    7,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6004@haon_dor": {
+   "title": "A Trail Through the Dense Forest",
+   "desc": "You are on a trail leading east and west through the dense forest. To either side, the trees are so huge and their crowns so dense that the forest remains in total darkness. A small path leads south through the trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6003@haon_dor",
+    "s": "rn_6005@haon_dor",
+    "w": "path_8@fields"
+   },
+   "pos": [
+    -3,
+    7,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6005@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues north and south. A narrow trail leads west into the dark forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6004@haon_dor",
+    "s": "rn_6006@haon_dor",
+    "w": "rn_6100@haon_dor"
+   },
+   "pos": [
+    -3,
+    6,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6006@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues north and east, and a way leads west to the Hall of Heroes.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [
+    "A small mushroom grows nearby."
+   ],
+   "ex": {
+    "n": "rn_6005@haon_dor",
+    "e": "rn_6007@haon_dor",
+    "w": "clan_guard@clan_bus"
+   },
+   "pos": [
+    -3,
+    5,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6007@haon_dor": {
+   "title": "An Intersection in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The forest gradually lightens to the east. Paths lead east, west and south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6008@haon_dor",
+    "s": "rn_6012@haon_dor",
+    "w": "rn_6006@haon_dor"
+   },
+   "pos": [
+    -2,
+    5,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6008@haon_dor": {
+   "title": "The Forest Clearing",
+   "desc": "You are in a clearing in the forest. Lots of fresh stumps of varying sizes protrude from the ground and heavy logs are stacked neatly in a big pile supported by stakes set into the ground. Paths lead north, east and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A young fir stands bare in the clearing, a pile of glass stars at its foot."
+   ],
+   "ex": {
+    "n": "rn_6011@haon_dor",
+    "e": "rn_6009@haon_dor",
+    "w": "rn_6007@haon_dor"
+   },
+   "pos": [
+    -1,
+    5,
+    0
+   ],
+   "region": "Clearing & Cabin"
+  },
+  "rn_6009@haon_dor": {
+   "title": "Outside a Small Cabin in the Forest",
+   "desc": "You are outside a small cabin built entirely from heavy logs. There is a wooden door to the north and small paths lead west and south through the trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "cabin@haon_dor",
+    "s": "rn_6014@haon_dor",
+    "w": "rn_6008@haon_dor"
+   },
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "region": "Clearing & Cabin"
+  },
+  "cabin@haon_dor": {
+   "title": "Inside the Cabin",
+   "desc": "You are inside a small one-room cabin made entirely from heavy logs. It is very sparsely furnished, containing only the most basic housekeeping equipment, such as a bed, a chair and a table.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [
+    "Mary the Lumberjack's Wife is here."
+   ],
+   "items": [
+    "[x3] A water barrel has been left here.",
+    "A pot of Yule porridge simmers on the stove.",
+    "A fireplace made from stone is set against the east wall.",
+    "A wooden chest stands in the corner.",
+    "A hooded brass lantern has been left here."
+   ],
+   "ex": {
+    "s": "rn_6009@haon_dor"
+   },
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "region": "Clearing & Cabin"
+  },
+  "rn_6011@haon_dor": {
+   "title": "A Small Path Through the Light Forest",
+   "desc": "You are on a small path leading through the forest. The trees are tall and slender. Paths lead north and south...",
+   "flags": "NOBITS",
+   "mobs": [
+    "Kitty the human is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6002@haon_dor",
+    "s": "rn_6008@haon_dor"
+   },
+   "pos": [
+    -1,
+    6,
+    0
+   ],
+   "region": "Light Forest"
+  },
+  "rn_6012@haon_dor": {
+   "title": "An Intersection in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest floor in an unreal twilight illumination. Paths lead north, east and south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6007@haon_dor",
+    "e": "rn_6013@haon_dor",
+    "s": "rn_6021@haon_dor"
+   },
+   "pos": [
+    -2,
+    4,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6013@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues east and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A small mushroom grows nearby."
+   ],
+   "ex": {
+    "e": "rn_6014@haon_dor",
+    "w": "rn_6012@haon_dor"
+   },
+   "pos": [
+    -1,
+    4,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6014@haon_dor": {
+   "title": "An Intersection in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The forest gradually lightens to the north. Paths lead north, east and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6009@haon_dor",
+    "e": "rn_6015@haon_dor",
+    "w": "rn_6013@haon_dor"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6015@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues south and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "rn_6016@haon_dor",
+    "w": "rn_6014@haon_dor"
+   },
+   "pos": [
+    1,
+    4,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6016@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A small mushroom grows nearby."
+   ],
+   "ex": {
+    "n": "rn_6015@haon_dor",
+    "s": "rn_6017@haon_dor"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6017@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The forest seems to become lighter to the west. The path continues in all directions but east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A small sign is stuck into the ground here waiting for you to look at it."
+   ],
+   "ex": {
+    "n": "rn_6016@haon_dor",
+    "s": "path1@toy",
+    "w": "rn_6018@haon_dor"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6018@haon_dor": {
+   "title": "An Intersection in the Light Forest",
+   "desc": "You are on a small path leading through the forest. A path leads north to a small field and other paths lead east and west into the dense forest. South of here a river flows eastwards through the forest.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brown fox is here, looking for some rabbits to chew up."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "rn_6023@haon_dor",
+    "e": "rn_6017@haon_dor",
+    "s": "lightriver@haon_dor",
+    "w": "rn_6019@haon_dor"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Light Forest"
+  },
+  "rn_6019@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The forest seems to become lighter to the east. The path continues north and east. There is a large bush blocking progress to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6020@haon_dor",
+    "e": "rn_6018@haon_dor"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6020@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues south and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brown fox is here, looking for some rabbits to chew up."
+   ],
+   "items": [],
+   "ex": {
+    "s": "rn_6019@haon_dor",
+    "w": "rn_6021@haon_dor"
+   },
+   "pos": [
+    -1,
+    3,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6021@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. To the west there is a cave entrance. The path continues north and east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here.",
+    "A tiny black kitten is chasing its tail here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6012@haon_dor",
+    "e": "rn_6020@haon_dor",
+    "w": "cave@haon_dor"
+   },
+   "pos": [
+    -2,
+    3,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "cave@haon_dor": {
+   "title": "Inside the Cave",
+   "desc": "You are in a natural cave. Various sorts of debris cover the stone floor, emitting a rather unpleasant smell that makes the air thick and hard to breathe. The only obvious exit is east.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [
+    "the brown bear is sleeping here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6021@haon_dor"
+   },
+   "pos": [
+    -3,
+    3,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "rn_6023@haon_dor": {
+   "title": "On a Small, Grassy Field",
+   "desc": "You are in a small, grassy field somewhere in the forest. The tall grass nearly reaches your waist, and the surrounding oaks and beeches form an almost wall-like thicket on all sides of the field. A small path leads south through the trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A fallow deer is grazing peacefully here."
+   ],
+   "items": [
+    "Some black berries grow on a bush nearby."
+   ],
+   "ex": {
+    "s": "rn_6018@haon_dor"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "Light Forest"
+  },
+  "rn_6024@haon_dor": {
+   "title": "An Intersection in the Dense Forest",
+   "desc": "You are by an intersection in the dense forest. Small paths lead east, west and south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6025@haon_dor",
+    "s": "rn_6003@haon_dor",
+    "w": "rn_6027@haon_dor"
+   },
+   "pos": [
+    -2,
+    8,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6025@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues north and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6026@haon_dor",
+    "w": "rn_6024@haon_dor"
+   },
+   "pos": [
+    -1,
+    8,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6026@haon_dor": {
+   "title": "By a Tower in the Forest",
+   "desc": "You are in a forest clearing. A small white-chalked tower stands in the centre of the clearing and a path leads south. A bronzewood door leads north into the tower.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "tower_entrance@haon_dor",
+    "s": "rn_6025@haon_dor"
+   },
+   "pos": [
+    -1,
+    9,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "rn_6027@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues north and east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [
+    "A warning sign with a skull mounted on its top is here."
+   ],
+   "ex": {
+    "n": "rn_6028@haon_dor",
+    "e": "rn_6024@haon_dor"
+   },
+   "pos": [
+    -3,
+    8,
+    0
+   ],
+   "region": "Dense Forest"
+  },
+  "rn_6028@haon_dor": {
+   "title": "At the Foot of a Green Hill",
+   "desc": "You are on the east side of a grassy hill in the forest. A dark and ominous cave entrance is set in the side of the otherwise pleasant-looking hillside. The ground is littered with pieces of bones and other debris. The cave is to the west and paths lead south and up.",
+   "flags": "NOBITS",
+   "mobs": [
+    "John the Lumberjack is here, looking for some trees to chop down.",
+    "A cute rabbit is here.",
+    "The nasty orc is here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "rn_6027@haon_dor",
+    "w": "orc_cave_other@haon_dor",
+    "u": "rn_6029@haon_dor"
+   },
+   "pos": [
+    -3,
+    9,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "rn_6029@haon_dor": {
+   "title": "On the Top of a Green Hill",
+   "desc": "You are on the top of a grassy hill in the forest. This place offers a view of an endless sea of green tree-tops in all directions. On the east side, a steep path leads down hill. To the north a small valley heads down and looks like it just ends from here.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [
+    "The winter wind sings over the hilltop."
+   ],
+   "ex": {
+    "n": "small_valley@halfzon",
+    "d": "rn_6028@haon_dor"
+   },
+   "pos": [
+    -3,
+    9,
+    1
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "orc_cave_other@haon_dor": {
+   "title": "Inside the Orc Cave",
+   "desc": "You are in a hole-like cave, crudely dug into the hillside. The floor is littered with debris, and the air is heavy with the smell of dirty orcs. The cave extends westwards further into the hill and the exit is to the east.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6028@haon_dor",
+    "w": "orc_cave_chief@haon_dor"
+   },
+   "pos": [
+    -4,
+    9,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "orc_cave_chief@haon_dor": {
+   "title": "Deep Inside the Orc Cave",
+   "desc": "You are deep inside the orcs' hole-like cave. The ceiling is low and the cave extends no further. The air is cool and musty, and the strong smells of damp earth and dirty orcs compete quite equally. The only exit is east.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [
+    "the orc chief is sleeping here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "orc_cave_other@haon_dor"
+   },
+   "pos": [
+    -5,
+    9,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "tower_entrance@haon_dor": {
+   "title": "Inside the Tower",
+   "desc": "You are at the ground floor of a small tower. A narrow stone staircase leads up to the next floor, and a bronzewood door leads south.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "rn_6026@haon_dor",
+    "u": "tower_lab@haon_dor"
+   },
+   "pos": [
+    -1,
+    10,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "tower_lab@haon_dor": {
+   "title": "In the Tower Laboratory",
+   "desc": "You are on the top floor of a small tower. Through the windows you see the tops of the nearest trees. Along the walls are numerous jars and bottles in shelves.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Hexica, the haggish old witch, is cackling to herself."
+   ],
+   "items": [
+    "A massive, weather-beaten old tome sits on a stand here. You wonder what could be written in it."
+   ],
+   "ex": {
+    "d": "tower_entrance@haon_dor"
+   },
+   "pos": [
+    -1,
+    10,
+    1
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "rn_6100@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a narrow trail winding its way between the enormous, grey trunks. The crowns of the trees must be very dense, as they leave the forest floor in utter darkness. The trail leads east and west.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6005@haon_dor",
+    "w": "rn_6101@haon_dor"
+   },
+   "pos": [
+    -4,
+    6,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6101@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way east-west between huge, ancient trees whose grey trunks remind you of ancient pillars in an enormous, deserted hall. To the south, a frail path leads away from the trail.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large, black wolf is here, glaring hungrily at you.",
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6100@haon_dor",
+    "s": "rn_6104@haon_dor",
+    "w": "rn_6102@haon_dor"
+   },
+   "pos": [
+    -5,
+    6,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6102@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way east-west between huge, ancient trees that stand close on all sides. Not a sound is to be heard - everything is ominously quiet.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large, black wolf is here, glaring hungrily at you.",
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6101@haon_dor",
+    "w": "rn_6103@haon_dor"
+   },
+   "pos": [
+    -6,
+    6,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6103@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are where the dusty trail bends, as to avoid conflict with a colossal trunk to the west. The trail leads east and south, and a path leads north through the trees. Not a sound is to be heard - everything is ominously quiet.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A colossal tree blocks the way westwards."
+   ],
+   "ex": {
+    "n": "haon_link@ogre1",
+    "e": "rn_6102@haon_dor",
+    "s": "rn_6108@haon_dor"
+   },
+   "pos": [
+    -7,
+    6,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6104@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. You feel as if the ancient trees observe you in watchful silence. The path continues north and south.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A large toadstool grows nearby.",
+    "[x2] A huge, ancient tree towers above you."
+   ],
+   "ex": {
+    "n": "rn_6101@haon_dor",
+    "s": "rn_6105@haon_dor"
+   },
+   "pos": [
+    -5,
+    5,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6105@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Ancient grey trees loom all around you. The path continues north and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A long, grey branch rests heavily on the ground."
+   ],
+   "ex": {
+    "n": "rn_6104@haon_dor",
+    "w": "rn_6106@haon_dor"
+   },
+   "pos": [
+    -5,
+    4,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6106@haon_dor": {
+   "title": "A Junction in the Deep, Dark Forest",
+   "desc": "You are by a junction where three paths meet. Ancient grey trees tower above you on all sides. Paths lead east, south and west.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A vicious warg is here, snarling angrily at you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6105@haon_dor",
+    "s": "rn_6117@haon_dor",
+    "w": "rn_6107@haon_dor"
+   },
+   "pos": [
+    -6,
+    4,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6107@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Ancient grey trees loom all around you. The path continues north and east.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6108@haon_dor",
+    "e": "rn_6106@haon_dor"
+   },
+   "pos": [
+    -7,
+    4,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6108@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way between huge, ancient trees standing close on all sides. The trail leads north and west and to the south, a frail path leads away from the trail.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A huge, ancient tree towers above you."
+   ],
+   "ex": {
+    "n": "rn_6103@haon_dor",
+    "s": "rn_6107@haon_dor",
+    "w": "rn_6109@haon_dor"
+   },
+   "pos": [
+    -7,
+    5,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6109@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way east-west between huge, ancient trees that stand close on all sides. Not a sound is to be heard - everything is ominously quiet.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6108@haon_dor",
+    "w": "rn_6110@haon_dor"
+   },
+   "pos": [
+    -8,
+    5,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6110@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way between huge, ancient trees that stand close on all sides. The trail leads east and south. To the north, a narrow path leads away from the trail.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large, black wolf is here, glaring hungrily at you.",
+    "A large, grey wolf is here, glaring hungrily at you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6144@haon_dor",
+    "e": "rn_6109@haon_dor",
+    "s": "rn_6111@haon_dor"
+   },
+   "pos": [
+    -9,
+    5,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6111@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way north-south between huge, ancient trees that loom ominously above you.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A vicious warg is here, snarling angrily at you."
+   ],
+   "items": [
+    "A large toadstool grows nearby.",
+    "A huge, ancient tree towers above you."
+   ],
+   "ex": {
+    "n": "rn_6110@haon_dor",
+    "s": "rn_6112@haon_dor"
+   },
+   "pos": [
+    -9,
+    4,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6112@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way between huge, ancient trees standing close on all sides. The trail leads north and west and to the east, a frail path leads away from the trail.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large, grey wolf is here, glaring hungrily at you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6111@haon_dor",
+    "e": "rn_6113@haon_dor",
+    "w": "rn_6127@haon_dor"
+   },
+   "pos": [
+    -9,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6113@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Ancient grey trees loom in all directions. The path continues south and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A long, grey branch rests heavily on the ground."
+   ],
+   "ex": {
+    "s": "rn_6114@haon_dor",
+    "w": "rn_6112@haon_dor"
+   },
+   "pos": [
+    -8,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6114@haon_dor": {
+   "title": "A Junction in the Deep, Dark Forest",
+   "desc": "You are by a junction where three paths meet. Ancient grey trees tower above you on all sides. Paths lead north, east and west.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A ferocious warg is here, snarling angrily at you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6113@haon_dor",
+    "e": "rn_6115@haon_dor",
+    "w": "rn_6122@haon_dor"
+   },
+   "pos": [
+    -8,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6115@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. You feel as if the ancient trees observe you in watchful silence. The path continues north and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A huge, ancient tree towers above you."
+   ],
+   "ex": {
+    "n": "rn_6116@haon_dor",
+    "w": "rn_6114@haon_dor"
+   },
+   "pos": [
+    -7,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6116@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Giant, grey trees loom ominously on all sides. The path continues east and south.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A huge, ancient tree towers above you."
+   ],
+   "ex": {
+    "e": "rn_6117@haon_dor",
+    "s": "rn_6115@haon_dor"
+   },
+   "pos": [
+    -7,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6117@haon_dor": {
+   "title": "A Junction in the Deep, Dark Forest",
+   "desc": "You are by a junction where three paths meet. Ancient, grey trees seem to observe you silently from all sides. Paths lead north, east and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6106@haon_dor",
+    "e": "rn_6118@haon_dor",
+    "w": "rn_6116@haon_dor"
+   },
+   "pos": [
+    -6,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6118@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Ancient, grey trees loom everywhere. The path continues south and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "rn_6119@haon_dor",
+    "w": "rn_6117@haon_dor"
+   },
+   "pos": [
+    -5,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6119@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Huge, ancient trees are on all sides. The path continues north and south.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A large toadstool grows nearby.",
+    "A huge, ancient tree towers above you."
+   ],
+   "ex": {
+    "n": "rn_6118@haon_dor",
+    "s": "rn_6120@haon_dor"
+   },
+   "pos": [
+    -5,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6120@haon_dor": {
+   "title": "On the River Bank in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. To the south beyond the trees you see a river flowing eastwards through the forest. Ancient grey trees loom on both banks. The path continues north and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6119@haon_dor",
+    "w": "rn_6121@haon_dor"
+   },
+   "pos": [
+    -5,
+    1,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6121@haon_dor": {
+   "title": "A Dead End Path on the River Bank in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. The ancient trees stand so close that the path disappears between the dusty roots. To the south a dark river flows eastwards. The ground beneath you feels strange, almost alive. The path leads east, and you could just barely get down to the river to the south.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6120@haon_dor",
+    "s": "darkriver2@haon_dor"
+   },
+   "pos": [
+    -6,
+    1,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6122@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Giant, grey trees loom ominously all around. The path continues east and south.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A large toadstool grows nearby."
+   ],
+   "ex": {
+    "e": "rn_6114@haon_dor",
+    "s": "rn_6123@haon_dor"
+   },
+   "pos": [
+    -9,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6123@haon_dor": {
+   "title": "A Junction on the River Bank in the Deep, Dark Forest",
+   "desc": "You are by a junction where three paths meet. Ancient, grey trees seem to silently observe you from all around. To the south a dark river flows eastwards through the forest. Paths lead north, east and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "rn_6122@haon_dor",
+    "e": "rn_6124@haon_dor",
+    "s": "darkriver1@haon_dor",
+    "w": "rn_6125@haon_dor"
+   },
+   "pos": [
+    -9,
+    1,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6124@haon_dor": {
+   "title": "A Dead End Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. The ancient trees stand so close that the path disappears between the dusty roots. To the south beyond the ancient trees a dark river flows eastwards. The only exit appears to be west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "rn_6123@haon_dor"
+   },
+   "pos": [
+    -8,
+    1,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6125@haon_dor": {
+   "title": "A Small Path on the River Bank in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Ancient grey trees loom everywhere. To the south beyond the ancient trees a dark river flows eastwards through the forest. The path continues north and east.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A long, grey branch rests heavily on the ground."
+   ],
+   "ex": {
+    "n": "rn_6126@haon_dor",
+    "e": "rn_6123@haon_dor"
+   },
+   "pos": [
+    -10,
+    1,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6126@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way between huge, ancient trees standing close on all sides. The trail leads north and west, and to the south a frail path leads away from the trail.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6127@haon_dor",
+    "s": "rn_6125@haon_dor",
+    "w": "rn_6128@haon_dor"
+   },
+   "pos": [
+    -10,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6127@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way between huge, ancient trees standing close on all sides. The trail leads east and south.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6112@haon_dor",
+    "s": "rn_6126@haon_dor"
+   },
+   "pos": [
+    -10,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6128@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way east-west between huge, ancient trees that stand close on all sides. Not a sound is to be heard - everything is ominously quiet.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large, black wolf is here, glaring hungrily at you."
+   ],
+   "items": [
+    "A huge, ancient tree towers above you."
+   ],
+   "ex": {
+    "e": "rn_6126@haon_dor",
+    "w": "rn_6129@haon_dor"
+   },
+   "pos": [
+    -11,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6129@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way east-west between huge, ancient trees that stand close on all sides. Not a sound is to be heard - everything is ominously quiet.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6128@haon_dor",
+    "w": "rn_6135@haon_dor"
+   },
+   "pos": [
+    -12,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6130@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail winding its way westwards just below huge sticky wires suspended like ropes between the trees. To the west the path seems to be completely covered in a giant web made from huge threads covered with glue. This place gives you the creeps.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6144@haon_dor",
+    "w": "under_web@haon_dor",
+    "u": "rn_6132@haon_dor"
+   },
+   "pos": [
+    -10,
+    6,
+    0
+   ],
+   "region": "Spider Webs"
+  },
+  "under_web@haon_dor": {
+   "title": "The Spider Web",
+   "desc": "You are walking along the narrow path, ducking under the sticky ropes of a large cobweb as you advance...",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6130@haon_dor"
+   },
+   "pos": [
+    -11,
+    6,
+    0
+   ],
+   "region": "Spider Webs"
+  },
+  "rn_6132@haon_dor": {
+   "title": "Up in the Tree",
+   "desc": "You are hanging on the outside of a huge tree trunk covered in a sticky substance. Directly to the west is an immense spider web suspended between numerous branches of the giant trees including the one you are hanging on.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A huge, poisonous spider is here."
+   ],
+   "items": [
+    "Some ways from here must be climbed: climb <direction>."
+   ],
+   "ex": {
+    "w": "on_web@haon_dor",
+    "d": "rn_6130@haon_dor"
+   },
+   "pos": [
+    -10,
+    6,
+    1
+   ],
+   "region": "Spider Webs"
+  },
+  "on_web@haon_dor": {
+   "title": "On the Spider Web",
+   "desc": "You are balancing carefully on the giant sticky threads that hold the giant web in place. To the east is a giant tree trunk and to the west is an entrance to a cave-like structure made from many layers of spider web.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A proud looking young boy stands here.",
+    "[x4] A huge, poisonous spider is here."
+   ],
+   "items": [
+    "Some ways from here must be climbed: climb <direction>."
+   ],
+   "ex": {
+    "e": "rn_6132@haon_dor",
+    "w": "spider_den@haon_dor"
+   },
+   "pos": [
+    -11,
+    6,
+    1
+   ],
+   "region": "Spider Webs"
+  },
+  "spider_den@haon_dor": {
+   "title": "The Den of the Queen Spider",
+   "desc": "You are inside a cave-like structure that seems to be made entirely from countless layers of spider web. Temperature and humidity are very high making it hard to breathe the foul air that lingers here. The walls are covered with open cocoons.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "The huge, bulky Queen Spider is here."
+   ],
+   "items": [
+    "A small fragment of fine spider silk has been left here.",
+    "Some ways from here must be climbed: climb <direction>."
+   ],
+   "ex": {
+    "e": "on_web@haon_dor"
+   },
+   "pos": [
+    -12,
+    6,
+    1
+   ],
+   "region": "Spider Webs"
+  },
+  "rn_6135@haon_dor": {
+   "title": "A Dusty Trail in the Deep, Dark Forest",
+   "desc": "You are on a dusty trail leading through the deep, dark forest. Ancient grey trees loom all around you. The trail continues north and east.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A large, grey wolf is here, glaring hungrily at you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_6136@haon_dor",
+    "e": "rn_6129@haon_dor"
+   },
+   "pos": [
+    -13,
+    2,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6136@haon_dor": {
+   "title": "A Dusty Trail in the Deep, Dark Forest",
+   "desc": "You are on a dusty trail leading through the deep, dark forest. Ancient, grey trees loom everywhere. The trail continues south and west. A broad irregular path leads eastwards away from the trail.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Esbanoviz the dwarf is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6142@haon_dor",
+    "s": "rn_6135@haon_dor",
+    "w": "rn_6137@haon_dor"
+   },
+   "pos": [
+    -13,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6137@haon_dor": {
+   "title": "At the End of the Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail leading through the deep, dark forest. Ancient grey trees loom all around you. The only exits are east and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6136@haon_dor",
+    "w": "pt_d_fo@elfdom"
+   },
+   "pos": [
+    -14,
+    3,
+    0
+   ],
+   "region": "Deep, Dark Forest"
+  },
+  "rn_6142@haon_dor": {
+   "title": "Outside a Cave in the Deep, Dark Forest",
+   "desc": "You are at the end of a broad, irregular path. To the north is a very large ominous-looking cave opening. The trees here have many marks as if something with huge claws has been tearing at them in rage.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A large, grey wolf is here, glaring hungrily at you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "dragon_cave@haon_dor",
+    "w": "rn_6136@haon_dor"
+   },
+   "pos": [
+    -12,
+    3,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "dragon_cave@haon_dor": {
+   "title": "The Cave of the Green Dragon",
+   "desc": "You are in a big natural cave. The floor is littered with bones of all sorts and the stench is so massive that you could cut it with a knife. The only exit is to the south.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A huge green dragon is here, its narrow yellow eyes glowing with rage."
+   ],
+   "items": [
+    "A large round shield has been left here."
+   ],
+   "ex": {
+    "s": "rn_6142@haon_dor"
+   },
+   "pos": [
+    -12,
+    4,
+    0
+   ],
+   "region": "Caves, Hill & Tower"
+  },
+  "rn_6144@haon_dor": {
+   "title": "A Small Path in the Deep, Dark Forest",
+   "desc": "You are on a narrow path leading through the deep, dark forest. Ancient, grey trees loom everywhere. The tree trunks here seem to be covered in some sticky substance. The path continues south and west.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Lasrarner the Great is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "rn_6110@haon_dor",
+    "w": "rn_6130@haon_dor"
+   },
+   "pos": [
+    -9,
+    6,
+    0
+   ],
+   "region": "Spider Webs"
+  },
+  "river1@toy": {
+   "title": "On the River",
+   "desc": "The river here is rather calm but still quick moving. To the south the river is bordered by a steep bank that makes an exit in that direction impossible. To the west the river comes out of a group of low lying trees but you think you could get your water craft through them. To the east the river continues while to the north you see the inviting bank of a forest clearing.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "lightriver@haon_dor"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "The Toy Maker's"
+  },
+  "mountriv@elfdom": {
+   "title": "On River in Mountain",
+   "desc": "The river has led right into the middle of a mountain. Examining the walls of this cave. Feeling the pull of the river, it's obvious that the river flows east and south. However, it's too dark to tell for sure.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "darkriver1@haon_dor"
+   },
+   "pos": [
+    -10,
+    0,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "Elfdom"
+  },
+  "watch_tower2@udgaard": {
+   "title": "Underneath the Wooden Watchtower",
+   "desc": "The floor of a wooden watchtower looms over your head. The forest of Haon-Dor is to the west, and the Village Road of Udgaard leads east. Trees block all passage to the north and south. A ladder leads upwards into the watchtower.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "forest_edge@haon_dor"
+   },
+   "pos": [
+    2,
+    7,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "Udgaard"
+  },
+  "path_8@fields": {
+   "title": "A narrow trail through the deep, dark forest",
+   "desc": "A dusty trail winding its way between huge, ancient trees standing close on all sides. The trail leads north and east through the trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6004@haon_dor"
+   },
+   "pos": [
+    -4,
+    7,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "The Killing Fields"
+  },
+  "clan_guard@clan_bus": {
+   "title": "Hall Of Heroes",
+   "desc": "Upon stepping into the clan, there is a long hallway. Stone guardians of this ancient clan are erected along both sides of the hallway. This whole room is brightly lit with candles and lanterns which hang down from the ceiling. The walls are painted white but time has caused some cracks to appear along the walls. Walking along the hallway, you are greeted by a young samurai who leads you into the clan.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x8] A tall samurai guards this area."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6006@haon_dor"
+   },
+   "pos": [
+    -4,
+    5,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "Hall of Heroes"
+  },
+  "path1@toy": {
+   "title": "Path in the Woods",
+   "desc": "The path you are walking on is narrow and in places overgrown due to lack of use. The trees to either side make a canopy overhead that covers the path in shade regardless of how bright a day it might be. These same shade trees make the way impassable to the east or west. A 'Big Sign' here warrants your attention.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6017@haon_dor"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "The Toy Maker's"
+  },
+  "small_valley@halfzon": {
+   "title": "The Small Valley",
+   "desc": "The valley looks a lot like a natural cabin. That is if you made a cabin with the trees standing up this would be one. The old trees block your movement to the north and to the east. There is a path that leads back up the hill to the south and a small crack you might be able to squeeze your bulky armor through to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "rn_6029@haon_dor"
+   },
+   "pos": [
+    -3,
+    10,
+    1
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "Halfling Town"
+  },
+  "haon_link@ogre1": {
+   "title": "A wet path in Haon-dor forest",
+   "desc": "The ground is very damp, and there are clumps of reeds and rushes distributed over the area. To the north, the marsh is just visible through the mist which hangs motionless over the place. The path leads northwards into the marsh and south to Haon-dor forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "rn_6103@haon_dor"
+   },
+   "pos": [
+    -7,
+    7,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "The Ogre Tunnels"
+  },
+  "pt_d_fo@elfdom": {
+   "title": "A Path in the Dark Forest",
+   "desc": "A slight breeze slips through the tips of the forest above. Dense foliage is intertwined around the trunks of the trees. It also prevents further exploration north and south. An ancient oak tree towers here above the rest of the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6137@haon_dor"
+   },
+   "pos": [
+    -15,
+    3,
+    0
+   ],
+   "region": "Beyond: Haon Dor",
+   "sign": "Elfdom"
+  }
+ }
+}

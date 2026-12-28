@@ -1,0 +1,34 @@
+{
+ "The River": [
+  "#2f6f8a",
+  "Light river to the east, dark river under the old trees to the west."
+ ],
+ "Light Forest": [
+  "#8ab04a",
+  "Tall, slender trees and narrow paths."
+ ],
+ "Dense Forest": [
+  "#4a7a3a",
+  "Old crowns leave an unreal twilight below."
+ ],
+ "Deep, Dark Forest": [
+  "#2c4a3a",
+  "Enormous grey trunks, utter darkness and not a sound."
+ ],
+ "Clearing & Cabin": [
+  "#c09050",
+  "Stumps, stacked logs and a one-room cabin."
+ ],
+ "Caves, Hill & Tower": [
+  "#9a8a7a",
+  "Orcs, a green dragon, a green hill and a white tower."
+ ],
+ "Spider Webs": [
+  "#c8c8d8",
+  "Sticky ropes, cocoons and the Queen."
+ ],
+ "Beyond: Haon Dor": [
+  "#8a8a6a",
+  "Next zone: the first room through each exit."
+ ]
+}

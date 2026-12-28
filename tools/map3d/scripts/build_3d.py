@@ -129,7 +129,7 @@ print("corridor crossings:", cross, "| corridors through rooms:", len(thru))
 
 # esbuild resolves "three" from the entry file's folder, so bundle from a copy beside node_modules
 tmp = tempfile.mkdtemp(dir=NODE)
-for f in ("map3d.js", "map2d.js", "scenery.js", "udgaard.js", "mtchen.js", "yamato.js"):
+for f in ("map3d.js", "map2d.js", "scenery.js", "udgaard.js", "mtchen.js", "yamato.js", "haon.js"):
     shutil.copy(f"{HERE}/{f}", tmp)
 js = subprocess.run(["npx", "esbuild", f"{tmp}/map3d.js", "--bundle", "--minify", "--format=iife"],
                     capture_output=True, text=True, check=True, cwd=NODE).stdout
