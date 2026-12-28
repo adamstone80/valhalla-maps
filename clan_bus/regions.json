@@ -1,0 +1,14 @@
+{
+ "Hall of Heroes": [
+  "#c05040",
+  "A samurai clan hall of white walls, lanterns and stone guardians. Clan members only."
+ ],
+ "Beyond: Hall of Heroes": [
+  "#8a8a6a",
+  "Next zone: the first room through each exit."
+ ],
+ "Secret Rooms": [
+  "#7a6a9a",
+  "Hidden places, set apart: the game does not show the way in."
+ ]
+}

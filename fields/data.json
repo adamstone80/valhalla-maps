@@ -1,0 +1,1373 @@
+{
+ "title": "The Killing Fields",
+ "rooms": {
+  "field_1@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with only dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Broken spear heads and sword hilts scatter the ground and bones from slain soldiers litter the area. To the west a moat protects a huge black castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_8@fields",
+    "e": "field_2@fields",
+    "s": "bforest_22@forest"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_2@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Oddly, small red flowers that seem to be dripping blood are growing here. Broken spear heads and sword hilts scatter the ground. Bones from slain soldiers litter the area.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Here stands a mighty Black Knight upon a black stallion.",
+    "A Black Golem is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_9@fields",
+    "e": "field_3@fields",
+    "s": "field_47@fields",
+    "w": "field_1@fields"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_3@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Broken spear heads and sword hilts scatter the ground amongst the bones of slain soldiers.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_10@fields",
+    "e": "field_4@fields",
+    "s": "field_48@fields",
+    "w": "field_2@fields"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_4@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Broken spear heads and sword hilts scatter the ground amongst the bones of slain soldiers.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_11@fields",
+    "e": "field_5@fields",
+    "s": "field_49@fields",
+    "w": "field_3@fields"
+   },
+   "pos": [
+    3,
+    0,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_5@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Bones from slain soldiers litter the area. What looks like the arm of some poor soldier is lying on the ground.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_12@fields",
+    "e": "field_6@fields",
+    "s": "field_50@fields",
+    "w": "field_4@fields"
+   },
+   "pos": [
+    4,
+    0,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_6@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing can be heard but it is difficult to tell whether it is the wind or the cries of mothers across time that have lost sons and daughters on these very fields.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_13@fields",
+    "e": "field_7@fields",
+    "s": "field_51@fields",
+    "w": "field_5@fields"
+   },
+   "pos": [
+    5,
+    0,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_7@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. Bones from slain soldiers litter the area and large red splotches give testimony to the spilled blood of the men and women who fought here. The moat of the white castle is to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_14@fields",
+    "s": "forest_22@forest",
+    "w": "field_6@fields"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_8@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The flowers sway in the wind, almost like they are swaying back and forth in sorrow for the dead. A moat provides protection for a large black castle to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_15@fields",
+    "e": "field_9@fields",
+    "s": "field_1@fields"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_9@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_16@fields",
+    "e": "field_10@fields",
+    "s": "field_2@fields",
+    "w": "field_8@fields"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_10@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing, like that of a woman crying for her lost love can be heard on the winds of time. The sound is eerie and sends a chill up one's spine.",
+   "flags": "NOBITS",
+   "mobs": [
+    "The Black Bishop is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_17@fields",
+    "e": "field_11@fields",
+    "s": "field_3@fields",
+    "w": "field_9@fields"
+   },
+   "pos": [
+    2,
+    1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_11@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. A decomposing corpse lies on the ground.",
+   "flags": "NOBITS",
+   "mobs": [
+    "The Black Bishop is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_18@fields",
+    "e": "field_12@fields",
+    "s": "field_4@fields",
+    "w": "field_10@fields"
+   },
+   "pos": [
+    3,
+    1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_12@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The place has an oppressive feeling to it.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_19@fields",
+    "e": "field_13@fields",
+    "s": "field_5@fields",
+    "w": "field_11@fields"
+   },
+   "pos": [
+    4,
+    1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_13@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A peasant of the white castle is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_20@fields",
+    "e": "field_14@fields",
+    "s": "field_6@fields",
+    "w": "field_12@fields"
+   },
+   "pos": [
+    5,
+    1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_14@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Bones from slain soldiers litter the area, a head that has been chopped off, with a spear poking through what was once an eye socket lies on the ground. The moat that surrounds the white castle is to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_21@fields",
+    "s": "field_7@fields",
+    "w": "field_13@fields"
+   },
+   "pos": [
+    6,
+    1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_15@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Bones from slain soldiers litter the area. What seems to be the leg of some poor soldier is lying on the ground. To the west is a bridge leading to a huge black castle.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Black Golem is standing here.",
+    "A peasant of the black castle is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_22@fields",
+    "e": "field_16@fields",
+    "s": "field_8@fields"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_16@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing can be heard but it is impossible to tell if it is the wind or the screams of pain from spirits long dead that once fought these fields.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_23@fields",
+    "e": "field_17@fields",
+    "s": "field_9@fields",
+    "w": "field_15@fields"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_17@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_14@fields",
+    "e": "field_18@fields",
+    "s": "field_10@fields",
+    "w": "field_16@fields"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_18@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The flowers sway in the wind, almost like they are swaying back and forth in sorrow for the dead.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_25@fields",
+    "e": "field_19@fields",
+    "s": "field_11@fields",
+    "w": "field_17@fields"
+   },
+   "pos": [
+    3,
+    2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_19@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with only dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Broken spear heads and sword hilts scatter the ground. A broken wheel lies beside what looks like some sort of catapult machine that retreating soldiers abandoned as they ran.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A peasant of the white castle is standing here.",
+    "Here stands a mighty White Knight upon a white stallion."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_26@fields",
+    "e": "field_20@fields",
+    "s": "field_12@fields",
+    "w": "field_18@fields"
+   },
+   "pos": [
+    4,
+    2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_20@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Oddly, small red flowers that seem to be dripping blood are growing here. They give the area a bit of color aside from the burnt black and the white of bones.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_27@fields",
+    "e": "field_21@fields",
+    "s": "field_13@fields",
+    "w": "field_19@fields"
+   },
+   "pos": [
+    5,
+    2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_21@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A makeshift grave has been dug into the ground. Someone has hastily built a small cross on top of the simple dirt grave. To the east is a bridge leading to a white castle.",
+   "flags": "NOBITS",
+   "mobs": [
+    "The White Bishop is standing here.",
+    "A White Golem is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_28@fields",
+    "e": "wmoat_15@forest",
+    "s": "field_14@fields",
+    "w": "field_20@fields"
+   },
+   "pos": [
+    6,
+    2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_22@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The wind blowing through the area almost sounds like the weeping of generations. A moat protects the black castle to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_29@fields",
+    "e": "field_23@fields",
+    "s": "field_15@fields"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_23@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A helmet lies on the ground, upon closer examination one notices that the helmet is still on a head but there is no body in sight.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_30@fields",
+    "e": "field_24@fields",
+    "s": "field_16@fields",
+    "w": "field_22@fields"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_24@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint almost ghostly wailing echoes through the air, its pain calling out over the winds of time.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_31@fields",
+    "e": "field_25@fields",
+    "s": "field_17@fields",
+    "w": "field_23@fields"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_25@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. Bones from slain soldiers litter the area and large red splotches give testimony to the spilled blood of the people that fought and died here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A White Golem is standing here.",
+    "A peasant of the black castle is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_14@fields",
+    "e": "field_26@fields",
+    "s": "field_18@fields",
+    "w": "field_24@fields"
+   },
+   "pos": [
+    3,
+    3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_26@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. To the southeast is the outline of a large castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_33@fields",
+    "e": "field_27@fields",
+    "s": "field_19@fields",
+    "w": "field_25@fields"
+   },
+   "pos": [
+    4,
+    3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_27@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A castle stands to the southeast.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_34@fields",
+    "e": "field_28@fields",
+    "s": "field_20@fields",
+    "w": "field_26@fields"
+   },
+   "pos": [
+    5,
+    3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_28@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing like that of a woman crying for her lost love is carried on the four winds. The sound is eerie and sends a chill up one's spine. The shadow of a castle to the east across a moat rises up into the sky.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_35@fields",
+    "s": "field_21@fields",
+    "w": "field_27@fields"
+   },
+   "pos": [
+    6,
+    3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_29@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. A decomposing corpse lies on the ground rotting. A castle is visible to the southwest protected by a large moat.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "bforest_1@forest",
+    "e": "field_30@fields",
+    "s": "field_22@fields"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_30@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The place has an oppressive feeling to it. In the distance to the southwest is a large castle.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_37@fields",
+    "e": "field_31@fields",
+    "s": "field_23@fields",
+    "w": "field_29@fields"
+   },
+   "pos": [
+    1,
+    4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_31@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Broken weapons and carts lie discarded around the area, forgotten in one's haste to leave.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_38@fields",
+    "e": "field_32@fields",
+    "s": "field_24@fields"
+   },
+   "pos": [
+    2,
+    4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_32@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Broken spear heads and sword hilts are scattered about, and bones from slain soldiers litter the area, a decapitated head with a spear poking through what was once an eye socket lies rotting on the ground. Castles are visible to the southwest and southeast from here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_39@fields",
+    "e": "field_33@fields",
+    "s": "field_25@fields",
+    "w": "field_31@fields"
+   },
+   "pos": [
+    3,
+    4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_33@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Bones from slain soldiers litter the area. What was once the foot of some poor soldier lies forgotten, still in its boot, on the ground.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_40@fields",
+    "e": "field_34@fields",
+    "s": "field_26@fields",
+    "w": "field_32@fields"
+   },
+   "pos": [
+    4,
+    4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_34@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A discarded cart full of food that was obviously meant for the soldiers has been well picked over by the vultures and rats that run rampant in this area.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A peasant of the black castle is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_41@fields",
+    "e": "field_35@fields",
+    "s": "field_27@fields",
+    "w": "field_33@fields"
+   },
+   "pos": [
+    5,
+    4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_35@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area except for the rats that scatter as you walk by. A moat to the east protects a huge white castle and a line of trees signifies the start of a forest to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "forest_1@forest",
+    "s": "field_28@fields",
+    "w": "field_34@fields"
+   },
+   "pos": [
+    6,
+    4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_37@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint almost ghostly wailing is in the air, calling out for an end to the pain and suffering. There is a line of trees to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_42@fields",
+    "e": "field_38@fields",
+    "s": "field_30@fields",
+    "w": "bforest_1@forest"
+   },
+   "pos": [
+    1,
+    5,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_38@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing like that of a woman crying for her lost love is carried on the winds.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_43@fields",
+    "e": "field_39@fields",
+    "s": "field_31@fields",
+    "w": "field_37@fields"
+   },
+   "pos": [
+    2,
+    5,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_39@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_44@fields",
+    "e": "field_38@fields",
+    "s": "field_32@fields",
+    "w": "field_40@fields"
+   },
+   "pos": [
+    3,
+    5,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_40@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with only dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Broken spear heads and sword hilts scatter the ground. A broken wheel lies beside what looks like some sort of catapult machine that retreating soldiers abandoned as they ran.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_45@fields",
+    "e": "field_39@fields",
+    "s": "field_33@fields",
+    "w": "field_41@fields"
+   },
+   "pos": [
+    4,
+    5,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_41@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. There is a decomposing corpse lying on the ground.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_46@fields",
+    "e": "forest_1@forest",
+    "s": "field_34@fields",
+    "w": "field_40@fields"
+   },
+   "pos": [
+    5,
+    5,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_42@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Oddly, small red flowers that seem to be dripping blood are growing here. Broken spear heads and sword hilts scatter the ground. Bones from slain soldiers litter the area.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "field_43@fields",
+    "s": "field_37@fields",
+    "w": "bforest_9@forest"
+   },
+   "pos": [
+    1,
+    6,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_43@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Broken spear heads and sword hilts scatter the ground amongst the bones of slain soldiers.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "field_44@fields",
+    "s": "field_38@fields",
+    "w": "field_42@fields"
+   },
+   "pos": [
+    2,
+    6,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_44@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. Broken spear heads and sword hilts scatter the ground amongst the bones of slain soldiers.",
+   "flags": "NOBITS",
+   "mobs": [
+    "The Black Bishop is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "field_45@fields",
+    "s": "field_40@fields",
+    "w": "field_43@fields"
+   },
+   "pos": [
+    3,
+    6,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_45@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing like that of a woman crying for her lost love can be heard over the span of time.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "field_46@fields",
+    "s": "field_40@fields",
+    "w": "field_44@fields"
+   },
+   "pos": [
+    4,
+    6,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_46@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. Bones from slain soldiers litter the area and large red splotches give testimony to the spilled blood of the people that fought and died here.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "forest_9@forest",
+    "s": "field_41@fields",
+    "w": "field_45@fields"
+   },
+   "pos": [
+    5,
+    6,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_47@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area.",
+   "flags": "NOBITS",
+   "mobs": [
+    "Here stands a mighty Black Knight upon a black stallion."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_2@fields",
+    "e": "field_48@fields",
+    "s": "field_52@fields",
+    "w": "bforest_22@forest"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_48@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint wailing like that of a mother crying for her child is carried on the winds.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_3@fields",
+    "e": "field_49@fields",
+    "s": "field_53@fields",
+    "w": "field_47@fields"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_49@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. A decomposing corpse lies on the ground rotting.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_4@fields",
+    "e": "field_50@fields",
+    "s": "field_54@fields",
+    "w": "field_48@fields"
+   },
+   "pos": [
+    3,
+    -1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_50@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. The place has an oppressive feeling to it.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_5@fields",
+    "e": "field_51@fields",
+    "s": "field_55@fields",
+    "w": "field_48@fields"
+   },
+   "pos": [
+    4,
+    -1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_51@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A helmet lies on the ground, upon closer examination, it appears that the helmet is still on a head but there is no body in sight.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_6@fields",
+    "e": "forest_22@forest",
+    "s": "field_56@fields",
+    "w": "field_50@fields"
+   },
+   "pos": [
+    5,
+    -1,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_52@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A faint almost ghostly wailing is in the air but it is hard to tell where it is coming from. Dense trees block travel to the south but the forest is passable to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_47@fields",
+    "e": "field_53@fields",
+    "w": "bforest_30@forest"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_53@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only visible life in the area. Bones from slain soldiers litter the area and large red splotches give testimony to the spilled blood of the people that fought and died here. A dense forest is to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_48@fields",
+    "e": "field_54@fields",
+    "s": "path_1@fields",
+    "w": "field_52@fields"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_54@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A dense forest blocks travel south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_49@fields",
+    "e": "field_55@fields",
+    "w": "field_53@fields"
+   },
+   "pos": [
+    3,
+    -2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_55@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with mostly dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Tiny red flowers with what look to be droplets of blood on their leaves poke through the burnt ground, the only life visible in this area. A dense forest blocks travel to the south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A peasant of the white castle is standing here.",
+    "Here stands a mighty Black Knight upon a black stallion."
+   ],
+   "items": [],
+   "ex": {
+    "n": "field_50@fields",
+    "e": "field_56@fields",
+    "w": "field_54@fields"
+   },
+   "pos": [
+    4,
+    -2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "field_56@fields": {
+   "title": "The Killing Fields.",
+   "desc": "The fields are blackened with only dry brittle vegetation showing through. It looks as though Mother Nature herself has given up on this place and the destruction it sees. Broken spear heads and sword hilts scatter the ground and bones from slain soldiers litter the area. Forests are to the south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_51@fields",
+    "e": "forest_30@forest",
+    "w": "field_55@fields"
+   },
+   "pos": [
+    5,
+    -2,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_1@fields": {
+   "title": "A trail through the dense forest",
+   "desc": "Giant trees tower over head, their thick branches forming a natural leaf roof and a bit of protection from the elements. The path leads north to a large field as well as south into the dense forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_53@fields",
+    "s": "path_2@fields"
+   },
+   "pos": [
+    2,
+    -3,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_2@fields": {
+   "title": "A small path in the deep, dark forest",
+   "desc": "The crowns of the old trees leave the forest in an unreal twilight illumination giving the place an eerie feeling. The path underfoot looks to be little more than an animal trail through the trees. The path continues north and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path_1@fields",
+    "e": "path_3@fields"
+   },
+   "pos": [
+    2,
+    -4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_3@fields": {
+   "title": "A small path in the deep, dark forest",
+   "desc": "The crowns of the old trees leave the forest in an unreal twilight illumination. Underfoot the path fades in and out of existence, being little more than an animal trail. The path continues south and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "path_4@fields",
+    "w": "path_2@fields"
+   },
+   "pos": [
+    3,
+    -4,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_4@fields": {
+   "title": "A small path in the deep, dark forest",
+   "desc": "A narrow path leading through the deep, dark forest. It seems as if the ancient trees observe you in watchful silence as you travel through their midst. The path continues north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path_3@fields",
+    "s": "path_5@fields"
+   },
+   "pos": [
+    3,
+    -5,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_5@fields": {
+   "title": "A small path in the deep, dark forest",
+   "desc": "A narrow path leading through the deep, dark forest. Ancient grey trees loom all around you and eyes seem to watch you from the shadows. The path continues north and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path_4@fields",
+    "w": "path_6@fields"
+   },
+   "pos": [
+    3,
+    -6,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_6@fields": {
+   "title": "A narrow trail through the deep, dark forest",
+   "desc": "A dusty trail winds its way between the huge, ancient trees which stand close on all sides, so thick that travel is only possible to the south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "path_5@fields",
+    "s": "path_7@fields"
+   },
+   "pos": [
+    2,
+    -6,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_7@fields": {
+   "title": "A narrow trail through the deep, dark forest",
+   "desc": "A dusty trail winds its way north-south between the huge, ancient trees that loom ominously overhead.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path_6@fields",
+    "s": "path_8@fields"
+   },
+   "pos": [
+    2,
+    -7,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "path_8@fields": {
+   "title": "A narrow trail through the deep, dark forest",
+   "desc": "A dusty trail winding its way between huge, ancient trees standing close on all sides. The trail leads north and east through the trees.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "path_7@fields",
+    "e": "rn_6004@haon_dor"
+   },
+   "pos": [
+    2,
+    -8,
+    0
+   ],
+   "region": "The Killing Fields"
+  },
+  "bforest_22@forest": {
+   "title": "Black Grove",
+   "desc": "A very distinct line of trees separates the forest to the south and west from the killing fields to the north. For some reason the forests are untouched by the ravages of the war a few meager steps to the north. Birds can be heard singing away in the forest and a path of sorts winds its way off to the west dodging in and out amongst the closely spaced trunks of the tall black birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_1@fields",
+    "e": "field_47@fields"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "forest_22@forest": {
+   "title": "White Grove",
+   "desc": "A very distinct line of trees separates the forest to the south and east from the killing fields to the north. For some reason the forests are untouched by the ravages of the war a few meager steps to the north. Birds can be heard singing away in the forest and a path of sorts winds its way off to the east dodging in and out amongst the closely spaced trunks of the tall white birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "field_7@fields",
+    "w": "field_51@fields"
+   },
+   "pos": [
+    6,
+    -1,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "wmoat_15@forest": {
+   "title": "On the bridge.",
+   "desc": "The drawbridge consists of a large wooden platform that can be lowered down to allow people access in and out of the castle. When in the upright position the bridge effectively cuts the castle off from the rest of the world. The bridge spans a large moat that seems to be filled with alligators and other frightening animals.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "field_21@fields"
+   },
+   "pos": [
+    7,
+    2,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "bforest_1@forest": {
+   "title": "Black Grove",
+   "desc": "A very distinct line of trees separates the forest to the north and west from the killing fields to the south. For some reason the forests are untouched by the ravages of the war a few meager steps to the south. Birds can be heard singing away in the forest and a path of sorts winds its way off to the west dodging in and out amongst the closely spaced trunks of the tall black birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "field_29@fields",
+    "e": "field_37@fields"
+   },
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "forest_1@forest": {
+   "title": "White Grove",
+   "desc": "A very distinct line of trees separates the forest to the north and east from the killing fields to the south. For some reason the forests are untouched by the ravages of the war a few meager steps to the south. Birds can be heard singing away in the forest and a path of sorts winds its way off to the east dodging in and out amongst the closely spaced trunks of the tall white birch trees that make up the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "field_35@fields",
+    "w": "field_41@fields"
+   },
+   "pos": [
+    6,
+    5,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "bforest_9@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "field_42@fields"
+   },
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "forest_9@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one must dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "field_46@fields"
+   },
+   "pos": [
+    6,
+    6,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "bforest_30@forest": {
+   "title": "Black Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "field_52@fields"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "forest_30@forest": {
+   "title": "White Grove",
+   "desc": "The trees are very closely spaced together, to move about one needs to dodge the tree trunks and this can sometimes be no easy task. It is impossible to push past the thickly spaced trees to the south and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "field_56@fields"
+   },
+   "pos": [
+    6,
+    -2,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "The Forest Moats"
+  },
+  "rn_6004@haon_dor": {
+   "title": "A Trail Through the Dense Forest",
+   "desc": "You are on a trail leading east and west through the dense forest. To either side, the trees are so huge and their crowns so dense that the forest remains in total darkness. A small path leads south through the trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "path_8@fields"
+   },
+   "pos": [
+    3,
+    -8,
+    0
+   ],
+   "region": "Beyond: The Killing Fields",
+   "sign": "Haon Dor"
+  }
+ }
+}

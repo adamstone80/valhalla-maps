@@ -1,0 +1,1633 @@
+{
+ "title": "Elfdom",
+ "rooms": {
+  "jem_1@elfdom": {
+   "title": "Jem's Home",
+   "desc": "You are in a living room of sorts, though the walls are hard rock and the floor dirt. A warm fireplace casts shadows behind the numerous chairs and pillows surrounding a low wooden table. There are dark doorways leading to the west, east and a stone staircase leading up and down. To the south is a small stream.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "jem_3@elfdom",
+    "s": "uni_home@elfdom",
+    "w": "jem_2@elfdom",
+    "u": "jem_4@elfdom",
+    "d": "jem_5@elfdom"
+   },
+   "pos": [
+    5,
+    3,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "jem_2@elfdom": {
+   "title": "The Bedroom",
+   "desc": "This is a comfortable looking bedroom, with thick carpet on the floor and another small fireplace against one wall. A large bed looks very inviting.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "jem_1@elfdom"
+   },
+   "pos": [
+    4,
+    3,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "jem_3@elfdom": {
+   "title": "The Guest Room",
+   "desc": "This is a nice guest room with two medium sized beds, and another small fireplace against a wall. The place looks well lived-in, and has in fact been used by numerous friends too tired (or drunk) to make it home.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "jem_1@elfdom"
+   },
+   "pos": [
+    6,
+    3,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "jem_4@elfdom": {
+   "title": "The Laboratory",
+   "desc": "This room is filled with wall to wall, floor to ceiling shelves and large tables. Around you are all the instruments of destruction you could possibly imagine belonging to a dedicated scientist and inventor.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "jem_1@elfdom"
+   },
+   "pos": [
+    5,
+    3,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "jem_5@elfdom": {
+   "title": "The Wine Cellar",
+   "desc": "This musty room contains racks of expensive wine and various old items in storage. There are stacks and stacks of notebooks containing old research notes. Stairs lead back upstairs.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "jem_1@elfdom"
+   },
+   "pos": [
+    5,
+    3,
+    -1
+   ],
+   "region": "Elfdom"
+  },
+  "pt_d_fo@elfdom": {
+   "title": "A Path in the Dark Forest",
+   "desc": "A slight breeze slips through the tips of the forest above. Dense foliage is intertwined around the trunks of the trees. It also prevents further exploration north and south. An ancient oak tree towers here above the rest of the forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_6137@haon_dor"
+   },
+   "pos": [
+    13,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "in_tree@elfdom": {
+   "title": "Inside the Tree",
+   "desc": "Inside this mighty oak tree it is quite dark in here. A sign on the wall says 'Remember to close the door'. The only obvious way is a ladder leading downwards.",
+   "flags": "no-weather",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "A tall elf stares at you with a vacant look in her eyes."
+   ],
+   "items": [],
+   "ex": {
+    "d": "under_tree@elfdom"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "gu_room@elfdom": {
+   "title": "A Guard Room",
+   "desc": "This guard room is small and squalid. In the middle of the room there is a round oak table. The table is surrounded by chairs, etched into the table are some crude carvings. The only light in the room is cast from some torches on the wall.",
+   "flags": "no-weather",
+   "mobs": [
+    "An elfguard stands here keeping a careful eye on you.",
+    "An elfguard is here, protecting his kingdom."
+   ],
+   "items": [],
+   "ex": {
+    "w": "under_tree@elfdom"
+   },
+   "pos": [
+    1,
+    0,
+    -1
+   ],
+   "region": "Elfdom"
+  },
+  "under_tree@elfdom": {
+   "title": "Under the Tree",
+   "desc": "The massive roots from the oak tree support the walls, and the ceiling above. A dim light is cast from torches onto the rest of the room. A small sign has been nailed to the western wall. A ladder leads up into the tree. Directly to the east you see a small room. And a long dark tunnel is to the west.",
+   "flags": "no-weather",
+   "mobs": [
+    "[x2] An elfguard stands here keeping a careful eye on you.",
+    "A Giant Worker Ant is here foraging about.",
+    "Fred the Shepherd is here looking for his sheep.",
+    "The Evil Iggy is here making obscene gestures."
+   ],
+   "items": [],
+   "ex": {
+    "e": "gu_room@elfdom",
+    "w": "passage@elfdom",
+    "u": "in_tree@elfdom"
+   },
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "region": "Elfdom"
+  },
+  "passage@elfdom": {
+   "title": "A Dark Passage",
+   "desc": "This passage is incredibly long, seemingly stretching out east and west for miles upon miles. Its sheer length causes you to lose all sense of time and place. The passage stretches in both directions beyond visual range.",
+   "flags": "no-weather",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "An elfguard stands here keeping a careful eye on you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "under_tree@elfdom",
+    "w": "lad_ro@elfdom"
+   },
+   "pos": [
+    -1,
+    0,
+    -1
+   ],
+   "region": "Elfdom"
+  },
+  "lad_ro@elfdom": {
+   "title": "West End of the Tunnel",
+   "desc": "On the wall there is a carving, depicting the face of a gigantic gargoyle. In the past stone gargoyles were supposed to keep evil spirits away. Apparently, the builders of this tunnel had the desire to be secure. To the east you see a long, dark tunnel. A ladder is leading upwards.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "passage@elfdom",
+    "u": "ent_elf@elfdom"
+   },
+   "pos": [
+    -2,
+    0,
+    -1
+   ],
+   "region": "Elfdom"
+  },
+  "ent_elf@elfdom": {
+   "title": "The T-cross",
+   "desc": "On this footpath, paths branch in several directions, north, west and east. Upon further examination, the path leading north is much wider, and more beaten down. While the path to the west appears to be mostly unused. A hole in the ground contains a ladder, which allows travel below the surface.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "foot_pt4@elfdom",
+    "e": "foot_pt3@elfdom",
+    "w": "foot_pt2@elfdom",
+    "d": "lad_ro@elfdom"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "foot_pt1@elfdom": {
+   "title": "A Small Footpath West of the Wooden Bridge",
+   "desc": "This path lazily twists through the light forest and leads to the north. To the east you see an old wooden bridge. A quiet river flows southwards, right along the path.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A brown fox is here, looking for some rabbits to chew up."
+   ],
+   "items": [],
+   "ex": {
+    "n": "riv_bank@elfdom",
+    "e": "wood_br@elfdom"
+   },
+   "pos": [
+    -5,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "foot_pt2@elfdom": {
+   "title": "A Small Footpath East of the Wooden Bridge",
+   "desc": "A broad path leads to the east right up to an old wooden bridge. The eastern path is quite broad and well travelled. A clearing lies to the north, you can see no path which will lead you to the opening, but the terrain is passable, with a certain amount of effort.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "op_spot@elfdom",
+    "e": "ent_elf@elfdom",
+    "w": "wood_br@elfdom"
+   },
+   "pos": [
+    -3,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "foot_pt3@elfdom": {
+   "title": "A Bend in the Footpath",
+   "desc": "Towering trees rise above, effectively blotting out most of the light from the sun. A thick rug of moss carpets the ground beneath. Mushrooms dot the trees and ground around you. This footpath continues north and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elven hunter is hunting here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "fireplac@elfdom",
+    "w": "ent_elf@elfdom"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "foot_pt4@elfdom": {
+   "title": "In the Light Forest",
+   "desc": "This well beaten path, seems devoid of much life or activity. The forest around you is silent. No animals or any other form of life seem to be present. A path leads towards a gigantic tree to the north, to the south a path continues to a T-cross, and westwards there lies a clearing.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "tree_lad@elfdom",
+    "s": "ent_elf@elfdom",
+    "w": "op_spot@elfdom"
+   },
+   "pos": [
+    -2,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "op_spot@elfdom": {
+   "title": "A Clearing in the Forest",
+   "desc": "The grass is about two feet tall here. Flowers in all colours are covering the ground. This clearing contains a peaceful calm to it. Maybe this is a good place to rest, maybe a good place to die. A path leads to the east, and a light forest is to the south. High above you is a bridge.",
+   "flags": "sacred",
+   "mobs": [
+    "A translucent butterfly flutters lazily around here.",
+    "A fallow deer is grazing peacefully here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "foot_pt4@elfdom",
+    "s": "foot_pt2@elfdom"
+   },
+   "pos": [
+    -3,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "fireplac@elfdom": {
+   "title": "At the Fireplace",
+   "desc": "This is a dead end in the forest. The trees and foliage are far too thick to proceed in any direction except south. The ground is covered with leaves, and the remains of a campfire is at the edge of this area. The only possible way out is to return to the forest by travelling south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "foot_pt3@elfdom"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "tree_lad@elfdom": {
+   "title": "In Front of a Cypress Tree",
+   "desc": "A hulking cypress tree stands here, its limbs reaching high into the sky. The forest around you is dense and impassable in any direction except south. A hand made rope ladder is safely secured to the tree. Allowing passage up into the tree.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "foot_pt4@elfdom",
+    "u": "up_tr1@elfdom"
+   },
+   "pos": [
+    -2,
+    2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "wood_br@elfdom": {
+   "title": "On the Wooden Bridge",
+   "desc": "An old wooden bridge is suspended here, high above a lazy river below. The bridge is covered with moss, and seems to be rotting, it seems sturdy enough to be able to carry a sizeable amount of weight. A forest path runs east and west off this bridge.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "foot_pt2@elfdom",
+    "w": "foot_pt1@elfdom"
+   },
+   "pos": [
+    -4,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "calmriv1@elfdom": {
+   "title": "On the Calm River",
+   "desc": "The river gently pulls south, however going upstream would not require much effort. The river is bordered by riverbanks to the east and to the west. Travel is possible north and south with the river, or west to the riverbank.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "nat_pool@elfdom",
+    "s": "calmriv2@elfdom",
+    "w": "riv_bank@elfdom"
+   },
+   "pos": [
+    -4,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "calmriv2@elfdom": {
+   "title": "On the Calm River",
+   "desc": "The river gently tugs to the south. Small trout surface to feed on insects which land on the water's surface. The river lazily drifts north and south from here. High above your head, there hangs an old wooden bridge.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "calmriv1@elfdom",
+    "s": "calmriv3@elfdom"
+   },
+   "pos": [
+    -4,
+    -1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "calmriv3@elfdom": {
+   "title": "On the Calm River",
+   "desc": "The river is not strong at all, it lazily drifts southwards into the mountains. Many forms of aquatic life mingle about the banks of the river and within the river itself.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "calmriv2@elfdom",
+    "s": "mountriv@elfdom"
+   },
+   "pos": [
+    -5,
+    -1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "mountriv@elfdom": {
+   "title": "On River in Mountain",
+   "desc": "The river has led right into the middle of a mountain. Examining the walls of this cave. Feeling the pull of the river, it's obvious that the river flows east and south. However, it's too dark to tell for sure.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "calmriv3@elfdom",
+    "e": "darkriver1@haon_dor"
+   },
+   "pos": [
+    -4,
+    -2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "nat_pool@elfdom": {
+   "title": "In the Natural Pool",
+   "desc": "The pool here, has been created by the massive waterfall to the north. Water cascading down to here has created a pool, where the water virtually stands still. There is a current from the waterfall that tugs to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "s": "calmriv1@elfdom"
+   },
+   "pos": [
+    -4,
+    2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "waterfall@elfdom": {
+   "title": "The Waterfall",
+   "desc": "Maybe this wasn't such a good idea after all, but now there is no way back as the stream carries you on. You wonder whether you have made your last will or not. Maybe you shouldn't have disowned your sister... Maybe you shouldn't have kicked your sister that hard.... Oh.. You see the edge of the fall....... Maybe you. ..... . .. ... . . .shouldn't . . . have . . . . ... taken . . . .. .the. . .. . . . . .. . . . . . . .. . . . . . . . . . . . . . . . . . . W A T E R F A L L ! .. . . . . .. . . . . . . . .",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    7,
+    -3,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv_bank@elfdom": {
+   "title": "The Riverbank",
+   "desc": "The path suddenly ends and leads into a river, the dirt path goes right up to the river itself, allowing easy access to those with boats. Passage is possible to the west which leads into a dark, dense forest. The river is to the east, and passage is possible along the path to the south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A translucent butterfly flutters lazily around here.",
+    "A large, black wolf is here, glaring hungrily at you.",
+    "A Giant Worker Ant is here foraging about.",
+    "Shriilag the Hierophant is here, searching for herbs."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "calmriv1@elfdom",
+    "s": "foot_pt1@elfdom",
+    "w": "fr_tree@elfdom"
+   },
+   "pos": [
+    -5,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "fr_tree@elfdom": {
+   "title": "In Front of a Huge Ivory Tree",
+   "desc": "An enormous ivory tree stands here, the tree rises above the rest of the trees in this forest. Scattered about the place, west and south, are a multitude of bushes. The ground is covered with leaves and there are no flowers or grass here. The sun cannot penetrate the canopy created by the ivory tree. The only obvious way out of here is to the east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A large, black wolf is here, glaring hungrily at you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "riv_bank@elfdom"
+   },
+   "pos": [
+    -6,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "cave@elfdom": {
+   "title": "Inside the Cave",
+   "desc": "Bones are scattered all over the floor in here. The cave is quite hot, but a small cool breeze flows in from outside the cave. The walls are battered and covered with scratches as if an animal of some kind has attacked them. You notice that there is no dust on the floor at all.",
+   "flags": "no-weather",
+   "mobs": [
+    "the brown bear is sleeping here."
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    17,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "up_tr1@elfdom": {
+   "title": "Up in a Tree",
+   "desc": "This is a small platform up in a mighty cypress tree in the eastern part of the small elven kingdom. A rope ladder is leading down from the tree onto the forest floor. A rope bridge leads to a small house in a tree to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "up_tr2@elfdom",
+    "d": "tree_lad@elfdom"
+   },
+   "pos": [
+    -2,
+    2,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "up_tr2@elfdom": {
+   "title": "A Small House in a Tree",
+   "desc": "The wooden house is beautifully enhanced by small portraits hanging on the north and east wall. By the north wall you see a round table surrounded by chairs. There is a closet on the east wall. Narrow bridges lead east and west. To the south you see a long bridge made of rope combined with wooden pieces.",
+   "flags": "no-weather",
+   "mobs": [
+    "A servant is here trying not to be noticed."
+   ],
+   "items": [],
+   "ex": {
+    "n": "closet_in_tr2@elfdom",
+    "e": "up_tr1@elfdom",
+    "s": "bridge@elfdom",
+    "w": "druid_ro@elfdom"
+   },
+   "pos": [
+    -3,
+    2,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "closet_in_tr2@elfdom": {
+   "title": "In the Closet",
+   "desc": "Clothes are hanging in this closet. You wonder why you have entered this place; maybe to get a new dress? Well now you can say that you have been the closet monster!",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "up_tr2@elfdom"
+   },
+   "pos": [
+    -3,
+    3,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "druid_ro@elfdom": {
+   "title": "The Druid's House",
+   "desc": "This house is sparsely decorated. It is VERY small, only containing a closet, a bed and a desk. On the desk you notice drawings of all kinds and various plant samples. The air is thick with the stench of rotten food. You notice rotten fruits on the floor.",
+   "flags": "no-weather",
+   "mobs": [
+    "A translucent butterfly flutters lazily around here.",
+    "An elf servant stands here working."
+   ],
+   "items": [],
+   "ex": {
+    "n": "closet_in_druid@elfdom",
+    "e": "up_tr2@elfdom"
+   },
+   "pos": [
+    -4,
+    2,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "closet_in_druid@elfdom": {
+   "title": "In the Closet",
+   "desc": "Clothes are hanging in this closet. On the floor you see drawings. You wonder why you have entered this place.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "druid_ro@elfdom"
+   },
+   "pos": [
+    -4,
+    3,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "tres_ro@elfdom": {
+   "title": "The Druid's Treasure Room",
+   "desc": "Paintings are on the east, west and north wall. The room is 'protected' with faces of angels hanging on all four walls. On the floor you see a circle in which there is a star. A door leads south. It seems that one of the paintings conceals some hinges.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    20,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "out_dru@elfdom": {
+   "title": "On a Small Hidden Platform",
+   "desc": "This platform is perched high among the trees right outside the druid's house. The leaves and branches from the tree hide this place from the rest of the world. A door with a 'north face' code is to the south. Travel is possible to the north on a long bridge made of rope and lumber.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "br_ov_mo@elfdom"
+   },
+   "pos": [
+    9,
+    -4,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "bridge@elfdom": {
+   "title": "The Bridge",
+   "desc": "This rope bridge is suspended, high above a forest clearing. The clearing is filled with flowers of all the colors belonging to the rainbow. This bridge is made of rope and wood, and appears to be pretty sturdy. This elven kingdom is completely surrounded by towering mountains. There must not be many ways to enter this kingdom. The bridge leads north to a small house and south to a wooden fortress. A small rope hangs down from limbs above, allowing you to go up.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "up_tr2@elfdom",
+    "s": "up_tr3@elfdom",
+    "u": "br3@elfdom"
+   },
+   "pos": [
+    -3,
+    1,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "up_tr3@elfdom": {
+   "title": "The Fortress",
+   "desc": "This is a small fortress, built to defend the bridge from enemy forces or from aggressive animals. It's very simple; a large gate can be opened or shut to seal the empire, small holes have been cut so that guards may fire relentlessly without putting themselves in grave danger. To your west there is a bridge leading to a great wooden house.",
+   "flags": "no-weather",
+   "mobs": [
+    "Duris the fighter is practicing combat here.",
+    "A servant is here trying not to be noticed.",
+    "An elfguard is here, protecting his kingdom."
+   ],
+   "items": [],
+   "ex": {
+    "n": "bridge@elfdom",
+    "w": "up_tr4@elfdom"
+   },
+   "pos": [
+    -3,
+    0,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "up_tr4@elfdom": {
+   "title": "A Small Room",
+   "desc": "There's a sign hanging on the wall saying: 'You have now entered the castle of the great Elf king Quenos', and another one saying 'please wipe your feet off'. There is a small desk on the north side of this room. Exits are leading north and east.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "up_tr5@elfdom",
+    "e": "up_tr3@elfdom"
+   },
+   "pos": [
+    -4,
+    0,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "up_tr5@elfdom": {
+   "title": "A Bend in the Hallway",
+   "desc": "This hallway is lavishly decorated with dazzling carpets and other fine pieces of furniture. The hallway bends here, proceeding both west into a hallway and south into a small room.",
+   "flags": "no-weather",
+   "mobs": [
+    "An elfguard stands here keeping a careful eye on you."
+   ],
+   "items": [],
+   "ex": {
+    "s": "up_tr4@elfdom",
+    "w": "hall_way@elfdom"
+   },
+   "pos": [
+    -4,
+    1,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "hall_way@elfdom": {
+   "title": "A Hallway",
+   "desc": "This hallway is beautifully decorated with paintings of the elven king. These pictures depict the king in mighty battle against the enemy darkelves. A red carpet is covering the floor. On the walls there are torches giving the hallway a dim light. An exit to the south is leading into the elf guards' room. The hallway bends abruptly to the east and leads west into a great hall.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "up_tr5@elfdom",
+    "s": "elfguard@elfdom",
+    "w": "elf_hall@elfdom"
+   },
+   "pos": [
+    -5,
+    1,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "elfguard@elfdom": {
+   "title": "The Elf Guard's Room",
+   "desc": "Light from a small window reveals beds and tables standing against the walls. On the wall there is a sign which reads 'To serve and to do good'. On the wall there hangs a bell with the text inscribed, 'In case of war or fire'.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "hall_way@elfdom"
+   },
+   "pos": [
+    -5,
+    0,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "elf_hall@elfdom": {
+   "title": "A Great Hall",
+   "desc": "A great tapestry illustrating the elven history is covering the west side of this hall. A carpet in red and white is lying on the floor, giving this room a magnificent glow. Windows that are ten feet tall and six feet wide illuminate the room. To the north there is a double oak door reinforced with iron bars. To the south a door leads into the kitchen and to the east there lies a hallway.",
+   "flags": "no-weather",
+   "mobs": [
+    "An elfguard stands here keeping a careful eye on you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "elf_throne@elfdom",
+    "e": "hall_way@elfdom",
+    "s": "kitchen@elfdom"
+   },
+   "pos": [
+    -6,
+    1,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "kitchen@elfdom": {
+   "title": "The Kitchen",
+   "desc": "The kitchen is overwhelmed with a tempest of the king's kitchen staff trying to prepare his royal dinner. Glasses and plates are being cleaned for the big moment. Glorious samples of meats, fruits and vegetables are being assembled into a tremendous meal. The only obvious exit from here is to the north into the hall.",
+   "flags": "no-weather",
+   "mobs": [
+    "Legoes the dishwasher is resting here.",
+    "Erasit the boss is standing here, glaring angrily at the dishwasher."
+   ],
+   "items": [],
+   "ex": {
+    "n": "elf_hall@elfdom"
+   },
+   "pos": [
+    -6,
+    0,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "elf_throne@elfdom": {
+   "title": "The Elven Throne Room",
+   "desc": "Walls made of oak surround this room on all sides. A small stairway leads up to a great throne. Colorful tapestries cover parts of the walls. On the ceiling you see carved figures of all the existing races. Oil lamps illuminate the throne room with a glorious glow. To the east there lies a black door with red carvings. And to the south a double door leads out of the hall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] The king's royal guard stands here, protecting his king.",
+    "The seneschal is here, standing next to the royal throne.",
+    "Elshar, the elven king is here, looking very important."
+   ],
+   "items": [],
+   "ex": {
+    "e": "damnroom@elfdom",
+    "s": "elf_hall@elfdom"
+   },
+   "pos": [
+    -6,
+    2,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "damnroom@elfdom": {
+   "title": "The Dark Elven Prison",
+   "desc": "The walls in this dark room are covered with yellow and red symbols. The air in this room is cold and moist. There is nothing in the room; No furniture and no pictures, just a room with symbols carved into the wall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "elf_throne@elfdom"
+   },
+   "pos": [
+    -5,
+    2,
+    1
+   ],
+   "region": "Elfdom"
+  },
+  "br_ov_mo@elfdom": {
+   "title": "A Bridge Over the Mountains",
+   "desc": "The bridge hangs perilously in the air, its ropes strung so tightly, they may snap in the slightest breeze, the wooden planks so rotten, they probably could not support the smallest of children. The view from here is magnificent, mountains stretch as far as the eye can see. A small valley in the mountains lies to the north. Southwards there is a small platform, tucked away secretly behind a house. The bridge leads from the valley to the platform. A huge hole gapes beneath, looking quite intimidating.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "peace1@elfdom",
+    "s": "out_dru@elfdom"
+   },
+   "pos": [
+    9,
+    -3,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "peace1@elfdom": {
+   "title": "Beside the Bridge",
+   "desc": "This is a splendid little valley in the mountains. All the birds are singing in beautiful harmony. The aura here is magnificent, and it provides a general feeling of calm. A hill lies to the east which probably provides a good view over the entire valley. There is a small river bank lying to the north and to the west yet another river bank. A bridge is leading away from here to the south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "riv_ba3@elfdom",
+    "e": "hill@elfdom",
+    "s": "br_ov_mo@elfdom",
+    "w": "riv_ba1@elfdom"
+   },
+   "pos": [
+    9,
+    -2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "peace2@elfdom": {
+   "title": "Eastern Part of the Valley",
+   "desc": "This is in the eastern part of the valley, trapped between two large mountains, this valley has been protected from most of the outside's influences. Flowers are covering the green forest floor. Small rabbits bounce around happily and birds are singing in joy. The view reveals a small tree circle to the north, a river bank to the east, and a hill to the south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here.",
+    "Peremaleos the mage is memorizing spells here.",
+    "Lax the human is praying to the gods here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "holy_rock@elfdom",
+    "s": "hill@elfdom",
+    "w": "riv_ba3@elfdom"
+   },
+   "pos": [
+    10,
+    -1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "hill@elfdom": {
+   "title": "On a Hill",
+   "desc": "From atop this hill, the entire valley is exposed, in all of its beauty. It is surrounded by mountains, with a river cutting it into two parts. The western part is very small and contains a light forest. The eastern part is both hills and forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "peace2@elfdom",
+    "w": "peace1@elfdom"
+   },
+   "pos": [
+    10,
+    -2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv_ba1@elfdom": {
+   "title": "A Riverbank on the Southern End of the Valley",
+   "desc": "The path here drops right onto a small riverbank. A few trees are here and flowers cover the forest floor, creating a sense of calm in this general area. The river is to the west. The river is fairly strong, probably because of the waterfall you see to your south-west. The riverbank continues to the north. To the east you see tree covered hills.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "riv_ba2@elfdom",
+    "e": "peace1@elfdom",
+    "w": "riv1@elfdom"
+   },
+   "pos": [
+    8,
+    -2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv_ba2@elfdom": {
+   "title": "At the Riverbank",
+   "desc": "The river is incredibly strong, large boulders have been eroded down to pebbles, coating the riverbank in small pebbles. The area is soggy and quite muddy. A few trees are miraculously thriving in the knee-high mud which surround them. A bend in the river lies to the north-west. You can proceed on the river north or west, or on land south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "riv3@elfdom",
+    "e": "riv_ba3@elfdom",
+    "s": "riv_ba1@elfdom",
+    "w": "riv2@elfdom"
+   },
+   "pos": [
+    8,
+    -1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv_ba3@elfdom": {
+   "title": "Light Forest Beside a Riverbank",
+   "desc": "The river here, is so powerful, that the river has expanded right to the point where there is virtually no riverbank. The trees which have lived here for centuries, find themselves almost surrounded by water. The riverbank to the west is virtually overflooded. Entrance to the river is possible to the west, passage on soil is allowed south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "peace2@elfdom",
+    "s": "peace1@elfdom",
+    "w": "riv_ba2@elfdom"
+   },
+   "pos": [
+    9,
+    -1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "holy_rock@elfdom": {
+   "title": "A Tree Circle",
+   "desc": "This tree circle surrounds a small red rock. The red rock seems to exude a powerful, calming magical force. The rock is dominated on all sides by artistic carvings of a unicorn. Passage is possible back to the south, but staying here and resting a while seems to be a good idea.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "peace2@elfdom"
+   },
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv1@elfdom": {
+   "title": "The Waterfall",
+   "desc": "Maybe this wasn't such a good idea after all, but now there is no way back as the stream carries you on. You wonder whether you have made your last will or not. Maybe you shouldn't have disowned your sister... Maybe you shouldn't have kicked your sister that hard.... Oh.. You see the edge of the fall....... Maybe you. ..... . .. ... . . .shouldn't . . . have . . . . ... taken . . . .. .the. . .. . . . . .. . . . . . . .. . . . . . . . . . . . . . . . . . . W A T E R F A L L ! .. . . . . .. . . . . . . . .",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "riv2@elfdom",
+    "e": "riv_ba1@elfdom",
+    "s": "waterfall@elfdom"
+   },
+   "pos": [
+    7,
+    -2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv2@elfdom": {
+   "title": "On the River",
+   "desc": "The strength of the river at this point is enough to put fear into the bravest of men. Branches and mud sail down the river at unspeakable speeds. There are river banks east and west, but reaching them may be impossible. And it's nearly a lost cause to fight the current to head north.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "ri_be1@elfdom",
+    "e": "riv1@elfdom",
+    "s": "riv1@elfdom",
+    "w": "light5@elfdom"
+   },
+   "pos": [
+    7,
+    -1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "ri_be1@elfdom": {
+   "title": "A North-East Bend in the River",
+   "desc": "The river changes direction suddenly from north-south to east-west. Tangled clumps of moonberry bushes within the river alter the direction of the current. To the west and north you see a few bushes clinging tenaciously to the eroded soil, making it impossible to use for a landing spot. Travel is only permitted along the river east and south.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "riv3@elfdom",
+    "s": "riv2@elfdom"
+   },
+   "pos": [
+    7,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv3@elfdom": {
+   "title": "On the River",
+   "desc": "The current here is strong enough to provide an extreme challenge for the most experienced boatmen. On the south shore there lies a small muddy riverbank. A cliff rises to the north, casting a massive shadow down on the river.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "ri_be2@elfdom",
+    "s": "riv_ba2@elfdom",
+    "w": "ri_be1@elfdom"
+   },
+   "pos": [
+    8,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "ri_be2@elfdom": {
+   "title": "A North-West Bend in the River",
+   "desc": "A sudden change in the direction of the stream is enough to cause quite a patch of rapids. The riverbank is steep and it would be impossible to stop here now. There is no choice but to follow the river that leads north and west.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "riv4@elfdom",
+    "w": "riv3@elfdom"
+   },
+   "pos": [
+    9,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "riv4@elfdom": {
+   "title": "On the River in the Southern Part of the Valley",
+   "desc": "A great mountain surrounds the river on the north and east sides. A cave is in the northern side of the mountain, and the cave reveals that the river has a source inside the mountain. Several branches block the entrance, and makes it impossible for further examination. You notice a small riverbank to your east, which is a perfect landing spot.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "s": "ri_be2@elfdom",
+    "w": "dragons_rest@elfdom"
+   },
+   "pos": [
+    9,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "dragons_rest@elfdom": {
+   "title": "Silverdragons Rest",
+   "desc": "The sound of running and falling water is loud here. The grass is quite green but still filled with yellow and red flowers. A small trail zigzags its way to the west. On top of this hill, there is a river to the east, and a forest to the west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A silver dragon is here sunbathing."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "riv4@elfdom",
+    "w": "light1@elfdom"
+   },
+   "pos": [
+    8,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "light1@elfdom": {
+   "title": "A Small Forest",
+   "desc": "Towering trees block out most of the sun, casting an eerie light upon the forest floor. The sheer size of the trees dwarfs the tallest of men. The silence of the forest creates a spooky calm, uninterrupted by the teeming life which dwells in the forest. Trails lead north, east and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "meadow2@elfdom",
+    "e": "dragons_rest@elfdom",
+    "w": "light2@elfdom"
+   },
+   "pos": [
+    7,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "light2@elfdom": {
+   "title": "A Trail in the Light Forest",
+   "desc": "The air here is hot but fresh, scented with balsam, pine and the damp earth. The grass is sparkling with dewdrops from the light mist hanging two feet above the ground. A deer can be spotted, timidly investigating the intruders into its forest. Trails lead in all of the compass points.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "meadow1@elfdom",
+    "e": "light1@elfdom",
+    "s": "light4@elfdom",
+    "w": "light3@elfdom"
+   },
+   "pos": [
+    6,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "light3@elfdom": {
+   "title": "A Trail in the Light Forest",
+   "desc": "Penetrating the canopy of the forest, golden rays of sunlight slice down to the green forest floor, giving the trees a light green glow. Red and yellow mushrooms are beside the roots of the beautiful trees. There is a small animal trail which leads to the east, north and south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "uni_home@elfdom",
+    "e": "light2@elfdom",
+    "s": "grave_st@elfdom"
+   },
+   "pos": [
+    5,
+    1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "light4@elfdom": {
+   "title": "A Trail in the Light Forest",
+   "desc": "Moist moss is covering the forest floor, dew drops glitter like diamonds from the limbs and leaves of the mighty trees. The sound of running water comes from the east. Trampled trails lead north, south and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "light2@elfdom",
+    "s": "light5@elfdom",
+    "w": "grave_st@elfdom"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "light5@elfdom": {
+   "title": "Southern Part of the Light Forest",
+   "desc": "Old oak trees rise tall above you and whitethorn bushes cover most of the forest floor. Here and there flowers of all types stand as if they were part of their own type of beauty pageant. This is the end of the valley, and the mountain rises to the south. A small river runs to the east. And a trail leads to the north.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "light4@elfdom",
+    "e": "riv2@elfdom"
+   },
+   "pos": [
+    6,
+    -1,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "grave_st@elfdom": {
+   "title": "At a Small Grave",
+   "desc": "A sunbeam cleaves through the canopy of the forest to a small grave in the forest. A small wooden cross stands at the grave, almost destroyed by weather and time. Flowers surround the grave as if they honor the person who is buried here. Red and yellow leaves lie on the grave as if the ancient trees are paying their own private homage to the warrior who rests here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A strange kind of moss is thriving in the sunlight.",
+    "A cute rabbit is here.",
+    "A translucent butterfly flutters lazily around here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "light3@elfdom",
+    "e": "light4@elfdom"
+   },
+   "pos": [
+    5,
+    0,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "meadow1@elfdom": {
+   "title": "In a Meadow",
+   "desc": "Dew clings to the leaves on the ground. The golden sun rays hit each tiny droplet of moisture and turn it into a glimmering gem. Every bush and flower seems to acquire priceless value. The meadow continues to the east, and to the west you see a small spring.",
+   "flags": "NOBITS",
+   "mobs": [
+    "The white unicorn is here gazing in your direction."
+   ],
+   "items": [],
+   "ex": {
+    "e": "meadow2@elfdom",
+    "s": "light2@elfdom",
+    "w": "uni_home@elfdom"
+   },
+   "pos": [
+    6,
+    2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "meadow2@elfdom": {
+   "title": "In a Meadow",
+   "desc": "Bees and butterflies fly around on their daily chores. A fresh wind ruffles the flowers and the tall grass; the sky billows bright and blue. To the south a small forest contains oaks and silver-leafed birch trees. The meadow continues to the west. And passage is granted into the forest to the south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A fallow deer is grazing peacefully here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "light1@elfdom",
+    "w": "meadow1@elfdom"
+   },
+   "pos": [
+    7,
+    2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "uni_home@elfdom": {
+   "title": "At a Small Spring",
+   "desc": "Birches ring a shady hollow where long grass grows, fed by a small spring. The liquid, crystalline call of a lark on a nearby branch splits the forest's green silence in half. Wild clover and tall grass ruffles in a soft warm wind, and flowers stand around the birches as if they were guards. A patch of mint grows somewhere nearby; its cool scent tints the air. Behind the birches there is a sheer wall of rock. Small trampled trails lead east and south. A small cabin peeks out between the birches to the north.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "jem_1@elfdom",
+    "e": "meadow1@elfdom",
+    "s": "light3@elfdom"
+   },
+   "pos": [
+    5,
+    2,
+    0
+   ],
+   "region": "Elfdom"
+  },
+  "br3@elfdom": {
+   "title": "A Rope Bridge in the Elven Kingdom",
+   "desc": "This rope bridge hangs sturdy in a light breeze, due to its superior craftsmanship. Among the towering cypress trees, the view is virtually unobstructed. One can see for miles on end, seemingly all the way out to the great oceans. This long bridge continues north and south, and a small rope allows you to climb down to another bridge. A small guard outpost is standing east of here.",
+   "flags": "no-mobile",
+   "mobs": [
+    "An elfguard is here, keeping a careful watch over the kingdom."
+   ],
+   "items": [],
+   "ex": {
+    "n": "br4@elfdom",
+    "e": "guard_shack@elfdom",
+    "s": "br2@elfdom",
+    "d": "bridge@elfdom"
+   },
+   "pos": [
+    -3,
+    1,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "guard_shack@elfdom": {
+   "title": "An Elven Guard Outpost",
+   "desc": "This outpost serves as a protection from the elements of the weather, while the elven guards are not on patrol. Each wall of the shack contains a small window, so that the guards can see the entire village from their outpost. A bridge lies to the west, it is the only exit from this room.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "br3@elfdom"
+   },
+   "pos": [
+    -2,
+    1,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "br4@elfdom": {
+   "title": "A Rope Bridge in the Elven Kingdom",
+   "desc": "The rope bridge stretches for a vast distance to the south, and is bordered on the north by a small elven residence. The bridge is of fine craftsmanship, and stands sturdy despite the constant breeze that gusts through the trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "house3@elfdom",
+    "s": "br3@elfdom"
+   },
+   "pos": [
+    -3,
+    2,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "house3@elfdom": {
+   "title": "An Elven Craftsman's House",
+   "desc": "This elven home is quite squalid. The interior is plain and without significant decoration. A small bed is in the northwest corner, and a small table with one chair is in the middle of the room. Judging from the spare weapons and armor propped against the wall, this house must belong to one of the fine elven craftsmen. Rope bridges lead north and south and a fine wooden bridge leads east from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elven craftsman is here, producing equipment for the guards."
+   ],
+   "items": [],
+   "ex": {
+    "n": "br5@elfdom",
+    "e": "br6@elfdom",
+    "s": "br4@elfdom"
+   },
+   "pos": [
+    -3,
+    3,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "br5@elfdom": {
+   "title": "A Rope Bridge in the Elven Kingdom",
+   "desc": "The bridge gently sways in a stiff westerly breeze, upon closer examination the bridge is more than a little worse for wear. The wooden planks below are rotting with age, and groan in protest to the constant assaults by the wind. Elven houses lie north and south from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elven worker is here, repairing the bridge."
+   ],
+   "items": [],
+   "ex": {
+    "n": "house4@elfdom",
+    "s": "house3@elfdom"
+   },
+   "pos": [
+    -3,
+    4,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "house4@elfdom": {
+   "title": "A Dilapidated Elven Home",
+   "desc": "On the very outskirts of the village lies this weather ravaged home, which is barely enough to be called shelter. The walls are constructed of rotting wood, and tattered rags and furs attempt to serve as doors and curtains. The floor is stained from water that has dripped in through the ceiling made of branches and leaves loosely packed with mud. A rope bridge to the south will lead you further into the elven kingdom.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elfguard is here, patrolling the kingdom.",
+    "An elven citizen is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "br5@elfdom"
+   },
+   "pos": [
+    -3,
+    5,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "br6@elfdom": {
+   "title": "A Fine Wooden Bridge",
+   "desc": "The finest of elven craftsmen have worked in conjunction to construct a fine wooden bridge, made from the finest woods from these lands, the bridge is as sturdy as the trees it's suspended from. Traveling west will bring you to an elven home, and travelling east leads to an elven temple.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elfguard is here, keeping a careful watch over the kingdom."
+   ],
+   "items": [],
+   "ex": {
+    "e": "temple@elfdom",
+    "w": "house3@elfdom"
+   },
+   "pos": [
+    -2,
+    3,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "temple@elfdom": {
+   "title": "A Small Elven Temple",
+   "desc": "A beautifully decorated archway quickly leads into the temple. The temple's vaulted ceiling is supported by a series of 4 granite pillars. A small ivory altar is fit snugly along the western wall. The windows are stained glass, imported all the way from another continent where artists devote their lives to their work.",
+   "flags": "sacred",
+   "mobs": [
+    "[x2] An elven priest is praying to the gods here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "br6@elfdom"
+   },
+   "pos": [
+    -1,
+    3,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "br2@elfdom": {
+   "title": "A Rope Bridge in the Elven Kingdom",
+   "desc": "The rope bridge stretches for a great distance to the north, and a splendid elven residence is just past the bridge. The bridge is of fine craftsmanship, and stands sturdy despite the constant breeze that gusts through the trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "br3@elfdom",
+    "s": "house2@elfdom"
+   },
+   "pos": [
+    -3,
+    0,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "house2@elfdom": {
+   "title": "A Splendid Elven Household",
+   "desc": "This splendid elven household is much grander in comparison to its surroundings. This house is easily two times larger than the others around it. It is apparent, that a family may indeed occupy this house. Several beds are in different parts of the house, as there is also a large table, with six or seven chairs around it. Rope bridges provide transportation to the north, south and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elven citizen is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "br2@elfdom",
+    "s": "br7@elfdom",
+    "w": "br1@elfdom"
+   },
+   "pos": [
+    -3,
+    -1,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "br1@elfdom": {
+   "title": "A Rope Bridge in the Elven Kingdom",
+   "desc": "The rope bridge stretches east and west. To the east there lies a splendid elven residence. To the west, another elven household is perched on a platform built into the tree. You can travel, east or west, into either household off this bridge.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "house2@elfdom",
+    "w": "house1@elfdom"
+   },
+   "pos": [
+    -4,
+    -1,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "house1@elfdom": {
+   "title": "An Elven Seamstress's House",
+   "desc": "This elven home is quite cheery. The interior is painted brightly and colorful curtains border the windows. A small bed is in the northwest corner, and a small table with one chair is in the middle of the room. A table on the eastern wall has sewing materials strewn upon it. A rope bridge leads east from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elven seamstress is here, repairing her own dress."
+   ],
+   "items": [],
+   "ex": {
+    "e": "br1@elfdom"
+   },
+   "pos": [
+    -5,
+    -1,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "br7@elfdom": {
+   "title": "A Rope Bridge in the Elven Kingdom",
+   "desc": "The rope bridge stretches north and south. This bridge travels along between two elven households. The household to the north is quite a bit larger. The bridge is in fine repair, and should be safe for all travelers.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elfguard is here, patrolling the kingdom.",
+    "An elfguard is here, keeping a careful watch over the kingdom."
+   ],
+   "items": [],
+   "ex": {
+    "n": "house2@elfdom",
+    "s": "house5@elfdom"
+   },
+   "pos": [
+    -3,
+    -2,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "house5@elfdom": {
+   "title": "An Elven Citizen's House",
+   "desc": "This house is average in size, and could comfortably provide shelter for a good sized elven family. There are several beds in the corner, and a round table in the center. The beds are messy, and there are small elven toys scattered about the room. Travel is possible on rope bridges north and east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elfguard is here, patrolling the kingdom."
+   ],
+   "items": [],
+   "ex": {
+    "n": "br7@elfdom",
+    "e": "br8@elfdom"
+   },
+   "pos": [
+    -3,
+    -3,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "br8@elfdom": {
+   "title": "A Rope Bridge in the Elven Kingdom",
+   "desc": "The bridge sways dangerously in a stiff westerly breeze, closer examination of the bridge reveals the bridge is in awful condition. The wooden planks below are rotting rapidly, and they groan in protest to the constant assaults by the wind. Elven houses lie west and east from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elven worker is here, repairing the bridge."
+   ],
+   "items": [],
+   "ex": {
+    "e": "house6@elfdom",
+    "w": "house5@elfdom"
+   },
+   "pos": [
+    -2,
+    -3,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "house6@elfdom": {
+   "title": "A Devastated Elven Home",
+   "desc": "This home has been gutted by a fire. The walls are all charred and blackened. Tattered remains of the door, and curtains create an eerie frame around the soot-stained windows. The remains of the burnt roof have collapsed on the floor. There is a rope bridge to the west that leads away from this house.",
+   "flags": "NOBITS",
+   "mobs": [
+    "An elven citizen is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "br8@elfdom"
+   },
+   "pos": [
+    -1,
+    -3,
+    2
+   ],
+   "region": "Elfdom"
+  },
+  "rn_6137@haon_dor": {
+   "title": "At the End of the Trail Through the Deep, Dark Forest",
+   "desc": "You are on a dusty trail leading through the deep, dark forest. Ancient grey trees loom all around you. The only exits are east and west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "pt_d_fo@elfdom"
+   },
+   "pos": [
+    14,
+    0,
+    0
+   ],
+   "region": "Beyond: Elfdom",
+   "sign": "Haon Dor"
+  },
+  "darkriver1@haon_dor": {
+   "title": "On the Dark River",
+   "desc": "The ancient crowns of trees on both banks reach together forming a dense roof above you. On the northern river bank you see a place where landing is possible.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "w": "mountriv@elfdom"
+   },
+   "pos": [
+    -3,
+    -2,
+    0
+   ],
+   "region": "Beyond: Elfdom",
+   "sign": "Haon Dor"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "title": "Hall of Heroes",
+ "rooms": {
+  "busshop@clan_bus": {
+   "title": "The Hall Of Fortification",
+   "desc": "This is the place where all the clan members can stop by and purchase valuable items to aid them in their daily lives. The shop is not unlike the rest of this place, clerics, mages and warriors bustle about, eager to be about their business. There is a peaceful aura that surrounds you as you walk into this hall. The walls are covered with ancient scrollwork tapestries that assail your vision from floor to ceiling. In the center of the room is a large table where the master mixes his ingredients to create the magical properties of each item given to his fellow samurai.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "Nagamaru, samurai of Bushido, awaits your order."
+   ],
+   "ex": {
+    "e": "clan_enter@clan_bus"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Hall of Heroes"
+  },
+  "clan_guard@clan_bus": {
+   "title": "Hall Of Heroes",
+   "desc": "Upon stepping into the clan, there is a long hallway. Stone guardians of this ancient clan are erected along both sides of the hallway. This whole room is brightly lit with candles and lanterns which hang down from the ceiling. The walls are painted white but time has caused some cracks to appear along the walls. Walking along the hallway, you are greeted by a young samurai who leads you into the clan.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x8] A tall samurai guards this area."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_6006@haon_dor",
+    "w": "clan_enter@clan_bus"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "Hall of Heroes"
+  },
+  "clan_enter@clan_bus": {
+   "title": "Hall Of Knowledge",
+   "desc": "There are many young samurai walking around here, most of them looking at the board for their test or field exam results, eagerly waiting to be raised to a higher ranking within the clan, for further physical and mental training. At the far end of the room are five elite samurai who have been assigned by the clan master to guard this clan. The clan's banner hangs down from the ceiling.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A notice board is hung on the eastern wall.",
+    "A beautiful fountain is in the center of the hall.",
+    "A tall samurai guards this area."
+   ],
+   "items": [
+    "A sprig of mistletoe hangs here."
+   ],
+   "ex": {
+    "n": "clan_fount@clan_bus",
+    "e": "clan_guard@clan_bus",
+    "w": "busshop@clan_bus",
+    "d": "htown@clan_bus"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Hall of Heroes"
+  },
+  "clan_fount@clan_bus": {
+   "title": "Hall Of Weapons",
+   "desc": "The clashing of steel-forged weapons and shields can be heard as you enter the training hall. Young samurai can be seen being trained by their senseis. Along the walls are many racks, which hold a large assortment of weapons, including katanas, shuriken and bos. An archery range is spotted at the far end of the hall. Some samurai can be seen doing physical exercises to build up their physique.",
+   "flags": "no-summon sacred no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A pulsating portal is here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "clan_enter@clan_bus"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "Hall of Heroes"
+  },
+  "htown@clan_bus": {
+   "title": "The Hall Of Treasure",
+   "desc": "Priceless treasures and items can be found in this room. Some are gifts from the gods whereas most are tributes from other clans. The walls and ceiling of this room are made of gold while the floor is made from pure white marble. Sacks of gold and silver coins are piled in the corner of this room, mighty weapons are seen hanging from the walls and impenetrable armours are lying down on the floor. The whole room is filled with glittering gems and jewels from all over the world.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A large black pillar stands in the middle of the room."
+   ],
+   "items": [
+    "A basic wooden chest is on the ground here."
+   ],
+   "ex": {
+    "u": "clan_enter@clan_bus"
+   },
+   "pos": [
+    1,
+    0,
+    -1
+   ],
+   "region": "Hall of Heroes"
+  },
+  "clan_secret@clan_bus": {
+   "title": "Hall Of Meditation",
+   "desc": "All is peaceful and quiet, an atmosphere of silence drifts in this room. Samurai in their traditional gis and hakamas sit down on straw mats for deep meditation after their training to focus their ki. This room is dimly lighted by a few candles. Carvings of dragons and phoenixes can be mildly made out on the walls. Incense is lighted to create a pleasant smell in the room.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "rn_6006@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The crowns of the old trees leave the forest in an unreal twilight illumination. The path continues north and east, and a way leads west to the Hall of Heroes.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A cute rabbit is here."
+   ],
+   "items": [
+    "A small mushroom grows nearby."
+   ],
+   "ex": {
+    "w": "clan_guard@clan_bus"
+   },
+   "pos": [
+    3,
+    0,
+    0
+   ],
+   "region": "Beyond: Hall of Heroes",
+   "sign": "Haon Dor"
+  }
+ }
+}

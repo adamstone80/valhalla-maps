@@ -1,0 +1,1407 @@
+{
+ "title": "The Toy Maker's",
+ "rooms": {
+  "path1@toy": {
+   "title": "Path in the Woods",
+   "desc": "The path you are walking on is narrow and in places overgrown due to lack of use. The trees to either side make a canopy overhead that covers the path in shade regardless of how bright a day it might be. These same shade trees make the way impassable to the east or west. A 'Big Sign' here warrants your attention.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "rn_6017@haon_dor",
+    "s": "path2@toy"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "path2@toy": {
+   "title": "Path in the Woods",
+   "desc": "The path makes a winding trail through the woods, turning here and there for exceptionally large trees. To the south it appears the path enters a forest clearing with some type of building or perhaps a home in it. To the east and west the forest gets far more dense and the way becomes impassable. To the north the path continues through the woods.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path1@toy",
+    "s": "yard1@toy"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard1@toy": {
+   "title": "Forest Clearing",
+   "desc": "This is a nice clearing in the forest. The grass underfoot is lush and green, while the trees around the clearing provide just the right amount of shade during hot summer days. There is a slight breeze blowing, causing the leaves to rustle in the trees. Looking around, you feel the tranquility of the place and the purity of it. Even the small house to the south does not look unnatural here. Just beyond it you can see a small stream. There is a path leading off into the forest to the north, and the clearing itself is large enough to wander in for a bit in almost any direction.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "path2@toy",
+    "e": "yard2@toy",
+    "s": "yard4@toy",
+    "w": "yard3@toy"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard2@toy": {
+   "title": "Forest Clearing",
+   "desc": "The forest clearing is a perfect image of natural beauty. The trees tower into the sky like giant guardians of this picturesque place. The grass invites you to rest as no man-made chair could ever do and the sound of the stream to the south is somehow reminiscent of a childhood lullaby. The house to the southwest appears quaint and serene in this setting and bringing out in you perhaps a tinge of jealousy that it is not yours.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "yard5@toy",
+    "w": "yard1@toy"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard3@toy": {
+   "title": "Forest Clearing",
+   "desc": "The northwestern end of the clearing is covered in honeysuckle and the sweet smell of it fills the air as the breeze gives the small flowers a movement much like a dance. The stream to the south provides the music for the hypnotic dance of the yellow and white blooms. The flowering vines run up the trees to the north and west making a wall of flowers and leaves. To the southeast the small house looks like something you would see in a baker's shop made of gingerbread.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "yard1@toy",
+    "s": "yard6@toy"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard4@toy": {
+   "title": "In Front of the Cottage",
+   "desc": "The middle of the clearing is occupied by a small cottage. The building itself is apparently made of wood and fitted stone. The windows are stained glass images of woodland scenes and children playing. There is a small fountain or birdbath here and apparently a field mouse has made his burrow beneath it. The most unusual feature of the house however is that there appears to be no door. Where you stand is certainly where the main entrance to the home should be, but it is simply not there. As you look around, you notice that the house has a slight glow to it whenever you are not looking directly at it.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A fountain sits here waiting for you to drink."
+   ],
+   "items": [],
+   "ex": {
+    "n": "yard1@toy",
+    "e": "yard5@toy",
+    "w": "yard6@toy"
+   },
+   "pos": [
+    0,
+    -3,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard5@toy": {
+   "title": "Clearing",
+   "desc": "The clearing at this point is covered in sunflowers all in full bloom. The bright yellow of the flowers contrasts so vividly with the lush green of the grass and woodland area that the flowers appear to have a yellow glow to them. As you take in the rustic beauty of this place, you feel a sense of calm and inner peace. The small house to the west seems representative of a world alien to this beauty yet still it does not detract from it.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "yard2@toy",
+    "s": "yard9@toy",
+    "w": "yard4@toy"
+   },
+   "pos": [
+    1,
+    -3,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard6@toy": {
+   "title": "Clearing",
+   "desc": "This part of the clearing is covered in wild flowers of all sorts. The yellows, reds, blues, purples, and oranges of the blooms seem to melt together to make a living blanket covering the ground with colors no weaver shall ever match. To the south the stream bubbles quietly adding its watery voice to the whisper made by the wind. To the east the single home sits looking more like a picture than a true building.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "yard3@toy",
+    "e": "yard4@toy",
+    "s": "yard7@toy"
+   },
+   "pos": [
+    -1,
+    -3,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard7@toy": {
+   "title": "Clearing",
+   "desc": "The southwest edge of the clearing is covered in small flowering shrubs. The grass here gives way to a large patch of clover that ends at the stream's edge to the south. To the east the stream continues to define the southern border of the clearing while to the west the forest again becomes so dense as to be impassable. The stream itself appears to be slow moving, yet quite deep. As you look into it you quickly surmise that the lazy speed of the water is in fact an illusion caused by its depth and any passage across this river would have to be made elsewhere.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "yard6@toy",
+    "e": "yard8@toy",
+    "sw": "river1@toy"
+   },
+   "pos": [
+    -1,
+    -4,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard8@toy": {
+   "title": "Clearing",
+   "desc": "The area of the clearing right behind the house is apparently used for some sort of vegetable garden. There are a number of rows of neatly placed plants growing a variety of food. To the south the stream continues to move at a relentless pace making it impossible to go in that direction.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "yard9@toy",
+    "s": "river2@toy",
+    "w": "yard7@toy"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "yard9@toy": {
+   "title": "Clearing",
+   "desc": "The southeastern corner of the clearing is covered in dandelions spreading their seeds. From the number of them it is a wonder they have not taken over the entire clearing. As the breeze blows through it becomes difficult to see due to the number of seeds in the air. To the south the river flows at a pace that makes it impossible to cross. To the west you see a small garden behind the cottage.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A small flat rock perfect for skipping is here."
+   ],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "yard5@toy",
+    "s": "river3@toy",
+    "w": "yard8@toy"
+   },
+   "pos": [
+    1,
+    -4,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "mouse1@toy": {
+   "title": "Inside a Mouse Hole",
+   "desc": "You are in what appears to be a mouse hole. The walls are made of scratched out dirt with roots dangling. The best way out appears to be up, however it is not possible to climb the walls of the hole. The hole itself becomes a tunnel that leads south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "mouse2@toy"
+   },
+   "pos": [
+    -4,
+    -2,
+    3
+   ],
+   "region": "Mouse Holes"
+  },
+  "mouse2@toy": {
+   "title": "Inside a Mouse Hole",
+   "desc": "The mouse tunnel is rather barren actually. The bare walls are covered in some sort of glowing moss that allows you to see without the aid of other light. The size of the mouse tracks makes you feel certain that you do not want to encounter the mouse that dug this tunnel. The tunnel itself continues to the north and south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mouse1@toy",
+    "s": "mouse3@toy"
+   },
+   "pos": [
+    -1,
+    -3,
+    3
+   ],
+   "region": "Mouse Holes"
+  },
+  "mouse3@toy": {
+   "title": "Inside a Mouse Hole",
+   "desc": "The mouse tunnel widens out here becoming a full burrow. There are all sorts of things lying about to make the mouse's bed a bit more livable. String and shredded paper are apparently a favorite with this mouse. The tunnel itself continues to the north and south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mouse2@toy",
+    "s": "mouse4@toy"
+   },
+   "pos": [
+    -3,
+    -4,
+    3
+   ],
+   "region": "Mouse Holes"
+  },
+  "mouse4@toy": {
+   "title": "Inside a Mouse Hole",
+   "desc": "The mouse tunnel is narrow here and the walls are not of dirt but rather of scratched out masonry. It appears as though the maker of this tunnel has actually dug through the foundation of the house. There is light visible from above and the way looks passable. The tunnel itself continues to the north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mouse3@toy",
+    "u": "house1@toy"
+   },
+   "pos": [
+    -2,
+    -5,
+    3
+   ],
+   "region": "Mouse Holes"
+  },
+  "house1@toy": {
+   "title": "Inside the Toy Maker's House",
+   "desc": "This is what appears to be a giant larder of some kind. There is food far above you in quantity and proportion to feed a giant. The shelves are far too high to climb up to however. To the west side of the larder you see a bag of flour the size of which amazes you. It would appear that the bag was at one time opened as there are weevils in the flour. To the south you see a hole made by a mouse. Due to the amazing size of this place you find that you can easily walk under the door to the north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "house2@toy",
+    "s": "mouse4@toy"
+   },
+   "pos": [
+    -2,
+    -4,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house2@toy": {
+   "title": "Inside the Toy Maker's House",
+   "desc": "This is a giant sized kitchen. The floor is made of large tile squares fitted together with mortar. To the south you see a pantry door with enough space under it for you to walk without danger of bumping your head. To the west you see an oven and basin of water atop a giant counter. As you look at it you see there is no way to scale it from here. To the east you see nothing but the wall. North of here you can see into other rooms in the house.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "A toy mouse spins around here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "house3@toy",
+    "s": "house1@toy"
+   },
+   "pos": [
+    -2,
+    -3,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house3@toy": {
+   "title": "Inside the Toy Maker's Hall",
+   "desc": "This hallway makes up the center of the house. It stretches from the south kitchen to the north study with an opening on both the east and west leading to a workroom and bedroom respectively. The hall itself is nicely carpeted for a giant making it very difficult for someone the size of a mouse to walk through.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "house4@toy",
+    "e": "house6@toy",
+    "s": "house2@toy",
+    "w": "house5@toy"
+   },
+   "pos": [
+    -2,
+    -2,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house4@toy": {
+   "title": "Inside the Toy Maker's Study",
+   "desc": "You have entered into what can only be a giant study. There are two chairs here big enough to support someone a hundred feet tall. There is a desk by the north window again built on a monstrous scale. At ground level behind the desk you see a small vent of some sort. On the east and west walls you see bookshelves holding books of such immense size that you doubt you would be much larger than a single letter. To the south you see the central hallway to the house.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "A very large mouse is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "heating5@toy",
+    "s": "house3@toy"
+   },
+   "pos": [
+    -2,
+    -1,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house5@toy": {
+   "title": "Inside the Toy Maker's Bedroom",
+   "desc": "This is a bedroom for a giant. The bed stands some twenty feet off the floor and is a good eighty feet long. There is a night stand table to the south with a large door upon it. To the north there is a door leading to a closet. You think you could walk under the north door with only a little effort. The floor here is made of hard wood polished to a shine. The walls are some sort of panelling and light is provided by a giant lantern on top of the night stand. To the east is the main hallway for the house.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "house7@toy",
+    "e": "house3@toy",
+    "s": "house8@toy"
+   },
+   "pos": [
+    -3,
+    -2,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house6@toy": {
+   "title": "Inside the Toy Maker's Workroom",
+   "desc": "You have entered the workroom of the toy maker. The ground is covered in sawdust and wood chips and stained with spots of paint in all imaginable colors. Against the east wall is a work bench that is easily fifty feet tall. Atop it you can just make out the tools of a toy maker's trade. To the north is an open room filled with toys of all sorts. To the west you can see the hallway that leads to the rest of the house. You can feel an odd energy in the room as if the air itself had a magic to it. At the base of the east wall you see a small vent.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "A giant house cat is here.",
+    "A giant of a man sits here making toys."
+   ],
+   "items": [],
+   "ex": {
+    "n": "house9@toy",
+    "e": "heating9@toy",
+    "w": "house3@toy"
+   },
+   "pos": [
+    -1,
+    -2,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house7@toy": {
+   "title": "Inside the Toy Maker's Closet",
+   "desc": "This is a very large clothes closet. It contains a simple array of clothing all in a size fit for a giant. From here you can see that the occupant of this house does not have very extravagant taste in clothing. It all looks very simple and is dyed in a host of bright colors. The room itself is made of a simple wood panel that seems common enough. To the west you see a vent of some sort while the main bedroom of the house is found south of here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "house5@toy",
+    "w": "heating1@toy"
+   },
+   "pos": [
+    -3,
+    -1,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house8@toy": {
+   "title": "Inside the Toy Maker's Night Stand",
+   "desc": "You have entered a night stand table. The table is made of wood stained black and is engraved with a nice diamond pattern. There is not much to look at on the inside of a night stand and thus it is a rather dull place.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "house5@toy"
+   },
+   "pos": [
+    -3,
+    -3,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "house9@toy": {
+   "title": "Inside the Toy Maker's Storeroom",
+   "desc": "This is the toy maker's storeroom. It is a large room with rows upon rows of shelves lining three walls. On every shelf you see a large toy of some kind. As you watch you see the toys move around with a life of their own. Some walk from shelf to shelf while others are apparently having a conversation. To the west you see a ladder apparently put there for the living toys to have a way down. To the south you see the toy maker's workroom where all these marvelous toys came to life.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "house6@toy",
+    "u": "shelf1@toy"
+   },
+   "pos": [
+    -1,
+    -1,
+    3
+   ],
+   "region": "The Giant House"
+  },
+  "shelf1@toy": {
+   "title": "On the Shelf",
+   "desc": "This is the western-most shelf of the first row of shelves in the toy maker's storage room. From here you can see the shelves on the north and east walls. The shelf you are standing on is covered in a light layer of dust with odd tracks running through it. You can walk to the first shelf on the north wall from here or you can continue to climb the ladder to the second layer of shelves.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] An animated hand puppet is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf5@toy",
+    "u": "shelf2@toy",
+    "d": "house9@toy"
+   },
+   "pos": [
+    -1,
+    -1,
+    4
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf2@toy": {
+   "title": "On the Shelf",
+   "desc": "This is the western-most shelf of the second row of shelves in the toy maker's storage room. You are still able to see the northern and eastern shelves from here. This shelf appears a little more solidly constructed than the one below it. From here you are able to traverse the second row of shelves by going to the north or you can go to a higher or lower set of shelves by going up or down the ladder.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] An animated marionette is here pulling his own strings."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf6@toy",
+    "u": "shelf3@toy",
+    "d": "shelf1@toy"
+   },
+   "pos": [
+    -1,
+    -1,
+    5
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf3@toy": {
+   "title": "On the Shelf",
+   "desc": "This is the far western shelf of the third tier of shelving. The shelf itself appears to be made of plaster as though it was originally part of the wall, not a wooden add on like the others. You are able to circle the room using the shelf by going to the north. Should you choose to go up or down, you simply have to use the ladder that connects the western shelves.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A brightly colored jester doll is here.",
+    "An animated marionette is here pulling his own strings."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf7@toy",
+    "u": "shelf4@toy",
+    "d": "shelf2@toy"
+   },
+   "pos": [
+    -1,
+    -1,
+    6
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf4@toy": {
+   "title": "On the Shelf",
+   "desc": "This is the highest of the shelves in the storage room. From here you realize that it is a great deal of distance from here to the floor. As with the other rows of shelves you can go around the room from here simply by going north. The only other exit from here is to go back down the ladder.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A toy soldier is on maneuvers here.",
+    "An animated marionette is here pulling his own strings."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf8@toy",
+    "d": "shelf3@toy"
+   },
+   "pos": [
+    -1,
+    -1,
+    7
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf5@toy": {
+   "title": "On the Shelf",
+   "desc": "This is the northern most of the first row of shelves in the storage room. This shelf is not that high but as you look down to the floor, you quickly decide you would not want to jump that far. To the west and east the shelves continue around the wall with more than enough room for your shrunken form. Above you is another row of shelves but there is no way to get up there from this location.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "An animated mime doll moves around silently here.",
+    "An animated hand puppet is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "shelf9@toy",
+    "w": "shelf1@toy"
+   },
+   "pos": [
+    0,
+    0,
+    4
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf6@toy": {
+   "title": "On the Shelf",
+   "desc": "The northern-most part of the second shelf is somewhat dangerous looking. The shelf sags in the middle and the wood appears to have rotted in spots. It is clear by the amount of dust on the shelf that anything here has been neglected and forgotten for a long time. To the east and west the shelf continues and looks a little more stable.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] An animated marionette is here pulling his own strings."
+   ],
+   "items": [],
+   "ex": {
+    "e": "shelf10@toy",
+    "w": "shelf2@toy"
+   },
+   "pos": [
+    0,
+    0,
+    5
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf7@toy": {
+   "title": "On the Shelf",
+   "desc": "The plaster shelf continues to make its way around the room continuing to both the west and east. From this height you get a good look at the floor of the storage room and see that it is covered in dust and has apparently not been cleaned in quite some time. You can also see the braces for the shelf above and you wonder if the screws in the wall are going to hold much longer.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A brightly colored jester doll is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "shelf11@toy",
+    "w": "shelf3@toy"
+   },
+   "pos": [
+    0,
+    0,
+    6
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf8@toy": {
+   "title": "On the Shelf",
+   "desc": "The topmost shelf continues around the north wall. At this point the shelf sags a bit due to the lack of support from below. Both the western and eastern shelves look a touch more stable and you find yourself wanting to move to them quickly to avoid falling from this great height.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "A toy soldier is on maneuvers here.",
+    "[x2] A brightly colored jester doll is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "shelf12@toy",
+    "w": "shelf4@toy"
+   },
+   "pos": [
+    0,
+    0,
+    7
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf9@toy": {
+   "title": "On the Shelf",
+   "desc": "The lowest of the eastern shelves appears to be the newest of all the shelves. As you look at it however, you see that the age of the shelf is not the real factor in its appearance. This shelf appears less bleached by the sun than all its counterparts. As you look at the shelf above you see that its shadow keeps the sun from ever directly hitting this shelf. The only way off this shelf it seems, is to go back around the first shelf to the north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "A toy mouse spins around here.",
+    "[x2] An animated mime doll moves around silently here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf5@toy"
+   },
+   "pos": [
+    1,
+    -1,
+    4
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf10@toy": {
+   "title": "On the Shelf",
+   "desc": "This shelf, along with the one above it, crosses a large stained glass window on the east wall. The window itself shows a scene of a unicorn on an island in the middle of a lake. The flow of light through the window has caused this shelf to fade and take on an appearance of driftwood. You find yourself hoping it is far stronger than it appears.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "A brightly colored jester doll is here.",
+    "[x2] An animated marionette is here pulling his own strings."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf6@toy"
+   },
+   "pos": [
+    1,
+    -1,
+    5
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf11@toy": {
+   "title": "On the Shelf",
+   "desc": "As the plaster shelf continues its circle about the room it becomes the top frame for the window below. The odd shadows cast by the window make this area look almost evil in a way. You watch the shadows slowly flicker and wonder if perhaps they too do not have a life of their own. The only way you see out of this place is to go around the shelf which continues to the north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "A toy soldier is on maneuvers here.",
+    "A brightly colored jester doll is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf7@toy"
+   },
+   "pos": [
+    1,
+    -1,
+    6
+   ],
+   "region": "The Toy Shelves"
+  },
+  "shelf12@toy": {
+   "title": "On the Shelf",
+   "desc": "The far eastern part of the top row of shelves is somehow remarkably dust free. In fact it is the cleanest part of the room as far as you can tell. The wood has been polished to a gleaming shine and you can almost see yourself in it. As clean as it is however it is not very exciting and when you look around you find that the only way off this part of the shelf is to go north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A toy soldier is on maneuvers here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "shelf8@toy"
+   },
+   "pos": [
+    1,
+    -1,
+    7
+   ],
+   "region": "The Toy Shelves"
+  },
+  "heating1@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This area behind the closet vent is a tunnel made of some type of hardened pottery. You would guess from its design that it is used to conduct heat from one central point to the rest of the house. From here the tunnel itself runs north and south while the vent to the closet is to the east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "heating2@toy",
+    "e": "house7@toy",
+    "s": "heating15@toy"
+   },
+   "pos": [
+    -4,
+    -1,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating2@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This is a section of north-south running heating pipe. The pipe is made of a fired red clay and has clearly seen better days. In the distance to the north you see that the pipe makes an east turn. You can sense by the flow of air through the pipe that an outlet vent is nearby.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "heating3@toy",
+    "s": "heating1@toy"
+   },
+   "pos": [
+    -4,
+    0,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating3@toy": {
+   "title": "Inside the Heating System",
+   "desc": "You are at a three way intersection of pipes. One pipe runs straight down and while you think it might be dangerous, you feel you would be able to climb down it. Another pipe runs due east for as far as you can see. The third pipe that makes up this odd intersection runs to the south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "heating4@toy",
+    "s": "heating2@toy",
+    "d": "heating10@toy"
+   },
+   "pos": [
+    -4,
+    1,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating4@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This section of pipe has been penetrated by the persistence of plants. Roots have managed to pierce the pipe and hang down from the top of it. It is unfortunate that there is no water running through the pipe and thus the roots have won their way through only to die. The pipe continues to both the east and west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "An animated dust bunny with glowing red eyes is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "heating5@toy",
+    "w": "heating3@toy"
+   },
+   "pos": [
+    -3,
+    1,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating5@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This is the area of the heating system that provides an outlet to the study of the house. From here you can see that heating pipes run both east and west, while the vent to the south provides an exit from the pipe system.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "heating6@toy",
+    "s": "house4@toy",
+    "w": "heating4@toy"
+   },
+   "pos": [
+    -2,
+    1,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating6@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This is just a plain section of heating pipe. The only real thing of note is the dust that seems to fill the entire pipe. As you walk through it you wonder how anyone could have such a dusty heating system and still be healthy. The pipe continues in an east west fashion.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "heating7@toy",
+    "w": "heating5@toy"
+   },
+   "pos": [
+    -1,
+    1,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating7@toy": {
+   "title": "Inside the Heating System",
+   "desc": "Three pipes merge here to make an intersection. One of the pipes goes down at a slope that makes you feel you could travel it and still keep your feet. The other two pipes run west and south at a more or less level incline. As you consider which way to go you catch yourself wondering what would happen if you were to return to your normal size while still in these pipes.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] An animated dust bunny with glowing red eyes is here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "heating8@toy",
+    "w": "heating6@toy",
+    "d": "heating11@toy"
+   },
+   "pos": [
+    1,
+    1,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating8@toy": {
+   "title": "Inside the Heating System",
+   "desc": "You are in a north-south running section of heating pipe. As the pipe continues to the north you see an intersection while to the south the lighting betrays the existence of another vent.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "heating7@toy",
+    "s": "heating9@toy",
+    "w": "heating5@toy"
+   },
+   "pos": [
+    0,
+    0,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating9@toy": {
+   "title": "Inside the Heating System",
+   "desc": "You have come to the part of the heating system that provides heat for the toy maker's workroom. The heating pipes run both north and south from here and you are also able to enter the main part of the house through the use of the vent to the west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "heating8@toy",
+    "s": "heating14@toy",
+    "w": "house6@toy"
+   },
+   "pos": [
+    0,
+    -2,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating10@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This is a turning point in the vertical pipe. The movement of air is strong here, making the dust sting your eyes. To the east you see an intersection of large pipes while above you smaller pipes come together to form yet another intersection.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "heating12@toy",
+    "u": "heating3@toy"
+   },
+   "pos": [
+    -4,
+    1,
+    2
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating11@toy": {
+   "title": "Inside the Heating System",
+   "desc": "The pipe turns here as it makes its way to either of two waiting intersections. The one to the west is composed of large pipes while the one above is smaller with this pipe being the largest.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "An animated dust bunny with glowing red eyes is here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "heating12@toy",
+    "u": "heating7@toy"
+   },
+   "pos": [
+    1,
+    1,
+    2
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating12@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This is a massive intersection of heating pipes. One exceptionally large pipe runs almost straight down and though you are certain you could travel that way you are not so certain it is a wise decision. The large pipe splits off at this point into two smaller ones that run east and west at slight upward slopes.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "heating11@toy",
+    "w": "heating10@toy",
+    "d": "heating13@toy"
+   },
+   "pos": [
+    0,
+    1,
+    2
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating13@toy": {
+   "title": "Inside the Heating System",
+   "desc": "You are in a giant pipe that provides the main conduit for heat coming up from the furnace below. Thankfully the main heater below you is not currently active or you would find yourself being baked alive. Above you the pipe splits in order to distribute heat throughout the entire house. Below you is an opening into the furnace itself.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "An animated dust bunny with glowing red eyes is here."
+   ],
+   "items": [],
+   "ex": {
+    "u": "heating12@toy",
+    "d": "furnace@toy"
+   },
+   "pos": [
+    0,
+    1,
+    1
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating14@toy": {
+   "title": "Inside the Heating System",
+   "desc": "You are at a turning point in the heating system. To the north the pipes continue in a level fashion. The pipes also go up from this point in what would be a manageable climb. It appears that the pipes above are a little smaller than those to the north and you surmise that perhaps you near the end point for the heating system.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "heating9@toy",
+    "u": "heating17@toy"
+   },
+   "pos": [
+    0,
+    -3,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating15@toy": {
+   "title": "Inside the Heating System",
+   "desc": "You have reached the southwest corner of the heating system for the house. At this point the pipes go only north to the western heating vent or up. Above you the pipes narrow and you think that perhaps the heating system comes to an end somewhere up there.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "heating1@toy",
+    "u": "heating16@toy"
+   },
+   "pos": [
+    -4,
+    -3,
+    3
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating16@toy": {
+   "title": "Inside the Heating System",
+   "desc": "The pipe turns here and leads to an odd three way intersection to the east. Below you the pipe continues then makes a northern turn. The air does not move much here and there is a thick coating of dust all around.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] An animated dust bunny with glowing red eyes is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "heating18@toy",
+    "d": "heating15@toy"
+   },
+   "pos": [
+    -4,
+    -3,
+    4
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating17@toy": {
+   "title": "Inside the Heating System",
+   "desc": "You are in a bend in the heating pipes. The pipe itself has no real noticeable air flow and you wonder if this would make an effective heating system at all. To the west the pipe enters an intersection while below you the tunnel continues and becomes a little larger.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "heating18@toy",
+    "d": "heating14@toy"
+   },
+   "pos": [
+    0,
+    -3,
+    4
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating18@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This intersection of heating pipes offers you three directions in which you can travel. The pipe above you seems stable enough to climb without much danger. Both east and west offer steady downward slopes and the promise of easy travel.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "heating17@toy",
+    "w": "heating16@toy",
+    "u": "heating19@toy"
+   },
+   "pos": [
+    -1,
+    -3,
+    4
+   ],
+   "region": "Heating Pipes"
+  },
+  "heating19@toy": {
+   "title": "Inside the Heating System",
+   "desc": "This is the end point of the heating system. To the north you see a vent opening out to the attic of the house and you notice that apparently the vent has been used by someone else as there is a round hole in it big enough for you to walk through. Below you is an intersection of heating pipes that run through the house.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] An animated dust bunny with glowing red eyes is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "attic1@toy",
+    "d": "heating18@toy"
+   },
+   "pos": [
+    -1,
+    -3,
+    5
+   ],
+   "region": "Heating Pipes"
+  },
+  "furnace@toy": {
+   "title": "Inside the Furnace",
+   "desc": "You are inside a giant furnace. There is a great deal of ash and dust here apparently left over from the fires of the past. Above you is the main pipe for the heating system that runs through the house. To the south is the furnace door.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "basement1@toy",
+    "u": "heating13@toy"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Heating Pipes"
+  },
+  "basement1@toy": {
+   "title": "In the Basement",
+   "desc": "This is just a giant version of what you might find in any craftsman's basement. There are cans of paint against the west wall along with a variety of tools most of which you are not familiar with. To the north is a furnace which provides heat to the house. Along the east wall is stacked a giant pile of firewood placed just below a sloping set of stairs. The giant basement continues to the south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "furnace@toy",
+    "s": "basement2@toy"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "The Giant House"
+  },
+  "basement2@toy": {
+   "title": "In the Basement",
+   "desc": "This is the south end of the basement. The basement itself appears to have earth walls covered in mortar. The floor is bare earth. On the south wall you see what looks like a mouse hole or tunnel of some kind. On the ground there are a variety of broken toy parts. Apparently they are the results of some of the toy maker's failed efforts. The rest of the basement is to the north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Grinning Jack the marionette is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "basement1@toy",
+    "s": "exit1@toy"
+   },
+   "pos": [
+    -1,
+    -1,
+    0
+   ],
+   "region": "The Giant House"
+  },
+  "exit1@toy": {
+   "title": "Inside a Mouse Hole",
+   "desc": "This is a tunnel into the basement dug by a mouse. The tunnel runs south from here for quite a long distance however you can just see a point of light at the far end of it. To the north you can see the basement of the house.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "basement2@toy",
+    "s": "exit2@toy"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "Mouse Holes"
+  },
+  "exit2@toy": {
+   "title": "Clearing",
+   "desc": "The area of the clearing right behind the house is apparently used for some sort of vegetable garden. There are a number of rows of neatly placed plants growing a variety of food. To the south the stream continues to move at a relentless pace making it impossible to go in that direction.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "s": "yard8@toy"
+   },
+   "pos": [
+    2,
+    -3,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "exit3@toy": {
+   "title": "Clearing",
+   "desc": "The area of the clearing right behind the house is apparently used for some sort of vegetable garden. There are a number of rows of neatly placed plants growing a variety of food. To the south the stream continues to move at a relentless pace making it impossible to go in that direction.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "s": "yard8@toy"
+   },
+   "pos": [
+    -2,
+    -3,
+    0
+   ],
+   "region": "Woods & Clearing"
+  },
+  "enter1@toy": {
+   "title": "Falling into a Mouse Hole",
+   "desc": "You find yourself both shrinking and falling. Below you the mouse hole that so recently appeared only as large as your toe is now a gaping abyss. Unable to react to this shocking change you plummet towards the mouse hole.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "exit3@toy"
+   },
+   "pos": [
+    -2,
+    -2,
+    0
+   ],
+   "region": "Mouse Holes"
+  },
+  "attic1@toy": {
+   "title": "In the Attic",
+   "desc": "This room is more or less what you would expect from an attic. The only unusual part is the scale all of it is done on. You can see old pieces of furniture covered in cloth and dust which covers every surface. There are also a host of discarded toys here. To the south you see the vent leading to the house heating system. To the north is the remainder of the attic.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] An animated hand puppet is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "attic2@toy",
+    "s": "heating19@toy"
+   },
+   "pos": [
+    -1,
+    -2,
+    5
+   ],
+   "region": "The Giant House"
+  },
+  "attic2@toy": {
+   "title": "In the Attic",
+   "desc": "This part of the attic is still used to store furniture. There is an old sofa to one side and a table against the north wall. Old toys still litter the floor and you find yourself feeling a little sorry for these discarded play things. At least you do until you realize most of them are mime dolls.",
+   "flags": "no-summon no-weather indoors no-summon-from no-save no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] An animated mime doll moves around silently here."
+   ],
+   "items": [
+    "A large toy chest sits here."
+   ],
+   "ex": {
+    "s": "attic1@toy"
+   },
+   "pos": [
+    -2,
+    -1,
+    5
+   ],
+   "region": "The Giant House"
+  },
+  "river1@toy": {
+   "title": "On the River",
+   "desc": "The river here is rather calm but still quick moving. To the south the river is bordered by a steep bank that makes an exit in that direction impossible. To the west the river comes out of a group of low lying trees but you think you could get your water craft through them. To the east the river continues while to the north you see the inviting bank of a forest clearing.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "lightriver@haon_dor",
+    "e": "river2@toy",
+    "ne": "yard7@toy"
+   },
+   "pos": [
+    -2,
+    -5,
+    0
+   ],
+   "region": "The Stream"
+  },
+  "river2@toy": {
+   "title": "On the River",
+   "desc": "The river here has a nice pace for sailing although you would not want to swim in it. To the south you see the bank of the river is far too steep to climb. The way upstream is a bit difficult to manage but still passable. To the east the river continues on its course. To the north the forest clearing invites you.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "yard8@toy",
+    "e": "river3@toy",
+    "w": "river1@toy"
+   },
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "region": "The Stream"
+  },
+  "river3@toy": {
+   "title": "On the River",
+   "desc": "At this point the river picks up pace. To the west the upstream part of the river is a bit more relaxed and leisurely. To the east the river moves faster still. To the south the embankment becomes all but a cliff and passage that way is not possible. To the north the edge of a clearing in the forest can be seen.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "yard9@toy",
+    "e": "river4@toy",
+    "w": "river2@toy"
+   },
+   "pos": [
+    1,
+    -5,
+    0
+   ],
+   "region": "The Stream"
+  },
+  "river4@toy": {
+   "title": "On the River",
+   "desc": "The river here moves at lightning speed. It is all you can do to keep your boat in the middle. Upstream to the west you see calmer waters while to the east you see what can only be more of the same harrowing water. South and north are both occupied by white water and are impassable.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "river5@toy",
+    "w": "river3@toy"
+   },
+   "pos": [
+    2,
+    -5,
+    0
+   ],
+   "region": "The Stream"
+  },
+  "river5@toy": {
+   "title": "On the River",
+   "desc": "The river here is at its worst. The water crashes onto rocks to the north and south of you, spraying mist into your face and water into your boat. Just as you think that passage to the east is not possible you glimpse a sight that calms your heart. Smooth water.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "e": "river6@toy",
+    "w": "river4@toy"
+   },
+   "pos": [
+    3,
+    -5,
+    0
+   ],
+   "region": "The Stream"
+  },
+  "river6@toy": {
+   "title": "On the River",
+   "desc": "The river here is calm and gentle flowing from the turbulent waters to the west into a clearing of some sort to the north. The water is not navigable further north but you could most likely walk to the clearing. To the west the river rapids await daring souls brave enough to try and pass them. To the south the water still looks a little too violent to pass, while to the east it takes on a peaceful look.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "sprite1@toy",
+    "w": "river5@toy"
+   },
+   "pos": [
+    4,
+    -5,
+    0
+   ],
+   "region": "The Stream"
+  },
+  "sprite1@toy": {
+   "title": "Hidden Clearing",
+   "desc": "You stand where the river enters the pixie clearing. The grass here is a bright green with brilliant red lines running the length of the blades. To the north it appears that the entire setting takes on a blue tinge. West of here the river is navigable but the south is a collection of rapids that make it impossible to walk or sail. East of here the clearing continues and it seems that the red from the grass becomes the dominant color.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A sprite flies about here.",
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "n": "sprite2@toy",
+    "e": "sprite3@toy",
+    "w": "river6@toy"
+   },
+   "pos": [
+    5,
+    -4,
+    0
+   ],
+   "region": "Pixie Clearing"
+  },
+  "sprite2@toy": {
+   "title": "Hidden Clearing",
+   "desc": "This part of the sprite clearing looks as if everything has been painted a different shade of blue. The grass is blue, the trees are blue, and even the sunlight here appears blue. To the south the clearing looks a bit more normal while to the east the color orange prevails. North and west are impassable due to the density of the bright blue forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "[x3] A sprite flies about here."
+   ],
+   "ex": {
+    "e": "sprite4@toy",
+    "s": "sprite1@toy"
+   },
+   "pos": [
+    5,
+    -3,
+    0
+   ],
+   "region": "Pixie Clearing"
+  },
+  "sprite3@toy": {
+   "title": "Hidden Clearing",
+   "desc": "Apparently this part of the clearing has not yet been completely painted. Bits of red paint stick to your boots as you walk through. What is not yet completely red looks to be a work in progress by the sprites in their fanatical desire to paint the world a brighter color. To the north it seems they have chosen the color orange while to the west natural green prevails still. South and east are both nicely blocked by huge red trees.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "sprite4@toy",
+    "w": "sprite1@toy"
+   },
+   "pos": [
+    6,
+    -4,
+    0
+   ],
+   "region": "Pixie Clearing"
+  },
+  "sprite4@toy": {
+   "title": "Hidden Clearing",
+   "desc": "The orange color the sprites have chosen for this part of the clearing is much the same as you would expect to see during a beach sunset. Every aspect of the clearing has been painted that brilliant color. To the south it appears that the sprites have gone for a touch of red while to the west blue was their clear choice. The remainder of the forest remains free of these winged artists only because the way is impassable both north and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "[x2] A sprite flies about here."
+   ],
+   "ex": {
+    "s": "sprite3@toy",
+    "w": "sprite2@toy"
+   },
+   "pos": [
+    6,
+    -3,
+    0
+   ],
+   "region": "Pixie Clearing"
+  },
+  "rn_6017@haon_dor": {
+   "title": "A Small Path in the Dense Forest",
+   "desc": "You are on a small path leading through the dense forest. The forest seems to become lighter to the west. The path continues in all directions but east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "A small sign is stuck into the ground here waiting for you to look at it."
+   ],
+   "ex": {
+    "s": "path1@toy"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "Beyond: The Toy Maker's",
+   "sign": "Haon Dor"
+  },
+  "lightriver@haon_dor": {
+   "title": "On the River in Haon-Dor",
+   "desc": "The river slowly flows east towards the village of Udgaard. North you see a landing spot in the light part of the forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [
+    "Water: you need a boat or raft to travel from here."
+   ],
+   "ex": {
+    "s": "river1@toy"
+   },
+   "pos": [
+    -2,
+    -4,
+    0
+   ],
+   "region": "Beyond: The Toy Maker's",
+   "sign": "Haon Dor"
+  }
+ }
+}

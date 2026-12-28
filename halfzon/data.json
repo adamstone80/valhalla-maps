@@ -1,0 +1,1808 @@
+{
+ "title": "Halfling Town",
+ "rooms": {
+  "barn_1@halfzon": {
+   "title": "Inside the barn",
+   "desc": "The smell just about wants to make you turn around and run. It looks like it was created out of necessity, definitely not for looks. It looks large enough to hold the many cows Farmer Kepli owns. Two stall doors are here, one to the west and one to the south. You can return to the pastures to the east.",
+   "flags": "no-weather",
+   "mobs": [
+    "The town guard is watching you closely.",
+    "Baldorf the farmhand is here cleaning up after the cows."
+   ],
+   "items": [],
+   "ex": {
+    "e": "pasture_3@halfzon",
+    "s": "barn_3@halfzon",
+    "w": "barn_2@halfzon"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "barn_2@halfzon": {
+   "title": "In the stall",
+   "desc": "This looks like it was once a stall for cattle, but now is used to store hay. It looks like Farmer Kepli is storing up for the winter.",
+   "flags": "no-weather",
+   "mobs": [
+    "A bale of hay has been neatly stacked here.",
+    "Byttnis the farmhand is here doing his chores."
+   ],
+   "items": [],
+   "ex": {
+    "e": "barn_1@halfzon"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "barn_3@halfzon": {
+   "title": "In the stall",
+   "desc": "This is a large stall where the cows can be penned up during the winter months. The smell in here is overpowering making your stomach churn.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "barn_1@halfzon"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "burrow1@halfzon": {
+   "title": "A small burrow",
+   "desc": "This is a rather new burrow. A small firepit is glowing in the center of the room. There is a small sleeping mat along the north wall and a few souvenirs proudly displayed on the wall. Although this burrow is not very large, it is the pride and joy of its owner.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "yon_1@halfzon"
+   },
+   "pos": [
+    2,
+    10,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "burrow2@halfzon": {
+   "title": "A small burrow",
+   "desc": "This small burrow looks like a wild animal has been living here. Piles of trash, and nondescript items lie on the floor. There is an awful stench of something rotting in the air.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "yon_1@halfzon"
+   },
+   "pos": [
+    3,
+    10,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "cell@halfzon": {
+   "title": "The Halfling Jail Cell",
+   "desc": "The jail cell smells real bad. There are benches along the wall where you suppose someone could sleep if they happened to get locked up in here. If the door is open you can go to the north back to the hall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "sheriff_hall@halfzon"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "center_walk@halfzon": {
+   "title": "The center of the Mayor's walk",
+   "desc": "You are standing in the middle of the Mayor's walk. Here stands a large statue. The walk continues to the west and east. You can also enter the yard to the north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "n_yard@halfzon",
+    "e": "e_walk@halfzon",
+    "s": "s_yard@halfzon",
+    "w": "w_walk@halfzon"
+   },
+   "pos": [
+    -1,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "court_yard@halfzon": {
+   "title": "Inn Court Yard",
+   "desc": "This court yard is well constructed and is made to withstand lots of traffic, since this is Tassel Grove's main water supply. The fountain serves another purpose though: it draws adventurers to this Inn, where they can get a safe night's rest.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A fountain is softly trickling here.",
+    "A halfling lad is here.",
+    "A large black and white cow is here chewing her cud."
+   ],
+   "items": [],
+   "ex": {
+    "n": "re_area@halfzon",
+    "e": "sie_way@halfzon",
+    "s": "nw_pit@halfzon"
+   },
+   "pos": [
+    1,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "diakavat_road@halfzon": {
+   "title": "Along Diakavat Road",
+   "desc": "This is a large road leading south farther into the valley. Back to the north is the town fire pit. To your east and west are fences blocking your movement.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "s_pit@halfzon",
+    "s": "pasture_ent@halfzon"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "dining_room@halfzon": {
+   "title": "The dining room",
+   "desc": "You have arrived in the dining room of the Mayor's burrow. The smell of freshly cooked food is coming from the west. The dining room is small and looks to be made only for the people who work with the Mayor. There is a kitchen to the west and you can go back to the passage to the east.",
+   "flags": "no-weather",
+   "mobs": [
+    "Mayor Spink's servant is here trying not to be noticed."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ng_post@halfzon",
+    "w": "kitchen@halfzon"
+   },
+   "pos": [
+    -5,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "e_pit@halfzon": {
+   "title": "East of the Fire Pit",
+   "desc": "You are standing on the eastern edge of the town fire pit. The fire to the west glows softly, lifting your spirits more and more the longer you rest here. A dark path leads out of town to the east. To the north and south you can continue around the town fire pit.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "ne_pit@halfzon",
+    "e": "tree_hall@halfzon",
+    "s": "se_pit@halfzon"
+   },
+   "pos": [
+    3,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "e_walk@halfzon": {
+   "title": "The beginning of the Mayor's walk",
+   "desc": "You are standing on the beginning of the walk that leads up to the Mayor's burrow. Like most things in this town the walk looks brand new and has no signs of wear. The Mayor's yard is to the north and to the south. The Mayor's walk continues to the west. You can return to the fire pit to the east.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "ne_yard@halfzon",
+    "e": "w_pit@halfzon",
+    "s": "se_yard@halfzon",
+    "w": "center_walk@halfzon"
+   },
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "farm_1@halfzon": {
+   "title": "Inside the burrow of Farmer Kepli",
+   "desc": "This is the humble burrow of Farmer Kepli. Although not well furnished, and not very roomy it still has the feeling of home. You notice a small dining room off to the north and two other rooms off to the south and west. You can exit back to the path to the east.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_dining@halfzon",
+    "e": "pasture_ent@halfzon",
+    "s": "farm_dorm@halfzon",
+    "w": "farm_room@halfzon"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "farm_dining@halfzon": {
+   "title": "A small dining room",
+   "desc": "This is a small dining room. There is an old wooden table with six chairs around it. To the west is the kitchen of Greli, Kepli's wife.",
+   "flags": "no-weather",
+   "mobs": [
+    "Farmer Kepli is here pondering the operations of his farm."
+   ],
+   "items": [],
+   "ex": {
+    "s": "farm_1@halfzon",
+    "w": "farm_kitchen@halfzon"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "farm_dorm2@halfzon": {
+   "title": "A small dormitory",
+   "desc": "This room looks much like the last, nothing but two beds in it. The walls are bare and floors spotless. A small door leads to the east.",
+   "flags": "no-weather",
+   "mobs": [
+    "Trilis the son of Farmer Kepli is here picking his nose."
+   ],
+   "items": [],
+   "ex": {
+    "e": "farm_dorm@halfzon"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "farm_dorm@halfzon": {
+   "title": "A small dormitory",
+   "desc": "This is a small room with nothing but two beds in it. The walls are bare and floors spotless. Rooms are off to the north and to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_1@halfzon",
+    "w": "farm_dorm2@halfzon"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "farm_kitchen@halfzon": {
+   "title": "The farm house kitchen",
+   "desc": "This is Greli's kitchen. Here all of her masterpieces are created. No wonder Farmer Kepli is so bulky. Strong smells of herbs and spice pierce your soul. You weep softly for the comfort of your home.",
+   "flags": "no-weather",
+   "mobs": [
+    "Greli is here wondering what she is going to do next."
+   ],
+   "items": [],
+   "ex": {
+    "e": "farm_dining@halfzon"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "farm_room@halfzon": {
+   "title": "A private bedroom",
+   "desc": "You are in a small bedroom. You presume that this must be the bedroom of Mr. and Mrs. Farmer Kepli. Like the rest of the burrow, there is not much furniture. As a matter of fact, there is only a small bed here.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "farm_1@halfzon"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "firepit@halfzon": {
+   "title": "The Glowing Fire Pit",
+   "desc": "You are standing in a giant firepit up to your ankles in hot embers!",
+   "flags": "transparant",
+   "mobs": [
+    "The fire tender is here."
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    10,
+    0,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "hall_five@halfzon": {
+   "title": "A Hallway in the Inn",
+   "desc": "This is a pretty normal quiet inn hallway. A passage leads back to the south and the hall ends to the north. There is a door on the east side of this hall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rm_6@halfzon",
+    "s": "t_pass@halfzon"
+   },
+   "pos": [
+    -3,
+    9,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "hall_four@halfzon": {
+   "title": "A Hallway in the Inn",
+   "desc": "This is a pretty normal quiet inn hallway. A passage leads back to the north and the hall ends to the south. There is a door on the east side of this hall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "t_pass@halfzon",
+    "e": "rm_5@halfzon"
+   },
+   "pos": [
+    -3,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "hall_one@halfzon": {
+   "title": "A Hallway in the Inn",
+   "desc": "This is a pretty normal quiet inn hallway. A passage leads back to the north and the hall ends to the south. There is a door on the west and east side. The hall is being lit by softly glowing stones.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "intersection@halfzon",
+    "e": "rm_2@halfzon",
+    "w": "rm_1@halfzon"
+   },
+   "pos": [
+    -1,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "hall_three@halfzon": {
+   "title": "A Hallway in the Inn",
+   "desc": "Unlike the other halls this one does not have any rooms; it is just a regular hallway. On the north wall there is a great number of glow stones that light this room as if it were noon inside. On the south wall is a great painting which covers the whole wall. The passage to the west continues into the inn and the one to the east heads back out of the inn.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "intersection@halfzon",
+    "w": "t_pass@halfzon"
+   },
+   "pos": [
+    -2,
+    8,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "hall_two@halfzon": {
+   "title": "A Hallway in the Inn",
+   "desc": "This is a pretty normal quiet inn hallway. A passage leads back to the south and the hall ends to the north. There is a door on the west and east side of this hall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A maid is here cleaning up something that looks like the entrails of a poor unsuspecting adventurer."
+   ],
+   "items": [
+    "A small glowing stone has been left here."
+   ],
+   "ex": {
+    "e": "rm_4@halfzon",
+    "s": "intersection@halfzon",
+    "w": "rm_3@halfzon"
+   },
+   "pos": [
+    -1,
+    9,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "healer@halfzon": {
+   "title": "Burrow of Health",
+   "desc": "This is your old regular one room burrow, with one difference. Bits and pieces of medical equipment are strewn about the floor. The air smells strange, as there is a large vat of something brewing here. A small sign is hanging on the far wall.",
+   "flags": "no-weather",
+   "mobs": [
+    "Healer Koarn is staring at your wounds."
+   ],
+   "items": [],
+   "ex": {
+    "e": "yon_1@halfzon"
+   },
+   "pos": [
+    0,
+    9,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "inn@halfzon": {
+   "title": "Guards Hall",
+   "desc": "This is an east west hall leading into the inn to the west. There is a large sign on the wall you might want to read before proceeding any farther into the inn.",
+   "flags": "no-mobile no-weather",
+   "mobs": [
+    "An inn guard is standing here protecting the adventurers that pay for a safe night's sleep."
+   ],
+   "items": [],
+   "ex": {
+    "e": "re_area@halfzon",
+    "w": "intersection@halfzon"
+   },
+   "pos": [
+    0,
+    8,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "intersection@halfzon": {
+   "title": "A Four Way Intersection",
+   "desc": "This is a nondescript four way intersection. There are only small glow stones embedded in the wall lighting the passage so you can see. Passages lead off in all four of the major directions.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A maid is here cleaning up something that looks like the entrails of a poor unsuspecting adventurer."
+   ],
+   "items": [],
+   "ex": {
+    "n": "hall_two@halfzon",
+    "e": "inn@halfzon",
+    "s": "hall_one@halfzon",
+    "w": "hall_three@halfzon"
+   },
+   "pos": [
+    -1,
+    8,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "keeper_quarters@halfzon": {
+   "title": "The Bar Keeper's Quarters",
+   "desc": "This small burrow in the back of the bar proves that even a bar keeper sleeps at night. There is a bed on the west wall and a window on the east wall. The only exit is back to the north.",
+   "flags": "no-weather",
+   "mobs": [
+    "A halfling lad is here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "tavern@halfzon"
+   },
+   "pos": [
+    4,
+    1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "kitchen@halfzon": {
+   "title": "The Mayor's Kitchen",
+   "desc": "You have entered the kitchen of the Mayor's burrow. It is smaller than you expected, but who really needs a big kitchen? There is a stove here that smells real good, even though it seems to be off and is totally empty. The only exit is back to the east.",
+   "flags": "no-weather",
+   "mobs": [
+    "The cook of Mayor Spink is here preparing a meal."
+   ],
+   "items": [
+    "A small cabinet hangs on the wall here."
+   ],
+   "ex": {
+    "e": "dining_room@halfzon"
+   },
+   "pos": [
+    -6,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "library@halfzon": {
+   "title": "The town library",
+   "desc": "A silence sweeps over you as you step into this room. Books line every inch of the walls in here. The floor is covered with small cushions which seem to be part of the floor. This room is made for many hours of comfortable reading. There is plenty of light which is provided by the glowing stones which line the shelves. Maybe you should come here from time to time and see what books are lying around. The only exit is to the west.",
+   "flags": "no-weather",
+   "mobs": [
+    "Loranda the mistress of knowledge is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "ng_post@halfzon"
+   },
+   "pos": [
+    -3,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "mayor_entrance@halfzon": {
+   "title": "The foyer of the Mayor's burrow",
+   "desc": "Here in the foyer of the Mayor's burrow beautifully carved arches support the high passage. There are tiny glowing stones set into the carvings that give off a magical light which lights this foyer. The foyer leads west into the burrow and east back toward the walk.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "w_walk@halfzon",
+    "w": "portrait_room@halfzon"
+   },
+   "pos": [
+    -3,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "mayor_office@halfzon": {
+   "title": "The Mayor's office",
+   "desc": "Here in the Mayor's office you feel a seriousness hanging in the air. The room is not decorated, yet it is still a well crafted part of this burrow. There are high arches that support the roof and a beautiful blue carpet on the floor. Judging from the looks of this office Mayor Spink likes to do business here and nothing else. There is a large desk here. The only exit is to the east.",
+   "flags": "no-weather",
+   "mobs": [
+    "Mayor Spink is here contemplating her vacation arrangements.",
+    "[x2] Mayor Spink's bodyguard eyes you suspiciously."
+   ],
+   "items": [],
+   "ex": {
+    "e": "sg_post@halfzon"
+   },
+   "pos": [
+    -5,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "mill_1@halfzon": {
+   "title": "In front of the windmill",
+   "desc": "This is a massive windmill; it stands about three stories tall and has three very large blades that are gently cutting the air. Coming from the inside you hear grinding sounds as the blades turn. A small door leads east into the windmill.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "mill_2@halfzon",
+    "w": "wind_3@halfzon"
+   },
+   "pos": [
+    6,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "mill_2@halfzon": {
+   "title": "Inside the windmill",
+   "desc": "In the center of this room you notice that there is a large grinding stone, turned by a large shaft, that is making loud grinding sounds.",
+   "flags": "no-weather",
+   "mobs": [
+    "Dale the mill worker is here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "mill_1@halfzon",
+    "u": "mill_3@halfzon"
+   },
+   "pos": [
+    7,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "mill_3@halfzon": {
+   "title": "Up in the loft",
+   "desc": "You are in a loft high above the ground floor of the windmill. The shaft continues up higher into the windmill, or you can go down back to the ground floor.",
+   "flags": "no-weather",
+   "mobs": [
+    "A large rabid mouse is here snarling at you."
+   ],
+   "items": [],
+   "ex": {
+    "u": "mill_4@halfzon",
+    "d": "mill_2@halfzon"
+   },
+   "pos": [
+    7,
+    2,
+    1
+   ],
+   "region": "Halfling Town"
+  },
+  "mill_4@halfzon": {
+   "title": "Up in the loft",
+   "desc": "You are at the top of the windmill. The two large shafts mesh here in a series of gears. The blades from outside transfer the wind power to the grinding stone. You wonder how such little people could have built this structure.",
+   "flags": "no-weather",
+   "mobs": [
+    "A small man stands here doing nothing."
+   ],
+   "items": [],
+   "ex": {
+    "d": "mill_3@halfzon"
+   },
+   "pos": [
+    7,
+    2,
+    2
+   ],
+   "region": "Halfling Town"
+  },
+  "n_pit@halfzon": {
+   "title": "North Edge of the Town Fire Pit",
+   "desc": "You are standing on the northern edge of the town fire pit. The fire to the south glows softly, lifting your spirits more and more the longer you rest here. Sierablem Way leads off to the north. To the east and west you can continue around the town fire pit.",
+   "flags": "sacred",
+   "mobs": [
+    "The town guard is watching you closely."
+   ],
+   "items": [],
+   "ex": {
+    "n": "sie_way@halfzon",
+    "e": "ne_pit@halfzon",
+    "w": "nw_pit@halfzon"
+   },
+   "pos": [
+    2,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "n_yard@halfzon": {
+   "title": "The Mayor's yard",
+   "desc": "You are standing in a well kept yard. The soft grass squashes under your heavy step. To the north you see vines covering the wall of the inn and to the south you can go back to the mayor's walk. The yard stretches both west and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "ne_yard@halfzon",
+    "s": "center_walk@halfzon",
+    "w": "nw_yard@halfzon"
+   },
+   "pos": [
+    -1,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "ne_pit@halfzon": {
+   "title": "Northeast of the Town Fire Pit",
+   "desc": "Here on the northeastern corner of the town fire pit you can still feel the warmth of the fire to the southwest. To the north there is a large stack of wood that is used to keep the fire burning. To the east you see the entrance to a hovel that looks as if it has been there as long as the fire pit itself. On the wall of the hovel, beside the entrance, there is a small sign. You can also continue around the fire pit to the west and south.",
+   "flags": "sacred",
+   "mobs": [
+    "The town guard is watching you closely."
+   ],
+   "items": [],
+   "ex": {
+    "e": "tender_hovel@halfzon",
+    "s": "e_pit@halfzon",
+    "w": "n_pit@halfzon"
+   },
+   "pos": [
+    3,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "ne_yard@halfzon": {
+   "title": "Mayor's yard",
+   "desc": "You are standing in a well kept yard. The soft grass squashes under your heavy step. To the north you see lots of green vines covering the inn and creating a wall of green. To the east you see some bushes. You can go west to some more of the yard or south back to the walk.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "e_walk@halfzon",
+    "w": "n_yard@halfzon"
+   },
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "ng_post@halfzon": {
+   "title": "North guard post",
+   "desc": "You have come to another split in the passage. From the looks of this intersection it is meant to be a guard post of some kind. The arches in this room are carved into shapes of weapons for decoration. You can go west into the dining room and east into the library. You can also go to the south back toward the entrance of the burrow.",
+   "flags": "no-weather",
+   "mobs": [
+    "Mayor Spink's bodyguard eyes you suspiciously."
+   ],
+   "items": [],
+   "ex": {
+    "e": "library@halfzon",
+    "s": "portrait_room@halfzon",
+    "w": "dining_room@halfzon"
+   },
+   "pos": [
+    -4,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "nw_pit@halfzon": {
+   "title": "Northwest of the Town Fire Pit",
+   "desc": "Here on the northwestern corner of the town fire pit you can still feel the warmth of the fire to the southeast. To the north there is a stone courtyard and to the west are some hedges. You can continue around the fire pit to the south and to the east.",
+   "flags": "sacred",
+   "mobs": [
+    "A large black and white cow is here chewing her cud.",
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "court_yard@halfzon",
+    "e": "n_pit@halfzon",
+    "s": "w_pit@halfzon"
+   },
+   "pos": [
+    1,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "nw_yard@halfzon": {
+   "title": "Mayor's yard",
+   "desc": "You are standing in a well kept yard. The soft grass squashes under your heavy step. To the north you see lots of green vines covering the inn and creating a wall of green. To the west you see the front of the Mayor's burrow, which is also covered with the beautiful vines. You can go east to some more of the yard or south back to the walk.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "n_yard@halfzon",
+    "s": "w_walk@halfzon"
+   },
+   "pos": [
+    -2,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_1@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. To your west is the side of the farmer's home. Back to the north is the gate leading back to Diakavat Road. You can go east and south deeper into the pastures.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "pasture_ent@halfzon",
+    "e": "pasture_2@halfzon",
+    "s": "pasture_4@halfzon"
+   },
+   "pos": [
+    2,
+    1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_2@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. A fence line runs along the north and east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A large black and white cow is here chewing her cud."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pasture_5@halfzon",
+    "w": "pasture_1@halfzon"
+   },
+   "pos": [
+    3,
+    1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_3@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. To your north is the back side of the farm house. A large barn is off to your west providing the livestock with some shelter from the elements.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "pasture_4@halfzon",
+    "s": "pasture_6@halfzon",
+    "w": "barn_1@halfzon"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_4@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. The pasture extends all directions from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A large water trough is here providing the livestock water.",
+    "Sandorf the son of Farmer Kepli is here observing everyone."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pasture_1@halfzon",
+    "e": "pasture_5@halfzon",
+    "s": "pasture_7@halfzon",
+    "w": "pasture_3@halfzon"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_5@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. A fence line runs along the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "pasture_2@halfzon",
+    "s": "pasture_8@halfzon",
+    "w": "pasture_4@halfzon"
+   },
+   "pos": [
+    3,
+    0,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_6@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. A fence line runs along the south and west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "pasture_3@halfzon",
+    "e": "pasture_7@halfzon"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_7@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. A fence line runs along the south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A large brown bull with his eyes in a red rage is staring at you."
+   ],
+   "items": [],
+   "ex": {
+    "n": "pasture_4@halfzon",
+    "e": "pasture_8@halfzon",
+    "w": "pasture_6@halfzon"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_8@halfzon": {
+   "title": "In the pasture",
+   "desc": "You are in a large pasture. The grass is very short, almost eaten right off to the roots. A fence line runs along the south and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "pasture_5@halfzon",
+    "w": "pasture_7@halfzon"
+   },
+   "pos": [
+    3,
+    -1,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "pasture_ent@halfzon": {
+   "title": "End Of Diakavat Road",
+   "desc": "You are at the end of Diakavat Road. Farther south, past the gate, you see the famed dairy cows of Farmer Kepli. Off to the east you can barely make out a structure. To the west is the burrow of Farmer Kepli.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "diakavat_road@halfzon",
+    "e": "wind_1@halfzon",
+    "s": "pasture_1@halfzon",
+    "w": "farm_1@halfzon"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "portrait_room@halfzon": {
+   "title": "An intersection in the Mayor's burrow",
+   "desc": "On the wall in front of you hangs a large portrait of Tassel Grove's Mayor. Like the foyer this room has well carved arches supporting the high ceiling and is lighted by the softly glowing stones. The foyer leads back to the east and passages enter the more populated parts of the Mayor's burrow to the north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "ng_post@halfzon",
+    "e": "mayor_entrance@halfzon",
+    "s": "sg_post@halfzon"
+   },
+   "pos": [
+    -4,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "re_area@halfzon": {
+   "title": "The Reception Area",
+   "desc": "This is where travelers come to check into the inn. All around this room are paintings that give it a home like feeling. There is a door to the west and an archway to the south. A small counter is straight in front of you.",
+   "flags": "no-weather",
+   "mobs": [
+    "Sholee the inn keeper is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "court_yard@halfzon",
+    "w": "inn@halfzon"
+   },
+   "pos": [
+    1,
+    8,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "rm_1@halfzon": {
+   "title": "A Room in the Inn",
+   "desc": "Like most inn rooms this one is pretty plain. The only thing in the room is a bed and a small rack to hang armor and weapons. There is a window to the south that allows light in during the day. The only exit is back to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A young knight is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "hall_one@halfzon"
+   },
+   "pos": [
+    -2,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "rm_2@halfzon": {
+   "title": "A Room in the Inn",
+   "desc": "Like most inn rooms this one is pretty plain. The only thing in the room is a bed and a small rack to hang armor and weapons. There is a window to the south that allows light in during the day. The only exit is back to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Bong, half of the twin adventurers, is here.",
+    "Bing, half of the twin adventurers, is here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "hall_one@halfzon"
+   },
+   "pos": [
+    0,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "rm_3@halfzon": {
+   "title": "A Room in the Inn",
+   "desc": "Like most inn rooms this one is pretty plain. The only thing in the room is a bed and a small rack to hang armor and weapons. There is a window to the north that allows light in during the day. The only exit is back to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Laorin, the local mistress, is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "hall_two@halfzon"
+   },
+   "pos": [
+    -2,
+    9,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "rm_4@halfzon": {
+   "title": "A Room in the Inn",
+   "desc": "Like most inn rooms this one is pretty plain. The only thing in the room is a bed and a small rack to hang armor and weapons. There is a window to the north that allows light in during the day. The only exit is back to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "An old man is shivering in a corner."
+   ],
+   "items": [],
+   "ex": {
+    "w": "hall_two@halfzon"
+   },
+   "pos": [
+    0,
+    10,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "rm_5@halfzon": {
+   "title": "A Room in the Inn",
+   "desc": "Like most inn rooms this one is pretty plain. The only thing in the room is a bed and a small rack to hang armor and weapons. There is a window to the south that allows light in during the day. The only exit is back to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "An adventuresome traveler is sharpening his blade."
+   ],
+   "items": [],
+   "ex": {
+    "w": "hall_four@halfzon"
+   },
+   "pos": [
+    -4,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "rm_6@halfzon": {
+   "title": "A Room in the Inn",
+   "desc": "Like most inn rooms this one is pretty plain. The only thing in the room is a bed and a small rack to hang armor and weapons. There is a window to the north that allows light in during the day. The only exit is back to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A weary Arabian traveler is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "hall_five@halfzon"
+   },
+   "pos": [
+    -2,
+    10,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "s_pit@halfzon": {
+   "title": "South Edge of the Town Fire Pit",
+   "desc": "You are standing on the southern edge of the town fire pit. The fire to the north glows softly, lifting your spirits more and more the longer you rest here. Diakavat Road leads off to the south. To the east and west you can continue around the town fire pit.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "se_pit@halfzon",
+    "s": "diakavat_road@halfzon",
+    "w": "sw_pit@halfzon"
+   },
+   "pos": [
+    2,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "s_yard@halfzon": {
+   "title": "The Mayor's yard",
+   "desc": "You are standing in a well kept yard. The soft grass squashes under your heavy step. To the south you see vines covering the wall of the sheriff's burrow. You can go to the north back to the Mayor's walk. The yard continues both to the west and east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "center_walk@halfzon",
+    "e": "se_yard@halfzon",
+    "w": "sw_yard@halfzon"
+   },
+   "pos": [
+    -2,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sailor_burrow@halfzon": {
+   "title": "The Sailor's Burrow",
+   "desc": "Even though this burrow is only made out of small branches and rope it looks as if it could withstand some of the strongest weather. The burrow has no windows and is not well lit. Lining the walls are many small carvings of boats or as sailors call them 'ships'. The floor is covered in wood shavings and there is a small bed along the wall. You can leave the burrow with exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Sarabin the sailor is daydreaming here."
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    13,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "se_pit@halfzon": {
+   "title": "Southeast Corner of the Fire Pit",
+   "desc": "Here on the southeastern corner of the town fire pit you can still feel the warmth of the fire to the northwest. To the east there is a large stack of wood that is used to keep the fire burning and to the south there is a small burrow with a sign by the entrance. There seems to be lots of happy sounds coming from inside the burrow. You can also continue around the fire pit to the north and west.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "e_pit@halfzon",
+    "s": "tavern@halfzon",
+    "w": "s_pit@halfzon"
+   },
+   "pos": [
+    3,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "se_yard@halfzon": {
+   "title": "Mayor's yard",
+   "desc": "You are standing in a well kept yard. The soft grass squashes under your heavy step. To the south you see lots of green vines covering the sheriff's burrow and creating a wall of green. To the east you see some bushes. You can go west to some more of the yard or north back to the walk.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "e_walk@halfzon",
+    "w": "s_yard@halfzon"
+   },
+   "pos": [
+    -1,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sg_post@halfzon": {
+   "title": "South guard post",
+   "desc": "You have come to a bend in the passage. This room looks to be a guard post of some kind. The wooden arches in this room are carved into the shape of weapons for decoration. You can go west to the Mayor's office or north back toward the entrance to the burrow.",
+   "flags": "no-weather",
+   "mobs": [
+    "Mayor Spink's bodyguard eyes you suspiciously."
+   ],
+   "items": [],
+   "ex": {
+    "n": "portrait_room@halfzon",
+    "w": "mayor_office@halfzon"
+   },
+   "pos": [
+    -4,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sheriff_dorm@halfzon": {
+   "title": "The Dorm for the Sheriff and the Guards",
+   "desc": "Many bunks line the wall of this room. This must be the room where the guards come to sleep and spend some of their off time.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "sheriff_hall@halfzon"
+   },
+   "pos": [
+    -2,
+    3,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sheriff_hall@halfzon": {
+   "title": "A Small Hallway in the Sheriff's Burrow",
+   "desc": "You have come to the place in the sheriff's burrow where not many people ever want to go. The smell of dirty bodies comes from the south behind a large well built steel door. To the west is another room and the sheriff's office is back to the east.",
+   "flags": "no-weather",
+   "mobs": [
+    "A large black and white cow is here chewing her cud."
+   ],
+   "items": [],
+   "ex": {
+    "e": "sheriff_office@halfzon",
+    "s": "cell@halfzon",
+    "w": "sheriff_dorm@halfzon"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sheriff_office@halfzon": {
+   "title": "The Sheriff's Office",
+   "desc": "Here is where the law of Tassel Grove hangs out. The place is not built to withstand attacks from large groups of bandits, since the law here mostly just deals with thieves and drunks. Don't be deceived, however; if you get locked up in here it might be a while before you get out. There is a small desk with lots of papers stacked on it and a board listing wanted people on the wall. You can go back to the fire pit to the north or walk down the hall to the west.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "sw_pit@halfzon",
+    "w": "sheriff_hall@halfzon"
+   },
+   "pos": [
+    -1,
+    3,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sie_way@halfzon": {
+   "title": "Along Sierablem Way",
+   "desc": "You are on what looks like a well traveled road. You can enter the court yard to the west. To the east there is a large stack of wood that is used to keep the fire burning. Sierablem Way continues north and south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "The town guard is watching you closely."
+   ],
+   "items": [],
+   "ex": {
+    "n": "yon_2@halfzon",
+    "s": "n_pit@halfzon",
+    "w": "court_yard@halfzon"
+   },
+   "pos": [
+    2,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "small_valley@halfzon": {
+   "title": "The Small Valley",
+   "desc": "The valley looks a lot like a natural cabin. That is if you made a cabin with the trees standing up this would be one. The old trees block your movement to the north and to the east. There is a path that leads back up the hill to the south and a small crack you might be able to squeeze your bulky armor through to the west.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "rn_6029@haon_dor",
+    "w": "tree_hall@halfzon"
+   },
+   "pos": [
+    5,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sw_pit@halfzon": {
+   "title": "Southwest of the Pit",
+   "desc": "Here on the southwestern corner of the town fire pit you can still feel the warmth of the fire to the northeast. The entrance to a small burrow with a star over the door is to the south and to the west you see some hedges. You can also continue around the fire pit to the north and east.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "w_pit@halfzon",
+    "e": "s_pit@halfzon",
+    "s": "sheriff_office@halfzon"
+   },
+   "pos": [
+    1,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "sw_yard@halfzon": {
+   "title": "Mayor's yard",
+   "desc": "You are standing in a well kept yard. The soft grass squashes under your heavy step. To the south you see lots of green vines covering the sheriff's burrow and creating a wall of green. To the west you see the front of the Mayor's burrow, which is also covered with the beautiful vines. You can go east to some more of the yard or north back to the walk.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "w_walk@halfzon",
+    "e": "s_yard@halfzon"
+   },
+   "pos": [
+    -3,
+    4,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "t_pass@halfzon": {
+   "title": "Three Way Intersection",
+   "desc": "This is a nondescript intersection, which is lit by glow stones embedded in the walls. Passages lead north, south, and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "hall_five@halfzon",
+    "e": "hall_three@halfzon",
+    "s": "hall_four@halfzon"
+   },
+   "pos": [
+    -3,
+    8,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "tavern@halfzon": {
+   "title": "The Bottomless Mug",
+   "desc": "This is not a regular slime bar; it has a warm atmosphere and lots of friendly faces. The floors are always clean and the beer is always good. You get the feeling that this would be a good place to sit and visit with your friends. There is a large bar along the east wall and a window on the west wall. There is an exit to the north and a door to the south.",
+   "flags": "no-weather",
+   "mobs": [
+    "A chat board is mounted on a wall here.",
+    "Kaasak the bar keeper is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "se_pit@halfzon",
+    "s": "keeper_quarters@halfzon"
+   },
+   "pos": [
+    3,
+    3,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "tender_hovel@halfzon": {
+   "title": "Tender's Office",
+   "desc": "You have entered an almost empty room with only a chair to sit in. This room must be used for the on-duty fire tender to come and rest. There is another room to the north and the exit is to the west back to the fire pit.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "tender_room@halfzon",
+    "w": "ne_pit@halfzon"
+   },
+   "pos": [
+    4,
+    6,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "tender_room@halfzon": {
+   "title": "Sleeping Quarters",
+   "desc": "This room is where the off duty fire tender comes to sleep. The room has a large comfortable bed and a small table. There is a window to the east looking out into the woods and an exit to the south.",
+   "flags": "no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "tender_hovel@halfzon"
+   },
+   "pos": [
+    4,
+    7,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "trader@halfzon": {
+   "title": "The Trading Stump",
+   "desc": "This is Tassel Grove's all purpose trading spot. It looks as if this burrow was built around the stump of a large tree, providing a natural table to display all of his many goods.",
+   "flags": "no-weather",
+   "mobs": [
+    "Effnor the trader is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "yon_2@halfzon"
+   },
+   "pos": [
+    1,
+    9,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "tree_hall@halfzon": {
+   "title": "A Hall Made of Trees",
+   "desc": "The trees here have formed a hallway of sorts. The hallway runs west to east and is a well kept area.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "small_valley@halfzon",
+    "w": "e_pit@halfzon"
+   },
+   "pos": [
+    4,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_1@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions. You get a sick to the stomach feeling that you are lost.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_4@halfzon",
+    "e": "vin_2@halfzon",
+    "s": "vin_entrance@halfzon",
+    "w": "vin_3@halfzon"
+   },
+   "pos": [
+    3,
+    11,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_2@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_5@halfzon",
+    "e": "vin_3@halfzon",
+    "s": "vin_8@halfzon",
+    "w": "vin_1@halfzon"
+   },
+   "pos": [
+    4,
+    10,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_3@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "A bunch of grapes is growing here."
+   ],
+   "ex": {
+    "n": "vin_6@halfzon",
+    "e": "vin_1@halfzon",
+    "s": "vin_9@halfzon",
+    "w": "vin_2@halfzon"
+   },
+   "pos": [
+    1,
+    10,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_4@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_7@halfzon",
+    "e": "vin_5@halfzon",
+    "s": "vin_1@halfzon",
+    "w": "vin_6@halfzon"
+   },
+   "pos": [
+    2,
+    11,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_5@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions. In the center of the field is a small burrow.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "A bunch of grapes is growing here."
+   ],
+   "ex": {
+    "n": "vin_8@halfzon",
+    "e": "vin_6@halfzon",
+    "s": "vin_2@halfzon",
+    "w": "vin_4@halfzon"
+   },
+   "pos": [
+    4,
+    11,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_6@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_9@halfzon",
+    "e": "vin_4@halfzon",
+    "s": "vin_3@halfzon",
+    "w": "vin_5@halfzon"
+   },
+   "pos": [
+    1,
+    11,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_7@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_entrance@halfzon",
+    "e": "vin_8@halfzon",
+    "s": "vin_4@halfzon",
+    "w": "vin_9@halfzon"
+   },
+   "pos": [
+    3,
+    12,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_8@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_2@halfzon",
+    "e": "vin_9@halfzon",
+    "s": "vin_5@halfzon",
+    "w": "vin_7@halfzon"
+   },
+   "pos": [
+    2,
+    12,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_9@halfzon": {
+   "title": "A small path in the vineyards",
+   "desc": "This is a small path that runs between large grape vines. Paths lead off in all directions.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_3@halfzon",
+    "e": "vin_7@halfzon",
+    "s": "vin_6@halfzon",
+    "w": "vin_8@halfzon"
+   },
+   "pos": [
+    3,
+    13,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vin_entrance@halfzon": {
+   "title": "Entrance to the vineyards",
+   "desc": "You stand before a massive vineyard. You stare in awe at how fast the halfling people have recovered from the Great Wars. What would have taken the humans centuries to grow has taken only a few decades. You can enter the endless rows of grape vines to the north or go south into a small burrow.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "vin_1@halfzon",
+    "s": "vintners@halfzon"
+   },
+   "pos": [
+    3,
+    9,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "vintners@halfzon": {
+   "title": "Inside a small burrow",
+   "desc": "This is a small burrow that looks more like a farm shack than living quarters. You see a large vineyard to the north and Sierablem Way back to the west.",
+   "flags": "no-weather",
+   "mobs": [
+    "A wine rack is standing against the wall here.",
+    "A large wine press is standing here.",
+    "Qith the vintner is standing here looking at her wine."
+   ],
+   "items": [],
+   "ex": {
+    "n": "vin_entrance@halfzon",
+    "w": "yon_2@halfzon"
+   },
+   "pos": [
+    3,
+    8,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "w_pit@halfzon": {
+   "title": "West of the Fire Pit",
+   "desc": "You are standing on the western edge of the town fire pit. The fire to the east glows softly, lifting your spirits more and more the longer you rest here. To the west you see a well kept stone walk. To the north and south the path continues around the town fire pit.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "nw_pit@halfzon",
+    "s": "sw_pit@halfzon",
+    "w": "e_walk@halfzon"
+   },
+   "pos": [
+    1,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "w_walk@halfzon": {
+   "title": "The End of the Mayor's Walk",
+   "desc": "You are standing on the end of the walk that leads up to the Mayor's burrow. Like most things in this town the walk looks brand new and has no signs of wear. There is a large door leading into the Mayor's burrow to the west and the walk leads back toward the fire pit to the east. You can also go north or south to the Mayor's yard.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A small gardener digging weeds scurries about trying not to be noticed."
+   ],
+   "items": [],
+   "ex": {
+    "n": "nw_yard@halfzon",
+    "e": "center_walk@halfzon",
+    "s": "sw_yard@halfzon",
+    "w": "mayor_entrance@halfzon"
+   },
+   "pos": [
+    -2,
+    5,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "wind_1@halfzon": {
+   "title": "Along a broad path",
+   "desc": "This is a broad path leading east toward a large structure. You are still too far away to make out what it is.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wind_2@halfzon",
+    "w": "pasture_ent@halfzon"
+   },
+   "pos": [
+    3,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "wind_2@halfzon": {
+   "title": "Along a broad path",
+   "desc": "This is a broad path leading east toward a large structure. You can see that the structure has what appears to be blades twirling in the wind.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A large black and white cow is here chewing her cud."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wind_3@halfzon",
+    "w": "wind_1@halfzon"
+   },
+   "pos": [
+    4,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "wind_3@halfzon": {
+   "title": "Along a broad path",
+   "desc": "This is a broad path leading east toward a large structure. From here you think that the structure must be a windmill of some type.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "mill_1@halfzon",
+    "w": "wind_2@halfzon"
+   },
+   "pos": [
+    5,
+    2,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "yon_1@halfzon": {
+   "title": "Along Sierablem Way",
+   "desc": "The road ends here. The road continues back to the south. To the north, east, and west are three small burrows.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A large black and white cow is here chewing her cud."
+   ],
+   "items": [],
+   "ex": {
+    "n": "burrow1@halfzon",
+    "e": "burrow2@halfzon",
+    "s": "yon_2@halfzon",
+    "w": "healer@halfzon"
+   },
+   "pos": [
+    2,
+    9,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "yon_2@halfzon": {
+   "title": "Along Sierablem Way",
+   "desc": "This looks like a well traveled road. Tassel Grove's all purpose trading stump is off to the west. To your east is the small burrow. Sierablem Way continues north and south.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "yon_1@halfzon",
+    "e": "vintners@halfzon",
+    "s": "sie_way@halfzon",
+    "w": "trader@halfzon"
+   },
+   "pos": [
+    2,
+    8,
+    0
+   ],
+   "region": "Halfling Town"
+  },
+  "rn_6029@haon_dor": {
+   "title": "On the Top of a Green Hill",
+   "desc": "You are on the top of a grassy hill in the forest. This place offers a view of an endless sea of green tree-tops in all directions. On the east side, a steep path leads down hill. To the north a small valley heads down and looks like it just ends from here.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [
+    "The winter wind sings over the hilltop."
+   ],
+   "ex": {
+    "n": "small_valley@halfzon"
+   },
+   "pos": [
+    5,
+    4,
+    0
+   ],
+   "region": "Beyond: Halfling Town",
+   "sign": "Haon Dor"
+  }
+ }
+}

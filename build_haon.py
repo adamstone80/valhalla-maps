@@ -9,8 +9,14 @@ Needs scipy, and `npm i three esbuild` in the repo root.
 """
 import json, os, subprocess, sys, tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
-ZONES = {"haon_dor": ("The light, dense and deep forests of Haon Dor", "forest_edge@haon_dor")}
-LINKS = {"udgaard", "haon_dor"}  # neighbour folders that have a map to link to
+ZONES = {"haon_dor": ("The light, dense and deep forests of Haon Dor", "forest_edge@haon_dor"),
+         "toy": ("A cottage in the woods, a giant's house, mouse holes and a wild river", "yard4@toy"),
+         "clan_bus": ("The Business clan hall, west of Haon Dor (members only)", "clan_enter@clan_bus"),
+         "fields": ("A burnt battlefield between the white and black castles", "path_8@fields"),
+         "ogre1": ("Tandor Marsh and the tunnels of Moochan Tandor", "marsh_1@ogre1"),
+         "elfdom": ("The elven kingdom: forest, river and tree village", "ent_elf@elfdom"),
+         "halfzon": ("Tassel Grove, the halfling town", "firepit@halfzon")}
+LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon"}  # neighbour folders that have a map to link to
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
 def flags(s):
     f = set(s.split()) if s != "NOBITS" else set()

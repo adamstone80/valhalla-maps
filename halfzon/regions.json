@@ -1,0 +1,14 @@
+{
+ "Halfling Town": [
+  "#c8904a",
+  "Tassel Grove: a fire pit, burrows, an inn, farms, vineyards and a windmill."
+ ],
+ "Beyond: Halfling Town": [
+  "#8a8a6a",
+  "Next zone: the first room through each exit."
+ ],
+ "Secret Rooms": [
+  "#7a6a9a",
+  "Hidden places, set apart: the game does not show the way in."
+ ]
+}

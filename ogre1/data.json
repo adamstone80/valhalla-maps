@@ -1,0 +1,1087 @@
+{
+ "title": "The Ogre Tunnels",
+ "rooms": {
+  "haon_link@ogre1": {
+   "title": "A wet path in Haon-dor forest",
+   "desc": "The ground is very damp, and there are clumps of reeds and rushes distributed over the area. To the north, the marsh is just visible through the mist which hangs motionless over the place. The path leads northwards into the marsh and south to Haon-dor forest.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "marsh_1@ogre1",
+    "s": "rn_6103@haon_dor"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_1@ogre1": {
+   "title": "The edge of Tandor Marsh",
+   "desc": "More like a wet sponge than earth, the ground around you oozes with water. You have to tread carefully to avoid stepping in the pools of water which are scattered over the area. South from here lies Haon-dor forest, and it is visible in the distance. The path goes further into the marsh westwards, and south towards Haon-dor.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "haon_link@ogre1",
+    "w": "marsh_2@ogre1"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_2@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "This part of the marsh is very traitorous - you keep putting your foot into a hidden hole in the ground and pulling it out just in time before it gets stuck. The marsh extends northwards from here, and you get a strange smell coming from that direction. The way leads eastwards towards the edge of the marsh.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_7@ogre1",
+    "e": "marsh_1@ogre1"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_3@ogre1": {
+   "title": "Water logged ground in Tandor Marsh",
+   "desc": "It is tough going over the ground because of how wet and flexible it is. A rotten, damp smell pervades the air here, as if the very ground itself is rotting away. The ways south, west and east are too dangerous to attempt to traverse. The only way out is north.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_5@ogre1"
+   },
+   "pos": [
+    -3,
+    1,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_4@ogre1": {
+   "title": "Water logged ground in Tandor Marsh",
+   "desc": "As the ground squelches underfoot, small pools of water form in footprints, marking any passage through this area by all but the most light of feet. East of here, the ground gets slightly more stable, while to the north the marsh is even more water logged.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_8@ogre1",
+    "e": "marsh_5@ogre1"
+   },
+   "pos": [
+    -4,
+    2,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_5@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The mist which emanates from the marshy ground makes visibility poor, and an air of stagnation oozes from the ground around you. With each step you take, stagnant water oozes from the ground with disgusting noises. Obviously the marsh hasn't changed in a long time.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_9@ogre1",
+    "e": "marsh_6@ogre1",
+    "s": "marsh_3@ogre1",
+    "w": "marsh_4@ogre1"
+   },
+   "pos": [
+    -3,
+    2,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_6@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "There is an almost tangible living presence in the air, as if the marsh itself were alive. You get the distinct feeling that you're like a fly on a great animal's back. East is the marsh's edge, while westwards the path runs along the southern reaches, and to the north, towards the centre of the marsh.",
+   "flags": "NOBITS",
+   "mobs": [
+    "[x2] A giant frog is sitting here, looking for giant insects.",
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_10@ogre1",
+    "e": "marsh_7@ogre1",
+    "w": "marsh_5@ogre1"
+   },
+   "pos": [
+    -2,
+    2,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_7@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "Though the marsh is quite foreboding, it is not as evil as you would imagine. There are small clumps of reeds scattered around and about. There are small pools of opaque water everywhere, and the ground seems to ooze dirty water.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_11@ogre1",
+    "s": "marsh_2@ogre1",
+    "w": "marsh_6@ogre1"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_8@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "This is the western edge of Tandor marsh - further west is just a large quagmire, impassable to anything. The air seems heavier here, as if the moisture from the marsh is hanging all around you, instead of just in the mist which blankets the ground.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_13@ogre1",
+    "e": "marsh_9@ogre1",
+    "s": "marsh_4@ogre1"
+   },
+   "pos": [
+    -4,
+    3,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_9@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "Typical of marshland, buzzing insects fly here, visible only as a cloud. They try to bite anything which is alive. The marsh extends north, south, east and west. To the north, you can see a great opening in the ground.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_14@ogre1",
+    "e": "marsh_10@ogre1",
+    "s": "marsh_5@ogre1",
+    "w": "marsh_8@ogre1"
+   },
+   "pos": [
+    -3,
+    3,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_10@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "There are a lot of flying insects in the air, buzzing and biting at once. The marsh is a little less hazardous here, as the ground is slightly higher than the surrounding marshland. To the north, there is a large pool, which prevents your passage that way.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "e": "marsh_11@ogre1",
+    "s": "marsh_6@ogre1",
+    "w": "marsh_9@ogre1"
+   },
+   "pos": [
+    -2,
+    3,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_11@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The ground here is harder than the surrounding marshland, and the mist is thinner in the air around you. Looking west, the mist seems to thicken and form a great wall. Haon-dor forest is visible to the south east. The marshland is all around you - you can go north, south, east and west. The way northward looks even less inviting than the rest of the marsh.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "marsh_15@ogre1",
+    "e": "marsh_12@ogre1",
+    "s": "marsh_7@ogre1",
+    "w": "marsh_10@ogre1"
+   },
+   "pos": [
+    -1,
+    3,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_12@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The eastern border of Tandor marsh runs north-south here. The trees of Haon-dor forest block your passage east, but further north, they seem to give way to the marsh. The marsh around you is rather boggy, and pools of water dot the landscape.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_16@ogre1",
+    "w": "marsh_11@ogre1"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_13@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The air is full of flying insects that seem intent on biting you. To the east, a great hole can be seen in the earth, swallowing up all the light around it like a great void. The path leads off in all directions, except to the west, through the foggy air.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "marsh_18@ogre1",
+    "e": "marsh_14@ogre1",
+    "s": "marsh_8@ogre1"
+   },
+   "pos": [
+    -4,
+    4,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_14@ogre1": {
+   "title": "The entrance tunnel to Moochan Tandor",
+   "desc": "The earth is very dry, and it crumbles as you step on it. The ground around you is almost devoid of plant life, and a great hole in it swallows up the light. Steps have been cut into the bedrock, leading down into the darkness. There is a wispy vapour emanating from the hole, with a hint of some strange smell in it, like mushrooms.",
+   "flags": "no-mobile",
+   "mobs": [
+    "A huge two-headed ogre stands here, chatting with himself."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_19@ogre1",
+    "s": "marsh_9@ogre1",
+    "w": "marsh_13@ogre1",
+    "d": "tunnel_0@ogre1"
+   },
+   "pos": [
+    -3,
+    4,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_15@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "Various rocks lie around the area, as if someone physically picked up all the stones and boulders and dumped them here. Either way, it's not very marshy in this area, but the marsh extends in all directions, except west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_21@ogre1",
+    "e": "marsh_16@ogre1",
+    "s": "marsh_11@ogre1"
+   },
+   "pos": [
+    -1,
+    4,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_16@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "To the east, you can see the forest of Haon-dor in the distance, as it meets the edge of the marsh. The ground underfoot feels reasonably solid, and the marsh extends in all directions, north, south, east and west.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_22@ogre1",
+    "e": "marsh_17@ogre1",
+    "s": "marsh_12@ogre1",
+    "w": "marsh_15@ogre1"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_17@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "Tandor marsh meets Haon-dor forest here. The forest stands proudly, as if in defiance of the marsh, daring it to try and extend itself into the forest stronghold. The ground is drier here, probably because of the trees sapping the ground of its water.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "marsh_23@ogre1",
+    "w": "marsh_16@ogre1"
+   },
+   "pos": [
+    1,
+    4,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_18@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "It is impossible to go any further north because the marsh becomes too traitorous, and to the west the conditions aren't much better. The path does lead east and south, however the marsh looks more dangerous to the east.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "marsh_19@ogre1",
+    "s": "marsh_13@ogre1"
+   },
+   "pos": [
+    -4,
+    5,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_19@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The marsh is featureless, aside from the occasional clump of reeds growing around and about. The mist is slightly thicker, but it doesn't seem very frightening. The marsh extends west and east - to the south a large gaping hole can be seen in the ground.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "e": "marsh_20@ogre1",
+    "s": "marsh_14@ogre1",
+    "w": "marsh_18@ogre1"
+   },
+   "pos": [
+    -3,
+    5,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_20@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The mist is quite thick, but it appears that evil doesn't hold as much sway over this place as the rest of the marsh. The path leads north, west and east from here. The way south is impassable because of a great pool of water.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_24@ogre1",
+    "e": "marsh_21@ogre1",
+    "w": "marsh_19@ogre1"
+   },
+   "pos": [
+    -2,
+    5,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_21@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The surroundings are quite drab, with barely any vegetation breaking the swampy monotony. There is a pungent smell of rotting vegetation pervading the air here. It seems to be coming from the south. The northern edge of the marsh is visible from here.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A giant frog is sitting here, looking for giant insects.",
+    "[x2] A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "n": "marsh_25@ogre1",
+    "e": "marsh_22@ogre1",
+    "s": "marsh_15@ogre1",
+    "w": "marsh_20@ogre1"
+   },
+   "pos": [
+    -1,
+    5,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_22@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The marsh ends abruptly to the north. The forest of Haon-dor has cut off the marsh's progression in that direction, and in the distance, the forest also blocks the marsh from proceeding east.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "marsh_23@ogre1",
+    "s": "marsh_16@ogre1",
+    "w": "marsh_21@ogre1"
+   },
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_23@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "To the east and north a wall of trees marks the western edge of Haon-dor forest. The marsh is quite dry as the trees sap the moisture from it, and the mist is but a wisp on the ground. The path leads west and south, following the edge of the forest.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "marsh_17@ogre1",
+    "w": "marsh_22@ogre1"
+   },
+   "pos": [
+    1,
+    5,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_24@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "This is the northern end of Tandor marsh, at least of the passable part of Tandor marsh - the ground to the north and west is too traitorous to cross, and the mist becomes a fog out there. The only ways away from here are east and south.",
+   "flags": "NOBITS",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "A giant frog is sitting here, looking for giant insects."
+   ],
+   "items": [],
+   "ex": {
+    "e": "marsh_25@ogre1",
+    "s": "marsh_20@ogre1"
+   },
+   "pos": [
+    -2,
+    6,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "marsh_25@ogre1": {
+   "title": "On Tandor Marsh",
+   "desc": "The northern extent of Tandor marsh is marked here, at least that which is navigable. The forest of Haon-dor can be seen to the east in the distance, and to the north, the mist becomes a dense fog which obscures the view.",
+   "flags": "NOBITS",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "marsh_21@ogre1",
+    "w": "marsh_24@ogre1"
+   },
+   "pos": [
+    -1,
+    6,
+    0
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_0@ogre1": {
+   "title": "A dark tunnel in Tandor Marsh",
+   "desc": "A wide cavern opens out before you, leading almost vertically down into the ground. There are steps carved out of the earth, which seem to have been baked hard as stone. The smell that lingers in the air is like that of mushrooms, but more pungent. This is no natural formation - the walls seem to have been cut out by hand. There is a thin layer of a luminous green fungus in patches on the walls, and further down the tunnel, it seems to proliferate further. Above, the mouth opens out onto Tandor marsh. Further down, the air gets warmer and moisture seems to hang in the air.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "marsh_14@ogre1",
+    "d": "tunnel_1@ogre1"
+   },
+   "pos": [
+    -3,
+    4,
+    -1
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_1@ogre1": {
+   "title": "A dark tunnel in Moochan Tandor",
+   "desc": "The tunnel is quite wide, and the steps run the width of it. Three great men could easily walk abreast. The fungus is growing so thickly that the light it gives off is enough to light the tunnel, albeit dimly, but bright enough for you to see through the darkness. The tunnel veers around to the east as it winds its way down into the ground. The light of the tunnel entrance far above you permeates the blackness.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A giant centipede is crawling around here, looking nasty!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "tunnel_2@ogre1",
+    "u": "tunnel_0@ogre1"
+   },
+   "pos": [
+    -3,
+    4,
+    -2
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_2@ogre1": {
+   "title": "A dark tunnel in Moochan Tandor",
+   "desc": "Although narrow, the tunnel is quite brightly lit by the green fungus which carpets the walls. There are beads of moisture everywhere the fungus grows, and these glisten in the darkness, adding to the eerie feeling. However, the air is warm enough to make it comfortable.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tunnel_1@ogre1",
+    "d": "tunnel_3@ogre1"
+   },
+   "pos": [
+    -2,
+    4,
+    -2
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_3@ogre1": {
+   "title": "A junction in the tunnels of Moochan Tandor",
+   "desc": "You have reached a junction in the eerily-lit tunnels of Moochan Tandor. The tunnels leading up and down look very similar, but the one leading eastwards seems to be less brightly lit than the others, probably because the fungus is less prolific in that direction.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_4@ogre1",
+    "u": "tunnel_2@ogre1",
+    "d": "tunnel_7@ogre1"
+   },
+   "pos": [
+    -2,
+    4,
+    -3
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_4@ogre1": {
+   "title": "A dark tunnel in Moochan Tandor",
+   "desc": "The fungus doesn't grow thick enough on the walls to provide adequate light to see by. It is much drier, both the rock and the air, but it is also much cooler than the other tunnels. The path leads east and west, the way west is lit by the fungus, while eastwards it gets even darker.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_5@ogre1",
+    "w": "tunnel_3@ogre1"
+   },
+   "pos": [
+    -1,
+    4,
+    -3
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_5@ogre1": {
+   "title": "A bend in the tunnel",
+   "desc": "The pungent smell of the fungus doesn't seem to linger as much as it does elsewhere in the tunnels, but that may be because the fungus seems unable to proliferate well in this area. The way westwards leads towards the green light in the distance, and the tunnel upwards leads into total blackness.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tunnel_4@ogre1",
+    "u": "tunnel_6@ogre1"
+   },
+   "pos": [
+    0,
+    4,
+    -3
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_6@ogre1": {
+   "title": "A dead end in the darkness",
+   "desc": "The tunnel has led to a dead end. This cavern is totally devoid of fungus, though the smell does pervade the area. It is quite cold, as you would expect in a dark place like this, but what could possibly make this tunnel so different that it doesn't have the fungus? Peering at the walls reveals that they are perfectly smooth, almost polished like glass. The only way out of this cavern is down into the darkness.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "tunnel_5@ogre1"
+   },
+   "pos": [
+    0,
+    4,
+    -2
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_7@ogre1": {
+   "title": "A bend in the tunnel",
+   "desc": "The luminous green light from the fungus that covers the walls reveals that this is a great bend in the tunnel leading west in one direction, and up in the other, both leading to junctions in the tunnels. The air is quite warm, and this warmth seems to radiate from the walls, probably from the fungus itself.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A giant centipede is crawling around here, looking nasty!"
+   ],
+   "items": [],
+   "ex": {
+    "w": "tunnel_8@ogre1",
+    "u": "tunnel_3@ogre1"
+   },
+   "pos": [
+    -2,
+    4,
+    -4
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_8@ogre1": {
+   "title": "A meeting of the ways",
+   "desc": "The smell is quite overpowering, as the fungus seems to grow rather densely in this area, and the light it provides is intense enough for you to see down the tunnels. Beads of moisture are dappled over the fungus. An almost straight tunnel leads westwards, while another runs eastwards towards a bend, and then further down into the earth.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "tunnel_7@ogre1",
+    "w": "tunnel_11@ogre1",
+    "d": "tunnel_9@ogre1"
+   },
+   "pos": [
+    -3,
+    4,
+    -4
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_9@ogre1": {
+   "title": "A brightly lit tunnel",
+   "desc": "The rock under the fungus seems to reflect all the light that hits it, giving a greater light than you've seen so far in the tunnels of Moochan Tandor. There are only two ways leading from this tunnel, up and down, but both lead to junctions in the tunnels.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A giant centipede is crawling around here, looking nasty!"
+   ],
+   "items": [],
+   "ex": {
+    "u": "tunnel_8@ogre1",
+    "d": "tunnel_10@ogre1"
+   },
+   "pos": [
+    -3,
+    4,
+    -5
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_10@ogre1": {
+   "title": "A cavernous junction in the tunnels",
+   "desc": "The fungus gives this place a magical, wondrous air, as it throws light on this ancient place. The cavern is quite tall and wide, it leads up into a narrower tunnel, while to the west the intensity of the fungus smell increases, as does the light. To the east, a tunnel leads into a darker region of this underground world.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A giant centipede is crawling around here, looking nasty!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "tunnel_16@ogre1",
+    "w": "tunnel_22@ogre1",
+    "u": "tunnel_9@ogre1"
+   },
+   "pos": [
+    -3,
+    4,
+    -6
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_11@ogre1": {
+   "title": "One end of a long straight tunnel",
+   "desc": "This is one end of a long tunnel which runs east-west through this eerily-lit underground world. The fungus isn't particularly thick on the walls, but the light it provides makes it possible to see a long way westwards and east to a junction in the tunnels.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_8@ogre1",
+    "w": "tunnel_12@ogre1"
+   },
+   "pos": [
+    -4,
+    4,
+    -4
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_12@ogre1": {
+   "title": "A long straight tunnel in Moochan Tandor",
+   "desc": "The tunnel runs east-west, and it is a little wider than the surrounding tunnels. Many years of feet walking over the floor have worn it into a slick surface, flat and even.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_11@ogre1",
+    "w": "tunnel_13@ogre1"
+   },
+   "pos": [
+    -5,
+    4,
+    -4
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_13@ogre1": {
+   "title": "A bend in the long tunnel",
+   "desc": "Light from the fungus lets you see the featureless walls around you. To the east, runs a long straight tunnel, dimly lit by the fungus that covers the walls and ceiling. The other tunnel slants gradually upwards and to the west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_12@ogre1",
+    "u": "tunnel_14@ogre1"
+   },
+   "pos": [
+    -6,
+    4,
+    -4
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_14@ogre1": {
+   "title": "A bend in the tunnel",
+   "desc": "The tunnel bends here, dimly lit by the patches of fungus that grow on the walls and ceiling. The air warms your face as you pass, and in the distance to the west, one can hear the sounds of what appears to be a town.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tunnel_15@ogre1",
+    "d": "tunnel_13@ogre1"
+   },
+   "pos": [
+    -6,
+    4,
+    -3
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_15@ogre1": {
+   "title": "Outside the gates of Moochan Tandor",
+   "desc": "The gates of the Ogre town, Moochan Tandor, are to the west. They stand before you, guarding the passage to the west. An ugly ogre face has been carved into each gate, and these stare out at you. Beyond the gates lies the foul town of the ogres, ruled over by the darkelf lord.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_14@ogre1"
+   },
+   "pos": [
+    -7,
+    4,
+    -3
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_16@ogre1": {
+   "title": "A dark tunnel",
+   "desc": "The fungus grows very thinly, only providing a dull glow in the darkness, hardly sufficient to light your way. Eastwards, there is a discrete incline downwards, but it's hard to tell how far that extends into darkness. West of here, there is a green-lit junction in the tunnels.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_17@ogre1",
+    "w": "tunnel_10@ogre1"
+   },
+   "pos": [
+    -2,
+    4,
+    -6
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_17@ogre1": {
+   "title": "Along a dark tunnel",
+   "desc": "The air is cold, and the floor of the tunnel is wet and slippy. The fungus doesn't seem to like this part of the underground network. Far off to the east, although it could be just the air current whistling down the tunnel, an occasional cry can be heard, as if someone is in pain.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_18@ogre1",
+    "w": "tunnel_16@ogre1"
+   },
+   "pos": [
+    -1,
+    4,
+    -6
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_18@ogre1": {
+   "title": "A sharp turn in the tunnel",
+   "desc": "The tunnel bends around and goes almost straight downwards - there are steps cut into the rock to aid in the dangerous descent. To the west, the darkness is only punctuated by a far off green glow of light. The sounds of distant cries, as if someone is in pain, can be heard from the darkness below.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tunnel_17@ogre1",
+    "d": "tunnel_19@ogre1"
+   },
+   "pos": [
+    0,
+    4,
+    -6
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_19@ogre1": {
+   "title": "An almost vertical tunnel",
+   "desc": "The steps below your feet run almost vertically through the tunnel and your light half-heartedly pushes back the darkness. One can hear the faint sound of a cry echoing through the tunnel from below.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "tunnel_18@ogre1",
+    "d": "tunnel_20@ogre1"
+   },
+   "pos": [
+    0,
+    4,
+    -7
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_20@ogre1": {
+   "title": "A turn in the tunnel",
+   "desc": "A light source from the east dimly lights this part of the tunnel. It casts an orange glow on the dark, clammy walls, quite unlike the green fungus light. It might well be from a torch. It is possible to go up into the darkness, or east towards the light.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_21@ogre1",
+    "u": "tunnel_19@ogre1"
+   },
+   "pos": [
+    0,
+    4,
+    -8
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_21@ogre1": {
+   "title": "Before the slave pit",
+   "desc": "This ledge overlooks the ogre slave pit, where they keep all the prisoners they use to harvest and farm the fungus. This place is devoid of fungus, and all light is provided by torches which hang at intervals from the walls below you. Cries of pain and anguish lilt up from below in the pit. Only by descending the steep steps can you enter the pit.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tunnel_20@ogre1",
+    "d": "pit_1@ogre"
+   },
+   "pos": [
+    1,
+    4,
+    -8
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_22@ogre1": {
+   "title": "A fungus covered tunnel",
+   "desc": "There is an extra-thick blanket of fungus on the walls of this tunnel, and it shines very brightly. The pungent smell of fungal spores is overpowering and you must be careful not to breathe too deeply, as this makes you cough and splutter. The air is warm and very comfortable. The tunnel descends further into the earth, and eastwards to a meeting of the ways.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A giant centipede is crawling around here, looking nasty!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "tunnel_10@ogre1",
+    "d": "tunnel_23@ogre1"
+   },
+   "pos": [
+    -4,
+    4,
+    -6
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_23@ogre1": {
+   "title": "A narrow fungus covered tunnel",
+   "desc": "The fungus seems unrelenting in its proliferation, but the thought that something so disgusting could grow so well is not a pleasant one. Though the temperature is quite comfortable, the smell of the fungus is quite discomforting. Perhaps it would be best to move on.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] A giant centipede is crawling around here, looking nasty!"
+   ],
+   "items": [],
+   "ex": {
+    "u": "tunnel_22@ogre1",
+    "d": "tunnel_24@ogre1"
+   },
+   "pos": [
+    -4,
+    4,
+    -7
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_24@ogre1": {
+   "title": "A turn in the fungus covered tunnel",
+   "desc": "The tunnel turns, going upwards, with steps cut into the rock, and westwards further downwards into the earth. The smell is almost tangible now, and the fungus grows ever thicker the further into the earth you go. The floor is the only part of the tunnel uncovered by it. It's strange how it facilitates the traveller by not growing on the floor, or maybe there is so much traffic, that it doesn't get a chance to.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tunnel_25@ogre1",
+    "u": "tunnel_23@ogre1"
+   },
+   "pos": [
+    -4,
+    4,
+    -8
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_25@ogre1": {
+   "title": "A downward turn in the tunnel",
+   "desc": "There is a sharp bend at this point, and the fungus continues to grow as thick as ever. East of this area, the tunnel slants upwards and the light is noticeably dimmer in that direction. Below, the fungus begins to creep out onto the floor of the tunnel, despite the frequent traffic.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tunnel_24@ogre1",
+    "d": "tunnel_26@ogre1"
+   },
+   "pos": [
+    -5,
+    4,
+    -8
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_26@ogre1": {
+   "title": "A tunnel near the Ogre fungus farm",
+   "desc": "Any movement causes a disgusting squelch as the fungus is crushed beneath your feet. It is so dense here that it even encroaches onto the floor of the tunnel, something you haven't seen a lot of in this underground world. To the west, there is an opening into the fungus farm, and the tunnel also leads upwards from here.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tunnel_27@ogre1",
+    "u": "tunnel_25@ogre1"
+   },
+   "pos": [
+    -5,
+    4,
+    -9
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "tunnel_27@ogre1": {
+   "title": "At the edge of the fungus cavern",
+   "desc": "There is a great view of the fungus cavern from here. That is where the ogres farm the fungus that not only sustains them, but lights their dark underground world. It is quite vast, and a ledge runs all around the cavern, which allows the ogre slave drivers to observe the operation from a bird's-eye view. The path descends into the farm, and it is possible to follow the ledge by going north or south. A fungus covered tunnel runs eastwards.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "farm_ledge_7@ogre",
+    "e": "tunnel_26@ogre1",
+    "s": "farm_ledge_1@ogre",
+    "d": "farm_1@ogre"
+   },
+   "pos": [
+    -6,
+    4,
+    -9
+   ],
+   "region": "The Ogre Tunnels"
+  },
+  "rn_6103@haon_dor": {
+   "title": "A Narrow Trail Through the Deep, Dark Forest",
+   "desc": "You are where the dusty trail bends, as to avoid conflict with a colossal trunk to the west. The trail leads east and south, and a path leads north through the trees. Not a sound is to be heard - everything is ominously quiet.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A colossal tree blocks the way westwards."
+   ],
+   "ex": {
+    "n": "haon_link@ogre1"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Beyond: The Ogre Tunnels",
+   "sign": "Haon Dor"
+  },
+  "pit_1@ogre": {
+   "title": "At a gate in the slave pit",
+   "desc": "A magnificent sight, this great cavern has been cut out of sandstone. The gate stands here. It is tall and made from bars of metal. The moans and chatter of the voices of many different beings can be heard from inside. Some sounds are elfish, some human, yet others aren't as easy to identify. It is possible to proceed through the gate into the pit, or up onto the ledge at the mouth of the tunnels.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "tunnel_21@ogre1"
+   },
+   "pos": [
+    1,
+    4,
+    -9
+   ],
+   "region": "Beyond: The Ogre Tunnels",
+   "sign": "Ogre Lands"
+  },
+  "farm_ledge_7@ogre": {
+   "title": "On a ledge above the fungus farm",
+   "desc": "The wall juts in and creates a ledge on which it is possible to walk. There is a good view out over the cavern floor below, which is carpeted in that green fungus which proliferates throughout Moochan Tandor. You could jump off the ledge, but you wonder if the fungus on the cavern floor would be enough to cushion your fall. The only way to find out is to jump.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "tunnel_27@ogre1"
+   },
+   "pos": [
+    -6,
+    5,
+    -9
+   ],
+   "region": "Beyond: The Ogre Tunnels",
+   "sign": "Ogre Lands"
+  },
+  "farm_ledge_1@ogre": {
+   "title": "On a ledge above the fungus farm",
+   "desc": "The ledge is quite narrow and care must be taken while walking along it for fear of losing your balance or your footing and falling off the ledge into the cavern below. It is possible to jump off the ledge, but would the fungus on the cavern floor be enough to cushion a fall? Only one way to find out...",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "tunnel_27@ogre1"
+   },
+   "pos": [
+    -6,
+    3,
+    -9
+   ],
+   "region": "Beyond: The Ogre Tunnels",
+   "sign": "Ogre Lands"
+  },
+  "farm_1@ogre": {
+   "title": "The eastern edge of the fungus cavern",
+   "desc": "The fungus cavern is an awesome sight; it opens out to the west before you and the ceiling can be seen through the green light of the fungus as it towers far above you. The fungus is absolutely everywhere. It forms a deep carpet which extends in all directions, and even up the walls towards the top of the cavern. In places, it's a lot thicker, forming spongy clumps of disgusting green growth. Above and to the east is a large tunnel. It is possible to wade out into the fungus to the west, or enter the tunnel up above.",
+   "flags": "no-mobile no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "tunnel_27@ogre1"
+   },
+   "pos": [
+    -6,
+    4,
+    -10
+   ],
+   "region": "Beyond: The Ogre Tunnels",
+   "sign": "Ogre Lands"
+  }
+ }
+}
