@@ -1484,6 +1484,392 @@ export function around({r,R,S,Gl,W,flames,mist,ex,TOP}){
   function hedge_(x){for(let z=-.7;z<=.71;z+=.14)S('ball',0x2e5a2a,x*1.18,.09,z,.17,.2,.17)}
   function torii_(x,z){for(const e of[-.26,.26])S('box',0x5a545c,x,.2,z+e,.09,.4,.09);for(let o=-.18;o<=.19;o+=.072)S('cyl',0x3a3a44,x,.12,z+o,.014,.24,.014)}
 
+  /* ---------- Farm (farm, farm1, farm2, farm3) ---------- */
+  if(/^farm\d?$/.test(zone)||r.id==='new_road3@torsbay'){
+    const d=(r.desc||''), dl=d.toLowerCase(), n=+(id.match(/\d+$/)||[0])[0], kind=id.replace(/_?\d+$/,''), mobs=r.mobs||[], items=r.items||[];
+    const says=w=>dl.includes(w), SIDES=['n','s','e','w'], NAME={n:'north',s:'south',e:'east',w:'west'};
+    const sent=dl.split(/(?<=\.)\s+|, and |, while |\bwhile\b/);
+    const fenced={};for(const t of sent){if(!/fence|fenced/.test(t))continue;for(const k of SIDES)if(t.includes(NAME[k])&&!has(k))fenced[k]=/wire|small fence|smaller/.test(t)?'wire':'wood'}
+    const along=(k,f,step=.24)=>{const [x,z]=DIR[k];for(let u=-.8;u<=.81;u+=step)f(x?x*1.02:u,z?z*1.02:u,u)};
+    const rail=(k,type)=>{const [a,b]=DIR[k];const h=type==='wire'?.14:(k==='s'?.15:.24);along(k,(x,z)=>post(x,z,h),type==='wire'?.4:.2);
+      for(const y of type==='wire'?[.05,.09,.13]:[h*.4,h*.85])S('box',type==='wire'?0xb8bcc4:WOOD,a*1.02,y,b*1.02,a?(type==='wire'?.006:.022):1.68,type==='wire'?.006:.026,a?1.68:(type==='wire'?.006:.022))};
+    for(const k in fenced)rail(k,fenced[k]);
+    const soil=(c=0x6a4a2a)=>{S('box',c,0,.004,0,1.82,.008,1.82);for(let i=0;i<150;i++)S('ball',pick([c+0x0c0804,c-0x0c0804,c]),R(-.86,.86),.012,R(-.86,.86),R(.02,.06),.012,R(.02,.05))};
+    const turf=(c=0x5a8a34,m=60)=>{S('box',c,0,.004,0,1.82,.008,1.82);for(let i=0;i<m;i++)tuft(R(-.85,.85),R(-.85,.85),pick([0x6a9e3a,0x7ab044,0x589030,0x88b848]),R(.6,1.3))};
+    const rows=(f,dx=.27,dz=.3,m=.17)=>{for(let z=-.72;z<=.73;z+=dz){S('box',0x57381e,0,.014,z,1.74,.014,.1);for(let x=-.74;x<=.75;x+=dx){if(Math.abs(x)<m&&Math.abs(z)<m)continue;f(x+R(-.03,.03),z+R(-.02,.02),z>.4?.7:1)}}};
+    const leaf=(x,y,z,s,c)=>S('ball',c,x,y,z,s,s*.35,s*.55,R(-.4,.4),R(0,3),R(-.4,.4));
+    const worms=()=>scatter(5,(x,z)=>{for(let i=0;i<4;i++)S('ball',0xc87868,x+i*.018,.018,z+Math.sin(i*1.6)*.012,.022,.015,.018)},.02,0);
+    const pebbles=(m=40)=>{for(let i=0;i<m;i++)S('ball',pick([0x9a948a,0x8a847c,0xb0aaa0,0x6a665e]),R(-.8,.8),.02,R(-.8,.8),R(.018,.042),.016,R(.018,.04))};
+    const leaves=(m=14,c=[0xb87830,0x8a9a40,0xa85828])=>{for(let i=0;i<m;i++)S('box',pick(c),R(-.75,.75),.03,R(-.75,.75),.035,.004,.022,0,R(0,3),R(-.3,.3))};
+    const fly=(m,c)=>{for(let i=0;i<m;i++)bird(R(-.7,.7),R(.34,.62),R(-.7,.6),pick(c))};
+    const bees=m=>{for(let i=0;i<m;i++){const x=R(-.7,.7),y=R(.14,.32),z=R(-.7,.6);S('ball',0xf0c020,x,y,z,.034,.028,.026);S('box',0x181410,x,y,z,.008,.032,.03);for(const e of[-.014,.014])S('ball',0xf0f4ff,x,y+.022,z+e,.022,.006,.018)}};
+    const blooms=(m,cols=[0xf8e020,0xf8e020,0xffffff,0xe060a0,0x8060e0,0xf06030])=>scatter(m,(x,z)=>{flower(x,z,pick(cols));flower(x+R(-.05,.05),z+R(-.05,.05),pick(cols))},.1,.1);
+    /* --- creatures and folk --- */
+    const quad=(x,z,c,s=1,o={})=>{S('ball',c,x,.14*s,z,.24*s,.14*s,.13*s);for(const a of[-.075,.075])for(const b of[-.038,.038])S('cyl',o.leg??c,x+a*s,.045*s,z+b*s,.026*s,.09*s,.026*s);S('ball',o.head??c,x+.14*s,.2*s,z,.095*s,.085*s,.08*s);
+      for(const e of[-.03,.03])S('cone',o.ear??c,x+.135*s,.255*s,z+e*s,.028*s,(o.long?.09:.04)*s,.018*s);for(const e of[-.02,.02])S('box',0x14100c,x+.185*s,.215*s,z+e*s,.008,.012,.012);if(o.tail)S('ball',o.tail,x-.15*s,.17*s,z,.11*s,.06*s,.06*s,0,0,.5);
+      if(o.patch)for(let i=0;i<4;i++)S('ball',o.patch,x+R(-.08,.07)*s,.17*s+R(-.02,.03),z+(i%2?.055:-.055)*s,.07*s,.06*s,.03*s);if(o.horn)for(const e of[-.03,.03])S('cone',0xe8dcc0,x+.14*s,.27*s,z+e*s,.016*s,.07*s,.016*s,e*8,0,0);if(o.snout)S('cyl',o.snout,x+.195*s,.19*s,z,.045*s,.035*s,.045*s,0,0,H)};
+    const fowl=(x,z,body,head,o={})=>{const s=o.s||1,y=o.y||0;S('ball',body,x,y+.07*s,z,.12*s,.08*s,.085*s);S('ball',head,x+.055*s,y+.135*s,z,.052*s,.052*s,.048*s);S('cone',0xe8a020,x+.092*s,y+.13*s,z,.022*s,.04*s,.022*s,0,0,-H);for(const e of[-.02,.02])S('cyl',0xd89020,x+e,y+.02*s,z,.008,.045*s,.008);
+      if(o.comb)S('ball',0xd02818,x+.055*s,y+.175*s,z,.035*s,.028*s,.012*s);if(o.fan)for(let i=0;i<7;i++){const a=-.9+i*.3;S('box',i%2?0x7a4a20:0x4a2a14,x-.07*s,y+.1*s+Math.cos(a)*.06*s,z+Math.sin(a)*.08*s,.012,.11*s,.03*s,a,0,0)}else S('cone',body,x-.075*s,y+.09*s,z,.04*s,.06*s,.02*s,0,0,1.1)};
+    const frog=(x,z,c,y=.02)=>{S('disc',0x3a7a30,x,y,z,.16,.008,.16);S('ball',c,x,y+.035,z,.075,.05,.065);S('ball',c,x+.035,y+.065,z,.045,.035,.05);for(const e of[-.02,.02]){S('ball',0xf0e060,x+.045,y+.09,z+e,.018,.018,.018);S('ball',c,x-.03,y+.02,z+e*2.4,.05,.025,.022)}};
+    const turtle=(x,z)=>{S('dome',0x4a6a30,x,.035,z,.14,.08,.12);for(let i=0;i<4;i++)S('ball',0x6a8a40,x+(i%2?.05:-.05),.035,z+(i<2?.06:-.06),.04,.028,.035);S('ball',0x7a9a48,x+.09,.06,z,.045,.04,.035)};
+    const ant=(x,z)=>{for(const [dx,s] of[[-.09,.11],[0,.07],[.08,.08]])S('ball',0x3a1810,x+dx,.075,z,s,s*.75,s*.75);for(let i=0;i<6;i++){const e=i<3?1:-1,k=(i%3)-1;S('cyl',0x1a0c08,x+k*.045,.05,z+e*.065,.01,.11,.01,e*.9,0,k*.4)}for(const e of[-.022,.022])S('cyl',0x1a0c08,x+.12,.12,z+e,.005,.08,.005,0,0,-.9)};
+    const dragon=(x,z,c)=>{S('ball',c,x,.14,z,.34,.19,.19);S('cyl',c,x+.17,.24,z,.07,.2,.07,0,0,-.7);S('ball',c,x+.26,.32,z,.11,.08,.08);S('cone',c,x+.34,.31,z,.05,.09,.05,0,0,-H);for(const e of[-1,1]){S('box',c,x-.02,.28,z+e*.15,.2,.012,.2,e*-.6,0,.2);S('cone',0xf0e8d0,x+.24,.39,z+e*.03,.018,.07,.018,e*.3,0,0)}S('cone',c,x-.26,.09,z,.09,.3,.07,0,0,1.75)};
+    const big=(x,z,a)=>{const C={watermelon:[0x2a6a30,0x4a9a3a],pumpkin:[0xe07820,0xf09030],tomato:[0xd02818,0xe84030],bean:[0x4a8a34,0x6aaa40],strawberry:[0xd01830,0xe83848],raspberry:[0xb01848,0xd03060],potato:[0x9a7a48,0xb8965a],carrot:[0xe87018,0xf08828],'green pepper':[0x2a8a34,0x3aa040]};
+      const k=Object.keys(C).find(k=>a.includes(k))||'bean';for(let i=0;i<7;i++){const t=i*.9;S('cyl',0x3a7a2c,x+Math.cos(t)*.09,.13,z+Math.sin(t)*.09,.018,.28,.018,Math.sin(t)*.7,0,-Math.cos(t)*.7);leaf(x+Math.cos(t)*.19,.23+R(-.03,.05),z+Math.sin(t)*.19,.13,pick([0x4a9a38,0x3a8030]))}
+      S('ball',C[k][0],x,.13,z,.2,k==='carrot'?.26:.18,.2);S('ball',C[k][1],x+.08,.3,z,.09,.09,.09);for(const e of[-.028,.028])Gl('ball',0xfff060,x+e,.16,z+.1,.022,.018,.014)};
+    const horseStall=(x,z,pony)=>horse(x,z,pony?0x9a6a3a:0x5a3018,pony?.8:1.15);
+    const creature=(s,x,z)=>{const a=s.toLowerCase();
+      if(/scarecrow/.test(a)){post(x,z,.4);S('box',WOOD,x,.3,z,.34,.025,.025);S('taper',0x7a5a30,x,.25,z,.14,.18,.09);S('ball',0xd8b878,x,.4,z,.09,.09,.09);S('cone',0x4a3418,x,.47,z,.17,.08,.17);for(const e of[-.17,.17])for(let i=0;i<4;i++)S('box',STRAW,x+e,.28,z+R(-.02,.02),.008,.06,.008,0,0,R(-.6,.6));return}
+      if(/crow/.test(a)){post(x,z,.14);fowl(x,z,0x14141a,0x14141a,{s:.7,y:.13});return}
+      if(/large (watermelon|pumpkin|green pepper|carrot|raspberry|potato|tomato|bean|strawberry)|strawberry plant/.test(a))return big(x,z,a);
+      if(/corn stalk|wheat stalk/.test(a)){const c=/corn/.test(a)?0x7a9a34:0xd8b848;for(let i=0;i<5;i++){const u=x+R(-.08,.08),v=z+R(-.08,.08);S('cyl',c,u,.28,v,.022,.56,.022,R(-.2,.2),0,R(-.2,.2));leaf(u+.04,.3,v,.12,c);S('ball',0xf0d050,u,.58,v,.045,.11,.045)}for(const e of[-.03,.03])Gl('ball',0xfff060,x+e,.36,z+.11,.022,.018,.014);return}
+      if(/vines|waving|twigs|tree towers|pear tree|apple tree/.test(a)){const f=/pear/.test(a)?0xc8d040:/apple|cherry/.test(a)?0xc81830:/grape/.test(a)?0x6a2a8a:/blueberry/.test(a)?0x3a4ac0:0x4a8a34;S('taper',DWOOD,x,.2,z,.11,.4,.11);for(let i=0;i<5;i++){const t=i*1.26;S('cyl',DWOOD,x+Math.cos(t)*.13,.42,z+Math.sin(t)*.13,.028,.3,.028,Math.sin(t),0,-Math.cos(t));S('ball',0x3a7a30,x+Math.cos(t)*.23,.5,z+Math.sin(t)*.23,.17,.13,.17);S('ball',f,x+Math.cos(t)*.25,.43,z+Math.sin(t)*.25,.05,.06,.05)}for(const e of[-.03,.03])Gl('ball',0xfff060,x+e,.27,z+.07,.022,.018,.014);return}
+      if(/head of (lettuce|cabbage)/.test(a)){for(let i=0;i<9;i++)leaf(x+R(-.05,.05),.07+R(0,.06),z+R(-.05,.05),.17,pick([0x8ac050,0x6aa844,0xa8d060]));return}
+      if(/dragon/.test(a))return dragon(x,z,/silver/.test(a)?0xc8d0dc:/cobalt/.test(a)?0x2050b0:0x70747c);
+      if(/horse|pony/.test(a))return horseStall(x,z,/pony/.test(a));
+      if(/mad cow/.test(a))return quad(x,z,0xf0ece4,1.45,{patch:0x8a2020,horn:1,snout:0xd89898,leg:0x2a2420});
+      if(/cow/.test(a))return quad(x,z,0xf0ece4,1.4,{patch:0x1c1816,horn:1,snout:0xe0a0a0});
+      if(/calf/.test(a))return quad(x,z,0xc09060,.95,{patch:0xf0e8d8,snout:0xe0a0a0});
+      if(/billy goat/.test(a))return quad(x,z,/old/.test(a)?0x9a948c:0xd8d0c0,1,{horn:1});
+      if(/lamb/.test(a))return quad(x,z,0xf8f4ea,.65,{head:0xe8d8c8,leg:0x3a3430});
+      if(/sheep/.test(a)){quad(x,z,0xf0ece0,1.05,{head:0x3a3430,leg:0x3a3430});for(let i=0;i<9;i++)S('ball',0xf8f4ea,x+R(-.09,.07),.17+R(-.02,.05),z+R(-.05,.05),.09,.08,.08);return}
+      if(/piglet/.test(a))return quad(x,z,0xf0a8a8,.6,{snout:0xd07878});
+      if(/\bpig\b/.test(a))return quad(x,z,0xe89898,1.1,{snout:0xc87070,leg:0x9a6a5a});
+      if(/fawn/.test(a))return quad(x,z,0xc08850,.85,{leg:0x8a5a30,long:1,tail:0xf0ece0});
+      if(/bunny|rabbit/.test(a))return quad(x,z,0xd8d0c8,.6,{long:1,tail:0xffffff});
+      if(/fox/.test(a))return quad(x,z,0xd86020,/kit/.test(a)?.6:.85,{tail:0xf0e0d0,leg:0x2a1a10});
+      if(/raccoon/.test(a))return quad(x,z,0x7a747c,/baby/.test(a)?.55:.75,{ear:0x2a2a30,head:0x4a454c,tail:0x2a2a30});
+      if(/beaver/.test(a)){quad(x,z,0x7a4a28,/baby/.test(a)?.55:.8,{});S('box',0x3a2414,x-.14,.05,z,.11,.018,.07);return}
+      if(/chipmunk|squirrel|mouse/.test(a))return quad(x,z,/mouse/.test(a)?0x8a8a90:0x9a5a28,.38,{tail:/mouse/.test(a)?0x8a8a90:0x7a4420});
+      if(/mole/.test(a)){S('ball',0x5a4028,x,.02,z,.22,.06,.2);S('ball',0x2a2224,x,.075,z,.11,.08,.09);S('ball',0xe89890,x+.055,.085,z,.028,.025,.025);return}
+      if(/\bcat\b/.test(a))return quad(x,z,0xe08830,.55,{tail:0xc86820});
+      if(/turkey/.test(a))return fowl(x,z,0x5a3418,0xc87060,{s:1.25,fan:1,comb:1});
+      if(/rooster/.test(a))return fowl(x,z,0xa83818,0xe0a030,{s:1.15,comb:1,fan:1});
+      if(/chicken|hen\b/.test(a)){S('ball',STRAW,x,.03,z,.17,.05,.15);return fowl(x,z,/hen/.test(a)?0xb87838:0xf0e8d8,0xf0e8d8,{comb:1})}
+      if(/nest/.test(a)){S('ball',STRAW,x,.03,z,.17,.05,.15);for(let i=0;i<3;i++)S('ball',0xf0e8d0,x+i*.04-.04,.065,z,.038,.05,.038);return}
+      if(/duckling|gosling/.test(a))return fowl(x,z,/gosling/.test(a)?0xf0eee0:0xf0d850,/gosling/.test(a)?0xf0eee0:0xf0d850,{s:.65});
+      if(/goose/.test(a)){fowl(x,z,0xf4f2ea,0xf4f2ea,{s:1.2});return}
+      if(/duck/.test(a))return fowl(x,z,0xf4f2ea,0xf4f2ea);
+      if(/frog|toad/.test(a))return frog(x,z,/toad/.test(a)?0x7a6a38:0x4a9a30,/toad/.test(a)?.05:.03);
+      if(/turtle/.test(a))return turtle(x,z);
+      if(/cardinal|bluejay|sparrow/.test(a)){const c=/cardinal/.test(a)?0xd02818:/jay/.test(a)?0x2868c0:0x8a6a48;post(x,z,.12);return fowl(x,z,c,c,{s:.6,y:.11})}
+      if(/ant\b/.test(a))return ant(x,z);
+      if(/dandelion/.test(a))return;
+      const P={boy:[0x3a5a9a,.7,0x8a6430],girl:[0xc85880,.7,0xc89840],maude:[0x8a4a6a,1,0x9a7a50],bertil:[0x3a5a3a,1.1,0x3a2414],flotsam:[0x6a5a8a,1,0x2a2018],worker:[0x6a6a44,1,0x4a3018]};
+      const k=Object.keys(P).find(k=>a.includes(k));if(k){const [c,s,h]=P[k];person(x,z,c,{s,hair:h,hat:k==='worker'||k==='bertil'?0xc8a850:undefined});if(k==='worker'){S('cyl',WOOD,x+.1,.18,z,.012,.36,.012,0,0,.3);S('box',IRON,x+.045,.36,z,.09,.018,.012)}return}
+      if(/pile of hay/.test(a))return hay(x,z);};
+    const populate=()=>{const all=[...mobs,...items];let i=0;const spots=[[.45,.42],[-.46,.4],[.48,-.4],[-.44,-.42],[.02,.62],[-.62,.02],[.62,.04],[0,-.6],[.24,.18],[-.24,.22]];
+      for(const line of all){const q=+((line.match(/^\[x(\d+)\]/)||[0,1])[1]);for(let j=0;j<Math.min(q,3)&&i<spots.length;j++,i++)creature(line.replace(/^\[x\d+\]\s*/,''),...spots[i])}};
+    /* --- crops --- */
+    const stalks=(c,head,h)=>rows((x,z,k)=>{for(let i=0;i<2;i++){const u=x+R(-.04,.04),v=z+R(-.03,.03),hh=h*k*R(.85,1.15);S('cyl',c,u,hh/2,v,.015,hh,.015,R(-.08,.08),0,R(-.08,.08));head(u,hh,v)}},.21,.29,.14);
+    const trodden=(c,m=14)=>{for(let i=0;i<m;i++)S('cyl',c,R(-.55,.55),.025,R(-.55,.55),.014,R(.1,.2),.014,H,R(0,3),0)};
+    const CROP={
+      corn:()=>{soil();stalks(0x7a9a34,(x,h,z)=>{leaf(x+.04,h*.55,z,.12,0x6a9030);leaf(x-.04,h*.75,z,.11,0x7aa038);S('ball',0xf0d050,x+.022,h*.68,z,.03,.085,.03);S('cone',0xd8c080,x,h+.03,z,.03,.07,.03)},.48);trodden(0x9a9a48);if(says('corncob'))scatter(7,(x,z)=>S('cyl',0xf0c838,x,.035,z,.035,.1,.035,H,R(0,3),0),.02,0)},
+      wheat:()=>{soil(0x7a5a30);stalks(0xc8a840,(x,h,z)=>{S('ball',0xe8c858,x,h+.03,z,.028,.085,.028);S('ball',0xe0c050,x+.02,h,z,.02,.06,.02)},.4);trodden(0xb89838)},
+      bean:()=>{soil();rows((x,z,k)=>{S('cyl',0x4a7a30,x,.07*k,z,.012,.14*k,.012);for(let i=0;i<4;i++)leaf(x+R(-.05,.05),R(.05,.15)*k,z+R(-.04,.04),.08,pick([0x5a9a38,0x6aaa40]));for(const e of[-.03,.03])S('cyl',0x8ac848,x+e,.08*k,z+.03,.012,.075,.012,0,0,e*6)},.2,.27)},
+      lettuce:()=>{soil();rows((x,z)=>{const c=(Math.round(z*10)%2)?[0x8ac050,0xa8d060]:[0x3a7a3a,0x5a9a50];for(let i=0;i<6;i++){const a=i*1.05;S('ball',pick(c),x+Math.cos(a)*.045,.045,z+Math.sin(a)*.045,.085,.035,.06,.3,a,0)}S('ball',c[1],x,.065,z,.075,.065,.075)},.24,.27);leaves(10,[0x8ac050,0x6aa840])},
+      potato:()=>{soil(0x5e3e22);rows((x,z)=>{for(let i=0;i<7;i++)leaf(x+R(-.07,.07),R(.04,.1),z+R(-.05,.05),.085,pick([0x2e6a2c,0x3a7a30]))},.25,.28);scatter(8,(x,z)=>S('ball',0xb8965a,x,.03,z,.075,.05,.055,0,R(0,3),0),.02,0)},
+      pumpkin:()=>{soil();rows((x,z,k)=>{if(R()<.62){S('ball',0xe07820,x,.075*k,z,.17*k,.13*k,.17*k);S('ball',0xf08c28,x,.08*k,z,.09*k,.135*k,.18*k);S('cyl',0x4a7a30,x,.15*k,z,.022,.05,.022,0,0,.3)}for(let i=0;i<3;i++)leaf(x+R(-.12,.12),.05,z+R(-.1,.1),.11,0x3a7a30)},.34,.34,.2);if(says('trampled')){S('dome',0xc86818,.12,.02,.3,.2,.07,.18);for(let i=0;i<16;i++)S('ball',0xf0e8c8,.12+R(-.12,.12),.04,.3+R(-.1,.1),.022,.008,.014)}},
+      tomato:()=>{soil();rows((x,z,k)=>{S('cyl',WOOD,x,.1*k,z,.012,.2*k,.012);for(let i=0;i<4;i++)leaf(x+R(-.05,.05),R(.06,.18)*k,z+R(-.04,.04),.08,pick([0x3a8030,0x4a9038]));for(let i=0;i<3;i++)S('ball',0xd82818,x+R(-.05,.05),R(.05,.15)*k,z+.035,.042,.04,.042)},.24,.28);scatter(8,(x,z)=>S('disc',0xb82010,x,.022,z,.06,.008,.05),.02,0)},
+      carrot:()=>{soil(0x5e3c20);rows((x,z)=>{S('cone',0xe87820,x,.028,z,.045,.055,.045,PI);for(let i=0;i<5;i++)S('cone',pick([0x5aa838,0x6ab840]),x+R(-.025,.025),.09,z+R(-.025,.025),.022,.12,.022,R(-.45,.45),0,R(-.45,.45))},.19,.27);if(says('dug up')||says('carrots lie'))scatter(8,(x,z)=>{S('cone',0xf08020,x,.028,z,.04,.13,.04,0,R(0,3),H);S('ball',0x5aa838,x+.075,.028,z,.04,.018,.03)},.02,0);if(says('worm'))worms()},
+      straw:()=>{soil();rows((x,z)=>{for(let i=0;i<6;i++)leaf(x+R(-.06,.06),R(.03,.08),z+R(-.04,.04),.08,0x3a7a30);for(let i=0;i<3;i++)S('cone',0xd81828,x+R(-.07,.07),.04,z+R(.01,.06),.035,.045,.035,PI);S('ball',0xf8f4f0,x+R(-.04,.04),.09,z,.025,.01,.025)},.22,.25);scatter(8,(x,z)=>S('disc',0xa81020,x,.022,z,.055,.008,.045),.02,0)},
+      rasp:()=>{soil();rows((x,z,k)=>{bush(x,z,.14*k,0x3a6a2c);for(let i=0;i<6;i++)S('ball',0xc01850,x+R(-.07,.07),R(.05,.13)*k,z+R(-.01,.08),.026,.026,.026)},.26,.3);scatter(8,(x,z)=>S('disc',0x981040,x,.022,z,.055,.008,.045),.02,0)},
+      bberry:()=>{soil();rows((x,z,k)=>{bush(x,z,.13*k,0x2e6a3a);for(let i=0;i<8;i++)S('ball',pick([0x2a3a9a,0x4a50b8,0x1e2a70]),x+R(-.07,.07),R(.05,.13)*k,z+R(-.01,.08),.025,.025,.025)},.26,.3);if(says('smushed'))scatter(9,(x,z)=>S('disc',0x2a2068,x,.022,z,.05,.008,.04),.02,0)},
+      melon:()=>{soil();rows((x,z,k)=>{if(R()<.55){S('ball',0x2a6a30,x,.085*k,z,.22*k,.15*k,.15*k);for(const e of[-.05,0,.05])S('ball',0x6aaa50,x+e*k,.087*k,z,.02,.153*k,.153*k)}for(let i=0;i<3;i++)leaf(x+R(-.14,.14),.04,z+R(-.1,.1),.1,0x4a8a34)},.34,.34,.2);if(says('seed')||says('splatter')){for(let i=0;i<3;i++)S('dome',0xe04050,R(-.3,.3),.02,R(.1,.4),.13,.05,.1,0,R(0,3),0);for(let i=0;i<24;i++)S('ball',0x1a1210,R(-.4,.4),.026,R(-.1,.5),.014,.008,.02)}},
+      pepper:()=>{soil();rows((x,z,k)=>{S('cyl',0x4a7a30,x,.07*k,z,.014,.14*k,.014);for(let i=0;i<4;i++)leaf(x+R(-.05,.05),R(.09,.17)*k,z+R(-.04,.04),.085,0x3a8a30);for(const e of[-.035,.035])S('ball',0x2a9a34,x+e,.07*k,z+.035,.048,.07,.048)},.24,.28);S('ball',0x2a9a34,.3,.03,.34,.09,.05,.055)},
+      grape:()=>{soil(0x665030);const hh=.46;for(const z of[-.62,-.2,.22,.64]){const h=z>.4?.26:hh;for(let x=-.78;x<=.79;x+=.39)post(x,z,h);for(const y of[h*.55,h*.95])S('box',WOOD,0,y,z,1.62,.016,.016);for(let x=-.76;x<=.77;x+=.095){leaf(x+R(-.03,.03),h*R(.5,1.05),z+R(-.03,.03),.11,pick([0x3a7a30,0x5a9a38]));if(R()<.34)for(let i=0;i<6;i++)S('ball',pick([0x5a2078,0x7a3098]),x+R(-.02,.02),h*.6-i*.014,z+.03,.03,.03,.03)}}scatter(10,(x,z)=>S('ball',0x6a2a88,x,.025,z,.028,.022,.028),.02,0)}};
+    const orchard=fruit=>()=>{turf(0x548030,45);for(const [x,z] of[[-.56,-.56],[.56,-.56],[-.58,.5],[.58,.5],[0,-.66]]){const k=z>.3?.66:1;if(!off(x,z,.1))continue;S('taper',DWOOD,x,.19*k,z,.1*k,.38*k,.1*k);for(let i=0;i<6;i++)S('ball',pick([0x3a7030,0x4a8438,0x2e6028]),x+R(-.14,.14),R(.42,.6)*k,z+R(-.12,.12),.26*k,.2*k,.26*k);
+      for(let i=0;i<10;i++){const u=x+R(-.2,.2)*k,v=z+R(.02,.17)*k,y=R(.36,.56)*k;if(fruit==='pear'){S('ball',0xc0c838,u,y,v,.042,.05,.042);S('ball',0xc0c838,u,y+.028,v,.026,.035,.026)}else if(fruit==='cherry'){for(const e of[-.016,.016])S('ball',0xd01028,u+e,y,v,.026,.026,.026)}else S('ball',0xd02820,u,y,v,.046,.045,.046)}}
+      const col=fruit==='pear'?0xa8b030:fruit==='cherry'?0xa80c20:0xb82018;scatter(16,(x,z)=>S(R()<.4?'disc':'ball',col,x,.028,z,.036,fruit==='cherry'?.016:.028,.036),.02,0)};
+    CROP.apple=orchard('apple');CROP.cherry=orchard('cherry');CROP.pear=orchard('pear');
+    if(CROP[kind]){CROP[kind]();populate();return}
+    /* --- the trail through the wood --- */
+    if(kind==='trail'){turf(0x3e5c2a,30);road(0x8a6c48,.34);for(const k of SIDES.filter(k=>!has(k)))along(k,(x,z)=>{const h=(k==='s'?.3:.62)*R(.8,1.2);R()<.6?pine(x*.9,z*.9,h,0x2a5430):oak(x*.9,z*.9,h*.85,0x386428)},.27);
+      for(const [x,z] of[[-.62,-.62],[.62,-.62],[-.62,.6],[.62,.6]])if(off(x,z,.22))pine(x,z,z>0?.3:.58,0x2a5430);
+      if(says('pine needles')){pine(.56,-.56,.8,0x1e4a2c);S('ring',0x6a4a28,.56,.6,-.42,.13,.1,1.8,H,0,0);for(const e of[-.025,.025])S('ball',0xd8e8f0,.56+e,.62,-.42,.035,.042,.035)}
+      if(says('sticks'))for(let i=0;i<20;i++)S('cyl',0x6a4a2c,R(-.6,.6),.028,R(-.6,.6),.012,R(.07,.16),.012,H,R(0,3),0);
+      if(says('pebbles')||says('stones'))pebbles(30);if(says('small plants'))scatter(22,(x,z)=>bush(x,z,.07,0x4a7a30),.12,.05);if(says('twigs'))for(let i=0;i<12;i++){const x=(i%2?.2:-.2),z=R(-.7,.7);S('cyl',0x5a3e24,x,.12,z,.012,.16,.012,0,0,x>0?.9:-.9)}
+      leaves(16);if(says('birds'))fly(3,[0x3a2a1a,0xc03020,0x2a5a9a]);if(says('apple orchard')){CROPfar()}populate();return}
+    function CROPfar(){S('taper',DWOOD,-.8,.16,.3,.08,.32,.08);S('ball',0x4a8438,-.8,.4,.3,.3,.24,.3);for(let i=0;i<7;i++)S('ball',0xd02820,-.8+R(-.1,.12),R(.34,.46),.3+R(-.13,.13),.045,.045,.045)}
+    /* --- road and dirt paths --- */
+    if(kind==='road'||kind==='new_road'){turf(0x6a8a3a,30);road(0x9a7a50,.6);pebbles(says('rocky')?60:24);if(says('weeds'))scatter(30,(x,z)=>{tuft(x,z,0x8a9a40,2);tuft(x+.03,z,0x6a8a34,2.4)},.3,.1);
+      if(says('leaves'))leaves(12);if(says('dense trees')||says('large trees'))along('n',(x,z)=>oak(x*.9,z*.9,R(.5,.7),0x386428),.3);
+      if(says('cows')){quad(-.45,.62,0xf0ece4,1,{patch:0x1c1816,horn:1,snout:0xe0a0a0});quad(.4,.66,0xf0ece4,.9,{patch:0x6a3a20,horn:1,snout:0xe0a0a0})}
+      if(n===6){house(.62,-.5,.5,0xe8dcc0,0x8a3a2a);S('box',WOOD,.6,.03,-.26,.4,.035,.16);S('cyl',WOOD,.82,.14,-.34,.01,.24,.01,0,0,.3);S('box',STRAW,.86,.04,-.34,.08,.06,.03)}
+      if(says('small farm house')&&n!==6)house(.7,-.52,.34,0xe8dcc0,0x8a3a2a);if(says('hen house'))house(.45,.66,.36,0xc8a070,0x6a3a24,{h:.18});if(says('vegetable stand')){counter(.64,.3,.34);for(let i=0;i<9;i++)S('ball',pick([0xd02818,0xe07820,0x5aa838]),.5+i*.035,.24,.3+R(-.04,.04),.05,.05,.05)}
+      if(id==='new_road3'){for(const x of[-.55,.55]){crate(x,-.4,.2);sack(x*.9,.3)}person(.42,.1,0x4a3a5a,{hat:0x2a1a20})}populate();return}
+    if(kind==='path'){turf(0x688c38,26);road(0x9a7a52,.4);
+      if(says('pebbles')||says('rocks')||says('stones')||says('rubble'))pebbles(48);if(says('weeds'))scatter(26,(x,z)=>tuft(x,z,0x7a9040,2),.24,.1);if(says('leaves')||says('leaf'))leaves(says('single')?1:14);if(says('dust'))for(let i=0;i<10;i++)S('ball',0xc8b088,R(-.2,.2),.045,R(-.6,.6),.07,.025,.07);
+      if(says('wildflowers'))blooms(26);
+      // what grows or stands on each side
+      const WHAT=[[/corn/,0x7a9a34,.42],[/wheat/,0xd8b848,.32],[/lettuce|cabbage/,0x8ac050,.09],[/pumpkin/,0xe07820,.1],[/potato/,0x3a7a30,.08],[/strawberry/,0xd01830,.07],[/tomato/,0xd82818,.13],[/bean/,0x5a9a38,.11],[/carrot/,0xe87820,.09],[/pepper/,0x2a9a34,.12],[/blueberr/,0x3a4ac0,.13],[/raspberr/,0xc01850,.13],[/watermelon/,0x2a6a30,.11],[/vineyard/,0x6a2a88,.3],[/cherry/,0xd01028,.4],[/pear/,0xc0c838,.4],[/apple/,0xd02820,.4]];
+      for(const k of['n','s','e','w']){const re=new RegExp('(to the '+NAME[k]+'[^.]*?|'+NAME[k]+' is [^.]*?)(corn|wheat|lettuce|cabbage|pumpkin|potato|strawberry|tomato|bean|carrot|pepper|blueberr|raspberr|watermelon|vineyard|cherry|pear|apple|meadow|pond|stable|barn|pig pen|hen house|pasture)'),re2=new RegExp('(corn|wheat|lettuce|pumpkin|potato|strawberry|tomato|bean|carrot|pepper|blueberry|watermelon|vineyard|cherry orchard|pear orchard|apple orchard|meadow|pig pen|barn|stable|hen house|pasture)[^.,]{0,28}?to the '+NAME[k]);
+        const m=dl.match(re),m2=dl.match(re2),w=m?m[2]:m2?m2[1]:null;if(!w)continue;
+        if(/meadow|pasture/.test(w)){along(k,(x,z)=>{for(let i=0;i<4;i++)tuft(x*.8+R(-.09,.09),z*.8+R(-.09,.09),0x78b040,2);flower(x*.82,z*.82,pick([0xf8e020,0xffffff,0x8060e0]))},.2)}
+        else if(/pond/.test(w)){const [a,b]=DIR[k];water(a*.86,b*.86,a?.24:1.7,b?.24:1.7)}
+        else if(/stable|barn/.test(w)){const [a,b]=DIR[k],h=k==='s'?.16:.44;for(const u of[-.55,.55]){S('box',0x8a3a28,a?a*.98:u,h/2,b?b*.98:u,a?.1:.6,h,b?.1:.6);S('box',0x4a2a1c,a?a*.98:u,h+.03,b?b*.98:u,a?.18:.66,.05,b?.18:.66);S('box',WHITE,a?a*.92:u,h*.55,b?b*.92:u,.1,.09,.1)}}
+        else if(/pig|hen/.test(w)){if(/pig/.test(w))quad(DIR[k][0]*.72,DIR[k][1]*.72,0xe89898,.9,{snout:0xc87070});else{house(DIR[k][0]*.82,DIR[k][1]*.82,.34,0xc8a070,0x6a3a24,{h:.18})}}
+        else{const c=WHAT.find(q=>q[0].test(w));if(c)along(k,(x,z)=>{for(const t of[.9,.72]){const u=x*(x*x>.9?t:1),v=z*(z*z>.9?t:1);if(!off(u,v,.2))continue;S('cyl',0x4a7a30,u,c[2]/2,v,.016,c[2],.016);S('ball',0x4a8a34,u,c[2]*.8,v,.1,c[2]>.3?.14:.05,.1);S('ball',c[1],u+.02,c[2],v+.02,.06,.06,.06)}},.19)}}
+      if(says('large wooden stable')&&says('to the west')&&!has('w'))for(let z=-.6;z<=.61;z+=.3)S('box',0x8a3a28,-.98,.2,z,.1,.4,.29);
+      if(says('barn to the east')){house(.62,-.52,.46,0x8a3a28,0x4a2a1c,{h:.34})}
+      for(let i=0;i<5;i++)S('box',pick([0xd8b848,0xc86818,0x8ac050]),R(-.16,.16),.03,R(-.6,.6),.06,.006,.022,0,R(0,3),0);populate();return}
+    /* --- open farm land --- */
+    if(kind==='farm'){
+      if(id==='farm_1'){turf(0x5a8a34,30);road(0x8a7050,.24);for(const [x,z] of[[-.52,-.55],[.52,-.55],[-.52,.5],[.52,.5]])flowers(x,z,.56,pick([0xe85090,0xf0d030,0x8a60e0,0xe83828,WHITE]),22);for(const x of[-.3,.3])flowers(x,-.72,.3,0xf08020,10);bees(4);for(let i=0;i<5;i++)bird(R(-.5,.5),R(.2,.4),R(-.5,.5),pick([0xf0a030,0xe060c0,0x60a0f0]));populate();return}
+      soil(0x5a3a20);road(0x8a6a44,.2);const C=[0x8ac050,0xd8b848,0x4a9a38,0xe07820];[[-.5,-.5],[.5,-.5],[-.5,.5],[.5,.5]].forEach(([cx,cz],q)=>{const c=C[(q+n)%4];for(let i=0;i<4;i++){S('box',0x4a2e18,cx,.016,cz-.24+i*.16,.6,.016,.07);for(let j=0;j<6;j++){const x=cx-.26+j*.104,z=cz-.24+i*.16;if(off(x,z,.14))S('ball',c,x,.05,z,.055,c===0xd8b848?.12:.06,.055)}}});
+      if(says('irrigated'))for(const x of[-.2,.2])W('box',0x5ab0d8,x,.024,0,.05,.006,1.7);if(says('oats'))for(let i=0;i<40;i++)S('cyl',0xe0c868,R(.3,.8),.09,R(-.8,-.2),.008,.18,.008,R(-.2,.2),0,R(-.2,.2));
+      if(says('farm house')&&!has('n'))house(0,-.72,.55,0xe8dcc0,0x8a3a2a);if(says('wooden barn')&&!has('w'))for(let z=-.5;z<=.51;z+=.33){S('box',0x8a3a28,-.96,.22,z,.12,.44,.32);S('box',0x4a2a1c,-.96,.46,z,.2,.05,.34)}
+      if(says('pig pen')){const k=has('s')?'e':'s';quad(DIR[k][0]*.8+.2,DIR[k][1]*.8,0xe89898,.8,{snout:0xc87070})}populate();return}
+    /* --- the farmstead --- */
+    if(kind==='house'){
+      if(id==='house_8'){tiles(0x6a5a48,0x5e4e3e,6);walls(0x6a5e50,.56,0x3a2a1c,.24);for(const x of[-.55,0,.55]){for(const y of[.1,.25,.4]){S('box',WOOD,x,y,-.78,.46,.018,.14);for(let i=0;i<5;i++){const c=pick([0xa81828,0xe09020,0x6a2a78,0x5a9a30]);S('cyl',c,x-.18+i*.09,y+.055,-.78,.06,.09,.06);S('disc',0xd8ccb0,x-.18+i*.09,y+.105,-.78,.065,.014,.065)}}}for(const z of[-.3,.15])shelf(-.76,z,.36,[0xc83828,0xe0a020]);stairs(.55,.35,true);crate(-.4,.5,.18);fog('#8a7858',.16,2,.2);populate();return}
+      floorBoards(0xa8784a,0x9a6c40);walls(0xe0d4b8,.5,DWOOD,.24);
+      if(id==='house_1'){for(let x=-.7;x<=-.19;x+=.17)counter(x,-.72,.16);shelf(.45,-.76,.6,[0xf0f0f0,0x60a0d0,0xd8a060]);forge(.72,-.34,true);table(0,.05,.5,.3,.15);for(const x of[-.34,.34])stool(x,.05);S('ball',0xc8904a,0,.2,.05,.12,.06,.09);S('ball',0xa86a30,-.14,.18,.08,.07,.04,.05);
+        for(const y of[.26])for(const z of[.1]){S('box',0x88c8f0,.865,y,z,.014,.18,.26);S('box',WOOD,.855,y,z,.02,.2,.014);S('box',WOOD,.855,y,z,.02,.014,.28);for(let i=0;i<4;i++)flower(.8,z-.12+i*.08,pick([0xe85090,0xf0d030]))}}
+      if(id==='house_2'){S('box',IRON,-.66,.14,-.56,.24,.24,.2);S('cyl',IRON,-.66,.44,-.56,.07,.4,.07);Gl('box',0xff8020,-.66,.11,-.45,.1,.08,.01);flames.push([-.66,TOP+.2,-.45,0xff8030]);stairs(.6,-.45,true);S('box',0x0c0806,-.45,.018,.45,.34,.012,.3);S('box',WOOD,-.45,.09,.3,.34,.014,.28,-1,0,0);for(let i=0;i<3;i++)S('box',0x5a3a1c,-.45,.022,.38+i*.07,.28,.006,.04);table(.45,.45,.3,.22,.12)}
+      if(id==='house_3'){S('box',0x8a3a34,0,.02,.0,.9,.008,.8);for(const [x,z,ry] of[[-.68,-.25,H],[.68,-.25,-H]]){S('box',0x5a6a9a,x,.08,z,.24,.12,.55);S('box',0x4a5a88,x+(x<0?-.1:.1),.2,z,.07,.2,.55);for(const e of[-.26,.26])S('box',0x4a5a88,x,.16,z+e,.24,.07,.07)}for(const x of[-.6,.6]){S('ball',0x8a6a3a,x,.1,.48,.24,.18,.22);S('ball',0x9a7a48,x,.23,.54,.22,.2,.09)}table(0,.0,.4,.28,.1);for(let i=0;i<3;i++)S('box',PAPER,-.1+i*.09,.118+i*.004,R(-.05,.05),.12,.006,.09,0,R(-.5,.5),0);lantern(-.25,.36,-.7)}
+      if(id==='house_4'||id==='house_6'){const c=id==='house_4'?0x3a5a9a:0xc86890;for(const y of[0,.24]){S('box',DWOOD,-.62,y+.05,-.45,.34,.05,.6);S('box',c,-.62,y+.09,-.45,.3,.035,.56);S('ball',WHITE,-.62,y+.12,-.68,.2,.05,.1)}for(const x of[-.79,-.45])for(const z of[-.74,-.16])post(x,z,.44);
+        if(id==='house_4'){for(let i=0;i<4;i++){S('box',0xc0c4cc,.45+R(-.08,.08),.03+i*.012,.35,.28,.012,.025,0,R(-.8,.8),0);S('box',WOOD,.32,.03+i*.012,.35,.025,.018,.09)}for(let i=0;i<9;i++){const x=.3+R(-.1,.25),z=-.35+R(-.15,.15);S('cyl',0x8a2020,x,.04,z,.028,.06,.028);S('ball',0xe8c098,x,.085,z,.028,.028,.028);S('ball',0x181418,x,.103,z,.03,.018,.03)}}
+        else{for(const [y,x] of[[.13,-.6],[.37,-.66]]){person(x,-.4,0xf0a0c0,{s:.42,hair:0xd8a040});S('ball',0xb08050,x+.06,y+.04,-.3,.09,.09,.08);for(const e of[-.03,.03])S('ball',0xb08050,x+.06+e,y+.095,-.3,.035,.035,.03)}S('box',0xf0a8c8,.2,.02,.2,.7,.008,.6);quad(.45,.3,0xe0c8a0,.5,{long:1});quad(.2,.42,0x8a6a4a,.45,{})}}
+      if(id==='house_5'){S('box',0x7a2a2a,0,.022,0,.26,.008,1.7);stairs(-.66,.0,false);painting('n',0,'land',.3);for(const x of[-.45,.45])lantern(x,.34,-.72)}
+      if(id==='house_7'){bed(-.55,-.35,0x6a3a7a,.56,.72);for(const x of[-.72,-.4])S('ball',WHITE,x,.13,-.62,.24,.06,.14);S('box',DWOOD,.72,.26,-.15,.22,.52,.6);for(const e of[-.04,.04])S('ball',GOLD,.6,.28,-.15+e,.024,.024,.024);chest(-.55,.2);S('box',0x88a0b8,0,.02,.25,.6,.008,.4)}
+      populate();return}
+    if(id==='veg_stand'){turf(0x6a8a3a,24);road(0x9a7a50,.4);counter(.3,-.35,.8);for(const x of[-.1,.7])post(x,-.35,.55);S('box',0xc83828,.3,.57,-.35,.92,.03,.34,.25,0,0);for(let i=0;i<4;i++)S('box',WHITE,-.04+i*.23,.588,-.35,.11,.012,.34,.25,0,0);
+      const C=[0xd02818,0xe07820,0x5aa838,0xf0d040,0x6a2a88,0xc01850];[[.0,-.35],[.2,-.35],[.4,-.35],[.6,-.35]].forEach(([x,z],i)=>{for(let k=0;k<12;k++)S('ball',C[i],x+R(-.06,.06),.22+R(0,.035),z+R(-.05,.05),.05,.05,.05)});
+      [[-.5,-.5],[-.55,-.1],[-.5,.4],[.55,.25],[.5,.6]].forEach(([x,z],i)=>{S('cyl',0xa8783c,x,.07,z,.2,.14,.2);S('ring',0x7a5428,x,.14,z,.2,.2,1,H,0,0);for(let k=0;k<12;k++)S('ball',C[i%6],x+R(-.06,.06),.16+R(0,.04),z+R(-.06,.06),.065,.06,.065)});populate();return}
+    if(kind==='barn'){
+      if(id==='barn_4'){floorBoards(0x9a7448,0x8a663c);walls(0x7a4a30,.34,DWOOD,.24);straw(200);for(const [x,z] of[[-.62,-.6],[-.34,-.66],[.6,-.55],[-.66,.4],[.62,.45]])hay(x,z);hay(-.48,-.62);S('box',STRAW,-.48,.17,-.62,.22,.12,.14);for(let i=0;i<30;i++)S('ball',0xc8a040,R(-.8,.8),.025,R(-.8,.8),R(.08,.2),.04,R(.08,.2));eaves(0x4a2a1c,.7);stairs(.25,.25,false);populate();return}
+      if(id==='barn_5'){tiles(0x4a3e30,0x42362a,5);walls(0x5a4a3a,.56,0x2a1e14,.24);straw(70);for(const [f,u] of[['n',-.4],['n',.35],['w',-.3],['e',.2]])panel(f,u,.24,.3,.22,0x5a4a3a,P=>{for(let i=0;i<9;i++)P(0xd8ccb0,R(-.12,.12),R(-.08,.08),.006,R(.04,.1),.02,R(-.4,.4))});stairs(.55,-.4,true);fog('#3a3020',.24,3,.2);populate();return}
+      S('box',0x7a5a38,0,.004,0,1.82,.008,1.82);straw(says('hay')?120:30);walls(0x8a3a28,.62,DWOOD,.26);for(const z of[-.55,.05,.55]){if(has('e')&&z===.05)continue;S('box',WOOD,.66,.12,z+.22,.44,.24,.028);quad(.66,z,pick([0xf0ece4,0xc89868]),1.05,{patch:0x2a1a12,horn:1,snout:0xe0a0a0})}
+      for(const z of[-.45,.45])S('box',DWOOD,0,.72,z,1.76,.05,.05);for(const x of[-.5,.5])for(const z of[-.45,.45])if(off(x,z,.12))post(x,z,.72);if(has('u'))stairs(-.6,-.45,true);if(has('d'))stairs(-.6,.45,false);hay(-.66,.0);populate();return}
+    if(kind==='stable'){S('box',0x6e5234,0,.004,0,1.82,.008,1.82);straw(says('loose stones')?30:90);if(says('loose stones'))pebbles(50);walls(0x9a6a3c,.48,DWOOD,.28);
+      for(const k of SIDES.filter(k=>!has(k)&&k!=='s')){const [a,b]=DIR[k];if(says('gear'))for(const u of[-.4,0,.4]){S('ring',0x4a2a14,a?a*.93:u,.3,b?b*.93:u,.13,.16,.6,0,a?H:0,0);S('box',0x3a2010,a?a*.93:u,.2,b?b*.93:u,.016,.12,.016)}}
+      if(says('bridles'))for(const u of[-.55,.55]){S('ring',0x4a2a14,u,.3,-.83,.13,.17,.6);S('box',IRON,u,.22,-.83,.11,.012,.012)}
+      if(says('gates'))for(const k of['n','s']){const z=DIR[k][1];for(const e of[-1,1])for(let i=0;i<3;i++)S('box',WOOD,e*(.33+i*.07),.14,z*.97,.035,.28,.035)}
+      if(says('gear')){saddle(-.55,.2,.45);post(-.55,.45,.18)}hay(.6,-.6);S('box',DWOOD,-.56,.07,-.62,.36,.12,.15);W('box',0x4a98c8,-.56,.135,-.62,.3,.006,.1);if(id==='stable_5'){barrel(.62,.55);barrel(.46,.62)}populate();return}
+    if(kind==='hen'){S('box',0x8a6a40,0,.004,0,1.82,.008,1.82);straw(90);walls(0xc8a070,.48,DWOOD,.24);
+      for(const k of['w','e','n'].filter(k=>!has(k)))for(const y of[.14,.3])for(const u of[-.55,-.18,.19,.56]){const [a,b]=DIR[k],x=a?a*.86:u,z=b?b*.86:u;S('box',WOOD,x,y,z,a?.14:.3,.018,b?.14:.3);S('ball',STRAW,x,y+.025,z,.16,.05,.14);if(R()<.6)for(let i=0;i<1+R(0,3);i++)S('ball',0xf4ecd8,x+i*.035-.035,y+.055,z,.034,.044,.034)}
+      for(let i=0;i<22;i++)S('dome',0xf0e8d8,R(-.55,.55),.02,R(-.55,.55),.032,.016,.028,R(-.6,.6),R(0,3),R(-.6,.6));populate();return}
+    if(kind==='pig'){S('box',0x5a3e28,0,.004,0,1.82,.008,1.82);for(let i=0;i<60;i++)S('ball',pick([0x4a3020,0x6a4a30,0x3a2618]),R(-.8,.8),.012,R(-.8,.8),R(.1,.26),.022,R(.08,.22));puddle(7,0x4a3824);S('box',DWOOD,0,.06,-.62,.8,.1,.18);for(let i=0;i<30;i++)S('ball',pick([0x8ab040,0xd86020,0xd8c080,0x9a3030]),R(-.36,.36),.12,-.62+R(-.06,.06),.05,.04,.05);
+      for(let i=0;i<14;i++)S('ball',pick([0x8ab040,0xd86020,0xd8c080]),R(-.6,.6),.028,R(-.4,.6),.045,.022,.035);populate();return}
+    if(kind==='pasture'){turf(0x5a9434,70);scatter(says('high grass')||says('tall')?60:30,(x,z)=>{tuft(x,z,0x74b040,2.1)},.1,.1);if(says('dandelion'))blooms(34,[0xf8e020,0xf8e020,0xf0f0e0]);else blooms(8,[0xf8e020]);
+      if(id==='pasture_7')for(const z of[-.38,.38]){post(.94,z,.36);S('box',WOOD,.78,.2,z,.32,.03,.03)}
+      if(n%3===0){S('box',DWOOD,-.5,.07,-.55,.44,.1,.18);W('box',0x4a98c8,-.5,.122,-.55,.38,.006,.12)}populate();return}
+    /* --- meadows, the grassy field, the pond --- */
+    if(kind==='meadow'||kind==='field'){turf(kind==='field'?0x4e8a30:0x589434,85);
+      if(kind==='meadow'){scatter(says('tall')?48:26,(x,z)=>tuft(x,z,pick([0x78b840,0x8ac84c]),says('tall')?2.4:1.5),.02,0);blooms(says('wildflowers')?46:20);
+        if(says('butterflies'))for(let i=0;i<8;i++){const x=R(-.6,.6),y=R(.22,.46),z=R(-.6,.5),c=pick([0xf08020,0xf0e040,0x50a0f0,0xe060c0]);for(const e of[-1,1])S('box',c,x+e*.028,y,z,.048,.006,.052,0,0,e*.6)}
+        if(says('bumblebee'))bees(8);if(says('hummingbird'))for(let i=0;i<3;i++){const x=R(-.5,.5),y=R(.24,.4),z=R(-.5,.5);fowl(x,z,0x20a060,0x208a70,{s:.45,y})}if(says('birds')||says('bird '))fly(4,[0x2a2a34,0x8a5a30]);if(says('butterfl')&&R()<.5)fly(1,[0x3a5a9a])}
+      else{if(says('trees'))for(const [x,z] of[[-.62,-.62],[.64,-.56],[-.66,.55]])oak(x,z,z>0?.34:.62,0x3a7a2c);else oak(.66,-.6,.55,0x3a7a2c);blooms(10,[0xffffff,0xf8e020]);if(says('clouds'))for(const [x,z] of[[-.45,-.5],[.35,-.2]]){for(let i=0;i<4;i++)S('ball',0xf8f8ff,x+i*.085,.86+R(-.02,.03),z+R(-.03,.03),.16,.09,.12)}
+        if(says('wind'))for(let i=0;i<9;i++)S('box',0x9ad060,R(-.6,.6),R(.14,.38),R(-.6,.6),.03,.004,.018,R(-.6,.6),R(0,3),R(-.6,.6))}
+      populate();return}
+    if(kind==='pond'){const deep=says('very cold')||says('center of the pond.')?2:says('thigh')||says('waist')?1:0, wc=[0x4a9ab8,0x2a7098,0x1a4a7a][deep];S('box',[0x8a8260,0x3a5a60,0x14324a][deep],0,.002,0,1.84,.006,1.84);
+      if(deep<2)pebbles(deep?30:80);W('box',wc,0,.05,0,1.84,.012,1.84);for(let i=0;i<14;i++)S('box',0xd8f4ff,R(-.75,.75),.06,R(-.75,.75),R(.07,.2),.002,.008,0,R(-.2,.2),0);
+      for(const k of SIDES.filter(k=>!has(k))){along(k,(x,z)=>{S('box',0x7a6440,x*.95,.05,z*.95,z*z>.9?.26:.14,.09,x*x>.9?.26:.14);for(let i=0;i<3;i++)tuft(x*.95+R(-.06,.06),z*.95+R(-.06,.06),0x6a9a38,2.2)},.22)}
+      if(says('ferns'))scatter(14,(x,z)=>{for(let i=0;i<6;i++){const a=i*1.05;S('box',0x3a9048,x+Math.cos(a)*.035,.075,z+Math.sin(a)*.035,.085,.008,.024,0,-a,.6)}},.02,0);
+      if(says('weeds'))scatter(8,(x,z)=>reed_(x,z),.3,.3);if(says('larger rocks')||says('large rocks'))stones(6,.1,.17,.05);if(says('glare')||says('sparkl')||says('glimmer'))for(let i=0;i<20;i++)Gl('ball',0xfff8c0,R(-.7,.7),.065,R(-.7,.7),.018,.008,.018);
+      if(says('leafy fern that is tickling')||says('something else'))eyes(.3,.07,.34,0x80ff80);populate();return}
+    if(kind==='bank'){turf(0x5a8a34,40);const water_=SIDES.filter(k=>new RegExp('(pond[^.]*'+NAME[k]+'|'+NAME[k]+'[^.]*(is|lies)[^.]*pond(?! is a))').test(dl.split(/\.\s+/).filter(t=>/pond (itself )?(lies|continues|branches|is)|lies the pond|clear blue pond|the pond to/.test(t)).join('. ')));
+      for(const k of(water_.length?water_:['s'])){const [a,b]=DIR[k];S('box',0x6a5030,a*.68,.013,b*.68,a?.34:1.8,.01,b?.34:1.8);water(a*.86,b*.86,a?.3:1.8,b?.3:1.8,0x2a7098);along(k,(x,z)=>{if(R()<.7)reed_(x*.72+R(-.05,.05),z*.72+R(-.05,.05))},.3)}
+      if(says('pebbles'))pebbles(45);if(says('muddy'))for(let i=0;i<22;i++)S('ball',0x4a3420,R(-.6,.6),.012,R(-.6,.6),R(.1,.22),.02,R(.08,.18));
+      if(says('large rocks')||says('large stones'))for(const [x,z] of[[-.45,.3],[.4,-.35],[.2,.45]]){rock(x,z,R(.17,.24),0x8a847c);if(says('moss'))S('ball',0x3a6a28,x,.13,z,.14,.06,.12)}
+      scatter(says('knee-high')||says('tall')||says('high')?34:16,(x,z)=>tuft(x,z,0x7a9a3a,2.5),.2,.2);if(says('worms'))worms();if(says('bugs'))for(let i=0;i<10;i++)S('ball',0x1a1a14,R(-.6,.6),.026,R(-.6,.6),.03,.016,.022);populate();return}
+    turf();populate();return;
+  }
+
+  /* ---------- Farm (farm, farm1, farm2, farm3) ---------- */
+  if(/^farm\d?$/.test(zone)||r.id==='new_road3@torsbay'){
+    const d=(r.desc||''), dl=d.toLowerCase(), n=+(id.match(/\d+$/)||[0])[0], kind=id.replace(/_?\d+$/,''), mobs=r.mobs||[], items=r.items||[];
+    const says=w=>dl.includes(w), SIDES=['n','s','e','w'], NAME={n:'north',s:'south',e:'east',w:'west'};
+    const sent=dl.split(/(?<=\.)\s+|, and |, while |\bwhile\b/);
+    const fenced={};for(const t of sent){if(!/fence|fenced/.test(t))continue;for(const k of SIDES)if(t.includes(NAME[k])&&!has(k))fenced[k]=/wire|small fence|smaller/.test(t)?'wire':'wood'}
+    const along=(k,f,step=.24)=>{const [x,z]=DIR[k];for(let u=-.8;u<=.81;u+=step)f(x?x*1.02:u,z?z*1.02:u,u)};
+    const rail=(k,type)=>{const [a,b]=DIR[k];const h=type==='wire'?.14:(k==='s'?.15:.24);along(k,(x,z)=>post(x,z,h),type==='wire'?.4:.2);
+      for(const y of type==='wire'?[.05,.09,.13]:[h*.4,h*.85])S('box',type==='wire'?0xb8bcc4:WOOD,a*1.02,y,b*1.02,a?(type==='wire'?.006:.022):1.68,type==='wire'?.006:.026,a?1.68:(type==='wire'?.006:.022))};
+    for(const k in fenced)rail(k,fenced[k]);
+    const soil=(c=0x6a4a2a)=>{S('box',c,0,.004,0,1.82,.008,1.82);for(let i=0;i<150;i++)S('ball',pick([c+0x0c0804,c-0x0c0804,c]),R(-.86,.86),.012,R(-.86,.86),R(.02,.06),.012,R(.02,.05))};
+    const turf=(c=0x5a8a34,m=60)=>{S('box',c,0,.004,0,1.82,.008,1.82);for(let i=0;i<m;i++)tuft(R(-.85,.85),R(-.85,.85),pick([0x6a9e3a,0x7ab044,0x589030,0x88b848]),R(.6,1.3))};
+    const rows=(f,dx=.27,dz=.3,m=.17)=>{for(let z=-.72;z<=.73;z+=dz){S('box',0x57381e,0,.014,z,1.74,.014,.1);for(let x=-.74;x<=.75;x+=dx){if(Math.abs(x)<m&&Math.abs(z)<m)continue;f(x+R(-.03,.03),z+R(-.02,.02),z>.4?.7:1)}}};
+    const leaf=(x,y,z,s,c)=>S('ball',c,x,y,z,s,s*.35,s*.55,R(-.4,.4),R(0,3),R(-.4,.4));
+    const worms=()=>scatter(5,(x,z)=>{for(let i=0;i<4;i++)S('ball',0xc87868,x+i*.018,.018,z+Math.sin(i*1.6)*.012,.022,.015,.018)},.02,0);
+    const pebbles=(m=40)=>{for(let i=0;i<m;i++)S('ball',pick([0x9a948a,0x8a847c,0xb0aaa0,0x6a665e]),R(-.8,.8),.02,R(-.8,.8),R(.018,.042),.016,R(.018,.04))};
+    const leaves=(m=14,c=[0xb87830,0x8a9a40,0xa85828])=>{for(let i=0;i<m;i++)S('box',pick(c),R(-.75,.75),.03,R(-.75,.75),.035,.004,.022,0,R(0,3),R(-.3,.3))};
+    const fly=(m,c)=>{for(let i=0;i<m;i++)bird(R(-.7,.7),R(.34,.62),R(-.7,.6),pick(c))};
+    const bees=m=>{for(let i=0;i<m;i++){const x=R(-.7,.7),y=R(.14,.32),z=R(-.7,.6);S('ball',0xf0c020,x,y,z,.034,.028,.026);S('box',0x181410,x,y,z,.008,.032,.03);for(const e of[-.014,.014])S('ball',0xf0f4ff,x,y+.022,z+e,.022,.006,.018)}};
+    const blooms=(m,cols=[0xf8e020,0xf8e020,0xffffff,0xe060a0,0x8060e0,0xf06030])=>scatter(m,(x,z)=>{flower(x,z,pick(cols));flower(x+R(-.05,.05),z+R(-.05,.05),pick(cols))},.1,.1);
+    /* --- creatures and folk --- */
+    const quad=(x,z,c,s=1,o={})=>{S('ball',c,x,.14*s,z,.24*s,.14*s,.13*s);for(const a of[-.075,.075])for(const b of[-.038,.038])S('cyl',o.leg??c,x+a*s,.045*s,z+b*s,.026*s,.09*s,.026*s);S('ball',o.head??c,x+.14*s,.2*s,z,.095*s,.085*s,.08*s);
+      for(const e of[-.03,.03])S('cone',o.ear??c,x+.135*s,.255*s,z+e*s,.028*s,(o.long?.09:.04)*s,.018*s);for(const e of[-.02,.02])S('box',0x14100c,x+.185*s,.215*s,z+e*s,.008,.012,.012);if(o.tail)S('ball',o.tail,x-.15*s,.17*s,z,.11*s,.06*s,.06*s,0,0,.5);
+      if(o.patch)for(let i=0;i<4;i++)S('ball',o.patch,x+R(-.08,.07)*s,.17*s+R(-.02,.03),z+(i%2?.055:-.055)*s,.07*s,.06*s,.03*s);if(o.horn)for(const e of[-.03,.03])S('cone',0xe8dcc0,x+.14*s,.27*s,z+e*s,.016*s,.07*s,.016*s,e*8,0,0);if(o.snout)S('cyl',o.snout,x+.195*s,.19*s,z,.045*s,.035*s,.045*s,0,0,H)};
+    const fowl=(x,z,body,head,o={})=>{const s=o.s||1,y=o.y||0;S('ball',body,x,y+.07*s,z,.12*s,.08*s,.085*s);S('ball',head,x+.055*s,y+.135*s,z,.052*s,.052*s,.048*s);S('cone',0xe8a020,x+.092*s,y+.13*s,z,.022*s,.04*s,.022*s,0,0,-H);for(const e of[-.02,.02])S('cyl',0xd89020,x+e,y+.02*s,z,.008,.045*s,.008);
+      if(o.comb)S('ball',0xd02818,x+.055*s,y+.175*s,z,.035*s,.028*s,.012*s);if(o.fan)for(let i=0;i<7;i++){const a=-.9+i*.3;S('box',i%2?0x7a4a20:0x4a2a14,x-.07*s,y+.1*s+Math.cos(a)*.06*s,z+Math.sin(a)*.08*s,.012,.11*s,.03*s,a,0,0)}else S('cone',body,x-.075*s,y+.09*s,z,.04*s,.06*s,.02*s,0,0,1.1)};
+    const frog=(x,z,c,y=.02)=>{S('disc',0x3a7a30,x,y,z,.16,.008,.16);S('ball',c,x,y+.035,z,.075,.05,.065);S('ball',c,x+.035,y+.065,z,.045,.035,.05);for(const e of[-.02,.02]){S('ball',0xf0e060,x+.045,y+.09,z+e,.018,.018,.018);S('ball',c,x-.03,y+.02,z+e*2.4,.05,.025,.022)}};
+    const turtle=(x,z)=>{S('dome',0x4a6a30,x,.035,z,.14,.08,.12);for(let i=0;i<4;i++)S('ball',0x6a8a40,x+(i%2?.05:-.05),.035,z+(i<2?.06:-.06),.04,.028,.035);S('ball',0x7a9a48,x+.09,.06,z,.045,.04,.035)};
+    const ant=(x,z)=>{for(const [dx,s] of[[-.09,.11],[0,.07],[.08,.08]])S('ball',0x3a1810,x+dx,.075,z,s,s*.75,s*.75);for(let i=0;i<6;i++){const e=i<3?1:-1,k=(i%3)-1;S('cyl',0x1a0c08,x+k*.045,.05,z+e*.065,.01,.11,.01,e*.9,0,k*.4)}for(const e of[-.022,.022])S('cyl',0x1a0c08,x+.12,.12,z+e,.005,.08,.005,0,0,-.9)};
+    const dragon=(x,z,c)=>{S('ball',c,x,.14,z,.34,.19,.19);S('cyl',c,x+.17,.24,z,.07,.2,.07,0,0,-.7);S('ball',c,x+.26,.32,z,.11,.08,.08);S('cone',c,x+.34,.31,z,.05,.09,.05,0,0,-H);for(const e of[-1,1]){S('box',c,x-.02,.28,z+e*.15,.2,.012,.2,e*-.6,0,.2);S('cone',0xf0e8d0,x+.24,.39,z+e*.03,.018,.07,.018,e*.3,0,0)}S('cone',c,x-.26,.09,z,.09,.3,.07,0,0,1.75)};
+    const big=(x,z,a)=>{const C={watermelon:[0x2a6a30,0x4a9a3a],pumpkin:[0xe07820,0xf09030],tomato:[0xd02818,0xe84030],bean:[0x4a8a34,0x6aaa40],strawberry:[0xd01830,0xe83848],raspberry:[0xb01848,0xd03060],potato:[0x9a7a48,0xb8965a],carrot:[0xe87018,0xf08828],'green pepper':[0x2a8a34,0x3aa040]};
+      const k=Object.keys(C).find(k=>a.includes(k))||'bean';for(let i=0;i<7;i++){const t=i*.9;S('cyl',0x3a7a2c,x+Math.cos(t)*.09,.13,z+Math.sin(t)*.09,.018,.28,.018,Math.sin(t)*.7,0,-Math.cos(t)*.7);leaf(x+Math.cos(t)*.19,.23+R(-.03,.05),z+Math.sin(t)*.19,.13,pick([0x4a9a38,0x3a8030]))}
+      S('ball',C[k][0],x,.13,z,.2,k==='carrot'?.26:.18,.2);S('ball',C[k][1],x+.08,.3,z,.09,.09,.09);for(const e of[-.028,.028])Gl('ball',0xfff060,x+e,.16,z+.1,.022,.018,.014)};
+    const horseStall=(x,z,pony)=>horse(x,z,pony?0x9a6a3a:0x5a3018,pony?.8:1.15);
+    const creature=(s,x,z)=>{const a=s.toLowerCase();
+      if(/scarecrow/.test(a)){post(x,z,.4);S('box',WOOD,x,.3,z,.34,.025,.025);S('taper',0x7a5a30,x,.25,z,.14,.18,.09);S('ball',0xd8b878,x,.4,z,.09,.09,.09);S('cone',0x4a3418,x,.47,z,.17,.08,.17);for(const e of[-.17,.17])for(let i=0;i<4;i++)S('box',STRAW,x+e,.28,z+R(-.02,.02),.008,.06,.008,0,0,R(-.6,.6));return}
+      if(/crow/.test(a)){post(x,z,.14);fowl(x,z,0x14141a,0x14141a,{s:.7,y:.13});return}
+      if(/large (watermelon|pumpkin|green pepper|carrot|raspberry|potato|tomato|bean|strawberry)|strawberry plant/.test(a))return big(x,z,a);
+      if(/corn stalk|wheat stalk/.test(a)){const c=/corn/.test(a)?0x7a9a34:0xd8b848;for(let i=0;i<5;i++){const u=x+R(-.08,.08),v=z+R(-.08,.08);S('cyl',c,u,.28,v,.022,.56,.022,R(-.2,.2),0,R(-.2,.2));leaf(u+.04,.3,v,.12,c);S('ball',0xf0d050,u,.58,v,.045,.11,.045)}for(const e of[-.03,.03])Gl('ball',0xfff060,x+e,.36,z+.11,.022,.018,.014);return}
+      if(/vines|waving|twigs|tree towers|pear tree|apple tree/.test(a)){const f=/pear/.test(a)?0xc8d040:/apple|cherry/.test(a)?0xc81830:/grape/.test(a)?0x6a2a8a:/blueberry/.test(a)?0x3a4ac0:0x4a8a34;S('taper',DWOOD,x,.2,z,.11,.4,.11);for(let i=0;i<5;i++){const t=i*1.26;S('cyl',DWOOD,x+Math.cos(t)*.13,.42,z+Math.sin(t)*.13,.028,.3,.028,Math.sin(t),0,-Math.cos(t));S('ball',0x3a7a30,x+Math.cos(t)*.23,.5,z+Math.sin(t)*.23,.17,.13,.17);S('ball',f,x+Math.cos(t)*.25,.43,z+Math.sin(t)*.25,.05,.06,.05)}for(const e of[-.03,.03])Gl('ball',0xfff060,x+e,.27,z+.07,.022,.018,.014);return}
+      if(/head of (lettuce|cabbage)/.test(a)){for(let i=0;i<9;i++)leaf(x+R(-.05,.05),.07+R(0,.06),z+R(-.05,.05),.17,pick([0x8ac050,0x6aa844,0xa8d060]));return}
+      if(/dragon/.test(a))return dragon(x,z,/silver/.test(a)?0xc8d0dc:/cobalt/.test(a)?0x2050b0:0x70747c);
+      if(/horse|pony/.test(a))return horseStall(x,z,/pony/.test(a));
+      if(/mad cow/.test(a))return quad(x,z,0xf0ece4,1.45,{patch:0x8a2020,horn:1,snout:0xd89898,leg:0x2a2420});
+      if(/cow/.test(a))return quad(x,z,0xf0ece4,1.4,{patch:0x1c1816,horn:1,snout:0xe0a0a0});
+      if(/calf/.test(a))return quad(x,z,0xc09060,.95,{patch:0xf0e8d8,snout:0xe0a0a0});
+      if(/billy goat/.test(a))return quad(x,z,/old/.test(a)?0x9a948c:0xd8d0c0,1,{horn:1});
+      if(/lamb/.test(a))return quad(x,z,0xf8f4ea,.65,{head:0xe8d8c8,leg:0x3a3430});
+      if(/sheep/.test(a)){quad(x,z,0xf0ece0,1.05,{head:0x3a3430,leg:0x3a3430});for(let i=0;i<9;i++)S('ball',0xf8f4ea,x+R(-.09,.07),.17+R(-.02,.05),z+R(-.05,.05),.09,.08,.08);return}
+      if(/piglet/.test(a))return quad(x,z,0xf0a8a8,.6,{snout:0xd07878});
+      if(/\bpig\b/.test(a))return quad(x,z,0xe89898,1.1,{snout:0xc87070,leg:0x9a6a5a});
+      if(/fawn/.test(a))return quad(x,z,0xc08850,.85,{leg:0x8a5a30,long:1,tail:0xf0ece0});
+      if(/bunny|rabbit/.test(a))return quad(x,z,0xd8d0c8,.6,{long:1,tail:0xffffff});
+      if(/fox/.test(a))return quad(x,z,0xd86020,/kit/.test(a)?.6:.85,{tail:0xf0e0d0,leg:0x2a1a10});
+      if(/raccoon/.test(a))return quad(x,z,0x7a747c,/baby/.test(a)?.55:.75,{ear:0x2a2a30,head:0x4a454c,tail:0x2a2a30});
+      if(/beaver/.test(a)){quad(x,z,0x7a4a28,/baby/.test(a)?.55:.8,{});S('box',0x3a2414,x-.14,.05,z,.11,.018,.07);return}
+      if(/chipmunk|squirrel|mouse/.test(a))return quad(x,z,/mouse/.test(a)?0x8a8a90:0x9a5a28,.38,{tail:/mouse/.test(a)?0x8a8a90:0x7a4420});
+      if(/mole/.test(a)){S('ball',0x5a4028,x,.02,z,.22,.06,.2);S('ball',0x2a2224,x,.075,z,.11,.08,.09);S('ball',0xe89890,x+.055,.085,z,.028,.025,.025);return}
+      if(/\bcat\b/.test(a))return quad(x,z,0xe08830,.55,{tail:0xc86820});
+      if(/turkey/.test(a))return fowl(x,z,0x5a3418,0xc87060,{s:1.25,fan:1,comb:1});
+      if(/rooster/.test(a))return fowl(x,z,0xa83818,0xe0a030,{s:1.15,comb:1,fan:1});
+      if(/chicken|hen\b/.test(a)){S('ball',STRAW,x,.03,z,.17,.05,.15);return fowl(x,z,/hen/.test(a)?0xb87838:0xf0e8d8,0xf0e8d8,{comb:1})}
+      if(/nest/.test(a)){S('ball',STRAW,x,.03,z,.17,.05,.15);for(let i=0;i<3;i++)S('ball',0xf0e8d0,x+i*.04-.04,.065,z,.038,.05,.038);return}
+      if(/duckling|gosling/.test(a))return fowl(x,z,/gosling/.test(a)?0xf0eee0:0xf0d850,/gosling/.test(a)?0xf0eee0:0xf0d850,{s:.65});
+      if(/goose/.test(a)){fowl(x,z,0xf4f2ea,0xf4f2ea,{s:1.2});return}
+      if(/duck/.test(a))return fowl(x,z,0xf4f2ea,0xf4f2ea);
+      if(/frog|toad/.test(a))return frog(x,z,/toad/.test(a)?0x7a6a38:0x4a9a30,/toad/.test(a)?.05:.03);
+      if(/turtle/.test(a))return turtle(x,z);
+      if(/cardinal|bluejay|sparrow/.test(a)){const c=/cardinal/.test(a)?0xd02818:/jay/.test(a)?0x2868c0:0x8a6a48;post(x,z,.12);return fowl(x,z,c,c,{s:.6,y:.11})}
+      if(/ant\b/.test(a))return ant(x,z);
+      if(/dandelion/.test(a))return;
+      const P={boy:[0x3a5a9a,.7,0x8a6430],girl:[0xc85880,.7,0xc89840],maude:[0x8a4a6a,1,0x9a7a50],bertil:[0x3a5a3a,1.1,0x3a2414],flotsam:[0x6a5a8a,1,0x2a2018],worker:[0x6a6a44,1,0x4a3018]};
+      const k=Object.keys(P).find(k=>a.includes(k));if(k){const [c,s,h]=P[k];person(x,z,c,{s,hair:h,hat:k==='worker'||k==='bertil'?0xc8a850:undefined});if(k==='worker'){S('cyl',WOOD,x+.1,.18,z,.012,.36,.012,0,0,.3);S('box',IRON,x+.045,.36,z,.09,.018,.012)}return}
+      if(/pile of hay/.test(a))return hay(x,z);};
+    const populate=()=>{const all=[...mobs,...items];let i=0;const spots=[[.45,.42],[-.46,.4],[.48,-.4],[-.44,-.42],[.02,.62],[-.62,.02],[.62,.04],[0,-.6],[.24,.18],[-.24,.22]];
+      for(const line of all){const q=+((line.match(/^\[x(\d+)\]/)||[0,1])[1]);for(let j=0;j<Math.min(q,3)&&i<spots.length;j++,i++)creature(line.replace(/^\[x\d+\]\s*/,''),...spots[i])}};
+    /* --- crops --- */
+    const stalks=(c,head,h)=>rows((x,z,k)=>{for(let i=0;i<2;i++){const u=x+R(-.04,.04),v=z+R(-.03,.03),hh=h*k*R(.85,1.15);S('cyl',c,u,hh/2,v,.015,hh,.015,R(-.08,.08),0,R(-.08,.08));head(u,hh,v)}},.21,.29,.14);
+    const trodden=(c,m=14)=>{for(let i=0;i<m;i++)S('cyl',c,R(-.55,.55),.025,R(-.55,.55),.014,R(.1,.2),.014,H,R(0,3),0)};
+    const CROP={
+      corn:()=>{soil();stalks(0x7a9a34,(x,h,z)=>{leaf(x+.04,h*.55,z,.12,0x6a9030);leaf(x-.04,h*.75,z,.11,0x7aa038);S('ball',0xf0d050,x+.022,h*.68,z,.03,.085,.03);S('cone',0xd8c080,x,h+.03,z,.03,.07,.03)},.48);trodden(0x9a9a48);if(says('corncob'))scatter(7,(x,z)=>S('cyl',0xf0c838,x,.035,z,.035,.1,.035,H,R(0,3),0),.02,0)},
+      wheat:()=>{soil(0x7a5a30);stalks(0xc8a840,(x,h,z)=>{S('ball',0xe8c858,x,h+.03,z,.028,.085,.028);S('ball',0xe0c050,x+.02,h,z,.02,.06,.02)},.4);trodden(0xb89838)},
+      bean:()=>{soil();rows((x,z,k)=>{S('cyl',0x4a7a30,x,.07*k,z,.012,.14*k,.012);for(let i=0;i<4;i++)leaf(x+R(-.05,.05),R(.05,.15)*k,z+R(-.04,.04),.08,pick([0x5a9a38,0x6aaa40]));for(const e of[-.03,.03])S('cyl',0x8ac848,x+e,.08*k,z+.03,.012,.075,.012,0,0,e*6)},.2,.27)},
+      lettuce:()=>{soil();rows((x,z)=>{const c=(Math.round(z*10)%2)?[0x8ac050,0xa8d060]:[0x3a7a3a,0x5a9a50];for(let i=0;i<6;i++){const a=i*1.05;S('ball',pick(c),x+Math.cos(a)*.045,.045,z+Math.sin(a)*.045,.085,.035,.06,.3,a,0)}S('ball',c[1],x,.065,z,.075,.065,.075)},.24,.27);leaves(10,[0x8ac050,0x6aa840])},
+      potato:()=>{soil(0x5e3e22);rows((x,z)=>{for(let i=0;i<7;i++)leaf(x+R(-.07,.07),R(.04,.1),z+R(-.05,.05),.085,pick([0x2e6a2c,0x3a7a30]))},.25,.28);scatter(8,(x,z)=>S('ball',0xb8965a,x,.03,z,.075,.05,.055,0,R(0,3),0),.02,0)},
+      pumpkin:()=>{soil();rows((x,z,k)=>{if(R()<.62){S('ball',0xe07820,x,.075*k,z,.17*k,.13*k,.17*k);S('ball',0xf08c28,x,.08*k,z,.09*k,.135*k,.18*k);S('cyl',0x4a7a30,x,.15*k,z,.022,.05,.022,0,0,.3)}for(let i=0;i<3;i++)leaf(x+R(-.12,.12),.05,z+R(-.1,.1),.11,0x3a7a30)},.34,.34,.2);if(says('trampled')){S('dome',0xc86818,.12,.02,.3,.2,.07,.18);for(let i=0;i<16;i++)S('ball',0xf0e8c8,.12+R(-.12,.12),.04,.3+R(-.1,.1),.022,.008,.014)}},
+      tomato:()=>{soil();rows((x,z,k)=>{S('cyl',WOOD,x,.1*k,z,.012,.2*k,.012);for(let i=0;i<4;i++)leaf(x+R(-.05,.05),R(.06,.18)*k,z+R(-.04,.04),.08,pick([0x3a8030,0x4a9038]));for(let i=0;i<3;i++)S('ball',0xd82818,x+R(-.05,.05),R(.05,.15)*k,z+.035,.042,.04,.042)},.24,.28);scatter(8,(x,z)=>S('disc',0xb82010,x,.022,z,.06,.008,.05),.02,0)},
+      carrot:()=>{soil(0x5e3c20);rows((x,z)=>{S('cone',0xe87820,x,.028,z,.045,.055,.045,PI);for(let i=0;i<5;i++)S('cone',pick([0x5aa838,0x6ab840]),x+R(-.025,.025),.09,z+R(-.025,.025),.022,.12,.022,R(-.45,.45),0,R(-.45,.45))},.19,.27);if(says('dug up')||says('carrots lie'))scatter(8,(x,z)=>{S('cone',0xf08020,x,.028,z,.04,.13,.04,0,R(0,3),H);S('ball',0x5aa838,x+.075,.028,z,.04,.018,.03)},.02,0);if(says('worm'))worms()},
+      straw:()=>{soil();rows((x,z)=>{for(let i=0;i<6;i++)leaf(x+R(-.06,.06),R(.03,.08),z+R(-.04,.04),.08,0x3a7a30);for(let i=0;i<3;i++)S('cone',0xd81828,x+R(-.07,.07),.04,z+R(.01,.06),.035,.045,.035,PI);S('ball',0xf8f4f0,x+R(-.04,.04),.09,z,.025,.01,.025)},.22,.25);scatter(8,(x,z)=>S('disc',0xa81020,x,.022,z,.055,.008,.045),.02,0)},
+      rasp:()=>{soil();rows((x,z,k)=>{bush(x,z,.14*k,0x3a6a2c);for(let i=0;i<6;i++)S('ball',0xc01850,x+R(-.07,.07),R(.05,.13)*k,z+R(-.01,.08),.026,.026,.026)},.26,.3);scatter(8,(x,z)=>S('disc',0x981040,x,.022,z,.055,.008,.045),.02,0)},
+      bberry:()=>{soil();rows((x,z,k)=>{bush(x,z,.13*k,0x2e6a3a);for(let i=0;i<8;i++)S('ball',pick([0x2a3a9a,0x4a50b8,0x1e2a70]),x+R(-.07,.07),R(.05,.13)*k,z+R(-.01,.08),.025,.025,.025)},.26,.3);if(says('smushed'))scatter(9,(x,z)=>S('disc',0x2a2068,x,.022,z,.05,.008,.04),.02,0)},
+      melon:()=>{soil();rows((x,z,k)=>{if(R()<.55){S('ball',0x2a6a30,x,.085*k,z,.22*k,.15*k,.15*k);for(const e of[-.05,0,.05])S('ball',0x6aaa50,x+e*k,.087*k,z,.02,.153*k,.153*k)}for(let i=0;i<3;i++)leaf(x+R(-.14,.14),.04,z+R(-.1,.1),.1,0x4a8a34)},.34,.34,.2);if(says('seed')||says('splatter')){for(let i=0;i<3;i++)S('dome',0xe04050,R(-.3,.3),.02,R(.1,.4),.13,.05,.1,0,R(0,3),0);for(let i=0;i<24;i++)S('ball',0x1a1210,R(-.4,.4),.026,R(-.1,.5),.014,.008,.02)}},
+      pepper:()=>{soil();rows((x,z,k)=>{S('cyl',0x4a7a30,x,.07*k,z,.014,.14*k,.014);for(let i=0;i<4;i++)leaf(x+R(-.05,.05),R(.09,.17)*k,z+R(-.04,.04),.085,0x3a8a30);for(const e of[-.035,.035])S('ball',0x2a9a34,x+e,.07*k,z+.035,.048,.07,.048)},.24,.28);S('ball',0x2a9a34,.3,.03,.34,.09,.05,.055)},
+      grape:()=>{soil(0x665030);const hh=.46;for(const z of[-.62,-.2,.22,.64]){const h=z>.4?.26:hh;for(let x=-.78;x<=.79;x+=.39)post(x,z,h);for(const y of[h*.55,h*.95])S('box',WOOD,0,y,z,1.62,.016,.016);for(let x=-.76;x<=.77;x+=.095){leaf(x+R(-.03,.03),h*R(.5,1.05),z+R(-.03,.03),.11,pick([0x3a7a30,0x5a9a38]));if(R()<.34)for(let i=0;i<6;i++)S('ball',pick([0x5a2078,0x7a3098]),x+R(-.02,.02),h*.6-i*.014,z+.03,.03,.03,.03)}}scatter(10,(x,z)=>S('ball',0x6a2a88,x,.025,z,.028,.022,.028),.02,0)}};
+    const orchard=fruit=>()=>{turf(0x548030,45);for(const [x,z] of[[-.56,-.56],[.56,-.56],[-.58,.5],[.58,.5],[0,-.66]]){const k=z>.3?.66:1;if(!off(x,z,.1))continue;S('taper',DWOOD,x,.19*k,z,.1*k,.38*k,.1*k);for(let i=0;i<6;i++)S('ball',pick([0x3a7030,0x4a8438,0x2e6028]),x+R(-.14,.14),R(.42,.6)*k,z+R(-.12,.12),.26*k,.2*k,.26*k);
+      for(let i=0;i<10;i++){const u=x+R(-.2,.2)*k,v=z+R(.02,.17)*k,y=R(.36,.56)*k;if(fruit==='pear'){S('ball',0xc0c838,u,y,v,.042,.05,.042);S('ball',0xc0c838,u,y+.028,v,.026,.035,.026)}else if(fruit==='cherry'){for(const e of[-.016,.016])S('ball',0xd01028,u+e,y,v,.026,.026,.026)}else S('ball',0xd02820,u,y,v,.046,.045,.046)}}
+      const col=fruit==='pear'?0xa8b030:fruit==='cherry'?0xa80c20:0xb82018;scatter(16,(x,z)=>S(R()<.4?'disc':'ball',col,x,.028,z,.036,fruit==='cherry'?.016:.028,.036),.02,0)};
+    CROP.apple=orchard('apple');CROP.cherry=orchard('cherry');CROP.pear=orchard('pear');
+    if(CROP[kind]){CROP[kind]();populate();return}
+    /* --- the trail through the wood --- */
+    if(kind==='trail'){turf(0x3e5c2a,30);road(0x8a6c48,.34);for(const k of SIDES.filter(k=>!has(k)))along(k,(x,z)=>{const h=(k==='s'?.3:.62)*R(.8,1.2);R()<.6?pine(x*.9,z*.9,h,0x2a5430):oak(x*.9,z*.9,h*.85,0x386428)},.27);
+      for(const [x,z] of[[-.62,-.62],[.62,-.62],[-.62,.6],[.62,.6]])if(off(x,z,.22))pine(x,z,z>0?.3:.58,0x2a5430);
+      if(says('pine needles')){pine(.56,-.56,.8,0x1e4a2c);S('ring',0x6a4a28,.56,.6,-.42,.13,.1,1.8,H,0,0);for(const e of[-.025,.025])S('ball',0xd8e8f0,.56+e,.62,-.42,.035,.042,.035)}
+      if(says('sticks'))for(let i=0;i<20;i++)S('cyl',0x6a4a2c,R(-.6,.6),.028,R(-.6,.6),.012,R(.07,.16),.012,H,R(0,3),0);
+      if(says('pebbles')||says('stones'))pebbles(30);if(says('small plants'))scatter(22,(x,z)=>bush(x,z,.07,0x4a7a30),.12,.05);if(says('twigs'))for(let i=0;i<12;i++){const x=(i%2?.2:-.2),z=R(-.7,.7);S('cyl',0x5a3e24,x,.12,z,.012,.16,.012,0,0,x>0?.9:-.9)}
+      leaves(16);if(says('birds'))fly(3,[0x3a2a1a,0xc03020,0x2a5a9a]);if(says('apple orchard')){CROPfar()}populate();return}
+    function CROPfar(){S('taper',DWOOD,-.8,.16,.3,.08,.32,.08);S('ball',0x4a8438,-.8,.4,.3,.3,.24,.3);for(let i=0;i<7;i++)S('ball',0xd02820,-.8+R(-.1,.12),R(.34,.46),.3+R(-.13,.13),.045,.045,.045)}
+    /* --- road and dirt paths --- */
+    if(kind==='road'||kind==='new_road'){turf(0x6a8a3a,30);road(0x9a7a50,.6);pebbles(says('rocky')?60:24);if(says('weeds'))scatter(30,(x,z)=>{tuft(x,z,0x8a9a40,2);tuft(x+.03,z,0x6a8a34,2.4)},.3,.1);
+      if(says('leaves'))leaves(12);if(says('dense trees')||says('large trees'))along('n',(x,z)=>oak(x*.9,z*.9,R(.5,.7),0x386428),.3);
+      if(says('cows')){quad(-.45,.62,0xf0ece4,1,{patch:0x1c1816,horn:1,snout:0xe0a0a0});quad(.4,.66,0xf0ece4,.9,{patch:0x6a3a20,horn:1,snout:0xe0a0a0})}
+      if(n===6){house(.62,-.5,.5,0xe8dcc0,0x8a3a2a);S('box',WOOD,.6,.03,-.26,.4,.035,.16);S('cyl',WOOD,.82,.14,-.34,.01,.24,.01,0,0,.3);S('box',STRAW,.86,.04,-.34,.08,.06,.03)}
+      if(says('small farm house')&&n!==6)house(.7,-.52,.34,0xe8dcc0,0x8a3a2a);if(says('hen house'))house(.45,.66,.36,0xc8a070,0x6a3a24,{h:.18});if(says('vegetable stand')){counter(.64,.3,.34);for(let i=0;i<9;i++)S('ball',pick([0xd02818,0xe07820,0x5aa838]),.5+i*.035,.24,.3+R(-.04,.04),.05,.05,.05)}
+      if(id==='new_road3'){for(const x of[-.55,.55]){crate(x,-.4,.2);sack(x*.9,.3)}person(.42,.1,0x4a3a5a,{hat:0x2a1a20})}populate();return}
+    if(kind==='path'){turf(0x688c38,26);road(0x9a7a52,.4);
+      if(says('pebbles')||says('rocks')||says('stones')||says('rubble'))pebbles(48);if(says('weeds'))scatter(26,(x,z)=>tuft(x,z,0x7a9040,2),.24,.1);if(says('leaves')||says('leaf'))leaves(says('single')?1:14);if(says('dust'))for(let i=0;i<10;i++)S('ball',0xc8b088,R(-.2,.2),.045,R(-.6,.6),.07,.025,.07);
+      if(says('wildflowers'))blooms(26);
+      // what grows or stands on each side
+      const WHAT=[[/corn/,0x7a9a34,.42],[/wheat/,0xd8b848,.32],[/lettuce|cabbage/,0x8ac050,.09],[/pumpkin/,0xe07820,.1],[/potato/,0x3a7a30,.08],[/strawberry/,0xd01830,.07],[/tomato/,0xd82818,.13],[/bean/,0x5a9a38,.11],[/carrot/,0xe87820,.09],[/pepper/,0x2a9a34,.12],[/blueberr/,0x3a4ac0,.13],[/raspberr/,0xc01850,.13],[/watermelon/,0x2a6a30,.11],[/vineyard/,0x6a2a88,.3],[/cherry/,0xd01028,.4],[/pear/,0xc0c838,.4],[/apple/,0xd02820,.4]];
+      for(const k of['n','s','e','w']){const re=new RegExp('(to the '+NAME[k]+'[^.]*?|'+NAME[k]+' is [^.]*?)(corn|wheat|lettuce|cabbage|pumpkin|potato|strawberry|tomato|bean|carrot|pepper|blueberr|raspberr|watermelon|vineyard|cherry|pear|apple|meadow|pond|stable|barn|pig pen|hen house|pasture)'),re2=new RegExp('(corn|wheat|lettuce|pumpkin|potato|strawberry|tomato|bean|carrot|pepper|blueberry|watermelon|vineyard|cherry orchard|pear orchard|apple orchard|meadow|pig pen|barn|stable|hen house|pasture)[^.,]{0,28}?to the '+NAME[k]);
+        const m=dl.match(re),m2=dl.match(re2),w=m?m[2]:m2?m2[1]:null;if(!w)continue;
+        if(/meadow|pasture/.test(w)){along(k,(x,z)=>{for(let i=0;i<4;i++)tuft(x*.8+R(-.09,.09),z*.8+R(-.09,.09),0x78b040,2);flower(x*.82,z*.82,pick([0xf8e020,0xffffff,0x8060e0]))},.2)}
+        else if(/pond/.test(w)){const [a,b]=DIR[k];water(a*.86,b*.86,a?.24:1.7,b?.24:1.7)}
+        else if(/stable|barn/.test(w)){const [a,b]=DIR[k],h=k==='s'?.16:.44;for(const u of[-.55,.55]){S('box',0x8a3a28,a?a*.98:u,h/2,b?b*.98:u,a?.1:.6,h,b?.1:.6);S('box',0x4a2a1c,a?a*.98:u,h+.03,b?b*.98:u,a?.18:.66,.05,b?.18:.66);S('box',WHITE,a?a*.92:u,h*.55,b?b*.92:u,.1,.09,.1)}}
+        else if(/pig|hen/.test(w)){if(/pig/.test(w))quad(DIR[k][0]*.72,DIR[k][1]*.72,0xe89898,.9,{snout:0xc87070});else{house(DIR[k][0]*.82,DIR[k][1]*.82,.34,0xc8a070,0x6a3a24,{h:.18})}}
+        else{const c=WHAT.find(q=>q[0].test(w));if(c)along(k,(x,z)=>{for(const t of[.9,.72]){const u=x*(x*x>.9?t:1),v=z*(z*z>.9?t:1);if(!off(u,v,.2))continue;S('cyl',0x4a7a30,u,c[2]/2,v,.016,c[2],.016);S('ball',0x4a8a34,u,c[2]*.8,v,.1,c[2]>.3?.14:.05,.1);S('ball',c[1],u+.02,c[2],v+.02,.06,.06,.06)}},.19)}}
+      if(says('large wooden stable')&&says('to the west')&&!has('w'))for(let z=-.6;z<=.61;z+=.3)S('box',0x8a3a28,-.98,.2,z,.1,.4,.29);
+      if(says('barn to the east')){house(.62,-.52,.46,0x8a3a28,0x4a2a1c,{h:.34})}
+      for(let i=0;i<5;i++)S('box',pick([0xd8b848,0xc86818,0x8ac050]),R(-.16,.16),.03,R(-.6,.6),.06,.006,.022,0,R(0,3),0);populate();return}
+    /* --- open farm land --- */
+    if(kind==='farm'){
+      if(id==='farm_1'){turf(0x5a8a34,30);road(0x8a7050,.24);for(const [x,z] of[[-.52,-.55],[.52,-.55],[-.52,.5],[.52,.5]])flowers(x,z,.56,pick([0xe85090,0xf0d030,0x8a60e0,0xe83828,WHITE]),22);for(const x of[-.3,.3])flowers(x,-.72,.3,0xf08020,10);bees(4);for(let i=0;i<5;i++)bird(R(-.5,.5),R(.2,.4),R(-.5,.5),pick([0xf0a030,0xe060c0,0x60a0f0]));populate();return}
+      soil(0x5a3a20);road(0x8a6a44,.2);const C=[0x8ac050,0xd8b848,0x4a9a38,0xe07820];[[-.5,-.5],[.5,-.5],[-.5,.5],[.5,.5]].forEach(([cx,cz],q)=>{const c=C[(q+n)%4];for(let i=0;i<4;i++){S('box',0x4a2e18,cx,.016,cz-.24+i*.16,.6,.016,.07);for(let j=0;j<6;j++){const x=cx-.26+j*.104,z=cz-.24+i*.16;if(off(x,z,.14))S('ball',c,x,.05,z,.055,c===0xd8b848?.12:.06,.055)}}});
+      if(says('irrigated'))for(const x of[-.2,.2])W('box',0x5ab0d8,x,.024,0,.05,.006,1.7);if(says('oats'))for(let i=0;i<40;i++)S('cyl',0xe0c868,R(.3,.8),.09,R(-.8,-.2),.008,.18,.008,R(-.2,.2),0,R(-.2,.2));
+      if(says('farm house')&&!has('n'))house(0,-.72,.55,0xe8dcc0,0x8a3a2a);if(says('wooden barn')&&!has('w'))for(let z=-.5;z<=.51;z+=.33){S('box',0x8a3a28,-.96,.22,z,.12,.44,.32);S('box',0x4a2a1c,-.96,.46,z,.2,.05,.34)}
+      if(says('pig pen')){const k=has('s')?'e':'s';quad(DIR[k][0]*.8+.2,DIR[k][1]*.8,0xe89898,.8,{snout:0xc87070})}populate();return}
+    /* --- the farmstead --- */
+    if(kind==='house'){
+      if(id==='house_8'){tiles(0x6a5a48,0x5e4e3e,6);walls(0x6a5e50,.56,0x3a2a1c,.24);for(const x of[-.55,0,.55]){for(const y of[.1,.25,.4]){S('box',WOOD,x,y,-.78,.46,.018,.14);for(let i=0;i<5;i++){const c=pick([0xa81828,0xe09020,0x6a2a78,0x5a9a30]);S('cyl',c,x-.18+i*.09,y+.055,-.78,.06,.09,.06);S('disc',0xd8ccb0,x-.18+i*.09,y+.105,-.78,.065,.014,.065)}}}for(const z of[-.3,.15])shelf(-.76,z,.36,[0xc83828,0xe0a020]);stairs(.55,.35,true);crate(-.4,.5,.18);fog('#8a7858',.16,2,.2);populate();return}
+      floorBoards(0xa8784a,0x9a6c40);walls(0xe0d4b8,.5,DWOOD,.24);
+      if(id==='house_1'){for(let x=-.7;x<=-.19;x+=.17)counter(x,-.72,.16);shelf(.45,-.76,.6,[0xf0f0f0,0x60a0d0,0xd8a060]);forge(.72,-.34,true);table(0,.05,.5,.3,.15);for(const x of[-.34,.34])stool(x,.05);S('ball',0xc8904a,0,.2,.05,.12,.06,.09);S('ball',0xa86a30,-.14,.18,.08,.07,.04,.05);
+        for(const y of[.26])for(const z of[.1]){S('box',0x88c8f0,.865,y,z,.014,.18,.26);S('box',WOOD,.855,y,z,.02,.2,.014);S('box',WOOD,.855,y,z,.02,.014,.28);for(let i=0;i<4;i++)flower(.8,z-.12+i*.08,pick([0xe85090,0xf0d030]))}}
+      if(id==='house_2'){S('box',IRON,-.66,.14,-.56,.24,.24,.2);S('cyl',IRON,-.66,.44,-.56,.07,.4,.07);Gl('box',0xff8020,-.66,.11,-.45,.1,.08,.01);flames.push([-.66,TOP+.2,-.45,0xff8030]);stairs(.6,-.45,true);S('box',0x0c0806,-.45,.018,.45,.34,.012,.3);S('box',WOOD,-.45,.09,.3,.34,.014,.28,-1,0,0);for(let i=0;i<3;i++)S('box',0x5a3a1c,-.45,.022,.38+i*.07,.28,.006,.04);table(.45,.45,.3,.22,.12)}
+      if(id==='house_3'){S('box',0x8a3a34,0,.02,.0,.9,.008,.8);for(const [x,z,ry] of[[-.68,-.25,H],[.68,-.25,-H]]){S('box',0x5a6a9a,x,.08,z,.24,.12,.55);S('box',0x4a5a88,x+(x<0?-.1:.1),.2,z,.07,.2,.55);for(const e of[-.26,.26])S('box',0x4a5a88,x,.16,z+e,.24,.07,.07)}for(const x of[-.6,.6]){S('ball',0x8a6a3a,x,.1,.48,.24,.18,.22);S('ball',0x9a7a48,x,.23,.54,.22,.2,.09)}table(0,.0,.4,.28,.1);for(let i=0;i<3;i++)S('box',PAPER,-.1+i*.09,.118+i*.004,R(-.05,.05),.12,.006,.09,0,R(-.5,.5),0);lantern(-.25,.36,-.7)}
+      if(id==='house_4'||id==='house_6'){const c=id==='house_4'?0x3a5a9a:0xc86890;for(const y of[0,.24]){S('box',DWOOD,-.62,y+.05,-.45,.34,.05,.6);S('box',c,-.62,y+.09,-.45,.3,.035,.56);S('ball',WHITE,-.62,y+.12,-.68,.2,.05,.1)}for(const x of[-.79,-.45])for(const z of[-.74,-.16])post(x,z,.44);
+        if(id==='house_4'){for(let i=0;i<4;i++){S('box',0xc0c4cc,.45+R(-.08,.08),.03+i*.012,.35,.28,.012,.025,0,R(-.8,.8),0);S('box',WOOD,.32,.03+i*.012,.35,.025,.018,.09)}for(let i=0;i<9;i++){const x=.3+R(-.1,.25),z=-.35+R(-.15,.15);S('cyl',0x8a2020,x,.04,z,.028,.06,.028);S('ball',0xe8c098,x,.085,z,.028,.028,.028);S('ball',0x181418,x,.103,z,.03,.018,.03)}}
+        else{for(const [y,x] of[[.13,-.6],[.37,-.66]]){person(x,-.4,0xf0a0c0,{s:.42,hair:0xd8a040});S('ball',0xb08050,x+.06,y+.04,-.3,.09,.09,.08);for(const e of[-.03,.03])S('ball',0xb08050,x+.06+e,y+.095,-.3,.035,.035,.03)}S('box',0xf0a8c8,.2,.02,.2,.7,.008,.6);quad(.45,.3,0xe0c8a0,.5,{long:1});quad(.2,.42,0x8a6a4a,.45,{})}}
+      if(id==='house_5'){S('box',0x7a2a2a,0,.022,0,.26,.008,1.7);stairs(-.66,.0,false);painting('n',0,'land',.3);for(const x of[-.45,.45])lantern(x,.34,-.72)}
+      if(id==='house_7'){bed(-.55,-.35,0x6a3a7a,.56,.72);for(const x of[-.72,-.4])S('ball',WHITE,x,.13,-.62,.24,.06,.14);S('box',DWOOD,.72,.26,-.15,.22,.52,.6);for(const e of[-.04,.04])S('ball',GOLD,.6,.28,-.15+e,.024,.024,.024);chest(-.55,.2);S('box',0x88a0b8,0,.02,.25,.6,.008,.4)}
+      populate();return}
+    if(id==='veg_stand'){turf(0x6a8a3a,24);road(0x9a7a50,.4);counter(.3,-.35,.8);for(const x of[-.1,.7])post(x,-.35,.55);S('box',0xc83828,.3,.57,-.35,.92,.03,.34,.25,0,0);for(let i=0;i<4;i++)S('box',WHITE,-.04+i*.23,.588,-.35,.11,.012,.34,.25,0,0);
+      const C=[0xd02818,0xe07820,0x5aa838,0xf0d040,0x6a2a88,0xc01850];[[.0,-.35],[.2,-.35],[.4,-.35],[.6,-.35]].forEach(([x,z],i)=>{for(let k=0;k<12;k++)S('ball',C[i],x+R(-.06,.06),.22+R(0,.035),z+R(-.05,.05),.05,.05,.05)});
+      [[-.5,-.5],[-.55,-.1],[-.5,.4],[.55,.25],[.5,.6]].forEach(([x,z],i)=>{S('cyl',0xa8783c,x,.07,z,.2,.14,.2);S('ring',0x7a5428,x,.14,z,.2,.2,1,H,0,0);for(let k=0;k<12;k++)S('ball',C[i%6],x+R(-.06,.06),.16+R(0,.04),z+R(-.06,.06),.065,.06,.065)});populate();return}
+    if(kind==='barn'){
+      if(id==='barn_4'){floorBoards(0x9a7448,0x8a663c);walls(0x7a4a30,.34,DWOOD,.24);straw(200);for(const [x,z] of[[-.62,-.6],[-.34,-.66],[.6,-.55],[-.66,.4],[.62,.45]])hay(x,z);hay(-.48,-.62);S('box',STRAW,-.48,.17,-.62,.22,.12,.14);for(let i=0;i<30;i++)S('ball',0xc8a040,R(-.8,.8),.025,R(-.8,.8),R(.08,.2),.04,R(.08,.2));eaves(0x4a2a1c,.7);stairs(.25,.25,false);populate();return}
+      if(id==='barn_5'){tiles(0x4a3e30,0x42362a,5);walls(0x5a4a3a,.56,0x2a1e14,.24);straw(70);for(const [f,u] of[['n',-.4],['n',.35],['w',-.3],['e',.2]])panel(f,u,.24,.3,.22,0x5a4a3a,P=>{for(let i=0;i<9;i++)P(0xd8ccb0,R(-.12,.12),R(-.08,.08),.006,R(.04,.1),.02,R(-.4,.4))});stairs(.55,-.4,true);fog('#3a3020',.24,3,.2);populate();return}
+      S('box',0x7a5a38,0,.004,0,1.82,.008,1.82);straw(says('hay')?120:30);walls(0x8a3a28,.62,DWOOD,.26);for(const z of[-.55,.05,.55]){if(has('e')&&z===.05)continue;S('box',WOOD,.66,.12,z+.22,.44,.24,.028);quad(.66,z,pick([0xf0ece4,0xc89868]),1.05,{patch:0x2a1a12,horn:1,snout:0xe0a0a0})}
+      for(const z of[-.45,.45])S('box',DWOOD,0,.72,z,1.76,.05,.05);for(const x of[-.5,.5])for(const z of[-.45,.45])if(off(x,z,.12))post(x,z,.72);if(has('u'))stairs(-.6,-.45,true);if(has('d'))stairs(-.6,.45,false);hay(-.66,.0);populate();return}
+    if(kind==='stable'){S('box',0x6e5234,0,.004,0,1.82,.008,1.82);straw(says('loose stones')?30:90);if(says('loose stones'))pebbles(50);walls(0x9a6a3c,.48,DWOOD,.28);
+      for(const k of SIDES.filter(k=>!has(k)&&k!=='s')){const [a,b]=DIR[k];if(says('gear'))for(const u of[-.4,0,.4]){S('ring',0x4a2a14,a?a*.93:u,.3,b?b*.93:u,.13,.16,.6,0,a?H:0,0);S('box',0x3a2010,a?a*.93:u,.2,b?b*.93:u,.016,.12,.016)}}
+      if(says('bridles'))for(const u of[-.55,.55]){S('ring',0x4a2a14,u,.3,-.83,.13,.17,.6);S('box',IRON,u,.22,-.83,.11,.012,.012)}
+      if(says('gates'))for(const k of['n','s']){const z=DIR[k][1];for(const e of[-1,1])for(let i=0;i<3;i++)S('box',WOOD,e*(.33+i*.07),.14,z*.97,.035,.28,.035)}
+      if(says('gear')){saddle(-.55,.2,.45);post(-.55,.45,.18)}hay(.6,-.6);S('box',DWOOD,-.56,.07,-.62,.36,.12,.15);W('box',0x4a98c8,-.56,.135,-.62,.3,.006,.1);if(id==='stable_5'){barrel(.62,.55);barrel(.46,.62)}populate();return}
+    if(kind==='hen'){S('box',0x8a6a40,0,.004,0,1.82,.008,1.82);straw(90);walls(0xc8a070,.48,DWOOD,.24);
+      for(const k of['w','e','n'].filter(k=>!has(k)))for(const y of[.14,.3])for(const u of[-.55,-.18,.19,.56]){const [a,b]=DIR[k],x=a?a*.86:u,z=b?b*.86:u;S('box',WOOD,x,y,z,a?.14:.3,.018,b?.14:.3);S('ball',STRAW,x,y+.025,z,.16,.05,.14);if(R()<.6)for(let i=0;i<1+R(0,3);i++)S('ball',0xf4ecd8,x+i*.035-.035,y+.055,z,.034,.044,.034)}
+      for(let i=0;i<22;i++)S('dome',0xf0e8d8,R(-.55,.55),.02,R(-.55,.55),.032,.016,.028,R(-.6,.6),R(0,3),R(-.6,.6));populate();return}
+    if(kind==='pig'){S('box',0x5a3e28,0,.004,0,1.82,.008,1.82);for(let i=0;i<60;i++)S('ball',pick([0x4a3020,0x6a4a30,0x3a2618]),R(-.8,.8),.012,R(-.8,.8),R(.1,.26),.022,R(.08,.22));puddle(7,0x4a3824);S('box',DWOOD,0,.06,-.62,.8,.1,.18);for(let i=0;i<30;i++)S('ball',pick([0x8ab040,0xd86020,0xd8c080,0x9a3030]),R(-.36,.36),.12,-.62+R(-.06,.06),.05,.04,.05);
+      for(let i=0;i<14;i++)S('ball',pick([0x8ab040,0xd86020,0xd8c080]),R(-.6,.6),.028,R(-.4,.6),.045,.022,.035);populate();return}
+    if(kind==='pasture'){turf(0x5a9434,70);scatter(says('high grass')||says('tall')?60:30,(x,z)=>{tuft(x,z,0x74b040,2.1)},.1,.1);if(says('dandelion'))blooms(34,[0xf8e020,0xf8e020,0xf0f0e0]);else blooms(8,[0xf8e020]);
+      if(id==='pasture_7')for(const z of[-.38,.38]){post(.94,z,.36);S('box',WOOD,.78,.2,z,.32,.03,.03)}
+      if(n%3===0){S('box',DWOOD,-.5,.07,-.55,.44,.1,.18);W('box',0x4a98c8,-.5,.122,-.55,.38,.006,.12)}populate();return}
+    /* --- meadows, the grassy field, the pond --- */
+    if(kind==='meadow'||kind==='field'){turf(kind==='field'?0x4e8a30:0x589434,85);
+      if(kind==='meadow'){scatter(says('tall')?48:26,(x,z)=>tuft(x,z,pick([0x78b840,0x8ac84c]),says('tall')?2.4:1.5),.02,0);blooms(says('wildflowers')?46:20);
+        if(says('butterflies'))for(let i=0;i<8;i++){const x=R(-.6,.6),y=R(.22,.46),z=R(-.6,.5),c=pick([0xf08020,0xf0e040,0x50a0f0,0xe060c0]);for(const e of[-1,1])S('box',c,x+e*.028,y,z,.048,.006,.052,0,0,e*.6)}
+        if(says('bumblebee'))bees(8);if(says('hummingbird'))for(let i=0;i<3;i++){const x=R(-.5,.5),y=R(.24,.4),z=R(-.5,.5);fowl(x,z,0x20a060,0x208a70,{s:.45,y})}if(says('birds')||says('bird '))fly(4,[0x2a2a34,0x8a5a30]);if(says('butterfl')&&R()<.5)fly(1,[0x3a5a9a])}
+      else{if(says('trees'))for(const [x,z] of[[-.62,-.62],[.64,-.56],[-.66,.55]])oak(x,z,z>0?.34:.62,0x3a7a2c);else oak(.66,-.6,.55,0x3a7a2c);blooms(10,[0xffffff,0xf8e020]);if(says('clouds'))for(const [x,z] of[[-.45,-.5],[.35,-.2]]){for(let i=0;i<4;i++)S('ball',0xf8f8ff,x+i*.085,.86+R(-.02,.03),z+R(-.03,.03),.16,.09,.12)}
+        if(says('wind'))for(let i=0;i<9;i++)S('box',0x9ad060,R(-.6,.6),R(.14,.38),R(-.6,.6),.03,.004,.018,R(-.6,.6),R(0,3),R(-.6,.6))}
+      populate();return}
+    if(kind==='pond'){const deep=says('very cold')||says('center of the pond.')?2:says('thigh')||says('waist')?1:0, wc=[0x4a9ab8,0x2a7098,0x1a4a7a][deep];S('box',[0x8a8260,0x3a5a60,0x14324a][deep],0,.002,0,1.84,.006,1.84);
+      if(deep<2)pebbles(deep?30:80);W('box',wc,0,.05,0,1.84,.012,1.84);for(let i=0;i<14;i++)S('box',0xd8f4ff,R(-.75,.75),.06,R(-.75,.75),R(.07,.2),.002,.008,0,R(-.2,.2),0);
+      for(const k of SIDES.filter(k=>!has(k))){along(k,(x,z)=>{S('box',0x7a6440,x*.95,.05,z*.95,z*z>.9?.26:.14,.09,x*x>.9?.26:.14);for(let i=0;i<3;i++)tuft(x*.95+R(-.06,.06),z*.95+R(-.06,.06),0x6a9a38,2.2)},.22)}
+      if(says('ferns'))scatter(14,(x,z)=>{for(let i=0;i<6;i++){const a=i*1.05;S('box',0x3a9048,x+Math.cos(a)*.035,.075,z+Math.sin(a)*.035,.085,.008,.024,0,-a,.6)}},.02,0);
+      if(says('weeds'))scatter(8,(x,z)=>reed_(x,z),.3,.3);if(says('larger rocks')||says('large rocks'))stones(6,.1,.17,.05);if(says('glare')||says('sparkl')||says('glimmer'))for(let i=0;i<20;i++)Gl('ball',0xfff8c0,R(-.7,.7),.065,R(-.7,.7),.018,.008,.018);
+      if(says('leafy fern that is tickling')||says('something else'))eyes(.3,.07,.34,0x80ff80);populate();return}
+    if(kind==='bank'){turf(0x5a8a34,40);const water_=SIDES.filter(k=>new RegExp('(pond[^.]*'+NAME[k]+'|'+NAME[k]+'[^.]*(is|lies)[^.]*pond(?! is a))').test(dl.split(/\.\s+/).filter(t=>/pond (itself )?(lies|continues|branches|is)|lies the pond|clear blue pond|the pond to/.test(t)).join('. ')));
+      for(const k of(water_.length?water_:['s'])){const [a,b]=DIR[k];S('box',0x6a5030,a*.68,.013,b*.68,a?.34:1.8,.01,b?.34:1.8);water(a*.86,b*.86,a?.3:1.8,b?.3:1.8,0x2a7098);along(k,(x,z)=>{if(R()<.7)reed_(x*.72+R(-.05,.05),z*.72+R(-.05,.05))},.3)}
+      if(says('pebbles'))pebbles(45);if(says('muddy'))for(let i=0;i<22;i++)S('ball',0x4a3420,R(-.6,.6),.012,R(-.6,.6),R(.1,.22),.02,R(.08,.18));
+      if(says('large rocks')||says('large stones'))for(const [x,z] of[[-.45,.3],[.4,-.35],[.2,.45]]){rock(x,z,R(.17,.24),0x8a847c);if(says('moss'))S('ball',0x3a6a28,x,.13,z,.14,.06,.12)}
+      scatter(says('knee-high')||says('tall')||says('high')?34:16,(x,z)=>tuft(x,z,0x7a9a3a,2.5),.2,.2);if(says('worms'))worms();if(says('bugs'))for(let i=0;i<10;i++)S('ball',0x1a1a14,R(-.6,.6),.026,R(-.6,.6),.03,.016,.022);populate();return}
+    turf();populate();return;
+  }
+
   /*ZONES*/
   const f=S_[r.id]; if(f)f(); else {trail();weeds(12)}
 }

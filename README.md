@@ -6,6 +6,7 @@
 |---|---|---|
 | World (every zone) | `/world/` | `world.py` |
 | Midgaard (in-game survey) | `/midgaard/` | 2D and 3D map: 205 rooms plus 35 over the borders, data in `midgaard/data.json`; `build_haon.py midgaard` |
+| Farm (in-game survey) | `/farm/` | 2D and 3D map: 281 rooms plus one over the border, data in `farm/data.json`; `build_haon.py farm` |
 | Xiyang (rooms) | `/xiyang/` | `build_xiyang.py` |
 | The Pit (in-game survey) | `/pit/` | 2D and 3D map: 76 rooms over 13 levels plus the first room of each neighbouring zone, data in `pit/data.json`; `build_pit.py` (needs scipy, three, esbuild) |
 | The Lower Pits (in-game survey) | `/pit2/` | 2D and 3D map: 65 rooms plus five Pit rooms, data in `pit2/data.json`; `build_pit2.py` |
@@ -88,6 +89,12 @@ Limits:
 - Only exits are drawn. Ships, portals and other moves made by DIL scripts are not.
 - Valhalla runs zones whose source isn't public. A DikuMUD II zone that is also in DikuMUD III's zone list is marked as such.
 - Walks are worked out from the zone files: a guard or a script in the game can stop one.
+
+## Farm
+
+**Open it:** https://adamstone80.github.io/valhalla-maps/farm/
+
+Surveyed in game on 29 December 2026 (zones farm, farm1, farm2 and farm3 on one page). Build with `python3 build_haon.py farm`.
 
 ## Midgaard
 

@@ -23,8 +23,9 @@ ZONES = {"gremlin": ("Barnham's farm, overrun by gremlins and grumpkins, and the
          "blcastle": ("The Black Castle: courtyard, keep, walls, stables and dungeon", "bcastle_wall@blcastle"),
          "elfdom": ("The elven kingdom: forest, river and tree village", "ent_elf@elfdom"),
          "halfzon": ("Tassel Grove, the halfling town", "firepit@halfzon"),
-         "midgaard": ("The city of Midgaard: streets, shops, cathedral, river, park and walls", "market_sq@midgaard")}
-LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf"}  # neighbour folders that have a map to link to
+         "midgaard": ("The city of Midgaard: streets, shops, cathedral, river, park and walls", "market_sq@midgaard"),
+         "farm": ("Orchards, crops, barns, pastures, meadows and the pond", "farm_6@farm")}
+LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf", "farm"}  # neighbour folders that have a map to link to
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
 def flags(s):
     f = set(s.split()) if s != "NOBITS" else set()
@@ -44,8 +45,8 @@ for zone in sys.argv[1:] or list(ZONES):
             elif d in ("u", "d"): ok = (dx, dy) == (0, 0)
             elif len(d) == 2 and d != "in": ok = dx * (1 if "e" in d else -1) > 0 and dy * (1 if d[0] == "n" else -1) > 0
             else: ok = False
-            if not ok: bent += ["--bent", (i.split("@")[0] if zone == "gremlin" or (zone == "midgaard" and i.endswith("@midgaard")) else i) + f":{d}"]
-        o = {"id": i, "short": (i.split("@")[0] if zone == "gremlin" or (zone == "midgaard" and i.endswith("@midgaard")) else i), "name": r["title"], "desc": r["desc"], "x": x, "y": y, "z": z, "region": r["region"],
+            if not ok: bent += ["--bent", (i.split("@")[0] if zone in ("gremlin", "farm") and (zone == "gremlin" or i.split("@")[1].startswith("farm")) or (zone == "midgaard" and i.endswith("@midgaard")) else i) + f":{d}"]
+        o = {"id": i, "short": (i.split("@")[0] if zone in ("gremlin", "farm") and (zone == "gremlin" or i.split("@")[1].startswith("farm")) or (zone == "midgaard" and i.endswith("@midgaard")) else i), "name": r["title"], "desc": r["desc"], "x": x, "y": y, "z": z, "region": r["region"],
              "ex": r["ex"], "out": {}, "flags": flags(r["flags"]), "guards": [], "boss": "", "mobs": r["mobs"], "items": r["items"]}
         if "sign" in r:
             o["sign"] = r["sign"]
