@@ -1,0 +1,2299 @@
+{
+ "title": "Etz-Nab Woods",
+ "date": "29 December 2026",
+ "rooms": {
+  "m_woods10@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods lie to the east and west, while the woods darken a bit to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods11@etznab",
+    "s": "d_woods6@etznab",
+    "w": "m_woods9@etznab"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "c_trail8@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trail curves off to the north and east, and the woods lie west and south.",
+   "flags": "",
+   "mobs": [
+    "A Great Horned owl is perched here, observing everything."
+   ],
+   "items": [],
+   "ex": {
+    "e": "c_trail9@etznab",
+    "w": "m_woods18@etznab",
+    "s": "m_woods20@etznab",
+    "n": "c_trail7@etznab"
+   },
+   "pos": [
+    -5,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "de_woods25@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the west while the woods seem to lighten to the north.",
+   "flags": "",
+   "mobs": [
+    "A sly little weasel surveys the surroundings here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "de_woods24@etznab",
+    "n": "d_woods14@etznab"
+   },
+   "pos": [
+    -6,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods4@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the west and east and lighten to the north.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods37@etznab",
+    "w": "de_woods3@etznab",
+    "n": "d_woods7@etznab"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods31@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The paths to the east and west are blocked, leaving you with only two options, north and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "de_woods34@etznab",
+    "n": "de_woods29@etznab"
+   },
+   "pos": [
+    -1,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "c_trail10@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The woods lie to the east and west, while the trail runs to the north and south.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "A naughty looking racoon is sniffing around here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods21@etznab",
+    "w": "m_woods20@etznab",
+    "s": "c_trail11@etznab",
+    "n": "c_trail9@etznab"
+   },
+   "pos": [
+    -4,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "m_woods8@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods lie to all directions but east, to which a small trail is visible.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "c_trail2@etznab",
+    "w": "m_woods7@etznab",
+    "s": "m_woods12@etznab",
+    "n": "m_woods2@etznab"
+   },
+   "pos": [
+    -5,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "de_woods10@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue in all directions.",
+   "flags": "",
+   "mobs": [
+    "A small red fox examines you cautiously.",
+    "A small fawn stands unsteadily on its legs, looking around.",
+    "A rather large black bear is wandering around looking for some lunch."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods11@etznab",
+    "w": "de_woods9@etznab",
+    "s": "de_woods15@etznab",
+    "n": "de_woods6@etznab"
+   },
+   "pos": [
+    -1,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "crk_edge2@etznab": {
+   "title": "On the Edge of a Creek Through the Woods",
+   "desc": "You are standing on the edge of a quick moving creek. The ground you are standing on is surprisingly firm, and the creek itself appears to be filled with rocks, rather than mud. The trees are still dense around here, but seem to acknowledge the creek's presence by stopping their growth about four meters from the shore, allowing a streak of light to penetrate and illuminate the water. The air has regained its crispness here, and the fog you noticed earlier, also is staying far away from the creek, making the area feel like a safe-haven. There are hundreds of brightly colored wild flowers packed densely around you, that lead all the way to the creek's edge. The creek continues to the west and south, and you can reenter the woods to the north.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "crk_edge3@etznab",
+    "s": "crk_edge1@etznab",
+    "n": "de_woods26@etznab"
+   },
+   "pos": [
+    2,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Creek & Waterfall"
+  },
+  "de_woods13@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north, south, and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "de_woods12@etznab",
+    "s": "de_woods18@etznab",
+    "n": "de_woods7@etznab"
+   },
+   "pos": [
+    2,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "n_edge3@etznab": {
+   "title": "The Northern Edge of the Ancient Etz-Nab Woods",
+   "desc": "You are standing at the northern edge of the ancient Etz-Nab woods. As you survey your surroundings you see that the woods continue out of sight to the south, and the edge runs to the east and west. The air has a crisp smell to it, which makes you feel alive and energetic. The ground beneath your feet is soft moss which has migrated out of the forest and along the ground to where you now stand. Travel to the north is blocked by a city wall, but you can follow the trail south into the woods, or parallel the edge of the woods by following the path east or west.",
+   "flags": "",
+   "mobs": [
+    "A timber wolf watches you from behind a bush."
+   ],
+   "items": [],
+   "ex": {
+    "s": "n_woods4@etznab",
+    "w": "n_edge1@etznab"
+   },
+   "pos": [
+    -2,
+    3,
+    0
+   ],
+   "region": "Etz-Nab Northern Edge"
+  },
+  "de_woods9@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and east, while the woods lighten to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods10@etznab",
+    "s": "d_woods13@etznab",
+    "n": "de_woods5@etznab"
+   },
+   "pos": [
+    -2,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "c_trail5@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. Unfortunately the trees block all movement to the east or south, so you can go back from where you came to the north, or continue on the trail which curves to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "c_trail6@etznab",
+    "n": "c_trail4@etznab"
+   },
+   "pos": [
+    -4,
+    -3,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "m_woods18@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the north, a trail is visible to the east, and the woods darken off to the south and west.",
+   "flags": "",
+   "mobs": [
+    "A slithering diamond backed rattlesnake waves his tail as you approach."
+   ],
+   "items": [],
+   "ex": {
+    "e": "c_trail8@etznab",
+    "w": "d_woods12@etznab",
+    "s": "d_woods14@etznab",
+    "n": "m_woods17@etznab"
+   },
+   "pos": [
+    -6,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "m_woods17@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods stretch off to the north and south, a trail lies to the east, and the woods darken to the west.",
+   "flags": "",
+   "mobs": [
+    "A white tailed doe prances around here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "c_trail7@etznab",
+    "w": "d_woods11@etznab",
+    "s": "m_woods18@etznab",
+    "n": "m_woods16@etznab"
+   },
+   "pos": [
+    -6,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "c_trail9@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The path to the north is blocked, but you can enter the woods to the east, or head down the central trail to the west or south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods19@etznab",
+    "s": "c_trail10@etznab",
+    "w": "c_trail8@etznab"
+   },
+   "pos": [
+    -4,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "btm_h2ofall@etznab": {
+   "title": "At a Waterfall in the Woods",
+   "desc": "You are standing at the bottom of a large waterfall, the mist from the water's impact rushes over your face and armor. The rocks beneath, and around you are very very smooth and rounded, probably the result of the years of brutal pounding from the water. The water pours over the top of the falls, about fifteen meters up, and then roars noisily to the north. You can also reenter the woods to the west. The falls look transparent.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "clan_guard@clan_dra",
+    "w": "de_woods36@etznab",
+    "n": "crk_edge1@etznab"
+   },
+   "pos": [
+    2,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Creek & Waterfall"
+  },
+  "a_tree3@etznab": {
+   "title": "A Tree House in the Tree",
+   "desc": "You have entered a large tree house. The floor is made of perfectly cut oak boards lined up, and nailed into position. There is one large window which faces out over the creek, allowing a breeze to waft into the room, there is also a strange smell here. You can only go back down.",
+   "flags": "sacred",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "a_tree2@etznab"
+   },
+   "pos": [
+    0,
+    -7,
+    2
+   ],
+   "region": "Etz-Nab Ancient Tree"
+  },
+  "d_woods3@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue to the south and west, while the main woods are to the north and east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods12@etznab",
+    "w": "d_woods2@etznab",
+    "s": "d_woods8@etznab",
+    "n": "m_woods7@etznab"
+   },
+   "pos": [
+    -6,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "de_woods15@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north, east, and south, while the woods lighten to the west.",
+   "flags": "",
+   "mobs": [
+    "A large magpie is squawking up a storm here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods16@etznab",
+    "w": "d_woods13@etznab",
+    "s": "de_woods20@etznab",
+    "n": "de_woods10@etznab"
+   },
+   "pos": [
+    -1,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "n_edge4@etznab": {
+   "title": "The Northern Edge of the Ancient Etz-Nab Woods",
+   "desc": "You are standing at the northern edge of the ancient Etz-Nab woods. As you survey your surroundings you see that the woods continue out of sight to the south, and the edge runs to the east and west. The air has a crisp smell to it, which makes you feel alive and energetic. The ground beneath your feet is soft moss which has migrated out of the forest and along the ground to where you now stand. Travel to the north is blocked by a city wall, but you can follow the trail south into the woods, or parallel the edge of the woods by following the path east or west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "n_edge2@etznab",
+    "s": "n_woods5@etznab"
+   },
+   "pos": [
+    -6,
+    3,
+    0
+   ],
+   "region": "Etz-Nab Northern Edge"
+  },
+  "n_woods3@etznab": {
+   "title": "The Northern Etz-Nab Woods",
+   "desc": "You are standing in dense woods, the trees are so dense that you can only see ten or eleven meters away before your view is entirely blocked by trunks. The ground is covered in dried leaves, making your journey very noisy, although also very easy. The air is very crisp and refreshing, filling your lungs with what feels like pure joy. There are _many_ kinds of trees surrounding you, cottonwood, aspen, oak, willow, even pine trees are scattered throughout the area. This area is rich with sights, sounds, and smells, which somehow gives you the urge to 'listen' and 'smell'. The woods thicken to the south, thin to the north, and stay about the same to both the east and west.",
+   "flags": "",
+   "mobs": [
+    "A large magpie is squawking up a storm here.",
+    "A sly little weasel surveys the surroundings here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "n_woods1@etznab",
+    "w": "n_woods5@etznab",
+    "s": "m_woods2@etznab",
+    "n": "n_edge2@etznab"
+   },
+   "pos": [
+    -5,
+    2,
+    0
+   ],
+   "region": "Etz-Nab Northern Woods"
+  },
+  "m_woods3@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods4@etznab",
+    "n": "n_woods4@etznab"
+   },
+   "pos": [
+    -2,
+    1,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "d_woods10@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the east, the dark woods continue to the south, and the woods darken to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods16@etznab",
+    "s": "d_woods11@etznab",
+    "n": "de_woods1@etznab"
+   },
+   "pos": [
+    -7,
+    -3,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "n_edge1@etznab": {
+   "title": "The Northern Edge of the Ancient Etz-Nab Woods",
+   "desc": "You are standing at the northern edge of the ancient Etz-Nab woods. As you survey your surroundings you see that the woods continue out of sight to the south, and the edge runs to the east and west. The air has a crisp smell to it, which makes you feel alive and energetic. The ground beneath your feet is soft moss which has migrated out of the forest and along the ground to where you now stand. Travel to the north is blocked by a city wall, but you can follow the trail south into the woods, or parallel the edge of the woods by following the path east or west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "n_edge3@etznab",
+    "s": "n_woods2@etznab",
+    "w": "n_incline@etznab"
+   },
+   "pos": [
+    -3,
+    3,
+    0
+   ],
+   "region": "Etz-Nab Northern Edge"
+  },
+  "c_trail4@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trail continues to the north and south, the woods, to the east and west.",
+   "flags": "",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods15@etznab",
+    "w": "m_woods14@etznab",
+    "s": "c_trail5@etznab",
+    "n": "c_trail3@etznab"
+   },
+   "pos": [
+    -4,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "c_trail2@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trail continues to the north and south, and you may enter the woods to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "m_woods8@etznab",
+    "s": "c_trail3@etznab",
+    "n": "c_trail1@etznab"
+   },
+   "pos": [
+    -4,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "c_trail15@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trail leads north and south, and the woods lie to both the east and west.",
+   "flags": "",
+   "mobs": [
+    "A small robin is balancing skillfully on a tree limb here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods25@etznab",
+    "s": "etzcon1@seren",
+    "w": "m_woods24@etznab",
+    "n": "c_trail14@etznab"
+   },
+   "pos": [
+    -5,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "d_woods6@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the north, the dark woods continue both east and west, and the woods darken further to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods7@etznab",
+    "w": "d_woods5@etznab",
+    "s": "de_woods3@etznab",
+    "n": "m_woods10@etznab"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "de_woods19@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the south, while the woods lighten to the north and east.",
+   "flags": "",
+   "mobs": [
+    "A Great Horned owl is perched here, observing everything."
+   ],
+   "items": [],
+   "ex": {
+    "e": "d_woods14@etznab",
+    "s": "de_woods24@etznab",
+    "n": "d_woods12@etznab"
+   },
+   "pos": [
+    -7,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods28@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and west, while the woods appear to lighten to the south.",
+   "flags": "",
+   "mobs": [
+    "A large magpie is squawking up a storm here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "de_woods27@etznab",
+    "s": "d_woods16@etznab",
+    "n": "de_woods24@etznab"
+   },
+   "pos": [
+    -7,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods5@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the east, and the woods darken a bit to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods6@etznab",
+    "s": "d_woods1@etznab"
+   },
+   "pos": [
+    -8,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "de_woods36@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods lie to the north and west, while there appears to be a waterfall to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "btm_h2ofall@etznab",
+    "w": "de_woods35@etznab",
+    "n": "de_woods32@etznab"
+   },
+   "pos": [
+    1,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods26@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north, and a small creek appears to lie to the south and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "crk_edge4@etznab",
+    "s": "crk_edge2@etznab",
+    "n": "de_woods22@etznab"
+   },
+   "pos": [
+    2,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "crk_edge1@etznab": {
+   "title": "On the Edge of a Creek Through the Woods",
+   "desc": "You are standing on the edge of a quick moving creek. The ground you are standing on is surprisingly firm, and the creek itself appears to be filled with rocks, rather than mud. The trees are still dense around here, but seem to acknowledge the creek's presence by stopping their growth about four meters from the shore, allowing a streak of light to penetrate and illuminate the water. The air has regained its crispness here, and the fog you noticed earlier, also is staying far away from the creek, making the area feel like a safe-haven. There are hundreds of brightly colored wild flowers packed densely around you, that lead all the way to the creek's edge. The creek continues to the north, a waterfall roars to the south, and you can reenter the woods to the west.",
+   "flags": "sacred",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "w": "de_woods32@etznab",
+    "s": "btm_h2ofall@etznab",
+    "n": "crk_edge2@etznab"
+   },
+   "pos": [
+    2,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Creek & Waterfall"
+  },
+  "c_trail6@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The woods stretch out to the north and west, and the trail continues to the east and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "c_trail5@etznab",
+    "w": "m_woods16@etznab",
+    "s": "c_trail7@etznab",
+    "n": "m_woods14@etznab"
+   },
+   "pos": [
+    -5,
+    -3,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "de_woods22@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north, west, and south.",
+   "flags": "",
+   "mobs": [
+    "A small robin is balancing skillfully on a tree limb here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "de_woods21@etznab",
+    "s": "de_woods26@etznab",
+    "n": "de_woods18@etznab"
+   },
+   "pos": [
+    2,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "d_woods5@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods are to the north, the dark woods continue to the east and west, and you can enter deeper into the woods to the south.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "d_woods6@etznab",
+    "w": "d_woods4@etznab",
+    "s": "de_woods2@etznab",
+    "n": "m_woods9@etznab"
+   },
+   "pos": [
+    -1,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "c_trail1@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. You can leave the trail and enter the woods to the west and north, or remain on the trail to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "m_woods2@etznab",
+    "s": "c_trail2@etznab",
+    "n": "n_woods1@etznab"
+   },
+   "pos": [
+    -4,
+    1,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "crk_edge4@etznab": {
+   "title": "On the Edge of a Creek Through the Woods",
+   "desc": "You are standing on the edge of a quick moving creek. The ground you are standing on is surprisingly firm, and the creek itself appears to be filled with rocks, rather than mud. The trees are still dense around here, but seem to acknowledge the creek's presence by stopping their growth about four meters from the shore, allowing a streak of light to penetrate and illuminate the water. The air has regained its crispness here, and the fog you noticed earlier, also is staying far away from the creek, making the area feel like a safe-haven. There are hundreds of brightly colored wild flowers packed densely around you, that lead all the way to the creek's edge. You can enter the woods to the north or east, the creek continues to the south, and disappears under a massive tree down into the earth.",
+   "flags": "sacred",
+   "mobs": [
+    "A small robin is balancing skillfully on a tree limb here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods26@etznab",
+    "s": "crk_edge3@etznab",
+    "n": "de_woods21@etznab"
+   },
+   "pos": [
+    1,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Creek & Waterfall"
+  },
+  "c_trail12@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trail continues to the north and west, and the woods lie to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods22@etznab",
+    "w": "c_trail13@etznab",
+    "n": "c_trail11@etznab"
+   },
+   "pos": [
+    -4,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "de_woods8@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the south while the woods lighten to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods11@etznab",
+    "s": "de_woods14@etznab"
+   },
+   "pos": [
+    -8,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "n_woods6@etznab": {
+   "title": "The Northern Etz-Nab Woods",
+   "desc": "You are standing in dense woods, the trees are so dense that you can only see ten or eleven meters away before your view is entirely blocked by trunks. The ground is covered in dried leaves, making your journey very noisy, although also very easy. The air is very crisp and refreshing, filling your lungs with what feels like pure joy. There are _many_ kinds of trees surrounding you, cottonwood, aspen, oak, willow, even pine trees are scattered throughout the area. This area is rich with sights, sounds, and smells, which somehow gives you the urge to 'listen' and 'smell'. The woods thicken to the south, and continue back to the west. You can push your way through the bushes to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "connection@reslab",
+    "w": "n_woods4@etznab",
+    "s": "m_woods4@etznab"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "Etz-Nab Northern Woods"
+  },
+  "c_trail7@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trail runs north-south, and you can go deeper into the woods to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "m_woods17@etznab",
+    "s": "c_trail8@etznab",
+    "n": "c_trail6@etznab"
+   },
+   "pos": [
+    -5,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "m_woods6@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the north, east and west, while the woods darken to the south.",
+   "flags": "",
+   "mobs": [
+    "A timber wolf watches you from behind a bush."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods7@etznab",
+    "w": "m_woods5@etznab",
+    "s": "d_woods2@etznab",
+    "n": "m_woods1@etznab"
+   },
+   "pos": [
+    -7,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "d_woods9@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue to the north, the main woods lie to the west, and the woods darken to the east and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods2@etznab",
+    "w": "m_woods15@etznab",
+    "s": "de_woods5@etznab",
+    "n": "d_woods4@etznab"
+   },
+   "pos": [
+    -2,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "m_woods19@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods stretch to the south, a trail lies to the west, and the woods darken to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods13@etznab",
+    "s": "m_woods21@etznab",
+    "w": "c_trail9@etznab"
+   },
+   "pos": [
+    -3,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "m_woods21@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the north, a trail is visible to the west, and the woods darken to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods15@etznab",
+    "w": "c_trail10@etznab",
+    "n": "m_woods19@etznab"
+   },
+   "pos": [
+    -3,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "n_incline@etznab": {
+   "title": "Outside the South Gate of Midgaard",
+   "desc": "You are standing at the northern edge of the ancient Etz-Nab woods, just outside the south gate of Midgaard. A survey of your surroundings shows that the woods continue out of sight to the south, and the edge runs to the east and west. The air has a crisp smell to it, which makes you feel alive and energetic. The ground beneath your feet is covered in soft moss which has migrated out of the forest and up the small incline you are standing on. From here you can travel north to the great city of Midgaard, follow the trail south into the woods, or parallel the edge of the woods by following the path east or west. As you glance around you, you also notice a BIG SIGN demanding your attention.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "A great Yule log lies here, waiting to be hauled into town."
+   ],
+   "ex": {
+    "e": "n_edge1@etznab",
+    "w": "n_edge2@etznab",
+    "s": "n_woods1@etznab",
+    "n": "rn_018@midgaard"
+   },
+   "pos": [
+    -4,
+    3,
+    0
+   ],
+   "region": "Etz-Nab Northern Edge"
+  },
+  "m_woods9@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the north and east, and the woods darken off to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods10@etznab",
+    "s": "d_woods5@etznab",
+    "n": "m_woods4@etznab"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "crk_edge3@etznab": {
+   "title": "On the Edge of a Creek Through the Woods",
+   "desc": "You are standing on the edge of a quick moving creek. The ground you are standing on is surprisingly firm, and the creek itself appears to be filled with rocks, rather than mud. The trees are still dense around here, but seem to acknowledge the creek's presence by stopping their growth about four meters from the shore, allowing a streak of light to penetrate and illuminate the water. The air has regained its crispness here, and the fog you noticed earlier, also is staying far away from the creek, making the area feel like a safe-haven. There are hundreds of brightly colored wild flowers packed densely around you, that lead all the way to the creek's edge. The creek continues to the north and east, you can reenter the woods to the south, and a huge boulder blocks movement to the west.",
+   "flags": "sacred",
+   "mobs": [
+    "A white tailed deer stands tall with his antlers."
+   ],
+   "items": [],
+   "ex": {
+    "e": "crk_edge2@etznab",
+    "s": "de_woods32@etznab",
+    "n": "crk_edge4@etznab"
+   },
+   "pos": [
+    1,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Creek & Waterfall"
+  },
+  "m_woods20@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. A trail can be seen to the north and east, and the woods darken to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "c_trail10@etznab",
+    "w": "d_woods14@etznab",
+    "n": "c_trail8@etznab"
+   },
+   "pos": [
+    -5,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "d_woods1@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist and covered in rotting leaves with small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue to the east, and you can return to the main woods to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods2@etznab",
+    "n": "m_woods5@etznab"
+   },
+   "pos": [
+    -8,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "n_woods1@etznab": {
+   "title": "The Northern Etz-Nab Woods",
+   "desc": "You are standing in dense woods, the trees are so dense that you can only see ten or eleven meters away before your view is entirely blocked by trunks. The ground is covered in dried leaves, making your journey very noisy, although also very easy. The air is very crisp and refreshing, filling your lungs with what feels like pure joy. There are _many_ kinds of trees surrounding you, cottonwood, aspen, oak, willow, even pine trees are scattered throughout the area. This area is rich with sights, sounds, and smells, which somehow gives you the urge to 'listen' and 'smell'. The woods thicken to the south, thin to the north, and stay about the same to both the east and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "n_woods2@etznab",
+    "w": "n_woods3@etznab",
+    "s": "c_trail1@etznab",
+    "n": "n_incline@etznab"
+   },
+   "pos": [
+    -4,
+    2,
+    0
+   ],
+   "region": "Etz-Nab Northern Woods"
+  },
+  "c_trail11@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. Your way to the east and west is totally blocked by a heavy cluster of trees, but the trail continues on to the south, and north.",
+   "flags": "",
+   "mobs": [
+    "A naughty looking racoon is sniffing around here.",
+    "A Giant Worker Ant is here foraging about.",
+    "A small brown lizard scurries under a rock as you approach."
+   ],
+   "items": [],
+   "ex": {
+    "s": "c_trail12@etznab",
+    "n": "c_trail10@etznab"
+   },
+   "pos": [
+    -4,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "m_woods7@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods lie to the east and west, while the woods darken slightly to the south.",
+   "flags": "",
+   "mobs": [
+    "A small red fox examines you cautiously."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods8@etznab",
+    "s": "d_woods3@etznab",
+    "w": "m_woods6@etznab"
+   },
+   "pos": [
+    -6,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "de_woods24@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue in all directions.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods25@etznab",
+    "w": "de_woods23@etznab",
+    "s": "de_woods28@etznab",
+    "n": "de_woods19@etznab"
+   },
+   "pos": [
+    -7,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods14@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. You can continue through the main woods to the north, head towards a trail visible to the east and south, or go west towards darkening woods.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "c_trail4@etznab",
+    "w": "d_woods8@etznab",
+    "s": "c_trail6@etznab",
+    "n": "m_woods12@etznab"
+   },
+   "pos": [
+    -5,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "m_woods12@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the north and south, the woods darken to the west, and a trail is visible off to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "c_trail3@etznab",
+    "w": "d_woods3@etznab",
+    "s": "m_woods14@etznab",
+    "n": "m_woods8@etznab"
+   },
+   "pos": [
+    -5,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "n_woods4@etznab": {
+   "title": "The Northern Etz-Nab Woods",
+   "desc": "You are standing in dense woods, the trees are so dense that you can only see ten or eleven meters away before your view is entirely blocked by trunks. The ground is covered in dried leaves, making your journey very noisy, although also very easy. The air is very crisp and refreshing, filling your lungs with what feels like pure joy. There are _many_ kinds of trees surrounding you, cottonwood, aspen, oak, willow, even pine trees are scattered throughout the area. This area is rich with sights, sounds, and smells, which somehow gives you the urge to 'listen' and 'smell'. The woods thicken to the south, thin to the north, and stay about the same to both the east and west.",
+   "flags": "",
+   "mobs": [
+    "A small brown lizard scurries under a rock as you approach."
+   ],
+   "items": [],
+   "ex": {
+    "e": "n_woods6@etznab",
+    "w": "n_woods2@etznab",
+    "s": "m_woods3@etznab",
+    "n": "n_edge3@etznab"
+   },
+   "pos": [
+    -2,
+    2,
+    0
+   ],
+   "region": "Etz-Nab Northern Woods"
+  },
+  "d_woods7@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the north, the dark woods continue to the west, and the woods continue to darken off to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "d_woods6@etznab",
+    "s": "de_woods4@etznab",
+    "n": "m_woods11@etznab"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "de_woods21@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and east, while a small creek lies to the south.",
+   "flags": "",
+   "mobs": [
+    "The woodsman's son stands here surveying trees."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods22@etznab",
+    "s": "crk_edge4@etznab",
+    "n": "de_woods17@etznab"
+   },
+   "pos": [
+    1,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods14@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north, while the woods lighten to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods12@etznab",
+    "n": "de_woods8@etznab"
+   },
+   "pos": [
+    -8,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "n_woods2@etznab": {
+   "title": "The Northern Etz-Nab Woods",
+   "desc": "You are standing in dense woods, the trees are so dense that you can only see ten or eleven meters away before your view is entirely blocked by trunks. The ground is covered in dried leaves, making your journey very noisy, although also very easy. The air is very crisp and refreshing, filling your lungs with what feels like pure joy. There are _many_ kinds of trees surrounding you, cottonwood, aspen, oak, willow, even pine trees are scattered throughout the area. This area is rich with sights, sounds, and smells, which somehow gives you the urge to 'listen' and 'smell'. The woods thicken to the south, thin to the north, and stay about the same to both the east and west.",
+   "flags": "",
+   "mobs": [
+    "A small brown lizard scurries under a rock as you approach.",
+    "A Great Horned owl is perched here, observing everything."
+   ],
+   "items": [],
+   "ex": {
+    "e": "n_woods4@etznab",
+    "w": "n_woods1@etznab",
+    "n": "n_edge1@etznab"
+   },
+   "pos": [
+    -3,
+    2,
+    0
+   ],
+   "region": "Etz-Nab Northern Woods"
+  },
+  "m_woods2@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The northern woods lie to the north, you can continue deeper into the main woods to the south, and a trail appears to lie a ways off to the east.",
+   "flags": "",
+   "mobs": [
+    "A sly little weasel surveys the surroundings here.",
+    "A large mountain lion is licking her paw here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "c_trail1@etznab",
+    "s": "m_woods8@etznab",
+    "n": "n_woods3@etznab"
+   },
+   "pos": [
+    -5,
+    1,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "de_woods27@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north, east, and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods28@etznab",
+    "s": "de_woods30@etznab",
+    "n": "de_woods23@etznab"
+   },
+   "pos": [
+    -8,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods17@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue in all directions.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods18@etznab",
+    "w": "de_woods16@etznab",
+    "s": "de_woods21@etznab",
+    "n": "de_woods12@etznab"
+   },
+   "pos": [
+    1,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods13@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The woods darken to the east, continue brightly to the south, and a trail is visible just to the west of here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods4@etznab",
+    "s": "m_woods15@etznab",
+    "w": "c_trail3@etznab"
+   },
+   "pos": [
+    -3,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "n_edge2@etznab": {
+   "title": "The Northern Edge of the Ancient Etz-Nab Woods",
+   "desc": "You are standing at the northern edge of the ancient Etz-Nab woods. As you survey your surroundings you see that the woods continue out of sight to the south and the edge runs to the east and west. The air has a crisp smell to it, which makes you feel alive and energetic. The ground beneath your feet is soft moss which has migrated out of the forest and along the ground to where you now stand. Travel to the north is blocked by a city wall, but you can follow the trail south into the woods, or parallel the edge of the woods by following the path east or west.",
+   "flags": "",
+   "mobs": [
+    "A large magpie is squawking up a storm here.",
+    "A rather large black bear is wandering around looking for some lunch."
+   ],
+   "items": [],
+   "ex": {
+    "e": "n_incline@etznab",
+    "s": "n_woods3@etznab",
+    "w": "n_edge4@etznab"
+   },
+   "pos": [
+    -5,
+    3,
+    0
+   ],
+   "region": "Etz-Nab Northern Edge"
+  },
+  "de_woods29@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The ways to the east and west are blocked by thicker clumps of trees, leaving you with only two options, north or south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "de_woods31@etznab",
+    "n": "de_woods38@etznab"
+   },
+   "pos": [
+    -1,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods6@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods lead off to the north, south and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "de_woods5@etznab",
+    "s": "de_woods10@etznab",
+    "n": "de_woods2@etznab"
+   },
+   "pos": [
+    -1,
+    -3,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods16@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue off to the north, east, and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods17@etznab",
+    "w": "de_woods15@etznab",
+    "n": "de_woods11@etznab"
+   },
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods25@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. A trail can be seen to the west, and the woods darken off to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods18@etznab",
+    "w": "c_trail15@etznab"
+   },
+   "pos": [
+    -4,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "dead_end@etznab": {
+   "title": "A Dead End",
+   "desc": "You have reached a dead end in the woods, your path is blocked to all directions but south by a massive rock face on all three sides.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "m_woods11@etznab"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "de_woods2@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the east and south, while the woods lighten north and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods3@etznab",
+    "w": "d_woods9@etznab",
+    "s": "de_woods6@etznab",
+    "n": "d_woods5@etznab"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods22@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. A trail can be seen to the west, and the woods darken to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "d_woods19@etznab",
+    "w": "c_trail12@etznab"
+   },
+   "pos": [
+    -3,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "d_woods8@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the east and south, the dark woods continue to the north, and the woods darken to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods14@etznab",
+    "w": "de_woods1@etznab",
+    "s": "m_woods16@etznab",
+    "n": "d_woods3@etznab"
+   },
+   "pos": [
+    -6,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "de_woods32@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the south, and a creek is just visible to the north and east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "crk_edge1@etznab",
+    "s": "de_woods36@etznab",
+    "n": "crk_edge3@etznab"
+   },
+   "pos": [
+    1,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods23@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the east and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods24@etznab",
+    "s": "de_woods27@etznab"
+   },
+   "pos": [
+    -8,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods11@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue in all directions but north, which is blocked by the trees.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods12@etznab",
+    "s": "de_woods16@etznab",
+    "w": "de_woods10@etznab"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods15@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue off to the north, a trail is visible to the west, and the woods darken slightly to the east.",
+   "flags": "",
+   "mobs": [
+    "A naughty looking racoon is sniffing around here.",
+    "A small red fox examines you cautiously."
+   ],
+   "items": [],
+   "ex": {
+    "e": "d_woods9@etznab",
+    "w": "c_trail4@etznab",
+    "n": "m_woods13@etznab"
+   },
+   "pos": [
+    -3,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "d_woods11@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the east, the dark woods continue to the north and south, and the woods darken to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods17@etznab",
+    "w": "de_woods8@etznab",
+    "s": "d_woods12@etznab",
+    "n": "d_woods10@etznab"
+   },
+   "pos": [
+    -7,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "de_woods38@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and south while there appears to be a huge tree to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "a_tree1@etznab",
+    "s": "de_woods29@etznab",
+    "n": "de_woods20@etznab"
+   },
+   "pos": [
+    -1,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "d_woods13@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the west, the dark woods continue to the south, and the woods darken to the north and east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods15@etznab",
+    "w": "m_woods19@etznab",
+    "s": "d_woods15@etznab",
+    "n": "de_woods9@etznab"
+   },
+   "pos": [
+    -2,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "de_woods18@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north, west, and south.",
+   "flags": "",
+   "mobs": [
+    "A large mountain lion is licking her paw here.",
+    "A small robin is balancing skillfully on a tree limb here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "de_woods17@etznab",
+    "s": "de_woods22@etznab",
+    "n": "de_woods13@etznab"
+   },
+   "pos": [
+    2,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods11@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods lie to the west, darken to the south, and you cannot really tell what is to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "m_woods10@etznab",
+    "s": "d_woods7@etznab",
+    "n": "dead_end@etznab"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "c_trail13@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trees are so thick, your only choice is to go east or south on the trail.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "c_trail12@etznab",
+    "s": "c_trail14@etznab"
+   },
+   "pos": [
+    -5,
+    -8,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "n_woods5@etznab": {
+   "title": "The Northern Etz-Nab Woods",
+   "desc": "You are standing in dense woods, the trees are so dense that you can only see ten or eleven meters away before your view is entirely blocked by trunks. The ground is covered in dried leaves, making your journey very noisy, although also very easy. The air is very crisp and refreshing, filling your lungs with what feels like pure joy. There are _many_ kinds of trees surrounding you, cottonwood, aspen, oak, willow, even pine trees are scattered throughout the area. This area is rich with sights, sounds, and smells, which somehow gives you the urge to 'listen' and 'smell'. The woods thicken to the south, thin to the north, and stay about the same to both the east and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "n_woods3@etznab",
+    "w": "n_woods7@etznab",
+    "n": "n_edge4@etznab"
+   },
+   "pos": [
+    -6,
+    2,
+    0
+   ],
+   "region": "Etz-Nab Northern Woods"
+  },
+  "de_woods7@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "de_woods13@etznab",
+    "n": "de_woods37@etznab"
+   },
+   "pos": [
+    2,
+    -3,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods4@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The northern woods lie to the north, and you can continue through the main woods to the south or west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "m_woods3@etznab",
+    "s": "m_woods9@etznab",
+    "n": "n_woods6@etznab"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "a_tree1@etznab": {
+   "title": "At an Ancient Tree in the Woods",
+   "desc": "You are standing INSIDE a HUGE tree!! The trunk has been hollowed out so that several people may fit in here. The walls have been smoothed, except for several footholds that would allow you to climb further up inside the tree.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "crk_edge4@etznab",
+    "w": "de_woods20@etznab",
+    "u": "a_tree2@etznab"
+   },
+   "pos": [
+    0,
+    -7,
+    0
+   ],
+   "region": "Etz-Nab Ancient Tree"
+  },
+  "d_woods4@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods are off to the west, while the dark woods continue to the south and east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods5@etznab",
+    "s": "d_woods9@etznab",
+    "w": "m_woods13@etznab"
+   },
+   "pos": [
+    -2,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "d_woods16@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue to the south, the main woods lie to the east, and the woods darken to the north and west.",
+   "flags": "",
+   "mobs": [
+    "[x2] A brown bull snake is sliding along the dirt and tasting the air."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods23@etznab",
+    "w": "de_woods30@etznab",
+    "s": "d_woods17@etznab",
+    "n": "de_woods28@etznab"
+   },
+   "pos": [
+    -7,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "de_woods30@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and south, and the woods lighten to the east.",
+   "flags": "",
+   "mobs": [
+    "A small brown lizard scurries under a rock as you approach.",
+    "A feisty little squirrel hops around on the ground gathering nuts."
+   ],
+   "items": [],
+   "ex": {
+    "e": "d_woods16@etznab",
+    "s": "de_woods33@etznab",
+    "n": "de_woods27@etznab"
+   },
+   "pos": [
+    -8,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "a_tree2@etznab": {
+   "title": "Inside an Ancient Tree in the Woods",
+   "desc": "You are standing INSIDE a HUGE tree!! The trunk has been hollowed out so that several people may fit in here. The walls have been smoothed, except for several footholds that would allow you to climb further up inside the tree, or back down to the bottom.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "a_tree3@etznab",
+    "d": "a_tree1@etznab"
+   },
+   "pos": [
+    0,
+    -7,
+    1
+   ],
+   "region": "Etz-Nab Ancient Tree"
+  },
+  "de_woods5@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue off to the east and south, while the woods appear to lighten to the north.",
+   "flags": "",
+   "mobs": [
+    "A sly little weasel surveys the surroundings here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods6@etznab",
+    "s": "de_woods9@etznab",
+    "n": "d_woods9@etznab"
+   },
+   "pos": [
+    -2,
+    -3,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods34@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods35@etznab",
+    "n": "de_woods31@etznab"
+   },
+   "pos": [
+    -1,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods24@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the north, a trail lies to the east, and the woods darken off to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "c_trail15@etznab",
+    "w": "d_woods17@etznab",
+    "n": "m_woods23@etznab"
+   },
+   "pos": [
+    -6,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "de_woods33@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue off to the north, and the woods lighten to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods17@etznab",
+    "n": "de_woods30@etznab"
+   },
+   "pos": [
+    -8,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods16@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the south, a trail is visible to the east, and the woods darken to the west and north.",
+   "flags": "",
+   "mobs": [
+    "A rather large black bear is wandering around looking for some lunch."
+   ],
+   "items": [],
+   "ex": {
+    "e": "c_trail6@etznab",
+    "w": "d_woods10@etznab",
+    "s": "m_woods17@etznab",
+    "n": "d_woods8@etznab"
+   },
+   "pos": [
+    -6,
+    -3,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "d_woods17@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods are to the east, the dark woods continue to the north, and the woods darken to the west.",
+   "flags": "",
+   "mobs": [
+    "[x2] A brown bull snake is sliding along the dirt and tasting the air."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods24@etznab",
+    "w": "de_woods33@etznab",
+    "n": "d_woods16@etznab"
+   },
+   "pos": [
+    -7,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "d_woods12@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the east, the dark woods continue to the north, and the woods darken to the west and south.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "m_woods18@etznab",
+    "w": "de_woods14@etznab",
+    "s": "de_woods19@etznab",
+    "n": "d_woods11@etznab"
+   },
+   "pos": [
+    -7,
+    -5,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "d_woods14@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The main woods lie to the north and east, while the woods darken to the west and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods20@etznab",
+    "w": "de_woods19@etznab",
+    "s": "de_woods25@etznab",
+    "n": "m_woods18@etznab"
+   },
+   "pos": [
+    -6,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "d_woods2@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue to the east and west, the main woods lie to the north, and you can enter deeper into the woods by heading south.",
+   "flags": "",
+   "mobs": [
+    "A naughty looking racoon is sniffing around here.",
+    "A slithering diamond backed rattlesnake waves his tail as you approach.",
+    "An old woodsman inspects a tree while leaning on his axe.",
+    "A Great Horned owl is perched here, observing everything."
+   ],
+   "items": [],
+   "ex": {
+    "e": "d_woods3@etznab",
+    "w": "d_woods1@etznab",
+    "s": "de_woods1@etznab",
+    "n": "m_woods6@etznab"
+   },
+   "pos": [
+    -7,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "c_trail14@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. The trail runs to the north and south, while the woods lie to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "m_woods23@etznab",
+    "s": "c_trail15@etznab",
+    "n": "c_trail13@etznab"
+   },
+   "pos": [
+    -5,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "d_woods19@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue south, while the main woods lie to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "d_woods18@etznab",
+    "n": "m_woods22@etznab"
+   },
+   "pos": [
+    -3,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "m_woods23@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. The main woods continue to the south, a trail lies to the east, and the woods darken to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "c_trail14@etznab",
+    "s": "m_woods24@etznab",
+    "w": "d_woods16@etznab"
+   },
+   "pos": [
+    -6,
+    -9,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "de_woods35@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The path to the north and south is blocked, leaving you the choice of either east or west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods36@etznab",
+    "w": "de_woods34@etznab"
+   },
+   "pos": [
+    0,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods20@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the north and south, while the woods lighten to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "d_woods15@etznab",
+    "s": "de_woods25@etznab",
+    "n": "de_woods15@etznab"
+   },
+   "pos": [
+    -1,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "m_woods1@etznab": {
+   "title": "The Main Etz-Nab Woods",
+   "desc": "You are standing in the main Etz-Nab woods. It resembles the rest of the area except that it is basically well lit, the trees do not block a majority of the sky as occurs in other parts of the woods. There are many kinds of trees that tower over you, however the trees are not densely grown, so the area is a brightly lit, open, and rather pleasant environment. The ground is softly packed with dead, moist leaves built up from innumerable autumns past, making your journey a soft, quiet one. You can return to the northern woods to the north, or continue through the main woods to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "m_woods6@etznab",
+    "n": "n_woods7@etznab"
+   },
+   "pos": [
+    -7,
+    1,
+    0
+   ],
+   "region": "Etz-Nab Main Woods"
+  },
+  "n_woods7@etznab": {
+   "title": "The Northern Etz-Nab Woods",
+   "desc": "You are standing in dense woods, the trees are so dense that you can only see ten or eleven meters away before your view is entirely blocked by trunks. The ground is covered in dried leaves, making your journey very noisy, although also very easy. The air is very crisp and refreshing, filling your lungs with what feels like pure joy. There are _many_ kinds of trees surrounding you, cottonwood, aspen, oak, willow, even pine trees are scattered throughout the area. This area is rich with sights, sounds, and smells, which somehow gives you the urge to 'listen' and 'smell'. The woods thicken to the south, and continue back east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "n_woods5@etznab",
+    "s": "m_woods1@etznab"
+   },
+   "pos": [
+    -7,
+    2,
+    0
+   ],
+   "region": "Etz-Nab Northern Woods"
+  },
+  "de_woods3@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the east and west while woods seem to lighten slightly, to the north.",
+   "flags": "",
+   "mobs": [
+    "A small red fox examines you cautiously."
+   ],
+   "items": [],
+   "ex": {
+    "e": "de_woods4@etznab",
+    "w": "de_woods2@etznab",
+    "n": "d_woods6@etznab"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods12@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The deep woods continue to the east, south, and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods13@etznab",
+    "s": "de_woods17@etznab",
+    "w": "de_woods11@etznab"
+   },
+   "pos": [
+    1,
+    -4,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "de_woods1@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The woods lighten slightly to the north, east and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "d_woods8@etznab",
+    "s": "d_woods10@etznab",
+    "n": "d_woods2@etznab"
+   },
+   "pos": [
+    -7,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "c_trail3@etznab": {
+   "title": "The Central Trail Through the Ancient Etz-Nab Woods",
+   "desc": "You are walking on the central trail through the woods. The trees tower above you, dwarfing you before mother nature. The sky is slightly blocked by the massive shadows cast by the trees, but somehow the area still manages to maintain an air of cheerfulness. The leaves crackle beneath your feet as you move around, creating quite a racket. The trail you stand upon is only lightly worn, just barely showing through to the ground beneath. You can leave the trail and enter the woods to either the east or the west, or you can remain on the trail which lies to the north and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "m_woods13@etznab",
+    "w": "m_woods12@etznab",
+    "s": "c_trail4@etznab",
+    "n": "c_trail2@etznab"
+   },
+   "pos": [
+    -4,
+    -1,
+    0
+   ],
+   "region": "Etz-Nab Central Trail"
+  },
+  "de_woods37@etznab": {
+   "title": "Deep In the Etz-Nab Woods",
+   "desc": "You are standing deep within the Etz-Nab woods, here is a strange place indeed. Simply standing here makes your skin crawl. The trees are packed so densely together that you cannot see more than four meters in any direction. The canopy of the trees above your head blocks nearly 90 percent of the light. The spooky effect is only amplified by a dark, low to the ground fog which, although there is no wind whatsoever, moves swiftly along the ground and about your feet. Through breaks in the fog, you can make out that the ground cover consists of very damp leaves and other such rotting materials. You get the feeling that a prolonged stay in this area would be counterproductive to your health. The paths to the north and east are blocked, leaving you with the options of west or south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "de_woods7@etznab",
+    "w": "de_woods4@etznab"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "Etz-Nab Deep Woods"
+  },
+  "d_woods18@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue to the north, and the main woods are to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "m_woods25@etznab",
+    "n": "d_woods19@etznab"
+   },
+   "pos": [
+    -3,
+    -10,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "d_woods15@etznab": {
+   "title": "The Dark Etz-Nab Woods",
+   "desc": "The area around you is strangely tinted, much darker than the main woods. The trees grow fairly close together, blocking out about 40 percent of the light, meaning you can still see just fine, it's just a tad gloomy. The ground here is fairly moist, and covered in rotting leaves and small pools of accumulated rain water. There is a wide variety of trees here, causing your eyes to flick back and forth happily among the many colors. The dark woods continue to the north, the main woods lie to the west, and the woods darken to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "de_woods20@etznab",
+    "w": "m_woods21@etznab",
+    "n": "d_woods13@etznab"
+   },
+   "pos": [
+    -2,
+    -6,
+    0
+   ],
+   "region": "Etz-Nab Dark Woods"
+  },
+  "clan_guard@clan_dra": {
+   "title": "A Dimly Lighted Room",
+   "desc": "As you look around the room you notice a triangular table in the middle of the room with six chairs on each side. On the walls there are dark blue banners with a black crow with blood red eyes, the same as the tattoo that members wear on their arm. To the south you can see the main room.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x4] A cloaked figure stands here motionless, guarding the path beyond",
+    "him."
+   ],
+   "items": [],
+   "ex": {
+    "n": "btm_h2ofall@etznab"
+   },
+   "pos": [
+    2,
+    -11,
+    0
+   ],
+   "region": "Beyond: A Clan Hall",
+   "sign": "A Clan Hall"
+  },
+  "etzcon1@seren": {
+   "title": "The Southern Outskirts of the Ancient Etz-Nab Woods",
+   "desc": "This place marks the southern outskirts of the Etz-Nab Woods. North from here, the trail leads under the ancient tall trees and deep into the woods. The trail is covered in leaves which crackle underfoot as you walk by. To the South, the trail leaves the woods and starts to become more like a road. A small trail can be seen leading off to the east and an old wooden sign nailed to a tree catches your eye.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "c_trail15@etznab"
+   },
+   "pos": [
+    -5,
+    -11,
+    0
+   ],
+   "region": "Beyond: Seren",
+   "sign": "Seren"
+  },
+  "connection@reslab": {
+   "title": "In the Brush",
+   "desc": "You are pushing your way through some dense brush, and the sky is completely concealed from your view. There appears to be a forest to the west, and you can see a road to the east. The ground is carpeted in leaf mould, and thorny bushes block all passage to the north or south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "n_woods6@etznab"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Beyond: Research Lab",
+   "sign": "Research Lab"
+  },
+  "rn_018@midgaard": {
+   "title": "South Bridge",
+   "desc": "The oaken bridge of Midgaard is quite a sight to see, and can be raised in case of attack. It is banded with iron, and not even the most heavily shod horses can put a dent in it. Two immense chains run to the end of this bridge, issuing from holes on the front of each gate tower. To the north is the southern gate of Midgaard, and a small path leads southward.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "n_incline@etznab"
+   },
+   "pos": [
+    -4,
+    4,
+    0
+   ],
+   "region": "Beyond: Midgaard",
+   "sign": "Midgaard"
+  }
+ }
+}

@@ -24,8 +24,10 @@ ZONES = {"gremlin": ("Barnham's farm, overrun by gremlins and grumpkins, and the
          "elfdom": ("The elven kingdom: forest, river and tree village", "ent_elf@elfdom"),
          "halfzon": ("Tassel Grove, the halfling town", "firepit@halfzon"),
          "midgaard": ("The city of Midgaard: streets, shops, cathedral, river, park and walls", "market_sq@midgaard"),
-         "farm": ("Orchards, crops, barns, pastures, meadows and the pond", "farm_6@farm")}
-LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf", "farm"}  # neighbour folders that have a map to link to
+         "farm": ("Orchards, crops, barns, pastures, meadows and the pond", "farm_6@farm"),
+         "cypress": ("The forest west of Midgaard: trails, stable yard, tree circle and river", "trail1@cypress"),
+         "etznab": ("The ancient woods south of Midgaard, the central trail and the ancient tree", "n_incline@etznab")}
+LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf", "farm", "cypress", "etznab"}  # neighbour folders that have a map to link to
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
 def link_parchment(zone):
     """Add the '2D Parchment map' view button to zones that have one."""

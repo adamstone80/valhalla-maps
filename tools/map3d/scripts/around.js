@@ -1870,6 +1870,61 @@ export function around({r,R,S,Gl,W,flames,mist,ex,TOP}){
     turf();populate();return;
   }
 
+  /* ---------- Cypress Forest and the Etz-Nab Woods ---------- */
+  if(zone==='cypress'||zone==='etznab'){
+    const d=(r.desc||'').toLowerCase(), says=w=>d.includes(w), mobs=(r.mobs||[]).join(' ').toLowerCase();
+    const cy=zone==='cypress', dark=/^d_|^de_/.test(id);
+    const turf=(c,m=50)=>{S('box',c,0,.004,0,1.82,.008,1.82);for(let i=0;i<m;i++)tuft(R(-.85,.85),R(-.85,.85),pick([c+0x101808,c+0x1a2408,c-0x060a04]),R(.6,1.2))};
+    const trees=(n,c,h0=.45,h1=.8)=>scatter(n,(x,z)=>{const h=R(h0,h1)*(z>.35?.55:1);cy||R()<.3?pine(x,z,h,c):oak(x,z,h*.85,c)},.28,.34);
+    const leaves=m=>{for(let i=0;i<m;i++)S('box',pick([0xb87830,0x8a7a30,0xa85828]),R(-.75,.75),.03,R(-.75,.75),.04,.004,.025,0,R(0,3),R(-.3,.3))};
+    const house=(w=0x8a6a44)=>{floorBoards();walls(w,.46);eaves(0x5a3a26,.55)};
+    const stall=(x,z)=>{S('box',WOOD,x,.12,z,.42,.04,.2);for(const e of[-.19,.19])S('cyl',DWOOD,x+e,.22,z,.025,.44,.025);S('box',pick([RED,0x3a6a8a,0xc0a040]),x,.45,z,.48,.04,.28,.25,0,0)};
+    const hay=(x,z)=>{S('box',STRAW,x,.07,z,.2,.14,.14);S('box',DWOOD,x,.07,z,.02,.145,.145)};
+    if(id==='smithy'){house(STONE);S('box',DSTONE,-.5,.2,-.6,.4,.4,.3);Gl('box',0xff7020,-.5,.22,-.44,.22,.14,.02);flames.push([-.5,TOP+.3,-.45,0xff7020]);S('box',IRON,.1,.14,-.25,.22,.08,.1);S('box',IRON,.1,.06,-.25,.08,.1,.08);for(let i=0;i<5;i++)S('disc',IRON,.4+i*.08,.3,-.82,.06,.015,.06,H)}
+    else if(id==='tack_shop'){house();for(let i=0;i<6;i++){S('box',0x6a3a1e,-.65+i*.26,.34,-.82,.14,.08,.08);S('disc',0x3a2414,-.65+i*.26,.2,-.82,.1,.02,.1,H)}S('box',MAHOG,0,.12,-.3,.6,.2,.16)}
+    else if(id==='stable1'){house(0x7a5030);for(const x of[-.55,0,.55])S('box',DWOOD,x,.16,-.6,.04,.32,.45);hay(-.3,-.62);hay(.3,-.62);for(let i=0;i<60;i++)S('box',STRAW,R(-.8,.8),.018,R(-.8,.5),.07,.004,.008,0,R(0,3),0)}
+    else if(id==='hut'){house(0x8a7450);S('box',0x8a2a24,-.5,.1,-.55,.32,.08,.46);S('box',WHITE,-.5,.15,-.72,.24,.05,.12);S('box',WOOD,.4,.16,-.3,.3,.03,.22);S('cyl',DWOOD,.4,.08,-.3,.04,.16,.04);S('box',DSTONE,.55,.15,-.78,.3,.3,.14);Gl('ball',0xff8020,.55,.08,-.7,.14,.07,.04);flames.push([.55,TOP+.2,-.68,0xff8020])}
+    else if(id==='stall1'){turf(0x6a5a34,20);road(EARTH,.5);stall(-.55,-.55);stall(.55,-.55);stall(-.55,.45);stall(.55,.45);hay(.2,-.65)}
+    else if(id==='river'){water(0,0,1.82,1.82);for(let i=0;i<30;i++)S('box',0x8ac0d8,R(-.8,.8),.03,R(-.8,.8),R(.08,.16),.002,.008);for(const x of[-.75,-.35,.4,.75]){pine(x,-.8,R(.4,.6),0x2f5e38)}for(let i=0;i<14;i++){const x=R(-.85,.85);tuft(x,-.68+R(-.06,.04),0x6a8a3a,1.6)}}
+    else if(id==='tree_circle'){turf(0x2a4a2e,40);for(let k=0;k<11;k++){const a=k*.571;const x=Math.cos(a)*.72,z=Math.sin(a)*.72;if(off(x,z,.2))pine(x,z,z>.3?.45:.8,0x2a5a40)}for(let i=0;i<22;i++)Gl('ball',pick([0x60ffa0,0x90ffc0]),R(-.6,.6),R(.5,.75),R(-.6,.6),.022,.012,.022);for(const e of[-.06,.02,.09])S('box',pick([RED,GOLD,WHITE]),e,.22,-.7,.015,.14,.006);fog('#70ffb0',.14,3,.55)}
+    else if(id==='burrow'){caveFloor(0x46382a);for(let k=0;k<14;k++){const a=k*.45;S('ball',pick([0x5a4028,0x6a4a30]),Math.cos(a)*.82,.14,Math.sin(a)*.82,.28,Math.sin(a)>.4?.14:.36,.28,R(0,3),R(0,3),0)}for(let i=0;i<30;i++)S('box',STRAW,R(-.3,.3),.03,R(-.4,.2),.09,.004,.01,0,R(0,3),0)}
+    else if(id==='cave_entrance'||id==='bushes'){turf(0x35502a,30);for(let i=0;i<16;i++){const p=free(.2,.24);if(p)thorn(p[0],p[1],R(.16,.28))}if(id==='cave_entrance'){for(const e of[-.3,.3])S('ball',DSTONE,e,.2,.78,.3,.45,.24);S('box',0x0a0806,0,.12,.8,.34,.24,.1)}}
+    else if(id==='hill'){S('ball',0x5a7a34,0,-.02,0,1.7,.3,1.7);for(const x of[-.55,-.3])for(const z of[-.6,-.35])S('cyl',DWOOD,x,.4,z,.04,.8,.04);S('box',WOOD,-.425,.8,-.475,.36,.04,.36);S('cone',0x5a3a26,-.425,.95,-.475,.46,.24,.46);weeds(30)}
+    else if(id==='out_wgate'){turf(0x5a7a34,30);road(EARTH,.5);for(const z of[-.55,.55]){S('box',STONE,.8,.32,z,.22,.64,.4);for(const e of[-.13,.13])S('box',DSTONE,.8,.69,z+e,.22,.1,.1)}S('box',DWOOD,.8,.5,0,.1,.1,.7);trees(3,0x2f5e38)}
+    else if(id==='a_tree2'){floorBoards(0x8a6440,0x7a5434);for(let k=0;k<16;k++){const a=k*.393,s=Math.sin(a);S('cyl',k%2?0x5a3e28:0x6a4a30,Math.cos(a)*.82,s>.3?.1:.34,s*.82,.3,s>.3?.2:.68,.3)}for(let i=0;i<7;i++)S('box',WOOD,-.4+i*.09,.06+i*.08,-.45,.18,.03,.14)}
+    else if(id==='a_tree3'){floorBoards();walls(0x7a5a38,.3);eaves(0x4a6a2c,.55);for(let i=0;i<14;i++)S('ball',pick([0x3e7a30,0x4a8a34]),R(-.85,.85),R(.55,.7),-.85,.3,.2,.2);S('box',0x8a6a44,.35,.12,-.3,.28,.03,.2);S('cyl',DWOOD,.35,.06,-.3,.05,.12,.05);S('box',0x6a8a5a,-.45,.06,-.4,.3,.06,.44)}
+    else{
+      const base=cy?0x35502a:dark?(id[1]==='e'?0x1e3a26:0x1c2430):0x3a5a28;
+      turf(base,dark?35:60);
+      if(id.startsWith('c_trail')||id==='n_incline')road(0x9a7c54,.46);else if(id==='trail1')road(EARTH,.5);else road(cy?0x5a4a30:0x4a3e28,.22);
+      const sparse=says('clearing')||/^ct_15$|^clearing$/.test(id)||id.startsWith('n_edge');
+      trees(sparse?4:dark?15:10,cy?0x2f5e38:dark?(id[1]==='e'?0x1e4a2e:0x222e3a):0x3e6e2c,.45,dark?.95:.8);
+      leaves(dark?8:14);
+      if(says('thorn')||says('bush'))for(let i=0;i<5;i++){const p=free(.25,.3);if(p)bush(p[0],p[1],.14)}
+      if(sparse)flowers(.45,-.45,.3,0xf0d040,8);
+      if(id==='a_tree1'){S('taper',0x5a3e28,-.45,.5,-.5,.55,1.0,.55);for(let i=0;i<9;i++)S('ball',pick([0x3e7a30,0x356a2a]),-.45+R(-.4,.4),R(1,1.25),-.5+R(-.35,.35),.55,.35,.55);S('box',0x0c0806,-.45,.14,-.22,.14,.24,.04)}
+      if(id.startsWith('crk')){water(.62,0,.34,1.82,0x2e7890);stones(10,.04,.09,.2)}
+      if(id==='btm_h2ofall'){for(let i=0;i<9;i++)rock(-.7+i*.17,-.82,R(.14,.28),STONE);W('box',0x9ad8f0,.1,.32,-.7,.36,.6,.04);water(.1,-.35,.9,.6,0x3a90b0);fog('#d0f0ff',.25,3,.15)}
+      if(id==='dead_end')for(let i=0;i<10;i++)thorn(-.8+i*.18,-.72,.24);
+      if(id==='ct_22')for(let i=0;i<6;i++)S('cyl',0x6a4a30,-.6+i*.22,.08,-.72,.09,.42,.09,0,0,H);
+      if(id.startsWith('d_'))fog('#202838',.22,3,.25);
+    }
+    const spot=f=>{const p=free(.14,.16)||[.3,.3];f(p[0],p[1])};
+    const beast_=(c,s=1)=>spot((x,z)=>{S('ball',c,x,.09*s,z,.2*s,.12*s,.12*s);S('ball',c,x+.11*s,.14*s,z,.09*s,.085*s,.08*s);for(const a of[-.06,.06])for(const b of[-.035,.035])S('cyl',c,x+a*s,.035*s,z+b*s,.025*s,.07*s,.025*s)});
+    if(mobs.includes('bear'))beast_(0x221a14,1.7);
+    if(mobs.includes('wolf'))beast_(0x6a6a70,1.2);
+    if(mobs.includes('boar'))beast_(0x2e2420,1.2);
+    if(mobs.includes('lion'))beast_(0xc09050,1.4);
+    if(mobs.includes('fox'))beast_(0xc86028,.8);
+    if(/deer|doe|fawn/.test(mobs))beast_(0xa87c50,mobs.includes('fawn')?.8:1.3);
+    if(mobs.includes('badger'))beast_(0x55555a,.8);
+    if(mobs.includes('skunk'))beast_(0x101014,.7);
+    if(/racoon|weasel|squirrel/.test(mobs))beast_(0x7a6a58,.55);
+    if(mobs.includes('ant'))spot((x,z)=>{for(let i=0;i<3;i++)S('ball',0x5a1e14,x+i*.07,.05,z,.08,.06,.06);for(let i=0;i<6;i++)S('cyl',0x2a0e0a,x+.02+(i%3)*.05,.025,z+(i<3?-.045:.045),.008,.07,.008,i<3?.7:-.7,0,0)});
+    if(mobs.includes('snake'))spot((x,z)=>snake(x-.15,z));
+    if(/owl|magpie|robin/.test(mobs))bird(R(-.5,.5),R(.55,.75),R(-.5,.3),mobs.includes('robin')?0xc05030:mobs.includes('owl')?0x8a7050:0x181820);
+    return;
+  }
   /*ZONES*/
   const f=S_[r.id]; if(f)f(); else {trail();weeds(12)}
 }

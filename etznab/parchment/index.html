@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etz-Nab Woods · 2D Parchment map · Valhalla MUD</title>
+<style>
+body{margin:0;background:#1a130b;color:#e9dcc0;font-family:Georgia,serif;text-align:center}
+header,footer{padding:12px 16px}h1{margin:6px 0;font-size:22px}
+a{color:#e8c878}nav{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;font-size:14px}
+#map{display:block;width:100%;max-width:1100px;height:auto;margin:0 auto;cursor:zoom-in}
+#map.full{width:2200px;max-width:none;cursor:zoom-out}
+#wrap{overflow:auto}footer{font-size:12px;opacity:.7}
+</style></head><body>
+<header><nav><a href="https://adamstone80.github.io/valhalla-maps/">← Valhalla Maps</a><a href="../">3D and 2D map</a><a href="etznab-parchment.jpg" download>Download image</a></nav>
+<h1>Etz-Nab Woods · 2D Parchment map</h1><div>Click or tap the chart to zoom in and out.</div></header>
+<div id="wrap"><img id="map" src="etznab-parchment.jpg" width="1100" height="1737" alt="Parchment map of Etz-Nab Woods"></div>
+<footer>Unofficial fan map from an in-game survey. The game is the final word.</footer>
+<script>
+var m=document.getElementById('map'),w=document.getElementById('wrap');
+m.onclick=function(e){var r=m.getBoundingClientRect(),fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;
+var full=m.classList.toggle('full');if(full){var n=m.getBoundingClientRect();w.scrollLeft=fx*n.width-w.clientWidth/2;window.scrollBy(0,n.top+fy*n.height-e.clientY)}};
+</script></body></html>

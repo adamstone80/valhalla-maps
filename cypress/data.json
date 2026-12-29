@@ -1,0 +1,878 @@
+{
+ "title": "Cypress Forest",
+ "date": "29 December 2026",
+ "rooms": {
+  "cave_entrance@cypress": {
+   "title": "Amidst Whitethorn Bushes",
+   "desc": "You are amidst many vigorous whitethorn bushes, some stand nearly seven feet tall. The bushes prevent any further movement up the hill, but a small cave entrance is visible to the south.",
+   "flags": "",
+   "mobs": [
+    "[x2] A small goblin is here, trying to hide himself. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "cave_cross@goblin_cave"
+   },
+   "pos": [
+    -3,
+    -3,
+    0
+   ],
+   "region": "Cypress Hidden Hollows"
+  },
+  "ct_12@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Brown dirt covers the small well used path which twists its way north and west through the cypress trees.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "ct_11@cypress",
+    "n": "ct_19@cypress"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_22@cypress": {
+   "title": "Dead End in Cypress Forest",
+   "desc": "The Monterey cypress trees stand closely together leaving it possible only to go north. Soft moss covers the forest floor concealing most sounds of walking animals.",
+   "flags": "",
+   "mobs": [
+    "A spotted skunk is here looking for some beetles to munch up."
+   ],
+   "items": [],
+   "ex": {
+    "n": "ct_21@cypress"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "burrow@cypress": {
+   "title": "In a Badger's Burrow",
+   "desc": "You are miraculously small enough to be inside a badger's burrow!",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "Cypress Hidden Hollows"
+  },
+  "ct_23@cypress": {
+   "title": "Edge of Cypress Forest",
+   "desc": "This is a light part of the forest and only a few cypress trees are growing here. The dusty trail around the city walls of Midgaard is visible to the east, and another trail leads south, deeper into the forest. A close stand of trees blocks progress to the north.",
+   "flags": "",
+   "mobs": [
+    "A badger is nosing around."
+   ],
+   "items": [],
+   "ex": {
+    "e": "trail1@cypress",
+    "s": "ct_21@cypress"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_11@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "A path twisting its way through the moss covering the forest floor leads east to south. Westwards the cypress trees remain fairly closely together.",
+   "flags": "",
+   "mobs": [
+    "A wild black boar is running around here, not having noticed you.",
+    "A badger is nosing around.",
+    "A spotted skunk is here looking for some beetles to munch up."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ct_12@cypress",
+    "s": "ct_10@cypress",
+    "w": "ct_13@cypress"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "tree_circle@cypress": {
+   "title": "Cypress Tree Circle",
+   "desc": "You are surrounded by eleven vigorous cypress trees all of the same height. A mystical shimmering green light flows between the treetops. You can hear no sounds native to these woods.",
+   "flags": "sacred",
+   "mobs": [
+    "Sarythyal the druid looks at the trees and smiles.",
+    "A shiny, iridescent cricket is hiding here, chirping happily."
+   ],
+   "items": [
+    "The oldest cypress in the circle is hung with ribbons."
+   ],
+   "ex": {
+    "s": "ct_6@cypress",
+    "n": "clan_guard@clan_koh"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "Cypress Tree Circle"
+  },
+  "ct_14@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Trails lead in all directions from this forest intersection. Eastwards the forest seems much lighter compared to here, where the cypress tree crowns almost form a ceiling of green scale-like leaves.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ct_15@cypress",
+    "w": "ct_18@cypress",
+    "s": "ct_13@cypress",
+    "n": "ct_16@cypress"
+   },
+   "pos": [
+    -2,
+    1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "stable1@cypress": {
+   "title": "The Stable",
+   "desc": "You are standing in the stables which serve Udgaard. Various items of tack line the walls, while brightly polished saddles sit on large racks. You seem to sense the overpowering stench of something that doesn't exactly smell like hay. The building has a sloped roof, and there are large doorways leading to the north and east.",
+   "flags": "no-weather",
+   "mobs": [
+    "The horse seller stands here ready to make a deal."
+   ],
+   "items": [
+    "A brightly wrapped Christmas gift rests here."
+   ],
+   "ex": {
+    "e": "tack_shop@cypress",
+    "s": "hill@cypress",
+    "n": "stall1@cypress"
+   },
+   "pos": [
+    -3,
+    3,
+    0
+   ],
+   "region": "Cypress Stable Yard"
+  },
+  "stall1@cypress": {
+   "title": "The Stalls",
+   "desc": "You are standing in a room with many doors. This is the part of the stables which houses the horses.",
+   "flags": "no-weather",
+   "mobs": [
+    "A badger is nosing around.",
+    "A wild black boar is running around here, not having noticed you.",
+    "The stable girl stands here with a smile."
+   ],
+   "items": [],
+   "ex": {
+    "s": "stable1@cypress",
+    "n": "smithy@cypress"
+   },
+   "pos": [
+    -3,
+    4,
+    0
+   ],
+   "region": "Cypress Stable Yard"
+  },
+  "ct_10@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "A carpet of green thriving thicket covers the forest floor, only the moist brown mold is visible at the path going in a north south direction. A frail trail twists its way eastwards through the thicket.",
+   "flags": "",
+   "mobs": [
+    "A badger is nosing around."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ct_8@cypress",
+    "s": "ct_3@cypress",
+    "n": "ct_11@cypress"
+   },
+   "pos": [
+    -1,
+    -1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_2@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Surrounded by cypress trees the only possible exits are south and west. To the west the woods seem to become less dense.",
+   "flags": "",
+   "mobs": [
+    "A badger is nosing around."
+   ],
+   "items": [],
+   "ex": {
+    "s": "ct_1@cypress",
+    "w": "clearing@cypress"
+   },
+   "pos": [
+    -2,
+    -1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_4@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Here the wood is very dense and only occasional peeks at the sky above are possible. An apparently often used path continues north and east through the woods.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "ct_5@cypress",
+    "n": "ct_3@cypress"
+   },
+   "pos": [
+    -1,
+    -3,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "clearing@cypress": {
+   "title": "Clearing by Small Hut",
+   "desc": "A hut lies at the northern point of a small clearing which is shaped in an almost triangular form. Many stumps are along the edge of the clearing and only golden dead grass covers the ground.",
+   "flags": "",
+   "mobs": [
+    "A badger is nosing around."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ct_2@cypress",
+    "n": "hut@cypress"
+   },
+   "pos": [
+    -3,
+    -1,
+    0
+   ],
+   "region": "Cypress Clearings"
+  },
+  "trail1@cypress": {
+   "title": "Dusty Trail west of Midgaard",
+   "desc": "Gravel, sand and dust make this desert-like trail, which leads away from the city of Midgaard. Further west, cypress trees are growing in small numbers.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "out_wgate@cypress",
+    "w": "ct_23@cypress",
+    "n": "trail_01@gremlin"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "Cypress Trail & West Gate"
+  },
+  "ct_6@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Silence and peace dominates this part of the woods. An archway formed by six old and gnarled cypress trees leads west. A mystical light seems to glow between the trees to the north. South of here you can see a river flowing east through the forest.",
+   "flags": "",
+   "mobs": [
+    "A wild black boar is running around here, not having noticed you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "ct_5@cypress",
+    "s": "river@cypress",
+    "n": "tree_circle@cypress"
+   },
+   "pos": [
+    1,
+    -3,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "out_wgate@cypress": {
+   "title": "Outside the West Gate of Midgaard",
+   "desc": "You are by a high city wall. To your east, two small towers have been built into the wall and connected with a footbridge across a heavy wooden gate. A small dusty trail leads west to the edge of a big cypress forest.",
+   "flags": "",
+   "mobs": [
+    "The pig boy is on his way to dinner.",
+    "The elf traveller is standing here, quietly observing you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "trail1@cypress",
+    "e": "rn_001@midgaard"
+   },
+   "pos": [
+    3,
+    2,
+    0
+   ],
+   "region": "Cypress Trail & West Gate"
+  },
+  "ct_18@cypress": {
+   "title": "In Cypress Forest",
+   "desc": "The cypress trees grow vigorously up towards the hill to the north. It appears that there are no trees at the top of the hill as all you see is a smooth green surface. A trail leads east through the cypress trees to an intersection.",
+   "flags": "",
+   "mobs": [
+    "A spotted skunk is here looking for some beetles to munch up."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ct_14@cypress",
+    "n": "hill@cypress"
+   },
+   "pos": [
+    -3,
+    1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "hut@cypress": {
+   "title": "Inside Hut",
+   "desc": "A gloomy and sparsely decorated place with a fireplace set against the northern wall. The exit leads south with small windows on each side of the door.",
+   "flags": "",
+   "mobs": [
+    "A wild black boar is running around here, not having noticed you.",
+    "Gwyn the gnome hermit is here, impatiently twiddling her thumbs."
+   ],
+   "items": [],
+   "ex": {
+    "s": "clearing@cypress"
+   },
+   "pos": [
+    -3,
+    0,
+    0
+   ],
+   "region": "Cypress Clearings"
+  },
+  "ct_17@cypress": {
+   "title": "Edge of Cypress Forest",
+   "desc": "Few cypress trees stand in between the beech and oak trees. A trail continues west at the edge of the cypress forest.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "ct_16@cypress"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_16@cypress": {
+   "title": "Edge of Cypress Forest",
+   "desc": "Going south will take you further into the forest of cypress trees. Here only a few cypress trees are in between the beech and oak trees. The edge of the forest continues eastwards.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "ct_17@cypress",
+    "s": "ct_14@cypress"
+   },
+   "pos": [
+    -2,
+    2,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "tack_shop@cypress": {
+   "title": "The Tack Shop",
+   "desc": "It is in this store that you may buy the various items needed to care for and ride your horse. A large assortment of bridles, saddles, and other care items line hooks and shelves along the walls. There is a doorway leading to the main stables to the west.",
+   "flags": "no-weather",
+   "mobs": [
+    "Carnath the tack seller appears to have bad gas."
+   ],
+   "items": [],
+   "ex": {
+    "w": "stable1@cypress"
+   },
+   "pos": [
+    -2,
+    3,
+    0
+   ],
+   "region": "Cypress Stable Yard"
+  },
+  "ct_5@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Six old and gnarled cypress trees almost form an archway leading east through the dense woods. A seemingly often used path continues north and west through the woods.",
+   "flags": "",
+   "mobs": [
+    "A spotted skunk is here looking for some beetles to munch up."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ct_6@cypress",
+    "w": "ct_4@cypress",
+    "n": "ct_7@cypress"
+   },
+   "pos": [
+    0,
+    -3,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_15@cypress": {
+   "title": "Clearing in Cypress Woods",
+   "desc": "A huge evergreen live oak is in the middle of this forest clearing. Two inch tall green grass and a few bright yellow daisy flowers cover the ground around the oak tree. The nearest cypress tree is three yards from the edge of the oak, making the clearing almost ten yards in radius.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "ct_14@cypress"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "Cypress Clearings"
+  },
+  "ct_13@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Many cypress trees stand closely together almost completely covering the sky above. A trail leads from east to north.",
+   "flags": "",
+   "mobs": [
+    "A badger is nosing around.",
+    "A spotted skunk is here looking for some beetles to munch up."
+   ],
+   "items": [],
+   "ex": {
+    "e": "ct_11@cypress",
+    "n": "ct_14@cypress"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_20@cypress": {
+   "title": "Edge of Cypress Forest",
+   "desc": "You are at the edge of the cypress forest with only a few cypress trees mingling in with the darker, taller trees of the northern forest. A slight trail leads north and south from here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "ct_19@cypress",
+    "n": "att_4@haunted"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_21@cypress": {
+   "title": "In Cypress Forest",
+   "desc": "Moist moss is covering the forest floor and occasionally growing partly on the cypress tree trunks. Trails lead to the north and south. The forest seems to become denser to the west.",
+   "flags": "",
+   "mobs": [
+    "A badger is nosing around."
+   ],
+   "items": [],
+   "ex": {
+    "w": "ct_19@cypress",
+    "s": "ct_22@cypress",
+    "n": "ct_23@cypress"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_19@cypress": {
+   "title": "In Cypress Forest",
+   "desc": "Through the moist moss covering the forest floor a path has been trampled to a mixture of brown mold and lifeless moss twisting its way from north to south. A trail leads east to the outskirts of the cypress forest.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "ct_21@cypress",
+    "s": "ct_12@cypress",
+    "n": "ct_20@cypress"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_9@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Cypress trees stand dense in an eastbound curve leaving only an exit to the west. Through the thicket you notice a very small hole which appears to be the entrance to a badger's burrow.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "ct_8@cypress"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "river@cypress": {
+   "title": "On the River in Cypress Forest",
+   "desc": "You are on the river flowing eastwards through the Cypress forest. If you continue east you will reach the city of Midgaard while the village of Udgaard is upstream to the west. A quiet part of the Cypress forest is just north of here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "river1@midgaard",
+    "w": "river@udgaard",
+    "s": "river_1@nymgaard",
+    "n": "ct_6@cypress"
+   },
+   "pos": [
+    1,
+    -4,
+    0
+   ],
+   "region": "Cypress River"
+  },
+  "ct_8@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Thriving thicket covers the forest floor like a green carpet. A well used trail continues south. The cypress trees allow further movement east as well as west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "ct_9@cypress",
+    "s": "ct_7@cypress",
+    "w": "ct_10@cypress"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_7@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "The path leads south into the denser parts of these woods and also continues north. The thriving thicket forms a green carpet covering the forest floor. Occasional wavering green light appears in the treetops.",
+   "flags": "",
+   "mobs": [
+    "A spotted skunk is here looking for some beetles to munch up."
+   ],
+   "items": [],
+   "ex": {
+    "s": "ct_5@cypress",
+    "n": "ct_8@cypress"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "ct_3@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "A path continues north, south and west through the trees. The thicket is dense and vigorous.",
+   "flags": "",
+   "mobs": [
+    "A badger is nosing around."
+   ],
+   "items": [],
+   "ex": {
+    "w": "ct_1@cypress",
+    "s": "ct_4@cypress",
+    "n": "ct_10@cypress"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "smithy@cypress": {
+   "title": "The Blacksmith's Forge",
+   "desc": "This room is hot and smoky, and contains a large forge with gigantic bellows. Various smithing tools lie around and there is a large anvil in the center of the room. Travel south to the stalls is possible.",
+   "flags": "no-weather",
+   "mobs": [
+    "Brian is here making horseshoes for the stables."
+   ],
+   "items": [
+    "Yule nails lie ready on the anvil."
+   ],
+   "ex": {
+    "s": "stall1@cypress"
+   },
+   "pos": [
+    -3,
+    5,
+    0
+   ],
+   "region": "Cypress Stable Yard"
+  },
+  "ct_1@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "The cypress trees stand dense making it possible only to follow the path going east or the frail trail to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "ct_3@cypress",
+    "s": "bushes@cypress",
+    "n": "ct_2@cypress"
+   },
+   "pos": [
+    -2,
+    -2,
+    0
+   ],
+   "region": "Cypress Woods"
+  },
+  "bushes@cypress": {
+   "title": "In Cypress Woods",
+   "desc": "Many old cypress trees rise tall above you and a small hill is to the south. Upon the top of the hill is a lush young cypress tree surrounded by vigorous whitethorn bushes which completely cover the hill. One small section of the whitethorn bushes seems to be thinner than the rest, indicating that there just MIGHT be something of note in them. A small nearly invisible path runs north through the trees.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "A skeleton has been left here."
+   ],
+   "ex": {
+    "n": "ct_1@cypress"
+   },
+   "pos": [
+    -2,
+    -3,
+    0
+   ],
+   "region": "Cypress Hidden Hollows"
+  },
+  "hill@cypress": {
+   "title": "Top of Hill",
+   "desc": "Standing at the very top of a hill in the cypress forest you have a magnificent view. The hill is just tall enough for you to peek above the tree crowns of the cypress trees. Udgaard is just west of here and a stable is to the north. A path leads down the hill but the view is obstructed by the trees.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "The low winter sun hangs over the trees."
+   ],
+   "ex": {
+    "w": "watch_tower@udgaard",
+    "d": "intro@youth",
+    "s": "ct_18@cypress",
+    "n": "stable1@cypress"
+   },
+   "pos": [
+    -3,
+    2,
+    0
+   ],
+   "region": "Cypress Stable Yard"
+  },
+  "cave_cross@goblin_cave": {
+   "title": "A Cross in the Cave",
+   "desc": "You are at a cross. Hay is scattered all over the ground. It's very dirty, and the smell is awful. It has certainly been a long time since the cleaning woman has been here. A small sign is hanging on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "cave_entrance@cypress"
+   },
+   "pos": [
+    -3,
+    -4,
+    0
+   ],
+   "region": "Beyond: Goblin Caves",
+   "sign": "Goblin Caves"
+  },
+  "clan_guard@clan_koh": {
+   "title": "The Guard Room of the Knights of Honor",
+   "desc": "As you look around this room, you see knights staring you down. You shiver uncomfortably as one of the knights begins advancing towards you. The knight comes to your side and says 'Boo!'. The knight chuckles, and steps back to his guard post, seemingly unconcerned with your presence.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x6] A shimmering figure stands here motionless, guarding the path beyond."
+   ],
+   "items": [],
+   "ex": {
+    "s": "tree_circle@cypress"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "Beyond: Knights of Honor Hall",
+   "sign": "Knights of Honor Hall"
+  },
+  "trail_01@gremlin": {
+   "title": "On a Dusty Trail",
+   "desc": "Gravel, sand and dust make this desert-like trail, which leads north from the path ultimately connecting to the city of Midgaard to the east, and Udgaard far away to the west beyond the Cypress Forest. As you travel to the north, the well-traveled path becomes less dusty, and more firmly-packed. The trail continues to the north, where some distance away you can make out a farm house. Travelling south from here will return you to the Dusty Trail west of Midgaard.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "trail1@cypress"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "Beyond: Barnham's Farm",
+   "sign": "Barnham's Farm"
+  },
+  "rn_001@midgaard": {
+   "title": "West Bridge",
+   "desc": "This is the massive oaken west bridge of Midgaard. It is well worn from the ages, and spans twenty feet across a great dry moat. Two immense chains run to the end of this bridge, issuing from holes on the front of each gate tower. To the east are the western gates of Midgaard, while a path to the west leads through the Cypress Forest.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "out_wgate@cypress"
+   },
+   "pos": [
+    4,
+    2,
+    0
+   ],
+   "region": "Beyond: Midgaard",
+   "sign": "Midgaard"
+  },
+  "att_4@haunted": {
+   "title": "A Path Outside of Cypress Forest",
+   "desc": "A few cypress trees line the path through the forest, and you can see that there are many more of them to the south. Larger trees grow up around them reaching high into the sky and blocking many of the sun's rays with their leafy branches. The path continues to the north, where it is darker still, and also to the south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "ct_20@cypress"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "Beyond: Haunted",
+   "sign": "Haunted"
+  },
+  "river1@midgaard": {
+   "title": "On the River in Midgaard",
+   "desc": "You are on the river in Midgaard just by the boat bridge. What better place could you find for a landing? The river flows eastwards out of Midgaard. Upstream, under the city wall, you can reach the Cypress Forest.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "river@cypress"
+   },
+   "pos": [
+    2,
+    -4,
+    0
+   ],
+   "region": "Beyond: Midgaard",
+   "sign": "Midgaard"
+  },
+  "river@udgaard": {
+   "title": "On the River",
+   "desc": "You are on the river flowing past the village of Udgaard, with a picturesque view of the village beyond the boat bridge. The village waste heap is visible to the northeast, but the beauty of the surrounding landscape overshadows its presence.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "river@cypress"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "Beyond: Udgaard",
+   "sign": "Udgaard"
+  },
+  "river_1@nymgaard": {
+   "title": "Southern River",
+   "desc": "The river is starting to pick up speed and you can see rapids to the south. This branch of the Udgaard river seems to be a lot rougher than any you have been on. The east and west banks are overgrown with bushes which makes it impossible for a craft of any kind to dock. You might be able to fight your way back north or you can chance it and go with the current south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "river@cypress"
+   },
+   "pos": [
+    1,
+    -5,
+    0
+   ],
+   "region": "Beyond: Nymgaard",
+   "sign": "Nymgaard"
+  },
+  "watch_tower@udgaard": {
+   "title": "Underneath the Wooden Watchtower",
+   "desc": "The floor of a wooden watchtower spreads above your head. The Cypress Forest grows to the east, or you can enter Udgaard to the west. Trees block all passage to the north and south. A ladder leads upwards into the watchtower.",
+   "flags": "",
+   "mobs": [
+    "Munin is here.",
+    "A Giant Worker Ant is here foraging about.",
+    "Galzta is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "hill@cypress"
+   },
+   "pos": [
+    -4,
+    2,
+    0
+   ],
+   "region": "Beyond: Udgaard",
+   "sign": "Udgaard"
+  },
+  "intro@youth": {
+   "title": "Outside Cypress Forest",
+   "desc": "You find yourself looking up a massive hill in Cypress forest. When standing at the top of the hill you would not be able to see this section as it is almost completely obstructed by the trees, however standing here to your south is a massive wall of sandstone spires and geologic formations in reds and golds. A few steps to the south you could come right up to the wall and come in contact with millennia-aged formations.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "hill@cypress"
+   },
+   "pos": [
+    -3,
+    2,
+    -1
+   ],
+   "region": "Beyond: Youth",
+   "sign": "Youth"
+  }
+ }
+}

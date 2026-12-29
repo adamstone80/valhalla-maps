@@ -6,6 +6,8 @@
 |---|---|---|
 | World (every zone) | `/world/` | `world.py` |
 | Midgaard (in-game survey) | `/midgaard/` | 2D and 3D map: 205 rooms plus 35 over the borders, data in `midgaard/data.json`; `build_haon.py midgaard` |
+| Cypress Forest (in-game survey) | `/cypress/` | 3D, 2D and parchment maps: 37 rooms plus 10 over the borders, data in `cypress/data.json`; `build_haon.py cypress`, `tools/parchment/make_parchment.py cypress` |
+| Etz-Nab Woods (in-game survey) | `/etznab/` | 3D, 2D and parchment maps: 118 rooms plus 4 over the borders, data in `etznab/data.json`; `build_haon.py etznab`, `tools/parchment/make_parchment.py etznab` |
 | Farm (in-game survey) | `/farm/` | 2D and 3D map: 281 rooms plus one over the border, data in `farm/data.json`; `build_haon.py farm` |
 | Xiyang (rooms) | `/xiyang/` | `build_xiyang.py` |
 | The Pit (in-game survey) | `/pit/` | 2D and 3D map: 76 rooms over 13 levels plus the first room of each neighbouring zone, data in `pit/data.json`; `build_pit.py` (needs scipy, three, esbuild) |
@@ -95,6 +97,12 @@ Limits:
 **Open it:** https://adamstone80.github.io/valhalla-maps/farm/
 
 Surveyed in game on 29 December 2026 (zones farm, farm1, farm2 and farm3 on one page). Build with `python3 build_haon.py farm`.
+
+## Cypress Forest and Etz-Nab Woods
+
+**Open them:** https://adamstone80.github.io/valhalla-maps/cypress/ and https://adamstone80.github.io/valhalla-maps/etznab/
+
+Surveyed in game on 29 December 2026. `python3 build_haon.py cypress etznab` builds the 3D and 2D pages; the parchment images were hand-tuned, so use `make_parchment.py <zone> --page-only` to keep them.
 
 ## Midgaard
 
