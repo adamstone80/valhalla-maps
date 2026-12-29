@@ -22,8 +22,9 @@ ZONES = {"gremlin": ("Barnham's farm, overrun by gremlins and grumpkins, and the
          "wcastle": ("The White Castle: courtyard, keep, walls, stables and dungeon", "wcastle_wall@wcastle"),
          "blcastle": ("The Black Castle: courtyard, keep, walls, stables and dungeon", "bcastle_wall@blcastle"),
          "elfdom": ("The elven kingdom: forest, river and tree village", "ent_elf@elfdom"),
-         "halfzon": ("Tassel Grove, the halfling town", "firepit@halfzon")}
-LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune"}  # neighbour folders that have a map to link to
+         "halfzon": ("Tassel Grove, the halfling town", "firepit@halfzon"),
+         "midgaard": ("The city of Midgaard: streets, shops, cathedral, river, park and walls", "market_sq@midgaard")}
+LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf"}  # neighbour folders that have a map to link to
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
 def flags(s):
     f = set(s.split()) if s != "NOBITS" else set()
@@ -43,8 +44,8 @@ for zone in sys.argv[1:] or list(ZONES):
             elif d in ("u", "d"): ok = (dx, dy) == (0, 0)
             elif len(d) == 2 and d != "in": ok = dx * (1 if "e" in d else -1) > 0 and dy * (1 if d[0] == "n" else -1) > 0
             else: ok = False
-            if not ok: bent += ["--bent", f"{i.split('@')[0] if zone == 'gremlin' else i}:{d}"]
-        o = {"id": i, "short": i.split("@")[0] if zone == "gremlin" else i, "name": r["title"], "desc": r["desc"], "x": x, "y": y, "z": z, "region": r["region"],
+            if not ok: bent += ["--bent", (i.split("@")[0] if zone == "gremlin" or (zone == "midgaard" and i.endswith("@midgaard")) else i) + f":{d}"]
+        o = {"id": i, "short": (i.split("@")[0] if zone == "gremlin" or (zone == "midgaard" and i.endswith("@midgaard")) else i), "name": r["title"], "desc": r["desc"], "x": x, "y": y, "z": z, "region": r["region"],
              "ex": r["ex"], "out": {}, "flags": flags(r["flags"]), "guards": [], "boss": "", "mobs": r["mobs"], "items": r["items"]}
         if "sign" in r:
             o["sign"] = r["sign"]
@@ -59,5 +60,5 @@ for zone in sys.argv[1:] or list(ZONES):
                    "regions": {k: {"c": REG[k][0], "note": REG[k][1]} for k in used}}, open(f"{tmp}/map.json", "w"), ensure_ascii=False)
         subprocess.run([sys.executable, f"{HERE}/tools/map3d/scripts/build_3d.py", f"{tmp}/map.json", f"{HERE}/{zone}/index.html",
                         "--keep", "--zone", D["title"], "--short", D["title"], "--subtitle", sub,
-                        "--note", "Unofficial fan map from an in-game survey of " + ("29" if zone == "gremlin" else "28") + " December 2026. Monsters wander. The game is the final word.", *bent],
+                        "--note", f"Unofficial fan map from an in-game survey of {D.get('date', '29 December 2026' if zone == 'gremlin' else '28 December 2026')}. Monsters wander. The game is the final word.", *bent],
                        check=True, env={**os.environ, "NODE_DIR": HERE})

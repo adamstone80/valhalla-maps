@@ -1,0 +1,4537 @@
+{
+ "title": "Midgaard",
+ "date": "29 December 2026",
+ "rooms": {
+  "leather_shop@midgaard": {
+   "title": "The Leather Shop",
+   "desc": "An acrid smell fills this large room. Along the walls are numerous shelves containing all sorts of animal hide and in the crackling fireplace hangs a big iron pot with boiling water. In the middle of the room is a large and somewhat worn oaken table. A wooden sign hangs above the fireplace.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Myrna the Leather Worker is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "main_st6@midgaard"
+   },
+   "pos": [
+    22,
+    -15,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "cth_square2@midgaard": {
+   "title": "By the southeast tower of the Cathedral",
+   "desc": "You are in the southeast corner of Cathedral Square. The great grey tower looms above you. You can go north and west around the church, and a small alley to Tailor Street leads east from here. To the south you see a pair of grand gates leading into College Arcanum.",
+   "flags": "",
+   "mobs": [
+    "A singing, happy drunk is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "tailor_st1@midgaard",
+    "s": "entrance@mageguild",
+    "w": "cth_square1@midgaard",
+    "n": "cth_square3@midgaard"
+   },
+   "pos": [
+    16,
+    -11,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "baker_st2@midgaard": {
+   "title": "Baker Street",
+   "desc": "The street continues north and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "baker_st1@midgaard",
+    "n": "wall_rd13@midgaard"
+   },
+   "pos": [
+    7,
+    -6,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "rn_012@midgaard": {
+   "title": "Inside the Eastern Gate",
+   "desc": "Two large murder holes are cut into the ceiling of the eastern gatehouse. Arrow loops line the walls, and the gargantuan stone blocks of the structure are quite impressive. There are doorways in the northern and southern walls, leading into the two gate towers. The gatehouse is adorned with two portcullises, and a set of oaken doors. The drawbridge spans the moat to the east, the gate opens into Midgaard proper to the west.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Scott, a lieutenant of the wall guard, patrols the area.",
+    "Larry, one of the gate guards, looks quite bored."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_013@midgaard",
+    "s": "rn_014@midwalls",
+    "w": "in_egate@midgaard",
+    "n": "rn_011@midwalls"
+   },
+   "pos": [
+    24,
+    -16,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "cth_sw_tower@midgaard": {
+   "title": "The Southwest Belfry",
+   "desc": "You are in an open room below a set of complicated-looking chimes. From here, you have a terrific view of the city of Midgaard in all directions. A flight of narrow stairs leads down.",
+   "flags": "indoors",
+   "mobs": [
+    "Quasimodo is sleeping here."
+   ],
+   "items": [],
+   "ex": {
+    "d": "cth_sw_stairs2@midgaard"
+   },
+   "pos": [
+    13,
+    -7,
+    3
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "grub_cellar2@midgaard": {
+   "title": "The Grubby Inn Cellar",
+   "desc": "You are in a dusty corridor below the Grubby Inn. The place is crowded with cobwebs too large to make you feel comfortable. A heavy iron fence is to the west. Footprints in the dust lead east through the corridor and west beyond the fence.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "grub_cellar3@midgaard",
+    "w": "grub_cellar1@midgaard",
+    "u": "grub_smug@midgaard"
+   },
+   "pos": [
+    4,
+    -11,
+    -1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "elm_street1@midgaard": {
+   "title": "Elm Street",
+   "desc": "You are at the west end of Elm Street. The gate to the city park is to the west and the street continues east. An old elm tree grows here.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "elm_street2@midgaard",
+    "w": "park6@midgaard"
+   },
+   "pos": [
+    21,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "grunting_inn@midgaard": {
+   "title": "The Grunting Boar Inn",
+   "desc": "You are in a large but cosy room. The ceiling is high, but heavy wooden beams, stretching from wall to wall, make it seem lower. Numerous oil lamps, hanging from the beams, cast a warm light on the many well-worn wooden chairs and tables. A staircase leads up to the reception.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Beastly Fido is here.",
+    "Bill is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "royal_av1@midgaard",
+    "u": "reception@midgaard"
+   },
+   "pos": [
+    15,
+    -17,
+    0
+   ],
+   "region": "Inns & Taverns"
+  },
+  "stable2@midgaard": {
+   "title": "The Stable",
+   "desc": "You are standing in the stables which serve Midgaard. Various items of tack line the walls, while brightly polished saddles sit on large racks. You seem to sense the overpowering stench of something that doesn't exactly smell like hay. The building has a sloped roof, and there are large doorways leading to the north, south, and east.",
+   "flags": "no-weather",
+   "mobs": [
+    "One of Santa's reindeer rests here, steaming gently.",
+    "Beastly Fido is here.",
+    "Jesper Grib is standing here.",
+    "The horse seller stands here ready to make a deal."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wall_rd10@midgaard",
+    "s": "tack_shop2@midgaard",
+    "n": "stall2@midgaard"
+   },
+   "pos": [
+    22,
+    -7,
+    0
+   ],
+   "region": "Stables"
+  },
+  "tailor_st3@midgaard": {
+   "title": "Tailor Street",
+   "desc": "You are on a narrow street paved with cobblestones. The street leads north and south. To the west is a building with a large coach horn hanging outside and a sign saying `Post Office'.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "A large sign sways gently in front of the engraving shop to the east."
+   ],
+   "ex": {
+    "e": "engraver_shop@midgaard",
+    "w": "postoffice@midgaard",
+    "s": "n_prom2@midgaard",
+    "n": "main_st5@midgaard"
+   },
+   "pos": [
+    20,
+    -18,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "wall_rd15@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the western city wall.",
+   "flags": "",
+   "mobs": [
+    "Jake, one of the gate guards, stands here.",
+    "John, one of the wall guards, stands watch.",
+    "A beggar is here, asking for a few coins."
+   ],
+   "items": [],
+   "ex": {
+    "s": "in_wgate@midgaard",
+    "n": "wall_rd14@midgaard"
+   },
+   "pos": [
+    2,
+    -7,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "royal_av3@midgaard": {
+   "title": "Royal Avenue",
+   "desc": "You are on a broad avenue leading north-south through the city. It is flanked by numerous tall chestnut trees, and the road is paved with many carefully hewn flagstones. The Southern Promenade leads east and west. To the north, a large stone bridge spans the river.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "s_prom4@midgaard",
+    "w": "s_prom3@midgaard",
+    "s": "royal_av4@midgaard",
+    "n": "royal_bridge@midgaard"
+   },
+   "pos": [
+    14,
+    -22,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "wall_rd5@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running east-west along the southern city wall. A road flanked by slender beeches leads north from here, and a street sign by the nearest beech says `Park Road'.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wall_rd6@midgaard",
+    "w": "in_sgate@midgaard",
+    "n": "park_rd5@midgaard"
+   },
+   "pos": [
+    18,
+    -35,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "park_rd1@midgaard": {
+   "title": "Park Road",
+   "desc": "You are on a road flanked by slender beeches. The road leads north to the river and south to the city park. To the east, Beech Row leads between handsome houses.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "beech1@mhouses",
+    "s": "park1@midgaard",
+    "n": "s_prom5@midgaard"
+   },
+   "pos": [
+    18,
+    -24,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "wall_rd11@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are by the northeast tower of the Midgaard city wall. Wall Road leads south and west, and a heavy-looking oaken door leads north into the tower. A manhole can be seen on the ground here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wall_rd10@midgaard",
+    "d": "sewerexit@midsewers",
+    "w": "wall_rd12@midgaard",
+    "n": "rn_010@midwalls"
+   },
+   "pos": [
+    23,
+    -2,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "jandump@midgaard": {
+   "title": "The Grunting Janitor",
+   "desc": "This room is full of various goods. The items lay strewn about on the ground, or placed on some of the numerous tables in the room. The janitors deposit all of the goodies they find in this room. If someone has lost a precious item, surely this would be the place to check for it.",
+   "flags": "can-be-buried no-summon no-mobile no-weather indoors no-summon-from no-teleport",
+   "mobs": [],
+   "items": [
+    "[x3] A short sword lies here.",
+    "[x3] A simple-looking wooden stick is here.",
+    "[x3] A small dagger with a long thin blade is here.",
+    "A pile of iron pieces has been left here.",
+    "[x5] A pair of leather pants is lying on the ground.",
+    "[x4] A pair of leather sleeves is lying on the ground.",
+    "[x4] A leather jerkin is lying on the ground.",
+    "[x4] A long sword has been left here.",
+    "[x2] There is a silver robe here.",
+    "A small pile of silver pieces has been left here.",
+    "Something is lying here.",
+    "Someone left a crystal plate here.",
+    "[x8] A small mushroom grows nearby.",
+    "A medium-sized spear has been dropped on the ground.",
+    "Some black berries grow on a bush nearby.",
+    "A large black cape lies here, covered with dust.",
+    "[x2] A pair of Black-Steel boots is here.",
+    "Some Black-Steel leggings have been thrown aside.",
+    "Some black-steel gauntlets are piled here.",
+    "A Black-Steel plate has been dropped here.",
+    "A Black-Steel helmet has been tossed in a corner.",
+    "A shiny sword lies in the dirt.",
+    "A piece of paper has been left here."
+   ],
+   "ex": {
+    "e": "royal_av1@midgaard"
+   },
+   "pos": [
+    13,
+    -17,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "glad_rd2@midgaard": {
+   "title": "Gladiator Road",
+   "desc": "You are on a road leading east-west through the city. To the east is Colosseum Square and a rather large oval building.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "col_sq8@midgaard",
+    "w": "glad_rd1@midgaard"
+   },
+   "pos": [
+    6,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "in_sgate@midgaard": {
+   "title": "Inside the South Gate of Midgaard",
+   "desc": "Two small towers have been built into the city wall to the south and connected with a footbridge across a heavy wooden gate. Palace Road leads north into the city and Wall Road leads east and west along the city wall.",
+   "flags": "",
+   "mobs": [
+    "[x2] A cityguard is here guarding the gate."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wall_rd5@midgaard",
+    "w": "wall_rd4@midgaard",
+    "s": "rn_017@midgaard",
+    "n": "palace_rd8@midgaard"
+   },
+   "pos": [
+    14,
+    -35,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "royal_av4@midgaard": {
+   "title": "Royal Avenue",
+   "desc": "You are on a broad avenue leading north-south through the city. It is flanked by numerous tall chestnut trees, and the road is paved with many carefully hewn flagstones. To the west, Chestnut Close leads between fine houses.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "chestnut1@mhouses",
+    "s": "royal_av5@midgaard",
+    "n": "royal_av3@midgaard"
+   },
+   "pos": [
+    14,
+    -23,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "park_pond@midgaard": {
+   "title": "Park Pond",
+   "desc": "Trees provide a shaded backdrop to this quiet little pond. Its water looks fresh and clear and many colourful flowers grow on the bank. The pond seems to be home to a gaggle of geese and a flock of ducks that waddle around waiting to be fed. In the center of the pond water sprays from a fountain, the tiny droplets forming a spectacular rainbow. Paths lead off in all directions through the peaceful park.",
+   "flags": "",
+   "mobs": [
+    "The Town Crier is here, weeping quietly.",
+    "Harrold the duck is waddling around serenely.",
+    "Mastique the elven mage is standing here skipping rocks.",
+    "A duckling is swimming around in the pond.",
+    "A swan is swimming around in the pond."
+   ],
+   "items": [
+    "The park pond has frozen over, smooth as glass."
+   ],
+   "ex": {
+    "s": "park6@midgaard",
+    "e": "park9@midgaard",
+    "u": "rainbow_1@midgaard",
+    "w": "park1@midgaard",
+    "n": "park7@midgaard"
+   },
+   "pos": [
+    19,
+    -26,
+    0
+   ],
+   "region": "City Park"
+  },
+  "cth_n_stairs1@midgaard": {
+   "title": "A Narrow Stairway",
+   "desc": "You are on a narrow flight of stone stairs in the northern tower of the Cathedral. The stairs lead up, and there is a heavy wooden door to the west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "cth_altar@midgaard",
+    "u": "cth_n_stairs2@midgaard"
+   },
+   "pos": [
+    15,
+    -6,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "park_rd5@midgaard": {
+   "title": "Park Road",
+   "desc": "You are on a road flanked by slender beeches. The road leads north through the city and south towards Wall Road.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wall_rd5@midgaard",
+    "n": "park_rd4@midgaard"
+   },
+   "pos": [
+    18,
+    -34,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "mag_dormitory@midgaard": {
+   "title": "Magic School Dormitory",
+   "desc": "You are in a large low-ceilinged room with many simple bunk beds. Most of the beds are unmade and appear to be left in a great hurry. A spiral staircase in the northeast corner of the room leads downwards.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Randorax, the disciple of the Renegade Mage, is here tending the fire."
+   ],
+   "items": [],
+   "ex": {
+    "d": "mag_hall@midgaard"
+   },
+   "pos": [
+    18,
+    -9,
+    1
+   ],
+   "region": "School of Magic"
+  },
+  "cth_se_stairs1@midgaard": {
+   "title": "A Narrow Stairway",
+   "desc": "You are on a narrow flight of stone stairs in the southeast tower of the Cathedral. You can go up and down.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "cth_se_stairs2@midgaard",
+    "d": "cth_e_aisle@midgaard"
+   },
+   "pos": [
+    15,
+    -7,
+    1
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "wall_rd7@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the eastern city wall. A rather small street called Elm Street leads west from here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "elm_street2@midgaard",
+    "s": "wall_rd6@midgaard",
+    "n": "wall_rd8@midgaard"
+   },
+   "pos": [
+    23,
+    -27,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "col_rd3@midgaard": {
+   "title": "Colosseum Road",
+   "desc": "You are on a narrow road leading north and south through the city. A small alley leads east to Palace Road.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "palace_rd6@midgaard",
+    "s": "col_rd4@midgaard",
+    "n": "col_rd2@midgaard"
+   },
+   "pos": [
+    10,
+    -32,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "palace_rd2@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are on a road paved with reddish brown flagstones. The road leads north and south along a thick hawthorn hedge to the west. A small alley leads east to Park Road.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "park_rd3@midgaard",
+    "s": "palace_rd3@midgaard",
+    "n": "palace_rd1@midgaard"
+   },
+   "pos": [
+    16,
+    -32,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "tack_shop2@midgaard": {
+   "title": "The Tack Shop",
+   "desc": "It is in this store that you may buy the various items needed to care for and ride your horse. A large assortment of bridles, saddles, and other care items line hooks and shelves along the walls. There is a doorway leading to the main stables to the north.",
+   "flags": "no-weather",
+   "mobs": [
+    "Sohebin the tack seller appears to have bad gas."
+   ],
+   "items": [],
+   "ex": {
+    "n": "stable2@midgaard"
+   },
+   "pos": [
+    22,
+    -8,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "thief_guild@midgaard": {
+   "title": "The Abandoned Original Thieves' Guild",
+   "desc": "You are in a large low-ceilinged and dimly-lit room. Dark, heavy drapes cover most of the walls, giving the room an eerie atmosphere. A small ladder leads up through a hatch in the roof.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Grill the thief is attempting not to be noticed. (hidden)"
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    29,
+    0,
+    0
+   ],
+   "region": "Inns & Taverns"
+  },
+  "jail@midgaard": {
+   "title": "The Jail",
+   "desc": "You are in a dark and humid jail. The dark stone walls are hard and cold to the touch. A heavy iron grating is to the east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Slyth the human is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "accuse_room@midgaard"
+   },
+   "pos": [
+    17,
+    -15,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "weapon_shop@midgaard": {
+   "title": "The Weaponsmith's",
+   "desc": "You are in a small, hot workshop. A fire blazes in a large forge in the south wall, and the once-white stone walls are blackened with smoke. Beside the forge is a large pair of bellows and an anvil. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Winston the Weaponsmith is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "col_sq5@midgaard"
+   },
+   "pos": [
+    11,
+    -29,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "n_prom2@midgaard": {
+   "title": "The Northern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with worn cobble stones, and a narrow street called `Tailor Street' leads north. To your south across the river, you see the Southern Promenade. The waterfront leads east and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "n_prom3@midgaard",
+    "w": "n_prom1@midgaard",
+    "n": "tailor_st3@midgaard"
+   },
+   "pos": [
+    20,
+    -19,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "grub_joy3@midgaard": {
+   "title": "Room 3 at the Grubby Inn",
+   "desc": "You are in a large, dim-lit room. Red wallpaper covers the walls and an enormous fourposter bed stands on a thick carpet in the centre of the room. The curtains are drawn, leaving the task of lighting the room, to a single candle on the bedside table.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A closet has been set against the wall."
+   ],
+   "ex": {
+    "n": "grub_corr@midgaard"
+   },
+   "pos": [
+    5,
+    -12,
+    1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "cth_n_stairs2@midgaard": {
+   "title": "A Narrow Stairway",
+   "desc": "You are on a narrow flight of stone stairs in the northern tower of the Cathedral. You can go up and down.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "cth_n_stairs3@midgaard",
+    "d": "cth_n_stairs1@midgaard"
+   },
+   "pos": [
+    15,
+    -6,
+    1
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "cth_square6@midgaard": {
+   "title": "Northwest of the Cathedral",
+   "desc": "You are in the northwest corner of Cathedral Square. The massive grey church wall is to the southeast. You can go south and east around the church.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "cth_square5@midgaard",
+    "s": "cth_square7@midgaard"
+   },
+   "pos": [
+    12,
+    -4,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "cth_square1@midgaard": {
+   "title": "Cathedral Square",
+   "desc": "You are at the entrance of the great Cathedral of Midgaard. Its massive southern twin towers rise high above you. You can go east and west around the immense church, or south to the Market Square.",
+   "flags": "",
+   "mobs": [
+    "The Cityguard is hurrying along.",
+    "The Mad Arab is standing here.",
+    "Brother Kane stands here, looking for a potential questor."
+   ],
+   "items": [],
+   "ex": {
+    "e": "cth_square2@midgaard",
+    "w": "cth_square8@midgaard",
+    "s": "market_sq@midgaard",
+    "n": "cth_entrance@midgaard"
+   },
+   "pos": [
+    14,
+    -11,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "s_prom2@midgaard": {
+   "title": "The Southern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with cobblestones, and Colosseum Road leads south. The promenade leads east and west, and across the river, you see the wharves.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "A white-painted wooden bench is standing here."
+   ],
+   "ex": {
+    "e": "s_prom3@midgaard",
+    "s": "col_rd1@midgaard",
+    "w": "s_prom1@midgaard"
+   },
+   "pos": [
+    10,
+    -22,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "rainbow_5@midgaard": {
+   "title": "On A Rainbow",
+   "desc": "You are standing on a rainbow and the colors seem to encompass you into their folds. You have a feeling of pure peace overcome you as you look out over the world through the calming colors of the rainbow. You may climb to the skies or slide down the rainbow to the solid ground below.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "rainbow_4@midgaard",
+    "d": "bifrost_bridge@asgaard"
+   },
+   "pos": [
+    18,
+    -26,
+    2
+   ],
+   "region": "The Rainbow"
+  },
+  "boat_shop@midgaard": {
+   "title": "The Boat Shop",
+   "desc": "You are in a small marine store near the riverside. It consists of a single room with well-worn wooden floor filled to the edge with all sorts of mariner's tackle. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Colin is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "wharf1@midgaard"
+   },
+   "pos": [
+    5,
+    -18,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "cth_square5@midgaard": {
+   "title": "North of the Cathedral",
+   "desc": "You are in the north end of Cathedral Square. To your south, the north tower of the church rises high above you, a large bell hanging near its top. Cathedral Road leads north, and you can go east and west around the church.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "cth_square4@midgaard",
+    "w": "cth_square6@midgaard",
+    "n": "cth_road@midgaard"
+   },
+   "pos": [
+    14,
+    -4,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "th_citizen@midgaard": {
+   "title": "The Hall of the Citizens",
+   "desc": "You are in a large empty hall. It appears to be quite unused, as most of the citizens are either out working or getting drunk, maimed, or killed, whatever their preference may be.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Haldor the architect is bent over his plans at a table."
+   ],
+   "items": [
+    "A large bulletin board is mounted on a wall here."
+   ],
+   "ex": {
+    "w": "th_entrance@midgaard"
+   },
+   "pos": [
+    11,
+    -14,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "butcher_shop@midgaard": {
+   "title": "The Butcher's",
+   "desc": "You are in a small, smelly room. The stone floor is covered by a thick layer of sawdust, and from the ceiling various animal carcasses are hanging on hooks. The room is split in two by a large wooden counter. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "the butcher is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "main_st6@midgaard"
+   },
+   "pos": [
+    22,
+    -17,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "park8@midgaard": {
+   "title": "The Park",
+   "desc": "You are on a gravel path leading west and south through a peaceful park. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "park9@midgaard",
+    "w": "park7@midgaard"
+   },
+   "pos": [
+    20,
+    -25,
+    0
+   ],
+   "region": "City Park"
+  },
+  "main_st6@midgaard": {
+   "title": "Main Street",
+   "desc": "You are on a broad street leading east-west through the City of Midgaard. On the front of a small, somewhat humble-looking, shop to the north hangs an animal hide, indicating that this must be the Leather Worker's, and outside the Butcher's shop to the south hangs a miniature ox.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "in_egate@midgaard",
+    "w": "main_st5@midgaard",
+    "s": "butcher_shop@midgaard",
+    "n": "leather_shop@midgaard"
+   },
+   "pos": [
+    22,
+    -16,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "main_st3@midgaard": {
+   "title": "Main Street",
+   "desc": "You are on a broad street leading east-west through the City of Midgaard. To your north is a rather large stone building, the Town Hall of Midgaard, and to your south is a shop with a sign reading `Greengrocer's' on the front. Main Street leads east to the Market Square.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "market_sq@midgaard",
+    "w": "main_st2@midgaard",
+    "s": "greeng_shop@midgaard",
+    "n": "th_entrance@midgaard"
+   },
+   "pos": [
+    10,
+    -16,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "wharf2@midgaard": {
+   "title": "The Wharf",
+   "desc": "You are on the north bank of the river. The bank here has been reinforced with large rocks. A sturdy boat bridge spans the rocks to the south, and the wharf continues east and west. An old and abandoned-looking warehouse lies to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wharf3@midgaard",
+    "w": "wharf1@midgaard",
+    "s": "boat_bridge@midgaard",
+    "n": "warehouse@midgaard"
+   },
+   "pos": [
+    8,
+    -19,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "palace_rd7@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are on a road paved with reddish brown flagstones. A thick hawthorn hedge is to the southeast. The road leads east towards Palace Square and south along the hedge.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "palace_sq@midgaard",
+    "s": "palace_rd6@midgaard"
+   },
+   "pos": [
+    12,
+    -31,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "rainbow_3@midgaard": {
+   "title": "On A Rainbow",
+   "desc": "You are standing at the crown of a large rainbow, colors seem to encompass you into their folds. You have a feeling of pure peace overcome you as you look out over the world through the calming colors of the rainbow. The rainbow curves a bit to the west here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "rainbow_4@midgaard",
+    "d": "rainbow_2@midgaard"
+   },
+   "pos": [
+    19,
+    -26,
+    3
+   ],
+   "region": "The Rainbow"
+  },
+  "cth_n_stairs3@midgaard": {
+   "title": "A Narrow Stairway",
+   "desc": "You are on a narrow flight of stone stairs in the northern tower of the Cathedral. You can go up and down.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "cth_n_tower@midgaard",
+    "d": "cth_n_stairs2@midgaard"
+   },
+   "pos": [
+    15,
+    -6,
+    2
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "wall_rd2@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the western city wall. Gladiator Road leads east from here, and at its end you can barely make out a large oval building. A manhole can be seen on the ground here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "glad_rd1@midgaard",
+    "d": "sewerexit2@midsewers",
+    "s": "wall_rd3@midgaard",
+    "n": "wall_rd1@midgaard"
+   },
+   "pos": [
+    2,
+    -27,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "palace_sq@midgaard": {
+   "title": "Palace Square",
+   "desc": "You are on a square in front of the Palace of Midgaard. To your south is a pair of heavy iron gates flanked by a pair of huge bronze lions, green with verdigris. The palace garden is surrounded by a thick hawthorn hedge, and a road paved with reddish brown flagstones leads east and west around it.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up.",
+    "Beastly Fido is here.",
+    "A small loyal Kitten is here."
+   ],
+   "items": [
+    "A small white fountain is standing at the end of the road."
+   ],
+   "ex": {
+    "e": "palace_rd1@midgaard",
+    "s": "entrance_hall@kingc",
+    "w": "palace_rd7@midgaard",
+    "n": "royal_av6@midgaard"
+   },
+   "pos": [
+    14,
+    -31,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "wall_rd13@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running east-west along the northern city wall. A narrow street paved with cobblestones leads south. A street sign nearby says `Baker Street'.",
+   "flags": "",
+   "mobs": [
+    "Sven, one of the gate guards, watches the passers-by."
+   ],
+   "items": [],
+   "ex": {
+    "e": "in_ngate@midgaard",
+    "s": "baker_st2@midgaard",
+    "w": "wall_rd14@midgaard"
+   },
+   "pos": [
+    7,
+    -2,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "rainbow_4@midgaard": {
+   "title": "On A Rainbow",
+   "desc": "You are standing on a rainbow and the colors seem to encompass you into their folds. You have a feeling of pure peace overcome you as you look out over the world through the calming colors of the rainbow. You may go east to the crown of the rainbow or continue downwards.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rainbow_3@midgaard",
+    "d": "rainbow_5@midgaard"
+   },
+   "pos": [
+    18,
+    -26,
+    3
+   ],
+   "region": "The Rainbow"
+  },
+  "ironmon_shop@midgaard": {
+   "title": "The Ironmonger's",
+   "desc": "You are in a large room with white stone walls. The numerous shelves are filled with miscellaneous hardware. The door is to the north, and a sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Ikswan is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "main_st1@midgaard"
+   },
+   "pos": [
+    4,
+    -17,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "cth_square7@midgaard": {
+   "title": "On the west side of the Cathedral",
+   "desc": "You are by the west wall of the Cathedral. The massive grey wall is contrasted by the bright colours of numerous tall mosaic windows. The monastery gate is to the west, and you can go north and south along the church wall.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up."
+   ],
+   "items": [],
+   "ex": {
+    "w": "mon_yard@paladin_guild",
+    "s": "cth_square8@midgaard",
+    "n": "cth_square6@midgaard"
+   },
+   "pos": [
+    12,
+    -9,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "grub_smug@midgaard": {
+   "title": "Filthy's Smug",
+   "desc": "You are in a small dirty room. The curtains are drawn, just barely enabling you to see that the room contains a bunk and a small circular staircase leading downwards.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "grub_inn@midgaard",
+    "d": "grub_cellar2@midgaard"
+   },
+   "pos": [
+    4,
+    -11,
+    0
+   ],
+   "region": "Inns & Taverns"
+  },
+  "grub_inn@midgaard": {
+   "title": "The Grubby Inn",
+   "desc": "You are in a large, low-ceilinged room with many old chairs and tables. The walls are dark from many years of smoke, most of which must still be here, judging by the air quality. A counter is to the south and beside it is a private-looking door. A staircase leads up, and a faded sign hangs on the wall.",
+   "flags": "sacred no-weather indoors",
+   "mobs": [
+    "Filthy is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "baker_st1@midgaard",
+    "w": "grub_smug@midgaard",
+    "u": "grub_corr@midgaard"
+   },
+   "pos": [
+    5,
+    -11,
+    0
+   ],
+   "region": "Inns & Taverns"
+  },
+  "park_cafe@midgaard": {
+   "title": "Park Cafe",
+   "desc": "You are in a small, light cafe. The small number of chairs and tables are all made from white-painted metal shaped in a somewhat fragile-looking but very elegant way. The exit is to the east.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A tired worker is sitting here sipping a cup of tea.",
+    "A Sexton is sitting here, drinking hot tea.",
+    "Jennifer is waiting for your order."
+   ],
+   "items": [],
+   "ex": {
+    "e": "park4@midgaard"
+   },
+   "pos": [
+    17,
+    -28,
+    0
+   ],
+   "region": "Inns & Taverns"
+  },
+  "mag_s_stair1@midgaard": {
+   "title": "Southern Stairway",
+   "desc": "You are at the foot of a steep spiral staircase leading up into the southern tower. The stone stairs are worn with many years of use. A doorway leads north to the central hall.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "mag_s_stair2@midgaard",
+    "n": "mag_hall@midgaard"
+   },
+   "pos": [
+    18,
+    -10,
+    0
+   ],
+   "region": "School of Magic"
+  },
+  "wharf1@midgaard": {
+   "title": "The Wharf",
+   "desc": "You are on the north bank of the river. The bank here is very steep and has been reinforced with large rocks to make it less fragile. The wharf continues east, and a small road leads west towards the city wall. The boat shop is to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wharf2@midgaard",
+    "w": "wall_rd16@midgaard",
+    "n": "boat_shop@midgaard"
+   },
+   "pos": [
+    5,
+    -19,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "mdonate@midgaard": {
+   "title": "The Midgaard Donations Room",
+   "desc": "You are standing in a room beside the Inner Sanctum of Midgaard. If you are lucky you might have the good graces to have something nice drop into your lap, it has been known to happen.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "cth_sanctum@midgaard"
+   },
+   "pos": [
+    13,
+    -5,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "cth_square3@midgaard": {
+   "title": "On the east side of the Cathedral",
+   "desc": "You are by the east wall of the Cathedral. The massive grey wall is contrasted by the bright colours of numerous tall mosaic windows. The School of Magic is to the east, and you can go north and south along the church wall.",
+   "flags": "",
+   "mobs": [
+    "A singing, happy drunk is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "mag_yard@midgaard",
+    "s": "cth_square2@midgaard",
+    "n": "cth_square4@midgaard"
+   },
+   "pos": [
+    16,
+    -9,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "penny_lane2@midgaard": {
+   "title": "Penny Lane",
+   "desc": "You are at the east end of Penny Lane. The gate to the city park is to the east and Penny Lane continues west. Fine houses stand on either side of the lane.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "A few iron pieces has been left here."
+   ],
+   "ex": {
+    "e": "park3@midgaard",
+    "s": "plot4@mhouses",
+    "w": "penny_lane1@midgaard",
+    "n": "plot3@mhouses"
+   },
+   "pos": [
+    16,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "tailor_st1@midgaard": {
+   "title": "Tailor Street",
+   "desc": "You are on a narrow street paved with cobblestones. The street leads north and south. To your east is a small shop with a large pair of scissors hanging outside.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tailor_shop@midgaard",
+    "w": "cth_square2@midgaard",
+    "s": "main_st5@midgaard",
+    "n": "tailor_st2@midgaard"
+   },
+   "pos": [
+    20,
+    -11,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "park_circle@midgaard": {
+   "title": "Stone Circle",
+   "desc": "You are in a peculiar circle of small monoliths made from irregular slabs of granite. The twelve grey rocks are weather-beaten and must have been here for centuries. Within the circle, the grass appears especially tall and vigorous. Paths outside the circle lead off in all directions.",
+   "flags": "sacred",
+   "mobs": [
+    "Ethophadasus, the Sage of the Heavens stands here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "park6@midgaard",
+    "w": "park3@midgaard",
+    "s": "park4@midgaard",
+    "n": "park1@midgaard"
+   },
+   "pos": [
+    18,
+    -27,
+    0
+   ],
+   "region": "City Park"
+  },
+  "wall_rd6@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are by the south east tower of the Midgaard city wall. Wall Road leads north and west, and a heavy-looking oaken door leads south into the tower.",
+   "flags": "",
+   "mobs": [
+    "Scott, a lieutenant of the wall guard, patrols the area."
+   ],
+   "items": [],
+   "ex": {
+    "s": "rn_015@midwalls",
+    "w": "wall_rd5@midgaard",
+    "n": "wall_rd7@midgaard"
+   },
+   "pos": [
+    23,
+    -35,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "postoffice@midgaard": {
+   "title": "The Post Office",
+   "desc": "You are in a small, low-ceilinged room. Light shines in through a pair of tall windows in the east wall. A high wooden counter separates the room in two. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Jim the Postman is standing here."
+   ],
+   "items": [
+    "A paper shredder is waiting to shred your old letters."
+   ],
+   "ex": {
+    "e": "tailor_st3@midgaard"
+   },
+   "pos": [
+    19,
+    -18,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "market_sq@midgaard": {
+   "title": "The Market Square",
+   "desc": "A huge ancient oak tree stands majestically in the middle of this place. The Cathedral Square and the great Cathedral of Midgaard are north of here, and the very broad Royal Avenue leads south through the city. Main Street leads east and west.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "An unlit Yule lantern hangs by the obelisk.",
+    "A Christmas Tree grows here filling the city with cheer.",
+    "The Newsstand is here.",
+    "A large map of the various parts of Valhalla hangs on the wall.",
+    "A large golden obelisk majestically towers above you."
+   ],
+   "ex": {
+    "e": "main_st4@midgaard",
+    "w": "main_st3@midgaard",
+    "s": "royal_av1@midgaard",
+    "n": "cth_square1@midgaard"
+   },
+   "pos": [
+    14,
+    -16,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "engraver_back@midgaard": {
+   "title": "At Reejay's Engraving Removal Emporium",
+   "desc": "A characteristic smell of warm leather, metal and the pungent smells of dye removers, leather softeners, and the sound of tools scraping on metal fills this hidden back room. The soundproofing and ventilation in here must be excellent! A small hatch sits in the corner covered with scraps of leather and other detritus. A sign hangs from the wall providing some info on price.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Reejay the deengraver sits at his table, hard at work."
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    32,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "in_wgate@midgaard": {
+   "title": "Inside the West Gate of Midgaard",
+   "desc": "Two small towers have been built into the city wall to the west and connected with a footbridge across a heavy wooden gate. Main Street leads east into the city and Wall Road leads north and south along the city wall.",
+   "flags": "",
+   "mobs": [
+    "John, one of the wall guards, stands watch.",
+    "Jake, one of the gate guards, stands here.",
+    "[x2] A cityguard is here guarding the gate."
+   ],
+   "items": [],
+   "ex": {
+    "e": "main_st1@midgaard",
+    "w": "rn_002@midgaard",
+    "s": "wall_rd16@midgaard",
+    "n": "wall_rd15@midgaard"
+   },
+   "pos": [
+    2,
+    -16,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "palace_rd5@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are on a road paved with reddish brown flagstones. A thick hawthorn hedge is to the northeast, and the road leads north and east along the hedge.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "palace_rd4@midgaard",
+    "n": "palace_rd6@midgaard"
+   },
+   "pos": [
+    12,
+    -33,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "s_prom1@midgaard": {
+   "title": "The Southern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with cobblestones, and an impenetrable hedge blocks the way southwards. The promenade leads east, and Wall Road is to the west. Across the river, you see the wharves.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "s_prom2@midgaard",
+    "w": "wall_rd1@midgaard"
+   },
+   "pos": [
+    9,
+    -22,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "grub_barrel@midgaard": {
+   "title": "a barrel",
+   "desc": "You are inside a huge beer barrel.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    35,
+    0,
+    0
+   ],
+   "region": "Secret Rooms"
+  },
+  "engraver_shop@midgaard": {
+   "title": "At Veejay's Engraving Workshop",
+   "desc": "A characteristic smell of warm leather, metal and sound of people working fills this small shop. A single window offers a view of Tailor Street and the Post Office just opposite the workshop. A dwarf and a gnome are both hard at work at the back of the shop. A large tapestry lines the far wall of the shop detailing the steps of the engraving process. A sign hanging in the window offers some info on the workmanship prices. A small note is fastened underneath the sign.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Veejay the engraver sits at his table, hard at work."
+   ],
+   "items": [],
+   "ex": {
+    "w": "tailor_st3@midgaard"
+   },
+   "pos": [
+    21,
+    -18,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "n_prom1@midgaard": {
+   "title": "The Northern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with worn cobble stones, and a block of old, but well-preserved, two-storey houses is to the north. To your south across the river, you see the Southern Promenade. The waterfront leads east, and Royal Avenue is to the west.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up."
+   ],
+   "items": [],
+   "ex": {
+    "e": "n_prom2@midgaard",
+    "w": "royal_av2@midgaard"
+   },
+   "pos": [
+    15,
+    -19,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "bank@midgaard": {
+   "title": "The Bank",
+   "desc": "You are in a high-ceilinged room with white-chalked walls. A pair of tall windows with bars are set in the west wall, and a wall-like mahogany counter, complete with teller window, separates the room in two. A small passage leads around the tellers to the east. The door is to the west, and a sign hangs on the wall between the windows.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Smith the Banker is here, sitting behind the counter."
+   ],
+   "items": [],
+   "ex": {
+    "e": "mid_storage@midgaard",
+    "w": "park_rd2@midgaard"
+   },
+   "pos": [
+    19,
+    -31,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "col_rd2@midgaard": {
+   "title": "Colosseum Road",
+   "desc": "You are on a narrow road leading north towards Colosseum Square and south through the city. To the west you notice the entrance to a small monastery where the healers of the area practice their art.",
+   "flags": "",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "w": "entrance@clericguild",
+    "s": "col_rd3@midgaard",
+    "n": "col_sq6@midgaard"
+   },
+   "pos": [
+    10,
+    -30,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "grub_cellar1@midgaard": {
+   "title": "The Grubby Inn Wine Cellar",
+   "desc": "You are in a dusty room below the Grubby Inn. Old ramshackle wine racks stand along the walls, and many empty bottles litter the floor. To the east is a heavy iron fence.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "grub_cellar2@midgaard"
+   },
+   "pos": [
+    3,
+    -11,
+    -1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "warehouse@midgaard": {
+   "title": "Abandoned Warehouse",
+   "desc": "You are inside the only room in the old warehouse. Only a sparse amount of light shines in through the boarded up windows above you. The place is very dusty and appears to have been unused for many years.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wharf2@midgaard"
+   },
+   "pos": [
+    8,
+    -18,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "rainbow_1@midgaard": {
+   "title": "On A Rainbow",
+   "desc": "You are standing on a rainbow and the colors seem to encompass you into their folds. You have a feeling of pure peace overcome you as you look out over the world through the calming colors of the rainbow. You may follow the rainbow down to Midgaard or up further into the sky.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "rainbow_2@midgaard",
+    "d": "park_pond@midgaard"
+   },
+   "pos": [
+    19,
+    -26,
+    1
+   ],
+   "region": "The Rainbow"
+  },
+  "baker_shop@midgaard": {
+   "title": "The Baker's",
+   "desc": "You are in a large room with white-chalked walls. A pair of huge ovens are built into the south wall. A simple, but very large, desk stands in the middle of the room and on the other side are numerous baskets containing bread and pastry. A sign stands on the desk.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Bryan the dwarf is resting here.",
+    "Barnie is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "main_st2@midgaard"
+   },
+   "pos": [
+    7,
+    -17,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "grub_closet@midgaard": {
+   "title": "a closet",
+   "desc": "You are inside a dark closet.",
+   "flags": "no-weather indoors transparant",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "grub_cellar3@midgaard"
+   },
+   "pos": [
+    5,
+    -12,
+    -1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "royal_av1@midgaard": {
+   "title": "Royal Avenue",
+   "desc": "You are on a broad avenue flanked by numerous tall chestnut trees. The road is paved with many carefully hewn flagstones. The avenue leads north to the market square and south through the city. The Grunting Boar Inn is to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "grunting_inn@midgaard",
+    "w": "jandump@midgaard",
+    "s": "royal_av2@midgaard",
+    "n": "market_sq@midgaard"
+   },
+   "pos": [
+    14,
+    -17,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "stall2@midgaard": {
+   "title": "The Stalls",
+   "desc": "You are standing in a room with many doors. This is the part of the stables which houses the horses.",
+   "flags": "no-weather",
+   "mobs": [
+    "The stable girl stands here with a smile."
+   ],
+   "items": [],
+   "ex": {
+    "s": "stable2@midgaard"
+   },
+   "pos": [
+    22,
+    -6,
+    0
+   ],
+   "region": "Stables"
+  },
+  "cth_n_tower@midgaard": {
+   "title": "The Northern Belfry",
+   "desc": "You are in an open room directly below a huge bell supported by numerous heavy wooden beams. From here, you have a terrific view of the city of Midgaard in all directions. A flight of narrow stairs leads down and a strong bell rope hangs from above.",
+   "flags": "indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "cth_n_stairs3@midgaard"
+   },
+   "pos": [
+    15,
+    -6,
+    3
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "river1@midgaard": {
+   "title": "On the River in Midgaard",
+   "desc": "You are on the river in Midgaard just by the boat bridge. What better place could you find for a landing? The river flows eastwards out of Midgaard. Upstream, under the city wall, you can reach the Cypress Forest.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "river1@torsbay",
+    "w": "river@cypress",
+    "n": "boat_bridge@midgaard"
+   },
+   "pos": [
+    8,
+    -21,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "rn_008@midgaard": {
+   "title": "Inside the Northern Gate",
+   "desc": "At the peak of the roof in this massive gatehouse are large murder holes. Arrow loops line the walls, and the walls are constructed of ageless stone blocks. There are doorways in the eastern and western walls, which open into the two gate towers. The gatehouse is adorned with two portcullises, and a set of oaken doors. Over the drawbridge is a road leading north, or travel southward into Midgaard proper is possible.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Jake, one of the gate guards, stands here.",
+    "Jim, one of the gate guards, stands here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_009@midwalls",
+    "w": "rn_006@midwalls",
+    "s": "in_ngate@midgaard",
+    "n": "rn_007@midgaard"
+   },
+   "pos": [
+    14,
+    -1,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "main_st1@midgaard": {
+   "title": "Main Street",
+   "desc": "You are on a broad street leading east through the City of Midgaard and west towards the city gate. A small cage hangs on the front of a small shop to the north indicating that this is the Pet Shop. To the south is a shop with a sign on the front saying `Ironmonger's'.",
+   "flags": "",
+   "mobs": [
+    "A cityguard is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "main_st2@midgaard",
+    "w": "in_wgate@midgaard",
+    "s": "ironmon_shop@midgaard",
+    "n": "pet_shop@midgaard"
+   },
+   "pos": [
+    4,
+    -16,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "wall_rd16@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the western city wall. The West Bridge of Midgaard spans the river to the south, and a small road leads east along the river bank towards the wharves.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wharf1@midgaard",
+    "s": "west_bridge@midgaard",
+    "n": "in_wgate@midgaard"
+   },
+   "pos": [
+    2,
+    -19,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "th_entrance@midgaard": {
+   "title": "The Town Hall Entrance",
+   "desc": "You are in a large empty hall with smooth polished stone floor. Doorways lead north, east and west. A sign above the north doorway says `Council Hall', another above the east doorway says `Hall of the Citizens', and a third above the west doorway says `Town Library'.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A secretary is sitting at the desk, typing away on the typewriter."
+   ],
+   "items": [
+    "A board held up by carved Valkyries is here.",
+    "An ornate board with names in silver is mounted on the wall here.",
+    "A magical competition board is mounted on a wall here."
+   ],
+   "ex": {
+    "e": "th_citizen@midgaard",
+    "w": "th_library@midgaard",
+    "s": "main_st3@midgaard",
+    "n": "th_council@midgaard"
+   },
+   "pos": [
+    10,
+    -14,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "col_sq1@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the northwest corner of a large square paved with gravel. To your southeast is an enormous oval building with many arches. You can go south and east around the Colosseum. The armour shop is to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "col_sq2@midgaard",
+    "s": "col_sq8@midgaard",
+    "w": "armour_shop@midgaard"
+   },
+   "pos": [
+    9,
+    -26,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "park9@midgaard": {
+   "title": "The Park",
+   "desc": "You are on a gravel path leading through a peaceful park. To the west you hear the faint trickling of water. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path.",
+   "flags": "",
+   "mobs": [
+    "The Town Crier is here, weeping quietly.",
+    "Beastly Fido is here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "park_pond@midgaard",
+    "n": "park8@midgaard"
+   },
+   "pos": [
+    20,
+    -26,
+    0
+   ],
+   "region": "City Park"
+  },
+  "main_st4@midgaard": {
+   "title": "Main Street",
+   "desc": "You are on a broad street leading east-west through the City of Midgaard. To your north, a solid building made from many stones of various shapes and sizes bears a sign reading Cityguard Office. To your south, a tall, grey tower, with a dark and heavy-looking oak door, rises above your head.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "main_st5@midgaard",
+    "w": "market_sq@midgaard",
+    "s": "wiz_entrance@midgaard",
+    "n": "accuse_room@midgaard"
+   },
+   "pos": [
+    18,
+    -16,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "rn_002@midgaard": {
+   "title": "Inside the Western Gate",
+   "desc": "Looking upwards in this massive gatehouse, there are murder holes in the ceiling. Arrow loops line the walls, while the walls themselves are constructed of gargantuan stone blocks. There are doorways in the northern and southern walls, leading into their respective gate towers. The gatehouse is adorned with two portcullises, and a set of oaken doors. To the west is the drawbridge, and eastward enters into Midgaard proper.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Bill, one of the gate guards, looks bored.",
+    "Rod, one of the gate guards, shuffles his feet.",
+    "Rupert, one of the gate guards, stands at attention."
+   ],
+   "items": [],
+   "ex": {
+    "e": "in_wgate@midgaard",
+    "s": "rn_004@midwalls",
+    "w": "rn_001@midgaard",
+    "n": "rn_003@midwalls"
+   },
+   "pos": [
+    1,
+    -16,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "col_sq3@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the northeast corner of a large square paved with gravel. To your southwest is an enormous oval building with many arches. You can go south and west around the Colosseum. The fighters' guild is to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "entrance@fightersguild",
+    "w": "col_sq2@midgaard",
+    "s": "col_sq4@midgaard"
+   },
+   "pos": [
+    11,
+    -26,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "guard_yard@midgaard": {
+   "title": "The Yard",
+   "desc": "You are in the centre of a small square cobblestone yard surrounded by white chalked walls. To your west is the guard dormitory, to the north lies the gym, the lecture room is to your east and the entrance is south.",
+   "flags": "",
+   "mobs": [
+    "Lenka is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "guard_spell@midgaard",
+    "w": "guard_dorm@midgaard",
+    "s": "accuse_room@midgaard",
+    "n": "guard_skill@midgaard"
+   },
+   "pos": [
+    18,
+    -14,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "rn_007@midgaard": {
+   "title": "North Bridge",
+   "desc": "This is the massive oaken north bridge of Midgaard. It is well worn from the ages, and looking down you can see that a fair amount of trash has been thrown into the moat. Two immense chains run to the end of this bridge, issuing from holes on the front of each gate tower. To the south is the northern gate of Midgaard, while a path to the north leads through the Moor.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "rn_008@midgaard",
+    "n": "out_ngate@moor"
+   },
+   "pos": [
+    14,
+    0,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "col_rd1@midgaard": {
+   "title": "Colosseum Road",
+   "desc": "You are on a narrow road leading north towards the river and south towards Colosseum Square.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "col_sq2@midgaard",
+    "n": "s_prom2@midgaard"
+   },
+   "pos": [
+    10,
+    -23,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "park2@midgaard": {
+   "title": "The Park",
+   "desc": "You are on a gravel path leading south and east through the peaceful park. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "park1@midgaard",
+    "s": "park3@midgaard"
+   },
+   "pos": [
+    17,
+    -26,
+    0
+   ],
+   "region": "City Park"
+  },
+  "s_prom5@midgaard": {
+   "title": "The Southern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with cobblestones, and Park Road leads south. The promenade leads east and west, and across the river, you see the northern waterfront.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "A white-painted wooden bench is standing here."
+   ],
+   "ex": {
+    "e": "s_prom6@midgaard",
+    "s": "park_rd1@midgaard",
+    "w": "s_prom4@midgaard"
+   },
+   "pos": [
+    18,
+    -22,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "tailor_shop@midgaard": {
+   "title": "The Tailor's",
+   "desc": "You are in a small, comfortable room. The walls are lined with shelves containing various kinds of fabric in many colours. The room holds no furniture except for a very large table in the centre of the room. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Tom is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "tailor_st1@midgaard"
+   },
+   "pos": [
+    21,
+    -11,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "col_sq6@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the south end of a large square paved with gravel. To your north is the entrance to an enormous oval building with many arches. You can go east and west around the Colosseum. Colosseum Road leads south from here.",
+   "flags": "",
+   "mobs": [
+    "A black raven is hopping around."
+   ],
+   "items": [],
+   "ex": {
+    "e": "col_sq5@midgaard",
+    "w": "col_sq7@midgaard",
+    "s": "col_rd2@midgaard",
+    "n": "entrance@arena"
+   },
+   "pos": [
+    10,
+    -28,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "park_rd2@midgaard": {
+   "title": "Park Road",
+   "desc": "You are on a road flanked by slender beeches. The road leads north to the city park and south through the city. To your east is a rather large building with a sign saying `Bank' on the front, and westwards is a small boutique with a pair of scales on a sign saying `Jeweller's'.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "A cityguard is here.",
+    "A duck is here, quacking happily."
+   ],
+   "items": [
+    "A green-painted wheelbarrow is standing here."
+   ],
+   "ex": {
+    "e": "bank@midgaard",
+    "w": "jewel_shop@midgaard",
+    "s": "park_rd3@midgaard",
+    "n": "park4@midgaard"
+   },
+   "pos": [
+    18,
+    -31,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "mag_n_stair1@midgaard": {
+   "title": "Northern Stairway",
+   "desc": "You are at the foot of a steep spiral staircase leading up into the northern tower. The stone stairs are worn with many years of use. A doorway leads south to the central hall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Beastly Fido is here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "mag_hall@midgaard",
+    "u": "mag_n_stair2@midgaard"
+   },
+   "pos": [
+    18,
+    -8,
+    0
+   ],
+   "region": "School of Magic"
+  },
+  "park4@midgaard": {
+   "title": "Park Entrance",
+   "desc": "You are on a gravel path leading north and east through the peaceful park and south towards Park Road. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path. Northwards is a peculiar stone circle and westwards is a small cafe.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "park5@midgaard",
+    "w": "park_cafe@midgaard",
+    "s": "park_rd2@midgaard",
+    "n": "park_circle@midgaard"
+   },
+   "pos": [
+    18,
+    -28,
+    0
+   ],
+   "region": "City Park"
+  },
+  "glad_rd4@midgaard": {
+   "title": "Gladiator Road",
+   "desc": "You are at the east end of Gladiator Road. Royal Avenue is to the east and Gladiator Road continues west.",
+   "flags": "",
+   "mobs": [
+    "Odif Yltsaeb is here, walking backwards.",
+    "A mean-looking assassin is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "royal_av5@midgaard",
+    "w": "glad_rd3@midgaard"
+   },
+   "pos": [
+    13,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "park5@midgaard": {
+   "title": "The Park",
+   "desc": "You are on a gravel path leading north and west through the peaceful park. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "park4@midgaard",
+    "n": "park6@midgaard"
+   },
+   "pos": [
+    19,
+    -28,
+    0
+   ],
+   "region": "City Park"
+  },
+  "boat_bridge@midgaard": {
+   "title": "The Boat Bridge",
+   "desc": "You are on a sturdy boat bridge. The tiny waves constantly caress the solid wooden poles. To your south across the river, you see the Southern Promenade, and to your north is the wharf.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "river1@midgaard",
+    "n": "wharf2@midgaard"
+   },
+   "pos": [
+    8,
+    -20,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "bsmith_shop@midgaard": {
+   "title": "The Blacksmith's",
+   "desc": "You are in an old, but well-kept smithy. An old-fashioned forge is built into the east wall and in front stands an anvil with many dents from hammer blows. A small fire, just large enough to make the smithy cosy, burns in the forge. A sign hangs on the wall.",
+   "flags": "indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "The venerable Sam Blacksmith is here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "col_sq5@midgaard"
+   },
+   "pos": [
+    12,
+    -28,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "rainbow_2@midgaard": {
+   "title": "On A Rainbow",
+   "desc": "You are standing on a rainbow and the colors seem to encompass you into their folds. You have a feeling of pure peace overcome you as you look out over the world through the calming colors of the rainbow. You may climb to the skies or slide down the rainbow to the solid ground below.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "rainbow_3@midgaard",
+    "d": "rainbow_1@midgaard"
+   },
+   "pos": [
+    19,
+    -26,
+    2
+   ],
+   "region": "The Rainbow"
+  },
+  "park7@midgaard": {
+   "title": "The Park",
+   "desc": "You are on a gravel path leading through a peaceful park. To the south you hear the faint trickling of water. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "park8@midgaard",
+    "s": "park_pond@midgaard"
+   },
+   "pos": [
+    19,
+    -25,
+    0
+   ],
+   "region": "City Park"
+  },
+  "glad_rd3@midgaard": {
+   "title": "Gladiator Road",
+   "desc": "You are on a road leading east-west through the city. To the west is Colosseum Square and a rather large oval building.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "glad_rd4@midgaard",
+    "w": "col_sq4@midgaard"
+   },
+   "pos": [
+    12,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "park1@midgaard": {
+   "title": "Park Entrance",
+   "desc": "You are on a gravel path leading east and west through the peaceful park and north towards Park Road. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "park_pond@midgaard",
+    "w": "park2@midgaard",
+    "s": "park_circle@midgaard",
+    "n": "park_rd1@midgaard"
+   },
+   "pos": [
+    18,
+    -26,
+    0
+   ],
+   "region": "City Park"
+  },
+  "east_bridge@midgaard": {
+   "title": "On the East Bridge",
+   "desc": "You are on a stone bridge crossing the river. The bridge is built near the eastern city wall and the river flows east through an opening in the wall about ten feet below.",
+   "flags": "",
+   "mobs": [
+    "A black raven is hopping around."
+   ],
+   "items": [],
+   "ex": {
+    "s": "wall_rd8@midgaard",
+    "n": "wall_rd9@midgaard"
+   },
+   "pos": [
+    23,
+    -20,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "fish_shop@midgaard": {
+   "title": "The Fishmonger's",
+   "desc": "You are in a small, smelly room. The stone floor is covered by a thick layer of sawdust, and numerous casks with fish are standing along the walls. A fishing net is suspended below the ceiling to add to the atmosphere, and a sign hangs below the net.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] A cityguard is here.",
+    "Molly the fisherman's daughter is here, brushing fish scales off her pantry."
+   ],
+   "items": [],
+   "ex": {
+    "s": "wharf3@midgaard"
+   },
+   "pos": [
+    11,
+    -18,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "pet_shop@midgaard": {
+   "title": "The Pet Shop",
+   "desc": "You are in a large, high-ceilinged room. The air is smelly and filled with the sounds of birds squeaking, dogs barking, and cats meowing. Numerous cages standing on the floor and hanging from the ceiling contain many different animals. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Malite the shopkeeper is standing here.",
+    "A pet shop boy is here, humming gently."
+   ],
+   "items": [],
+   "ex": {
+    "s": "main_st1@midgaard"
+   },
+   "pos": [
+    4,
+    -15,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "s_prom6@midgaard": {
+   "title": "The Southern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with cobblestones, and an impenetrable hedge blocks the way southwards. The promenade leads west, and Wall Road is to the east. Across the river, you see the northern waterfront.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wall_rd8@midgaard",
+    "w": "s_prom5@midgaard"
+   },
+   "pos": [
+    22,
+    -22,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "col_sq2@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the north end of a large square paved with gravel. To your south is an enormous oval building with many arches. You can go east and west around the Colosseum. Colosseum Road leads north from here.",
+   "flags": "",
+   "mobs": [
+    "A mean-looking assassin is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "col_sq3@midgaard",
+    "w": "col_sq1@midgaard",
+    "n": "col_rd1@midgaard"
+   },
+   "pos": [
+    10,
+    -26,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "guard_dorm@midgaard": {
+   "title": "The Guard Dormitory",
+   "desc": "You are in a rather large room with stone floor and white-chalked walls. Along the walls stand about a dozen bunks, and a large wooden table stands in the centre of the room. The door leading back to the yard is to the east.",
+   "flags": "no-summon sacred no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A cityguard is here resting.",
+    "[x4] the Cityguard is sleeping here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "guard_yard@midgaard"
+   },
+   "pos": [
+    17,
+    -14,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "main_st2@midgaard": {
+   "title": "Main Street",
+   "desc": "You are on a broad street leading east-west through the City of Midgaard. Outside the bakery to the south hangs a large pretzel, and the delicious smell of newly baked bread emerges from within. Baker Street leads north from here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "main_st3@midgaard",
+    "w": "main_st1@midgaard",
+    "s": "baker_shop@midgaard",
+    "n": "baker_st1@midgaard"
+   },
+   "pos": [
+    7,
+    -16,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "rn_018@midgaard": {
+   "title": "South Bridge",
+   "desc": "The oaken bridge of Midgaard is quite a sight to see, and can be raised in case of attack. It is banded with iron, and not even the most heavily shod horses can put a dent in it. Two immense chains run to the end of this bridge, issuing from holes on the front of each gate tower. To the north is the southern gate of Midgaard, and a small path leads southward.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "n_incline@etznab",
+    "n": "rn_017@midgaard"
+   },
+   "pos": [
+    14,
+    -37,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "cth_e_aisle@midgaard": {
+   "title": "The Eastern Aisle",
+   "desc": "You are in the eastern aisle of the Cathedral. Numerous pews are standing here, facing the nave, and man-sized stone plaques set into the reddish floor indicate that the church itself has been used for burials. In the southern wall is a narrow flight of stone stairs leading upwards.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "The corpse of the Temple Guard is lying here.",
+    "A janitor is walking around, cleaning up.",
+    "Fred is trodding along.",
+    "A dark, armor-clad knight steps from the shadows as you approach."
+   ],
+   "items": [],
+   "ex": {
+    "w": "cth_nave@midgaard",
+    "u": "cth_se_stairs1@midgaard"
+   },
+   "pos": [
+    15,
+    -7,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "crypt@midgaard": {
+   "title": "Cathedral Crypt",
+   "desc": "You are in the dusty crypt below the cathedral. It is a large low-ceilinged room with old pillars supporting the crumbling arches.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "cth_w_aisle@midgaard"
+   },
+   "pos": [
+    13,
+    -7,
+    -1
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "cth_se_tower@midgaard": {
+   "title": "The Southeast Belfry",
+   "desc": "You are in an open room below a set of complicated-looking chimes. From here, you have a terrific view of the city of Midgaard in all directions. A flight of narrow stairs leads down.",
+   "flags": "indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "A warrior of darkness stands here. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "d": "cth_se_stairs2@midgaard"
+   },
+   "pos": [
+    15,
+    -7,
+    3
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "palace_rd8@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are on a road paved with reddish brown flagstones. It leads south towards the southern city gate and north towards a thick hawthorn hedge.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "in_sgate@midgaard",
+    "n": "palace_rd4@midgaard"
+   },
+   "pos": [
+    14,
+    -34,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "cth_sw_stairs2@midgaard": {
+   "title": "A Narrow Stairway",
+   "desc": "You are on a narrow flight of stone stairs in the southwest tower of the Cathedral. You can go up and down.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "cth_sw_tower@midgaard",
+    "d": "cth_sw_stairs1@midgaard"
+   },
+   "pos": [
+    13,
+    -7,
+    2
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "royal_av5@midgaard": {
+   "title": "Royal Avenue",
+   "desc": "You are on a broad avenue leading north-south through the city. It is flanked by numerous tall chestnut trees, and the road is paved with many carefully hewn flagstones. A small street called Penny Lane leads east and the larger Gladiator Road leads west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "penny_lane1@midgaard",
+    "w": "glad_rd4@midgaard",
+    "s": "royal_av6@midgaard",
+    "n": "royal_av4@midgaard"
+   },
+   "pos": [
+    14,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "wall_rd10@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the eastern city wall. There is a stable to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "stable2@midgaard",
+    "s": "in_egate@midgaard",
+    "n": "wall_rd11@midgaard"
+   },
+   "pos": [
+    23,
+    -7,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "cth_w_aisle@midgaard": {
+   "title": "The Western Aisle",
+   "desc": "You are in the western aisle of the Cathedral. Numerous pews are standing here, facing the nave, and man-sized stone plaques set into the reddish floor indicate that the church itself has been used for burials. In the southern wall is a narrow flight of stone stairs leading upwards.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "cth_sw_stairs1@midgaard",
+    "d": "crypt@midgaard",
+    "e": "cth_nave@midgaard"
+   },
+   "pos": [
+    13,
+    -7,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "greeng_shop@midgaard": {
+   "title": "The Greengrocer's",
+   "desc": "You are in a small, cool room that smells faintly of fresh earth. Various fruits and vegetables are kept in wooden bins along the walls. A pair of scales stands on the counter. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Gerald is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "main_st3@midgaard"
+   },
+   "pos": [
+    10,
+    -17,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "cth_se_stairs2@midgaard": {
+   "title": "A Narrow Stairway",
+   "desc": "You are on a narrow flight of stone stairs in the southeast tower of the Cathedral. You can go up and down.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Beastly Fido is here."
+   ],
+   "items": [],
+   "ex": {
+    "u": "cth_se_tower@midgaard",
+    "d": "cth_se_stairs1@midgaard"
+   },
+   "pos": [
+    15,
+    -7,
+    2
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "cth_nave@midgaard": {
+   "title": "Cathedral Nave",
+   "desc": "You are in the centre of the church. The arched ceiling high above you features many colourful mosaics. Memorial plaques are set in the white walls between the numerous tall mosaic windows and a large number of pews stand on the reddish stone floor.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Stephen is trodding along.",
+    "Sister Sigrun, a priestess of Odin, stands in the nave with her hands folded."
+   ],
+   "items": [
+    "The altar is dressed in evergreen for Yule.",
+    "A statue of Odin is standing behind the altar."
+   ],
+   "ex": {
+    "e": "cth_e_aisle@midgaard",
+    "w": "cth_w_aisle@midgaard",
+    "s": "cth_entrance@midgaard",
+    "n": "cth_altar@midgaard"
+   },
+   "pos": [
+    14,
+    -7,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "cth_road@midgaard": {
+   "title": "Cathedral Road",
+   "desc": "You are on a small, paved road leading north towards the city gate and south towards Cathedral Square.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "cth_square5@midgaard",
+    "n": "in_ngate@midgaard"
+   },
+   "pos": [
+    14,
+    -3,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "wand_shop@midgaard": {
+   "title": "Randall's Shop of Wand and Stave Recharging",
+   "desc": "The shop is filled with small wands and staves everywhere. Many of them appear to be burned out or broken. The building is quite sturdy and looks to be in good repair, despite a few charred spots on the walls. A sign on the back wall catches your attention.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Randall stands here pondering."
+   ],
+   "items": [],
+   "ex": {
+    "e": "col_rd5@midgaard"
+   },
+   "pos": [
+    9,
+    -34,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "cth_square8@midgaard": {
+   "title": "By the southwest tower of the Cathedral",
+   "desc": "You are in the southwest corner of Cathedral Square. The great grey tower looms above you. You can go north and east around the church, and a small alley to Baker Street leads west from here.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up."
+   ],
+   "items": [],
+   "ex": {
+    "e": "cth_square1@midgaard",
+    "w": "baker_st1@midgaard",
+    "n": "cth_square7@midgaard"
+   },
+   "pos": [
+    12,
+    -11,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "col_sq7@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the southwest corner of a large square paved with gravel. To your northeast is an enormous oval building with many arches. You can go north and east around the Colosseum. The Mortician's is to the west and the Carpenter's is to the south.",
+   "flags": "",
+   "mobs": [
+    "[x2] A cityguard is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "col_sq6@midgaard",
+    "w": "mortician_shop@midgaard",
+    "s": "carp_shop@midgaard",
+    "n": "col_sq8@midgaard"
+   },
+   "pos": [
+    9,
+    -28,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "cth_entrance@midgaard": {
+   "title": "Cathedral Entrance",
+   "desc": "You are in a high-ceilinged entrance room. The walls are white as chalk and the reddish floor is paved with carefully lain flagstones. A pair of huge bronze doors lead south to the square outside and an arched doorway leads north into the central church.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "cth_square1@midgaard",
+    "n": "cth_nave@midgaard"
+   },
+   "pos": [
+    14,
+    -9,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "in_egate@midgaard": {
+   "title": "Inside the East Gate of Midgaard",
+   "desc": "Two small towers have been built into the city wall to the east and connected with a footbridge across a heavy wooden gate. Main Street leads west into the city and Wall Road leads north and south along the city wall.",
+   "flags": "",
+   "mobs": [
+    "A cityguard is here.",
+    "[x2] A cityguard is here guarding the gate."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_012@midgaard",
+    "w": "main_st6@midgaard",
+    "s": "wall_rd9@midgaard",
+    "n": "wall_rd10@midgaard"
+   },
+   "pos": [
+    23,
+    -16,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "baker_st1@midgaard": {
+   "title": "Baker Street",
+   "desc": "You are outside a shady-looking tavern. The sign above the darkened windows says `The Grubby Inn'. The tavern door is to the west, and a small alley leads east to Cathedral Square. Baker Street continues north and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "The smell of gingerbread fills the street."
+   ],
+   "ex": {
+    "e": "cth_square8@midgaard",
+    "w": "grub_inn@midgaard",
+    "s": "main_st2@midgaard",
+    "n": "baker_st2@midgaard"
+   },
+   "pos": [
+    7,
+    -11,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "guard_skill@midgaard": {
+   "title": "The Guard Gym",
+   "desc": "You are in a large rectangular room with wooden floor and white-chalked walls. Wall bars are mounted all along the walls. The door leading back to the yard is to the south.",
+   "flags": "sacred no-weather indoors",
+   "mobs": [
+    "Tenzin the skill teacher is sitting here stretching at a wall bar."
+   ],
+   "items": [],
+   "ex": {
+    "s": "guard_yard@midgaard"
+   },
+   "pos": [
+    18,
+    -13,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "guard_spell@midgaard": {
+   "title": "The Guard Lecture Room",
+   "desc": "You are in a small square room with a stone floor and white-chalked walls. A blackboard hangs on the northern wall and six desks are set nicely facing the blackboard. The yard is to the west.",
+   "flags": "sacred no-weather indoors",
+   "mobs": [
+    "Arjuna the spell teacher is sitting here behind a desk."
+   ],
+   "items": [],
+   "ex": {
+    "w": "guard_yard@midgaard"
+   },
+   "pos": [
+    19,
+    -14,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "n_prom3@midgaard": {
+   "title": "The Northern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with worn cobble stones, and a block of old, but well-preserved, two-storey houses is to the north. To your south across the river, you see the Southern Promenade. The waterfront leads west and a small road leads east towards the city wall.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wall_rd9@midgaard",
+    "w": "n_prom2@midgaard"
+   },
+   "pos": [
+    22,
+    -19,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "main_st5@midgaard": {
+   "title": "Main Street",
+   "desc": "You are by a road cross. The broad Main Street leads east and west, and the much smaller Tailor Street leads north and south.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "main_st6@midgaard",
+    "w": "main_st4@midgaard",
+    "s": "tailor_st3@midgaard",
+    "n": "tailor_st1@midgaard"
+   },
+   "pos": [
+    20,
+    -16,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "cth_sanctum@midgaard": {
+   "title": "Inner Sanctum",
+   "desc": "You are in the north end of the Cathedral. Three enormous mosaic windows make the light sparkle in a kaleidoscopic shower. The floor is covered by a soft red carpet, and in the centre stands a large three-legged golden bowl in which a small flame is burning steadily. A door leading to the small humble Midgaard donation room is to the west.",
+   "flags": "no-summon sacred no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "A God Assistance Board bulletin board is mounted on a wall here."
+   ],
+   "ex": {
+    "s": "cth_altar@midgaard",
+    "w": "mdonate@midgaard"
+   },
+   "pos": [
+    14,
+    -5,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "mag_s_stair2@midgaard": {
+   "title": "Southern Stairway",
+   "desc": "You are on a steep spiral staircase leading up into the southern tower. The stone stairs are worn with many years of use. Further upwards, the staircase ends in a room, and you can see a faint light coming from above.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A janitor is walking around, cleaning up."
+   ],
+   "items": [],
+   "ex": {
+    "u": "mag_s_tower@midgaard",
+    "d": "mag_s_stair1@midgaard"
+   },
+   "pos": [
+    18,
+    -10,
+    1
+   ],
+   "region": "School of Magic"
+  },
+  "rn_017@midgaard": {
+   "title": "Inside the Southern Gate",
+   "desc": "Looking upwards in this massive gatehouse, the leering eyes of the murder holes are the most prominent feature. They are by far the most deadly feature, serving but one purpose. The walls are constructed of huge granite blocks, and are lined with arrow loops. There are doorways in the eastern and western walls, leading into the two gate towers. The gatehouse is adorned with two portcullises, and a set of oaken doors. Passage to the south over the drawbridge is possible, or travel northward into Midgaard proper can be undertaken.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Matt, a lieutenant of the wall guard, patrols the area.",
+    "David, one of the gate guards, appears to be bored."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_016@midwalls",
+    "w": "rn_019@midwalls",
+    "s": "rn_018@midgaard",
+    "n": "in_sgate@midgaard"
+   },
+   "pos": [
+    14,
+    -36,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "park3@midgaard": {
+   "title": "Park Entrance",
+   "desc": "You are on a gravel path leading north and east through the peaceful park and west towards Penny Lane. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path. Eastwards is a peculiar stone circle.",
+   "flags": "",
+   "mobs": [
+    "A duck is here, quacking happily."
+   ],
+   "items": [],
+   "ex": {
+    "e": "park_circle@midgaard",
+    "w": "penny_lane2@midgaard",
+    "n": "park2@midgaard"
+   },
+   "pos": [
+    17,
+    -27,
+    0
+   ],
+   "region": "City Park"
+  },
+  "wall_rd14@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are by the north west tower of the Midgaard city wall. Wall Road leads south and east, and a heavy-looking oaken door leads north into the tower.",
+   "flags": "",
+   "mobs": [
+    "Ed, one of the wall guards, stands watch."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wall_rd13@midgaard",
+    "s": "wall_rd15@midgaard",
+    "n": "rn_005@midwalls"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "mag_lecture@midgaard": {
+   "title": "Lecture Room",
+   "desc": "You are in a room with numerous worn wooden desks facing a large blackboard on the east wall. Three tall windows are set in the south wall, and the magic school yard is to the north.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "mag_yard@midgaard"
+   },
+   "pos": [
+    17,
+    -10,
+    0
+   ],
+   "region": "School of Magic"
+  },
+  "th_library@midgaard": {
+   "title": "The Town Library",
+   "desc": "You are in a large room separated in two by a wooden bar. On the other side are numerous bookshelves holding lots and lots of old dusty volumes, and between the bar and the shelves is a massive desk and a large uncomfortable-looking chair.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "The book of blood is here, mounted to a pedestal.",
+    "A Librarian is here, reading a book."
+   ],
+   "items": [],
+   "ex": {
+    "e": "th_entrance@midgaard"
+   },
+   "pos": [
+    9,
+    -14,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "armour_shop@midgaard": {
+   "title": "The Armourer's",
+   "desc": "You are in a large, hot workshop. Fires blaze in the two large forges in the west wall, a heavy anvil standing in front of each. On the smoke-blackened walls hang numerous shelves with tools and half-finished armour-parts. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Arthur the Armourer is standing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "col_sq1@midgaard"
+   },
+   "pos": [
+    8,
+    -26,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "royal_av2@midgaard": {
+   "title": "Royal Avenue",
+   "desc": "You are on a broad avenue leading north-south through the city. It is flanked by numerous tall chestnut trees, and the road is paved with many carefully hewn flagstones. The Northern Promenade leads east, and a small road leads west towards the wharves. South, a large stone bridge spans the river.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up.",
+    "[x2] Beastly Fido is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "n_prom1@midgaard",
+    "w": "wharf3@midgaard",
+    "s": "royal_bridge@midgaard",
+    "n": "royal_av1@midgaard"
+   },
+   "pos": [
+    14,
+    -19,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "s_prom3@midgaard": {
+   "title": "The Southern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with cobblestones, and an impenetrable hedge blocks the way southwards. The promenade leads west, and Royal Avenue is to the east. Across the river, you see the wharves.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "royal_av3@midgaard",
+    "w": "s_prom2@midgaard"
+   },
+   "pos": [
+    11,
+    -22,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "grub_joy2@midgaard": {
+   "title": "Room 2 at the Grubby Inn",
+   "desc": "You are in a large, dim-lit room. Red wallpaper covers the walls and an enormous fourposter bed stands on a thick carpet in the centre of the room. The curtains are drawn, leaving the task of lighting the room, to a single candle on the bedside table.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Giacomo Casanova is here, dressed in leather underpants."
+   ],
+   "items": [
+    "A closet has been set against the wall."
+   ],
+   "ex": {
+    "e": "grub_corr@midgaard"
+   },
+   "pos": [
+    4,
+    -11,
+    1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "cth_sw_stairs1@midgaard": {
+   "title": "A Narrow Stairway",
+   "desc": "You are on a narrow flight of stone stairs in the southwest tower of the Cathedral. You can go up and down.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A sparrow is flapping around on the ground."
+   ],
+   "items": [],
+   "ex": {
+    "u": "cth_sw_stairs2@midgaard",
+    "d": "cth_w_aisle@midgaard"
+   },
+   "pos": [
+    13,
+    -7,
+    1
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "palace_rd1@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are on a road paved with reddish brown flagstones. A thick hawthorn hedge is to the southwest. The road leads west towards Palace Square and south along the hedge.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "palace_rd2@midgaard",
+    "w": "palace_sq@midgaard"
+   },
+   "pos": [
+    16,
+    -31,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "col_rd5@midgaard": {
+   "title": "Colosseum Road",
+   "desc": "You are on a narrow road leading north through the city and south towards Wall Road.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "wand_shop@midgaard",
+    "s": "wall_rd4@midgaard",
+    "n": "col_rd4@midgaard"
+   },
+   "pos": [
+    10,
+    -34,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "mag_refectory@midgaard": {
+   "title": "Refectory",
+   "desc": "You are in a long undecorated room with numerous wooden chairs and benches. Some of the chairs have been thrown over, and the whole room seems to have been left in a great hurry.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "mag_yard@midgaard"
+   },
+   "pos": [
+    17,
+    -8,
+    0
+   ],
+   "region": "School of Magic"
+  },
+  "th_council@midgaard": {
+   "title": "The Council Hall",
+   "desc": "You are in a large room with numerous chairs arranged in a horseshoe arch by a long table. Slightly off the centre of the arch is a rostrum, and on the wall behind it is a large tapestry depicting the Midgaard coat-of-arms.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "The Mayor is sitting in his huge chair, snoring loudly."
+   ],
+   "items": [],
+   "ex": {
+    "s": "th_entrance@midgaard"
+   },
+   "pos": [
+    10,
+    -13,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "palace_rd3@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are on a road paved with reddish brown flagstones. A thick hawthorn hedge is to the northwest, and the road leads north and west along the hedge.",
+   "flags": "",
+   "mobs": [
+    "Beastly Fido is here."
+   ],
+   "items": [
+    "A bloodstone stone is lying here. -=It has a slight glow=-"
+   ],
+   "ex": {
+    "w": "palace_rd4@midgaard",
+    "n": "palace_rd2@midgaard"
+   },
+   "pos": [
+    16,
+    -33,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "mag_n_tower@midgaard": {
+   "title": "Northern Tower of Magic Academy",
+   "desc": "You are in a large circular room in the top of the tower. The walls are lined with bookshelves holding many old volumes, and on a massive working desk by the north wall is a large collection of bottles and jars. A pentagram is engraved on the stone floor.",
+   "flags": "indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "mag_n_stair2@midgaard"
+   },
+   "pos": [
+    18,
+    -8,
+    2
+   ],
+   "region": "School of Magic"
+  },
+  "mag_n_stair2@midgaard": {
+   "title": "Northern Stairway",
+   "desc": "You are on a steep spiral staircase leading up into the northern tower. The stone stairs are worn with many years of use. Further upwards, the staircase ends in a room, and you can see a faint light coming from above.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "mag_n_tower@midgaard",
+    "d": "mag_n_stair1@midgaard"
+   },
+   "pos": [
+    18,
+    -8,
+    1
+   ],
+   "region": "School of Magic"
+  },
+  "col_rd4@midgaard": {
+   "title": "Colosseum Road",
+   "desc": "You are on a narrow road leading north and south through the city.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "col_rd5@midgaard",
+    "n": "col_rd3@midgaard"
+   },
+   "pos": [
+    10,
+    -33,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "park6@midgaard": {
+   "title": "Park Entrance",
+   "desc": "You are on a gravel path leading north and south through the peaceful park and east towards Elm Street. The grass is fresh and green, and many young and healthy-looking trees grow on each side of the path.",
+   "flags": "",
+   "mobs": [],
+   "items": [
+    "A white-painted wooden bench is standing here."
+   ],
+   "ex": {
+    "e": "elm_street1@midgaard",
+    "w": "park_circle@midgaard",
+    "s": "park5@midgaard",
+    "n": "park_pond@midgaard"
+   },
+   "pos": [
+    19,
+    -27,
+    0
+   ],
+   "region": "City Park"
+  },
+  "mid_storage@midgaard": {
+   "title": "Storage Office",
+   "desc": "You have entered the famous safety deposit room of the Midgaard bank. Hundreds of small drawers line the walls in neat rows. The room glitters with the polished bronze and steel that make up the thief-proof deposit boxes. The marble floors shine like nothing you have ever seen and the professional way the room is kept makes you feel safe with putting your most prized possessions here for safe keeping.",
+   "flags": "no-weather",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about.",
+    "The storage clerk stands here waiting to serve you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "bank@midgaard"
+   },
+   "pos": [
+    20,
+    -31,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "mag_s_tower@midgaard": {
+   "title": "Southern Tower of Magic Academy",
+   "desc": "You are in a large circular room in the top of the tower. The walls are lined with bookshelves holding many old volumes, and on a massive working desk by the north wall is a large collection of bottles and jars. A thaumaturgic triangle has been drawn on the stone floor.",
+   "flags": "indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "mag_s_stair2@midgaard"
+   },
+   "pos": [
+    18,
+    -10,
+    2
+   ],
+   "region": "School of Magic"
+  },
+  "magic_shop@midgaard": {
+   "title": "The Magic Shop",
+   "desc": "You are in a low-ceilinged room with many shelves filled with jars and bottles of all shapes and sizes. The scent of foreign herbs and spices puzzles your nose. A sign stands on a desk in the middle of the room.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Esmerelda is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "tailor_st2@midgaard"
+   },
+   "pos": [
+    21,
+    -7,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "rn_013@midgaard": {
+   "title": "East Bridge",
+   "desc": "The massive oaken bridge of the eastern gate creaks loudly. It is well worn from the ages, and spans twenty feet across the gulf below. The moat here is filled with what appears to be a brown, murky substance. Two immense chains run to the end of this bridge, issuing from holes on the front of each gate tower. To the west is the eastern gate of Midgaard, and the Kings Road leads to the east.",
+   "flags": "",
+   "mobs": [
+    "Lagnonik is here peddling his wares."
+   ],
+   "items": [
+    "Lagnonik the peddler exclaims 'Jewelry for sale!'"
+   ],
+   "ex": {
+    "w": "rn_012@midgaard",
+    "e": "out_egate@ratswarf"
+   },
+   "pos": [
+    25,
+    -16,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "royal_av6@midgaard": {
+   "title": "Royal Avenue",
+   "desc": "You are on a broad avenue leading north through the city and south towards Palace Square. It is flanked by numerous tall chestnut trees, and the road is paved with many carefully hewn flagstones.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "palace_sq@midgaard",
+    "n": "royal_av5@midgaard"
+   },
+   "pos": [
+    14,
+    -29,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "mag_hall@midgaard": {
+   "title": "Magic School Hall",
+   "desc": "You are in a large bare hall. On the east wall is a large bronze plate with some words on it, and to the west, is a large door leading to the yard. In the northeast corner of the hall is a spiral staircase leading upwards. A sign above the south doorway says `Heavy Wizardry' and one above the north doorway says `Deep Magic'.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "mag_dormitory@midgaard",
+    "w": "mag_yard@midgaard",
+    "s": "mag_s_stair1@midgaard",
+    "n": "mag_n_stair1@midgaard"
+   },
+   "pos": [
+    18,
+    -9,
+    0
+   ],
+   "region": "School of Magic"
+  },
+  "mag_yard@midgaard": {
+   "title": "The Magic School Yard",
+   "desc": "You are in a large square yard surrounded by dark stone buildings. Broad stairs lead east up to the central building which is flanked by a pair of tall pointy towers. Doorways lead north and south into less impressive buildings, and the gate leads west to Cathedral Square. A sign above the south door says `Light Wizardry'.",
+   "flags": "",
+   "mobs": [
+    "Arianna the mage is here to help you identify items."
+   ],
+   "items": [],
+   "ex": {
+    "e": "mag_hall@midgaard",
+    "w": "cth_square3@midgaard",
+    "s": "mag_lecture@midgaard",
+    "n": "mag_refectory@midgaard"
+   },
+   "pos": [
+    17,
+    -9,
+    0
+   ],
+   "region": "School of Magic"
+  },
+  "mortician_shop@midgaard": {
+   "title": "The Mortician's",
+   "desc": "You are in a small, stuffy place. The heavy curtains hanging in front of the window do a good job keeping the light out. The dimness is unbroken save for the fragile light of a candlestick standing on the dark polished mahogany counter. A small sign stands beside the candlestick.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "[x2] A cityguard is here.",
+    "Marty is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "col_sq7@midgaard"
+   },
+   "pos": [
+    8,
+    -28,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "penny_lane1@midgaard": {
+   "title": "Penny Lane",
+   "desc": "You are at the west end of Penny Lane. Royal Avenue is to the west and Penny Lane continues east. Fine houses stand on either side of the lane.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "penny_lane2@midgaard",
+    "s": "plot2@mhouses",
+    "w": "royal_av5@midgaard",
+    "n": "plot1@mhouses"
+   },
+   "pos": [
+    15,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "cth_altar@midgaard": {
+   "title": "Cathedral Altar",
+   "desc": "You are by a large gilded altar with many beautiful carvings. A pair of huge ivory candles stand on the red altar cloth, burning brightly. In the eastern wall is a heavy wooden door. You can go south to the nave and north to the inner sanctum.",
+   "flags": "sacred no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A chat board is mounted on a wall here.",
+    "A statue of Odin is behind the altar."
+   ],
+   "ex": {
+    "e": "cth_n_stairs1@midgaard",
+    "s": "cth_nave@midgaard",
+    "n": "cth_sanctum@midgaard"
+   },
+   "pos": [
+    14,
+    -6,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "wall_rd9@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the eastern city wall. To your south, the East Bridge of Midgaard spans the river, and to your west, the Northern Promenade leads along the river bank.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up."
+   ],
+   "items": [],
+   "ex": {
+    "w": "n_prom3@midgaard",
+    "s": "east_bridge@midgaard",
+    "n": "in_egate@midgaard"
+   },
+   "pos": [
+    23,
+    -19,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "grub_cellar3@midgaard": {
+   "title": "The Grubby Inn Cellar",
+   "desc": "You are in a large dusty room below the Grubby Inn. The ceiling is arch-shaped but almost hidden by many years of cobwebs. A huge barrel lies face against you by the east wall.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "grub_closet@midgaard",
+    "w": "grub_cellar2@midgaard"
+   },
+   "pos": [
+    5,
+    -11,
+    -1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "wall_rd12@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running east-west along the northern city wall. A narrow street paved with cobblestones leads south. A street sign nearby says `Tailor Street'.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wall_rd11@midgaard",
+    "s": "tailor_st2@midgaard",
+    "w": "in_ngate@midgaard"
+   },
+   "pos": [
+    20,
+    -2,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "wall_rd3@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are by the south west tower of the Midgaard city wall. Wall Road leads north and east, and a heavy-looking wooden door leads south into the tower.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "wall_rd4@midgaard",
+    "s": "ent_tower@sorcerer",
+    "n": "wall_rd2@midgaard"
+   },
+   "pos": [
+    2,
+    -35,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "tailor_st2@midgaard": {
+   "title": "Tailor Street",
+   "desc": "You are on a narrow street paved with cobblestones. The street leads north and south. To your east is the Magic Shop.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "magic_shop@midgaard",
+    "s": "tailor_st1@midgaard",
+    "n": "wall_rd12@midgaard"
+   },
+   "pos": [
+    20,
+    -7,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "west_bridge@midgaard": {
+   "title": "On the West Bridge",
+   "desc": "You are on a stone bridge crossing the river. The bridge is built near the western city wall and the river flows in through an opening in the wall about ten feet below.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up."
+   ],
+   "items": [],
+   "ex": {
+    "s": "wall_rd1@midgaard",
+    "n": "wall_rd16@midgaard"
+   },
+   "pos": [
+    2,
+    -20,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "wall_rd1@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the western city wall. To your north, the West Bridge of Midgaard spans the river, and to your east, the Southern Promenade leads along the river bank.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "s_prom1@midgaard",
+    "s": "wall_rd2@midgaard",
+    "n": "west_bridge@midgaard"
+   },
+   "pos": [
+    2,
+    -22,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "park_rd4@midgaard": {
+   "title": "Park Road",
+   "desc": "You are on a road flanked by slender beeches. The road leads north and south through the city.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "park_rd5@midgaard",
+    "n": "park_rd3@midgaard"
+   },
+   "pos": [
+    18,
+    -33,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "jewel_shop@midgaard": {
+   "title": "The Jeweller's Shop",
+   "desc": "You are in a small but beautifully furnished room. Warm light emanates from the small oil lamps on the walls and is reflected in the hard, polished surface of the big mahogany desk that stands in the centre of the room. A small sign with golden letters stands on the desk.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Janet the Jeweler is standing behind the desk."
+   ],
+   "items": [],
+   "ex": {
+    "e": "park_rd2@midgaard"
+   },
+   "pos": [
+    17,
+    -31,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "carp_shop@midgaard": {
+   "title": "The Carpenter's",
+   "desc": "You are in a nice, light workshop. The room is rather large and contains many wooden shelves with different tools used for carpentry. The floor is littered with sawdust and wood shavings. A sign hangs on the wall.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "A cityguard is here.",
+    "Kirnan the half elf is shopping for tools.",
+    "Calvin the Carpenter is here, planing boards for a bed."
+   ],
+   "items": [],
+   "ex": {
+    "n": "col_sq7@midgaard"
+   },
+   "pos": [
+    9,
+    -29,
+    0
+   ],
+   "region": "Shops & Trades"
+  },
+  "wall_rd8@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running north-south along the eastern city wall. To your north, the East Bridge of Midgaard spans the river, and to your west, the Southern Promenade leads along the river bank.",
+   "flags": "",
+   "mobs": [
+    "A black raven is hopping around."
+   ],
+   "items": [],
+   "ex": {
+    "w": "s_prom6@midgaard",
+    "s": "wall_rd7@midgaard",
+    "n": "east_bridge@midgaard"
+   },
+   "pos": [
+    23,
+    -22,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "s_prom4@midgaard": {
+   "title": "The Southern Promenade",
+   "desc": "You are on the waterfront. The river bank is paved with cobblestones, and an impenetrable hedge blocks the way southwards. The promenade leads east, and Royal Avenue is to the west. Across the river, you see the northern waterfront.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "s_prom5@midgaard",
+    "w": "royal_av3@midgaard"
+   },
+   "pos": [
+    16,
+    -22,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "grub_corr@midgaard": {
+   "title": "Madame's Place",
+   "desc": "You are in a dim-lit corridor at the top of a staircase. The nauseating red wallpaper has begun to peel off in various places. Doors lead north, west and south and are marked from 1-3 respectively. A small desk stands at the plateau above the staircase and a sign hangs on the wall behind it.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Madame is here, eyeing you suspiciously."
+   ],
+   "items": [],
+   "ex": {
+    "w": "grub_joy2@midgaard",
+    "d": "grub_inn@midgaard",
+    "s": "grub_joy3@midgaard",
+    "n": "grub_joy1@midgaard"
+   },
+   "pos": [
+    5,
+    -11,
+    1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "palace_rd6@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are on a road paved with reddish brown flagstones. The road leads north and south along a thick hawthorn hedge to the east. A small alley leads west to Colosseum Road.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "col_rd3@midgaard",
+    "s": "palace_rd5@midgaard",
+    "n": "palace_rd7@midgaard"
+   },
+   "pos": [
+    12,
+    -32,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "cth_square4@midgaard": {
+   "title": "Northeast of the Cathedral",
+   "desc": "You are in the northeast corner of Cathedral Square. The massive grey church wall is to the southwest. You can go south and west around the church.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "cth_square3@midgaard",
+    "w": "cth_square5@midgaard"
+   },
+   "pos": [
+    16,
+    -4,
+    0
+   ],
+   "region": "Cathedral of Midgaard"
+  },
+  "col_sq8@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the west end of a large square paved with gravel. To your east is an enormous oval building with many arches. You can go north and south around the Colosseum. Gladiator Road leads west from here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "glad_rd2@midgaard",
+    "s": "col_sq7@midgaard",
+    "n": "col_sq1@midgaard"
+   },
+   "pos": [
+    9,
+    -27,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "glad_rd1@midgaard": {
+   "title": "Gladiator Road",
+   "desc": "You are at the west end of Gladiator Road. Wall Road is to the west and Gladiator Road continues east.",
+   "flags": "",
+   "mobs": [
+    "A Giant Worker Ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "glad_rd2@midgaard",
+    "w": "wall_rd2@midgaard"
+   },
+   "pos": [
+    4,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "elm_street2@midgaard": {
+   "title": "Elm Street",
+   "desc": "You are at the east end of Elm Street. Wall Road is to the east and Elm Street continues west.",
+   "flags": "",
+   "mobs": [
+    "A janitor is walking around, cleaning up."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wall_rd7@midgaard",
+    "w": "elm_street1@midgaard"
+   },
+   "pos": [
+    22,
+    -27,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "palace_rd4@midgaard": {
+   "title": "Palace Road",
+   "desc": "You are by a T-junction on the south side of a thick hawthorn hedge. The road is paved with reddish brown flagstones and leads east and west along the hedge and south, away from the hedge.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "palace_rd3@midgaard",
+    "s": "palace_rd8@midgaard",
+    "w": "palace_rd5@midgaard"
+   },
+   "pos": [
+    14,
+    -33,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "col_sq4@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the east end of a large square paved with gravel. To your west is an enormous oval building with many arches. You can go north and south around the Colosseum. Gladiator Road leads east from here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "glad_rd3@midgaard",
+    "s": "col_sq5@midgaard",
+    "n": "col_sq3@midgaard"
+   },
+   "pos": [
+    11,
+    -27,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "wharf3@midgaard": {
+   "title": "The Wharf",
+   "desc": "You are on the north bank of the river. The bank here is very steep and has been reinforced with large rocks to make it less fragile. The wharf continues west, and a small road leads east towards Royal Avenue. The Fishmonger's is to the north.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "royal_av2@midgaard",
+    "w": "wharf2@midgaard",
+    "n": "fish_shop@midgaard"
+   },
+   "pos": [
+    11,
+    -19,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "wiz_entrance@midgaard": {
+   "title": "A Dusty Entrance Hall",
+   "desc": "As you look upon the room, you can tell that at one time it was quite a stylish and elegant room. That has long since changed. The room is covered in three inches of dust. It coats everything in sight, clinging to it like a spider web. There are broken pieces of furniture lying on the floor, which is covered by a moth eaten red carpet. From the south you smell decaying food and human sweat.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "A rotted wooden sign is somehow hanging on the wall."
+   ],
+   "ex": {
+    "s": "bag_room@academy",
+    "n": "main_st4@midgaard"
+   },
+   "pos": [
+    18,
+    -17,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "wall_rd4@midgaard": {
+   "title": "Wall Road",
+   "desc": "You are on a long road running east-west along the southern city wall. The rather wide Colosseum Road leads north from here, and at its end you can barely make out a large oval building.",
+   "flags": "",
+   "mobs": [
+    "Alake the Woodoo girl stands here, selling mystic items."
+   ],
+   "items": [],
+   "ex": {
+    "e": "in_sgate@midgaard",
+    "w": "wall_rd3@midgaard",
+    "n": "col_rd5@midgaard"
+   },
+   "pos": [
+    10,
+    -35,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "reception@midgaard": {
+   "title": "The Reception",
+   "desc": "You are by the counter in the reception room. A staircase leads down to the Grunting Boar Inn. There is a small sign on the counter.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Mrs. Ramsgate is standing behind the reception counter."
+   ],
+   "items": [],
+   "ex": {
+    "d": "grunting_inn@midgaard"
+   },
+   "pos": [
+    15,
+    -17,
+    1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "col_sq5@midgaard": {
+   "title": "Colosseum Square",
+   "desc": "You are in the southeast corner of a large square paved with gravel. To your northwest is an enormous oval building with many arches. You can go north and west around the Colosseum. A blacksmith's shop is to the east and a weaponsmith's shop is to the south.",
+   "flags": "",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "bsmith_shop@midgaard",
+    "w": "col_sq6@midgaard",
+    "s": "weapon_shop@midgaard",
+    "n": "col_sq4@midgaard"
+   },
+   "pos": [
+    11,
+    -28,
+    0
+   ],
+   "region": "Colosseum"
+  },
+  "royal_bridge@midgaard": {
+   "title": "The Royal Bridge",
+   "desc": "You are on a broad stone bridge crossing the river. The bridge, leading north and south, is a natural extension of Royal Avenue. From here, there is a terrific view of the southern and northern waterfronts, and of the river itself. It is possible to climb underneath the bridge from here.",
+   "flags": "",
+   "mobs": [
+    "The black-robed Shadow Assassin can barely be discerned from the shadows."
+   ],
+   "items": [],
+   "ex": {
+    "d": "underbridge@midsewers",
+    "s": "royal_av3@midgaard",
+    "n": "royal_av2@midgaard"
+   },
+   "pos": [
+    14,
+    -20,
+    0
+   ],
+   "region": "River & Wharves"
+  },
+  "park_rd3@midgaard": {
+   "title": "Park Road",
+   "desc": "You are on a road flanked by slender beeches. The road leads north and south through the city. A small alley leads west to Palace Road.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "palace_rd2@midgaard",
+    "s": "park_rd4@midgaard",
+    "n": "park_rd2@midgaard"
+   },
+   "pos": [
+    18,
+    -32,
+    0
+   ],
+   "region": "Streets & Squares"
+  },
+  "grub_joy1@midgaard": {
+   "title": "Room 1 at the Grubby Inn",
+   "desc": "You are in a large, dim-lit room. Red wallpaper covers the walls and an enormous fourposter bed stands on a thick carpet in the centre of the room. The curtains are drawn, leaving the task of lighting the room, to a single candle on the bedside table.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Fanny is here, dressed in French underwear."
+   ],
+   "items": [],
+   "ex": {
+    "s": "grub_corr@midgaard"
+   },
+   "pos": [
+    5,
+    -10,
+    1
+   ],
+   "region": "Inns & Taverns"
+  },
+  "accuse_room@midgaard": {
+   "title": "The Cityguard Office",
+   "desc": "You are in a tidy office. A big desk made from dark wood is standing in the centre of the room beside a strong safe. In the corner is a wooden table and a few chairs. The street is to the south, and in the west wall is a heavy iron grating through which you can see the jail.",
+   "flags": "no-summon sacred no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A cityguard is here.",
+    "Al Kazeem the feared one is standing here.",
+    "The Captain of the Guard is here."
+   ],
+   "items": [
+    "A large board with wanted persons is mounted on a wall here.",
+    "A safe is placed in a dark corner of the room.",
+    "A desk is set against the western wall."
+   ],
+   "ex": {
+    "w": "jail@midgaard",
+    "s": "main_st4@midgaard",
+    "n": "guard_yard@midgaard"
+   },
+   "pos": [
+    18,
+    -15,
+    0
+   ],
+   "region": "Guard & Civic"
+  },
+  "rn_001@midgaard": {
+   "title": "West Bridge",
+   "desc": "This is the massive oaken west bridge of Midgaard. It is well worn from the ages, and spans twenty feet across a great dry moat. Two immense chains run to the end of this bridge, issuing from holes on the front of each gate tower. To the east are the western gates of Midgaard, while a path to the west leads through the Cypress Forest.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rn_002@midgaard",
+    "w": "out_wgate@cypress"
+   },
+   "pos": [
+    0,
+    -16,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "in_ngate@midgaard": {
+   "title": "Inside the North Gate of Midgaard",
+   "desc": "Two small towers have been built into the city wall to the north and connected with a footbridge across a heavy wooden gate. Cathedral Road leads south into the city and Wall Road leads east and west along the city wall.",
+   "flags": "",
+   "mobs": [
+    "John, a lieutenant of the wall guard, patrols the area.",
+    "[x2] A cityguard is here guarding the gate."
+   ],
+   "items": [],
+   "ex": {
+    "e": "wall_rd12@midgaard",
+    "w": "wall_rd13@midgaard",
+    "s": "cth_road@midgaard",
+    "n": "rn_008@midgaard"
+   },
+   "pos": [
+    14,
+    -2,
+    0
+   ],
+   "region": "City Walls & Gates"
+  },
+  "entrance@mageguild": {
+   "title": "Gates to the College of Arcane Arts",
+   "desc": "You stand outside the grand gates of the College of Arcane, the home of mages known as Midgaard's Conjurers. A large sign is mounted on the wall next to the gates. North of here is Midgaard's Cathedral Square.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A combat mage is standing here, guarding the entrance to the College."
+   ],
+   "items": [],
+   "ex": {
+    "n": "cth_square2@midgaard"
+   },
+   "pos": [
+    16,
+    -12,
+    0
+   ],
+   "region": "Beyond: Mage Guild",
+   "sign": "Mage Guild"
+  },
+  "rn_014@midwalls": {
+   "title": "Southern Gate Tower",
+   "desc": "There is a ladder leading upwards from the ground floor of this gate tower. In the center of the room is a table, and the wooden chairs which should be standing around it have been knocked over. A weapon rack stands in one corner, and there are a few beds for the gateguards. The gatehouse's main passage can be seen through the arrow loops which line the walls.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A crossbow bolt lies here."
+   ],
+   "ex": {
+    "n": "rn_012@midgaard"
+   },
+   "pos": [
+    24,
+    -17,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "rn_011@midwalls": {
+   "title": "Northern Gate Tower",
+   "desc": "The lower chamber of the northern gate tower is dimly lit. Some rough chairs lean against the wall, and a broken sword lies gathering dust. A weapon rack stands in one corner, and there are a few beds for the gateguards. The gatehouse's main passage can be seen through the arrow loops which line the walls. A ladder leads up to the next level in this tower.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Fenris is sleeping here.",
+    "Randle is hurrying along."
+   ],
+   "items": [
+    "A small piece of metal glimmers here."
+   ],
+   "ex": {
+    "s": "rn_012@midgaard"
+   },
+   "pos": [
+    24,
+    -15,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "beech1@mhouses": {
+   "title": "Beech Row",
+   "desc": "A row of handsome houses leads east from Park Road, shaded by tall beeches. Between the houses you glimpse the green of the city park. The row goes on to the east, and Park Road is to the west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "park_rd1@midgaard"
+   },
+   "pos": [
+    19,
+    -24,
+    0
+   ],
+   "region": "Beyond: Midgaard Houses",
+   "sign": "Midgaard Houses"
+  },
+  "sewerexit@midsewers": {
+   "title": "A Narrow Well",
+   "desc": "The rusty iron rings in this narrow well lead upwards toward the city lights above and down into the darkness. The only light here is the small amount falling through the opening above. The smell of sewage hangs in the air. A rusty iron plaque is embedded in the wall next to you.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "wall_rd11@midgaard"
+   },
+   "pos": [
+    23,
+    -2,
+    -1
+   ],
+   "region": "Beyond: Midgaard Sewers",
+   "sign": "Midgaard Sewers"
+  },
+  "rn_010@midwalls": {
+   "title": "North Eastern Tower",
+   "desc": "This is the ground level of the massive northeast tower. There is a spiral staircase leading down and up, while a gigantic oaken door is hung in the southern part of this tower. Scattered about the floor is a bit of loose gravel, and a sack of flour leans against the wall. The massive tower is built of large blocks of stone, and could withstand any assault.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wall_rd11@midgaard"
+   },
+   "pos": [
+    23,
+    -1,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "chestnut1@mhouses": {
+   "title": "Chestnut Close",
+   "desc": "A quiet close of fine houses leads west from Royal Avenue, under the spreading branches of old chestnut trees. Each house stands behind a polished door. The close goes on to the west, and Royal Avenue is to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "royal_av4@midgaard"
+   },
+   "pos": [
+    13,
+    -23,
+    0
+   ],
+   "region": "Beyond: Midgaard Houses",
+   "sign": "Midgaard Houses"
+  },
+  "bifrost_bridge@asgaard": {
+   "title": "The Bifrost Bridge",
+   "desc": "You stand looking out over a tremendous bridge, graced with the beauty only nature can provide. The rainbow colors shimmer and dance in the light, reassuring you that your decision to visit the astral plane was a smart one. A smaller rainbow leads up from here or you can journey the narrow path to the north, leading to what you hope will be the Golden Palace of Asgaard.",
+   "flags": "no-mobile",
+   "mobs": [
+    "A golden chain ready to be climbed is here.",
+    "Heimdall the God is resting here."
+   ],
+   "items": [],
+   "ex": {
+    "u": "rainbow_5@midgaard"
+   },
+   "pos": [
+    18,
+    -26,
+    1
+   ],
+   "region": "Beyond: Asgaard",
+   "sign": "Asgaard"
+  },
+  "sewerexit2@midsewers": {
+   "title": "A Narrow Well",
+   "desc": "The iron rings of this stone well lead upwards toward the city lights above and downwards into the darkness. The only light here is the small amount falling through the opening high above. The smell of sewage hangs in the air. A rusty iron plaque is embedded in the wall next to you.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "wall_rd2@midgaard"
+   },
+   "pos": [
+    2,
+    -27,
+    -1
+   ],
+   "region": "Beyond: Midgaard Sewers",
+   "sign": "Midgaard Sewers"
+  },
+  "entrance_hall@kingc": {
+   "title": "The Entrance Hall",
+   "desc": "You are standing in the impressive Entrance Hall of the Castle. To the south is an exit into the Great Hall. There is also an exit east, and a small door to the west.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "palace_sq@midgaard"
+   },
+   "pos": [
+    14,
+    -32,
+    0
+   ],
+   "region": "Beyond: The King's Castle",
+   "sign": "The King's Castle"
+  },
+  "mon_yard@paladin_guild": {
+   "title": "The Monastery Yard",
+   "desc": "You have stepped into the walled-in yard of the Holy Knights of Midgaard, the Paladins. The sturdy stone walls surrounding this well-tended yard are broken by high archways leading in each direction. To the east, through the raised portcullises, you can see the Cathedral square. Placed in the center of the courtyard is a large statue of a man struck down in battle.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A singing, happy drunk is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "cth_square7@midgaard"
+   },
+   "pos": [
+    11,
+    -9,
+    0
+   ],
+   "region": "Beyond: Paladin Guild",
+   "sign": "Paladin Guild"
+  },
+  "plot4@mhouses": {
+   "title": "A house on Penny Lane",
+   "desc": "A fine front room with oak-panelled walls and a polished floor. Tall windows look out on the street, and a stone fireplace fills one wall. A narrow flight of stairs leads up.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "penny_lane2@midgaard"
+   },
+   "pos": [
+    16,
+    -28,
+    0
+   ],
+   "region": "Beyond: Midgaard Houses",
+   "sign": "Midgaard Houses"
+  },
+  "plot3@mhouses": {
+   "title": "A house on Penny Lane",
+   "desc": "A fine front room with oak-panelled walls and a polished floor. Tall windows look out on the street, and a stone fireplace fills one wall. A narrow flight of stairs leads up.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "penny_lane2@midgaard"
+   },
+   "pos": [
+    16,
+    -26,
+    0
+   ],
+   "region": "Beyond: Midgaard Houses",
+   "sign": "Midgaard Houses"
+  },
+  "rn_015@midwalls": {
+   "title": "South Eastern Tower",
+   "desc": "The south eastern tower is as impressive as the other three which protect the City of Midgaard. A spiral staircase leads up and down, and an immense oaken door is hung in the northern part of this lower level. The floor is worn smooth with the passage of many feet, and there is a rusty sword sitting in a dark corner near the stairs. The air smells musty, and carries a slight tang, while torches sputter in their racks.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A sign from god."
+   ],
+   "ex": {
+    "n": "wall_rd6@midgaard"
+   },
+   "pos": [
+    23,
+    -36,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "entrance@clericguild": {
+   "title": "Monastery Gate",
+   "desc": "You are standing just inside the gates to the entrance of the healers guild, Midgaard's bastion of goodness and righteousness. The large monastery buildings stand to the west, and Tranquility Path leads away to the east. A large sign on the wall attracts your attention.",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A guard is here, guarding the entrance to the Monastery."
+   ],
+   "items": [],
+   "ex": {
+    "e": "col_rd2@midgaard"
+   },
+   "pos": [
+    9,
+    -30,
+    0
+   ],
+   "region": "Beyond: Cleric Guild",
+   "sign": "Cleric Guild"
+  },
+  "river1@torsbay": {
+   "title": "Floating Under the City Walls",
+   "desc": "You are floating on a river as it passes under the eastern city wall of Midgaard. A large archway has been built in the wall to allow the river to pass through. You notice that strong metal grates have been installed, but seem to be open. The river flows out of the city to the east.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "river1@midgaard"
+   },
+   "pos": [
+    9,
+    -21,
+    0
+   ],
+   "region": "Beyond: Tor's Bay",
+   "sign": "Tor's Bay"
+  },
+  "river@cypress": {
+   "title": "On the River in Cypress Forest",
+   "desc": "You are on the river flowing eastwards through the Cypress forest. If you continue east you will reach the city of Midgaard while the village of Udgaard is upstream to the west. A quiet part of the Cypress forest is just north of here.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "river1@midgaard"
+   },
+   "pos": [
+    7,
+    -21,
+    0
+   ],
+   "region": "Beyond: Cypress Forest",
+   "sign": "Cypress Forest"
+  },
+  "rn_009@midwalls": {
+   "title": "Eastern Gate Tower",
+   "desc": "This is the bottom chamber of the eastern gate tower, and you spy a ladder leading upwards. The ceiling here is reinforced with oaken timbers, and it appears to be sagging slightly. A weapon rack stands in one corner, and there are a few beds for the gateguards. The gatehouse's main passage can be seen through the arrow loops which line the walls.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [
+    "A crossbow bolt lies here.",
+    "A small piece of metal glimmers here."
+   ],
+   "ex": {
+    "w": "rn_008@midgaard"
+   },
+   "pos": [
+    15,
+    -1,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "rn_006@midwalls": {
+   "title": "Western Gate Tower",
+   "desc": "The lowermost room of the western gate tower reeks of intestinal discharge. Some of the floor paving is cracked, and the walls appear to be covered with a slight slime. A weapon rack stands in one corner, and there are a few beds for the gateguards. The gatehouse's main passage can be seen through the arrow loops which line the walls. There is a ladder leading upwards here.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Jeremy is sleeping here.",
+    "Andrew is sleeping here."
+   ],
+   "items": [
+    "[x2] A crossbow bolt lies here.",
+    "A small string is curled on the ground."
+   ],
+   "ex": {
+    "e": "rn_008@midgaard"
+   },
+   "pos": [
+    13,
+    -1,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "rn_004@midwalls": {
+   "title": "Southern Gate Tower",
+   "desc": "In the bottom room of the southern gate tower, is a ladder leading upwards. There is a table standing in one corner, with some wooden chairs sitting around it. The floor is covered with some food scraps, and a few bones are scattered about. The gatehouse's main passage can be seen through the arrow loops which line the walls.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Jack is sleeping here."
+   ],
+   "items": [],
+   "ex": {
+    "n": "rn_002@midgaard"
+   },
+   "pos": [
+    1,
+    -17,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "rn_003@midwalls": {
+   "title": "Northern Gate Tower",
+   "desc": "In the bottom room of the northern gate tower, a ladder leads upwards. There is a table standing in one corner, with some wooden chairs sitting around it. A weapon rack stands in another corner, and there are a few beds for the gateguards. The gatehouse's main passage can be seen through the arrow loops which line the walls.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Shaun is sleeping here."
+   ],
+   "items": [],
+   "ex": {
+    "s": "rn_002@midgaard"
+   },
+   "pos": [
+    1,
+    -15,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "entrance@fightersguild": {
+   "title": "The Fighters Guild Entrance",
+   "desc": "You are standing in a vast gate entrance of a fortress yard. There is a big sign hanging on the wall. The way west leads out into the Swordsman Way, and a portcullis of incredible dimensions functions as a gate there. The east opens into the yard.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A large fighter guards the entrance to the guild of warriors here."
+   ],
+   "items": [],
+   "ex": {
+    "w": "col_sq3@midgaard"
+   },
+   "pos": [
+    12,
+    -26,
+    0
+   ],
+   "region": "Beyond: Fighter Guild",
+   "sign": "Fighter Guild"
+  },
+  "out_ngate@moor": {
+   "title": "Outside the North Gate of Midgaard",
+   "desc": "You are by a high city wall. To your south, two small towers have been built into the wall and connected with a footbridge across a heavy wooden gate.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "rn_007@midgaard"
+   },
+   "pos": [
+    14,
+    1,
+    0
+   ],
+   "region": "Beyond: The Moor",
+   "sign": "The Moor"
+  },
+  "entrance@arena": {
+   "title": "Arena Entrance",
+   "desc": "You are in a high-ceiling entrance way to the arena. You can hear the clatter of battle all around you. Screams of honorable death and shouts of victory can be heard from inside the building. There is no visible physical entrance but there is a big red sign you might want to read. To the south an arched exit way leads to the square.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A giant worker ant is here foraging about."
+   ],
+   "items": [],
+   "ex": {
+    "s": "col_sq6@midgaard"
+   },
+   "pos": [
+    10,
+    -27,
+    0
+   ],
+   "region": "Beyond: The Arena",
+   "sign": "The Arena"
+  },
+  "n_incline@etznab": {
+   "title": "Outside the South Gate of Midgaard",
+   "desc": "You are standing at the northern edge of the ancient Etz-Nab woods, just outside the south gate of Midgaard. A survey of your surroundings shows that the woods continue out of sight to the south, and the edge runs to the east and west. The air has a crisp smell to it, which makes you feel alive and energetic. The ground beneath your feet is covered in soft moss which has migrated out of the forest and up the small incline you are standing on. From here you can travel north to the great city of Midgaard, follow the trail south into the woods, or parallel the edge of the woods by following the path east or west. As you glance around you, you also notice a BIG SIGN demanding your attention.",
+   "flags": "no-mobile",
+   "mobs": [],
+   "items": [
+    "A great Yule log lies here, waiting to be hauled into town."
+   ],
+   "ex": {
+    "n": "rn_018@midgaard"
+   },
+   "pos": [
+    14,
+    -38,
+    0
+   ],
+   "region": "Beyond: Etznab",
+   "sign": "Etznab"
+  },
+  "rn_016@midwalls": {
+   "title": "Eastern Gate Tower",
+   "desc": "The lowermost room of the eastern gate tower is dark and ominous. A pair of old boots sit on the floor, and some clothing lies in a rumpled pile. A weapon rack stands in one corner, and some tossed beds rest on the floor. The gatehouse's main passage can be seen through the arrow loops which line the walls.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "rn_017@midgaard"
+   },
+   "pos": [
+    15,
+    -36,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "rn_019@midwalls": {
+   "title": "Western Gate Tower",
+   "desc": "The lower chamber of the western gate tower is blackened with soot and grime. It is hardly well kept, which is surprising in comparison to similar chambers along the walls. It looks as if there was a fire here recently, and the air is thick with the smell of soot. Small bits of charred wood and metal lie scattered about, but otherwise, there is nothing in this room except for a ladder leading upwards. The gatehouse's main passage can be seen through the arrow loops which line the walls.",
+   "flags": "no-weather indoors",
+   "mobs": [
+    "Roger is sleeping here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_017@midgaard"
+   },
+   "pos": [
+    13,
+    -36,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "rn_005@midwalls": {
+   "title": "North Western Tower",
+   "desc": "The ground level of the massive Northwest tower is roughly thirty feet wide. There is a spiral staircase leading down and up, while an immense oaken door is hung in the southern part of this tower. The tower is built of large blocks of stone, and aside from a few cobwebs, this room is relatively bare.",
+   "flags": "no-weather indoors",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "wall_rd14@midgaard"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "Beyond: Midgaard Walls",
+   "sign": "Midgaard Walls"
+  },
+  "out_egate@ratswarf": {
+   "title": "Outside the East Gate of Midgaard",
+   "desc": "You are by a high city wall. To your west, two small towers have been built into the wall and connected with a footbridge across a heavy wooden gate.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "rn_013@midgaard"
+   },
+   "pos": [
+    26,
+    -16,
+    0
+   ],
+   "region": "Beyond: The Ratlands",
+   "sign": "The Ratlands"
+  },
+  "plot2@mhouses": {
+   "title": "A house on Penny Lane",
+   "desc": "A fine front room with oak-panelled walls and a polished floor. Tall windows look out on the street, and a stone fireplace fills one wall. A narrow flight of stairs leads up.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "penny_lane1@midgaard"
+   },
+   "pos": [
+    15,
+    -28,
+    0
+   ],
+   "region": "Beyond: Midgaard Houses",
+   "sign": "Midgaard Houses"
+  },
+  "plot1@mhouses": {
+   "title": "A house on Penny Lane",
+   "desc": "A fine front room with oak-panelled walls and a polished floor. Tall windows look out on the street, and a stone fireplace fills one wall. A narrow flight of stairs leads up.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "penny_lane1@midgaard"
+   },
+   "pos": [
+    15,
+    -26,
+    0
+   ],
+   "region": "Beyond: Midgaard Houses",
+   "sign": "Midgaard Houses"
+  },
+  "ent_tower@sorcerer": {
+   "title": "The Tower Entrance",
+   "desc": "You stand in the doorway of what will soon be the newly constructed tower of Midgaard. Legend has it that the original tower stood through the fierce days of combat and only fell during the final days of struggle. The tower of old symbolized the importance of Midgaard in this land and gave hope to the forces of good during the mighty battles. The reconstruction has apparently only just begun and there is not much built so far. The first floor is all that has been completed thus far and is still in a state of disarray.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wall_rd3@midgaard"
+   },
+   "pos": [
+    2,
+    -36,
+    0
+   ],
+   "region": "Beyond: Sorcerer's Guild",
+   "sign": "Sorcerer's Guild"
+  },
+  "bag_room@academy": {
+   "title": "A Trash Filled Room",
+   "desc": "The room is overflowing with trash and debris. There is a sloshing liquid on the floor which seems to have seeped out of a bag in the far right corner. You wonder why a room like this is inside a mage's laboratory. You see a small pile of clothes thrown in the corner.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "wiz_entrance@midgaard"
+   },
+   "pos": [
+    18,
+    -18,
+    0
+   ],
+   "region": "Beyond: The Academy",
+   "sign": "The Academy"
+  },
+  "underbridge@midsewers": {
+   "title": "Underneath the Royal Bridge",
+   "desc": "The massive stone structure of the Royal Bridge spans above you, stretching over the Midgaard river. A grating-covered opening to the north sends a steady stream of sewage into the waters of the river. A series of iron rings lead up to the bridge itself.",
+   "flags": "",
+   "mobs": [
+    "An old bum sits here, staring into the waters and drinking heavily."
+   ],
+   "items": [],
+   "ex": {
+    "u": "royal_bridge@midgaard"
+   },
+   "pos": [
+    14,
+    -20,
+    -1
+   ],
+   "region": "Beyond: Midgaard Sewers",
+   "sign": "Midgaard Sewers"
+  },
+  "out_wgate@cypress": {
+   "title": "Outside the West Gate of Midgaard",
+   "desc": "You are by a high city wall. To your east, two small towers have been built into the wall and connected with a footbridge across a heavy wooden gate. A small dusty trail leads west to the edge of a big cypress forest.",
+   "flags": "",
+   "mobs": [
+    "The elf traveller is standing here, quietly observing you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "rn_001@midgaard"
+   },
+   "pos": [
+    -1,
+    -16,
+    0
+   ],
+   "region": "Beyond: Cypress Forest",
+   "sign": "Cypress Forest"
+  }
+ }
+}

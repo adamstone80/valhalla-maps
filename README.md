@@ -5,7 +5,7 @@
 | Map | Address | Built by |
 |---|---|---|
 | World (every zone) | `/world/` | `world.py` |
-| Midgaard (rooms) | `/midgaard/` | `build.py` |
+| Midgaard (in-game survey) | `/midgaard/` | 2D and 3D map: 205 rooms plus 35 over the borders, data in `midgaard/data.json`; `build_haon.py midgaard` |
 | Xiyang (rooms) | `/xiyang/` | `build_xiyang.py` |
 | The Pit (in-game survey) | `/pit/` | 2D and 3D map: 76 rooms over 13 levels plus the first room of each neighbouring zone, data in `pit/data.json`; `build_pit.py` (needs scipy, three, esbuild) |
 | The Lower Pits (in-game survey) | `/pit2/` | 2D and 3D map: 65 rooms plus five Pit rooms, data in `pit2/data.json`; `build_pit2.py` |
@@ -89,21 +89,15 @@ Limits:
 - Valhalla runs zones whose source isn't public. A DikuMUD II zone that is also in DikuMUD III's zone list is marked as such.
 - Walks are worked out from the zone files: a guard or a script in the game can stop one.
 
-## Midgaard room by room
+## Midgaard
 
 **Open it:** https://adamstone80.github.io/valhalla-maps/midgaard/
 
-- All 205 rooms of Midgaard, with their names, every exit, doors, up/down links and the roads out to other zones.
-- Drag to move, scroll or pinch to zoom; names that don't fit appear as you zoom in.
-- Click a room for its exits; search finds rooms by name.
-- "Game map underneath" shows the game's own drawing of the city.
-
-Rooms are placed at the positions the game uses for its web client's map (`gmap(x,y)` in `midgaard.zon`, pixels on `vme/www/img/midgaard.jpg`).
+Surveyed in game on 29 December 2026: 205 rooms, shown in 3D and 2D, with the first room of each neighbouring zone. Connections into the two secret rooms are not drawn.
 
 ## Rebuilding
 
 ```
-python3 build.py PATH/TO/DikuMUD3                   # midgaard/index.html from template.html
 python3 world.py PATH/TO/DikuMUD3 PATH/TO/DikuMUD2  # world/index.html from world-template.html
 ```
 

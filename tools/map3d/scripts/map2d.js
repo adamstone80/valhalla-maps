@@ -52,7 +52,7 @@ function draw(){
     const g=el('g',{class:'room',transform:`translate(${X(r)},${Y(r)})`},gr); g.dataset.id=r.id;
     const fill=r.hidden?'#3a3f4c':c;
     const box=el('rect',{class:'box',x:-BOX/2,y:-BOX/2,width:BOX,height:BOX,rx:7,fill,stroke:r.flags.tele?'#0d0f14':'#ff6b5e','stroke-width':r.flags.tele?1.5:2.2,'stroke-dasharray':r.flags.tele?'':'3 2'},g);
-    const lbl=el('text',{x:0,y:3,'text-anchor':'middle',class:'lbl'},g);lbl.textContent=r.short.replace('rn_00','').replace('rn_0','').replace('_room','');
+    const lbl=el('text',{x:0,y:3,'text-anchor':'middle',class:'lbl'},g);const s_=r.short.replace('rn_00','').replace('rn_0','').replace('_room','');lbl.textContent=D.wrap2d&&s_.length>4?'':s_;
     // icons
     let ix=BOX/2-2;
     const icon=(ch,col)=>{const t=el('text',{x:ix,y:-BOX/2+1,'text-anchor':'middle','font-size':11,fill:col,'font-family':'sans-serif'},g);t.textContent=ch;ix-=10};

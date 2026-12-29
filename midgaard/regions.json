@@ -1,0 +1,122 @@
+{
+ "City Walls & Gates": [
+  "#9a96a8",
+  "Old stone and iron"
+ ],
+ "Streets & Squares": [
+  "#c8a870",
+  "The bustle of Midgaard"
+ ],
+ "River & Wharves": [
+  "#4a90b8",
+  "Water under the bridges"
+ ],
+ "Cathedral of Midgaard": [
+  "#d8d0e8",
+  "Bells and coloured glass"
+ ],
+ "School of Magic": [
+  "#8a70c8",
+  "Old stairs and chalk dust"
+ ],
+ "Shops & Trades": [
+  "#d89040",
+  "Forge, counter and sawdust"
+ ],
+ "Inns & Taverns": [
+  "#b0503a",
+  "Smoke and candlelight"
+ ],
+ "Guard & Civic": [
+  "#b8b0a0",
+  "Law, ledgers and mail"
+ ],
+ "Stables": [
+  "#a87840",
+  "Hay and saddle leather"
+ ],
+ "City Park": [
+  "#5aa848",
+  "Gravel paths and birdsong"
+ ],
+ "Colosseum": [
+  "#d0b888",
+  "Gravel and arches"
+ ],
+ "The Rainbow": [
+  "#f070c0",
+  "Above the world"
+ ],
+ "Secret Rooms": [
+  "#806850",
+  "Out of sight"
+ ],
+ "Beyond: Mage Guild": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Midgaard Walls": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Midgaard Houses": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Midgaard Sewers": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Asgaard": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: The King's Castle": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Paladin Guild": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Cleric Guild": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Tor's Bay": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Cypress Forest": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Fighter Guild": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: The Moor": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: The Arena": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Etznab": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: The Ratlands": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: Sorcerer's Guild": [
+  "#7a7a8a",
+  "Past the city limits"
+ ],
+ "Beyond: The Academy": [
+  "#7a7a8a",
+  "Past the city limits"
+ ]
+}
