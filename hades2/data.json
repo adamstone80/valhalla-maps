@@ -1,0 +1,615 @@
+{
+ "title": "Hades II: Molting Cave and Tar Pits",
+ "date": "30 December 2026",
+ "rooms": {
+  "hell2_exit@hades2": {
+   "title": "The Drain",
+   "desc": "You've done it now; I hope you wrote out your will. The tar in this room is quickly spinning towards a large hole in the middle of the floor. You better hold your breath; this doesn't look like it is going to be fun!!!",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "tar_2@hades2"
+   },
+   "pos": [
+    7,
+    0,
+    0
+   ],
+   "region": "II: Dwellings and Oddities"
+  },
+  "hell2_tel@hades2": {
+   "title": "The Lemonade Stop",
+   "desc": "After a long day in hell all adventurers should come and have a tall mug of lemonade. So as a cruel joke the gods placed this fountain here for you to have a good drink before returning to hell. Cool air drifts down from small holes in the ceiling, helping your armor and body return to a more solid and comfortable form. There is a door to the east, with a sign over it, and a hole in the top of the cave back into that hot place.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "A lemonade fountain is softly trickling here."
+   ],
+   "ex": {
+    "e": "spark_room@hades2",
+    "u": "molt_12@hades2"
+   },
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "region": "II: Dwellings and Oddities"
+  },
+  "minotaur_h1@hades2": {
+   "title": "Minotaur Dwelling",
+   "desc": "This cave looks to be one of the more stable rooms you have come across. You see sleeping areas for several beasts of some kind. Bits of bones and hair line the cave and the smell is not very good in here. I am sure the Minotaurs do not want you invading their space. There is an exit to the south that heads back into the less inviting caves.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "tar_16@hades2"
+   },
+   "pos": [
+    8,
+    1,
+    0
+   ],
+   "region": "II: Dwellings and Oddities"
+  },
+  "minotaur_h2@hades2": {
+   "title": "Minotaur Dwelling",
+   "desc": "This cave looks to be one of the more stable rooms you have come across. You see sleeping areas for several beasts of some kind. Bits of bones and hair line the cave and the smell is not very good in here. I am sure the Minotaurs do not want you invading their space. There is an exit to the north that heads back into the less inviting caves.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "tar_4@hades2"
+   },
+   "pos": [
+    9,
+    -2,
+    0
+   ],
+   "region": "II: Dwellings and Oddities"
+  },
+  "molt_10@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There are exits to the south and the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "molt_6@hades2",
+    "w": "molt_9@hades2"
+   },
+   "pos": [
+    3,
+    2,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_11@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is a small opening to the east and to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "molt_12@hades2",
+    "s": "molt_7@hades2"
+   },
+   "pos": [
+    -1,
+    0,
+    2
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_12@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. There is a cool breeze coming from a hole in the ground and there are openings in the west and north walls.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "hell2_tel@hades2",
+    "w": "molt_11@hades2",
+    "n": "molt_16@hades2"
+   },
+   "pos": [
+    0,
+    0,
+    2
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_13@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is a small opening to the east and to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A half lava half beast is pulsing here!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "molt_14@hades2",
+    "s": "molt_9@hades2"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_14@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is only one exit to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "molt_13@hades2"
+   },
+   "pos": [
+    3,
+    3,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_16@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is only one exit to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "molt_12@hades2"
+   },
+   "pos": [
+    0,
+    1,
+    2
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_1@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is a small opening to the north that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "molt_5@hades2"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_2@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is a small opening that looks something like an exit to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "molt_3@hades2"
+   },
+   "pos": [
+    17,
+    0,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_3@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is a small opening to the west that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "molt_2@hades2"
+   },
+   "pos": [
+    18,
+    0,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_4@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is a small opening to the north that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "molt_8@hades2"
+   },
+   "pos": [
+    21,
+    0,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_5@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There are exits to both the south and the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "molt_1@hades2",
+    "n": "molt_9@hades2"
+   },
+   "pos": [
+    2,
+    1,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_6@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is only one exit to the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "molt_10@hades2"
+   },
+   "pos": [
+    3,
+    1,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_7@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is only one exit to the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "molt_11@hades2"
+   },
+   "pos": [
+    -1,
+    -1,
+    2
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_8@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There is something that looks like an exit to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "molt_4@hades2"
+   },
+   "pos": [
+    21,
+    1,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_9@hades2": {
+   "title": "The Molting Cave",
+   "desc": "The heat in this room is almost unbearable. The walls glow red and move hypnotically. The floor is bubbling and does not look safe to walk on, yet it holds your weight just fine. You might want to keep moving; this place doesn't look too stable. There are exits to the north, south, and the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A half lava half beast is pulsing here!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "molt_10@hades2",
+    "s": "molt_5@hades2",
+    "n": "molt_13@hades2"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "II: Molting Cave"
+  },
+  "molt_entrance@hades2": {
+   "title": "The Molting Cave",
+   "desc": "You slowly climb to your feet after the fall and regain your sense of direction. You scan the cave like room and feel an unbearable heat begin to overcome you. You see an old skeleton slumped over a large dagger. On a rock in front of the skeleton is a large stone that has some writing scratched on it you might want to read before doing anything else. In the west corner of the cave there is a large glowing door with a sign on it. There is a hole in the ground that might be safe enough to go down through.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A pile of bones that resemble a skeleton is slumped here.",
+    "[x14] Erinyes the Collector of Souls is here.",
+    "[x5] The Giant Lemure sits here on his mat."
+   ],
+   "items": [],
+   "ex": {
+    "w": "spark_room@hades2",
+    "d": "molt_1@hades2"
+   },
+   "pos": [
+    2,
+    0,
+    1
+   ],
+   "region": "II: Molting Cave"
+  },
+  "spark_room@hades2": {
+   "title": "Mystic Room",
+   "desc": "As you enter this room your body is totally frozen and you feel a strong wave of magic surge through your body. As you stare in wonder at the blank white room, large blue sparks begin exploding around you until they fill the room entirely. You begin feeling the sparks shoot through your soul and wonder if you should have gone through that door.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    1,
+    0,
+    1
+   ],
+   "region": "II: Dwellings and Oddities"
+  },
+  "tar_10@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There are small openings to the north and east that look something like exits.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A nasty sticky Tar Beast is oozing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "tar_11@hades2",
+    "n": "tar_14@hades2"
+   },
+   "pos": [
+    13,
+    -1,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_11@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is a small opening to the west that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tar_10@hades2"
+   },
+   "pos": [
+    14,
+    -1,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_13@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is an opening that looks something like an exit to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tar_14@hades2"
+   },
+   "pos": [
+    12,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_14@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There are openings that look like exits to the south, west, and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tar_15@hades2",
+    "s": "tar_10@hades2",
+    "w": "tar_13@hades2"
+   },
+   "pos": [
+    13,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_15@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is a small opening to the west that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tar_14@hades2"
+   },
+   "pos": [
+    14,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_16@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There are small openings to both the west and the north that look something like exits.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "hell2_exit@hades2",
+    "n": "minotaur_h1@hades2"
+   },
+   "pos": [
+    8,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_1@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is an opening that looks something like an exit to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A Minotaur is scavenging here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "tar_2@hades2"
+   },
+   "pos": [
+    6,
+    -1,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_2@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There are openings that look like exits to the north, west, and east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A nasty sticky Tar Beast is oozing here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "tar_3@hades2",
+    "w": "tar_1@hades2",
+    "n": "tar_6@hades2"
+   },
+   "pos": [
+    7,
+    -1,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_3@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There are small openings to the west and east that look something like exits.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tar_4@hades2",
+    "w": "tar_2@hades2"
+   },
+   "pos": [
+    8,
+    -1,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_4@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There are exits to the south and to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "minotaur_h2@hades2",
+    "w": "tar_3@hades2"
+   },
+   "pos": [
+    9,
+    -1,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_5@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There are small openings to the north and south that look something like exits.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "tar_1@hades2",
+    "n": "tar_9@hades2"
+   },
+   "pos": [
+    5,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_6@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is a small opening to the south that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "tar_2@hades2"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_7@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is a small opening to the east that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "tar_8@hades2"
+   },
+   "pos": [
+    24,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_8@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is a small opening to the west that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "tar_7@hades2"
+   },
+   "pos": [
+    25,
+    0,
+    0
+   ],
+   "region": "II: Tar Pits"
+  },
+  "tar_9@hades2": {
+   "title": "Tar Pits",
+   "desc": "It is very dark in this room. You can see slow moving blobs of nasty tar. The floor is sticky and not very stable, so as hard as it is to move you might want to be doing just that. There is a small opening to the south that looks something like an exit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "tar_5@hades2"
+   },
+   "pos": [
+    6,
+    1,
+    0
+   ],
+   "region": "II: Tar Pits"
+  }
+ }
+}

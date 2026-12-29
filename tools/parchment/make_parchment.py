@@ -7,7 +7,8 @@
 Writes <zone>/parchment/{index.html, <zone>-parchment.jpg, <zone>-parchment-rooms.csv} and
 <out>/<zone>-web-client.zip (<zone>.jpg 1100 px wide, <zone>.csv room,x,y, README.txt); <out> defaults to ../package.
 Optional <zone>/parchment.json: {"name", "seed", "cell", "labels": {room: [text, dx, dy, anchor]},
-"houses": [room], "water": [room], "roads": [room prefix], "omit": [room]}.
+"houses": [room], "water": [room], "roads": [room prefix], "omit": [room],
+"terrain": "rock" (crags instead of trees), "levels": [name above, name below]}.
 Rooms in a region named "Secret..." are left off the chart and the CSV.
 Needs Pillow, Playwright, and `npm i @fontsource/im-fell-english @fontsource/im-fell-english-sc @fontsource/caveat`.
 """
@@ -214,6 +215,10 @@ def draw(zone, D, cfg, out_jpg):
         if near < 52 or near > cell * 1.25 or any(segd(x, y_, *s) < 36 for s in segs) or any(math.hypot(x - u, y_ - v) < 34 for u, v in placed):
             continue
         placed.append((x, y_))
+        if cfg.get('terrain') == 'rock':
+            if random.random() < .5:
+                mountain(x, y_, random.uniform(10, 17))
+            continue
         if random.random() < .82:
             tree(x, y_, random.uniform(13, 19), 'oak' if random.random() < .35 else 'pine')
         else:
@@ -256,7 +261,7 @@ def draw(zone, D, cfg, out_jpg):
         label(x + dx, y_ + dy, words, anchor=anchor)
     for py, word, n, _ in panels:
         path(wob((300, py), (W - 300, py), 3, 40), INK, 3)
-        label(W / 2, py + 75, f'{word} ground' + (f' ({abs(n)})' if abs(n) > 1 else ''), 56, 'FellSC')
+        label(W / 2, py + 75, cfg.get('levels', ['Above ground', 'Below ground'])[word == 'Below'] + (f' ({abs(n)})' if abs(n) > 1 else ''), 56, 'FellSC')
 
     cx = W - 520
     poly([(cx - 330, 105), (cx + 330, 95), (cx + 345, 265), (cx - 340, 275)], '#e6d0a0', INK, 4)

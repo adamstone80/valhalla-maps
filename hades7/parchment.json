@@ -1,0 +1,29 @@
+{
+ "name": "Hades VII: Torment of the Worldly",
+ "seed": 37,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "center_room": [
+   "Centre",
+   0,
+   56,
+   "middle"
+  ],
+  "light_room": [
+   "Junction",
+   0,
+   56,
+   "middle"
+  ],
+  "kings_room": [
+   "King Epicures",
+   0,
+   56,
+   "middle"
+  ]
+ }
+}

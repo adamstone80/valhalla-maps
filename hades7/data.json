@@ -1,0 +1,746 @@
+{
+ "title": "Hades VII: Torment of the Worldly",
+ "date": "30 December 2026",
+ "rooms": {
+  "ath_first@hades7": {
+   "title": "Torment of the Infidel: Approaching the Divine City",
+   "desc": "Your breath catches in your throat as you catch a glimpse of Heaven in the distance. The leap of your heart in your breast assures you that it is no illusion, and you feel the urge to run for its divine gates even though you know it is impossible. It is in this area that those souls who were unsure about the existence of deities must ever suffer in the knowledge that they are indeed real. The sighs of regret and self-loathing nearly move you to tears, and you vow to be a bit more pious yourself when you return to the world above. You hear a noise behind you, and turn around to see that a landslide has blocked your way south. You must keep going northward.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The condemned man mourns his godless existence.",
+    "An angel stands here looking balefully at the infidels. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "n": "ath_second@hades7"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Infidel"
+  },
+  "ath_fourth@hades7": {
+   "title": "Torment of the Infidel: Beyond the Divine City",
+   "desc": "The Divine City appears to be behind you, but you can still see much of the glory it offers to the righteous and faithful. The souls here are those who had realized that divine forces govern the existence of all things, but would not commit to the True deities that controlled those forces. Now they are doomed to ever look at the home of those deities and know that they are not welcome there. They sigh and shed a few tears, but they do not seem to be in as much grief as some of the others you have seen. Paths lead back south, and north to what looks like a crossroads.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The condemned woman sighs for her lack of faith.",
+    "An angel stands here looking balefully at the infidels. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "ath_third@hades7",
+    "n": "cross_room@hades7"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "VII: Torment of the Infidel"
+  },
+  "ath_second@hades7": {
+   "title": "Torment of the Infidel: Nearing the Divine City",
+   "desc": "You seem to be much closer to Heaven, and can actually see some of the delights it has to offer the virtuous believers. Instead of comforting you, though, seeing it only breaks your heart all the more as you realize there is still no way to get there from where you stand. The souls here seem to be mostly pagans, who led virtuous lives by the standards of their cultures, but followed false deities and denied the Truth. Their weeping is truly heartrending, and you wonder briefly if their punishment is truly fair, then decide that the wills of the Deities are not to be argued with. Paths lead back south, and even further north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A demon walks around observing the torment of the banished souls. (hidden)",
+    "The condemned woman sighs for her lack of faith."
+   ],
+   "items": [],
+   "ex": {
+    "s": "ath_first@hades7",
+    "n": "ath_third@hades7"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "VII: Torment of the Infidel"
+  },
+  "ath_third@hades7": {
+   "title": "Torment of the Infidel: Beneath the Divine City",
+   "desc": "You truly believe you might go mad as you enter this room. The glorious City seems to be within arm's reach in this room, but something inside tells you it is still unreachable, which frustrates you without end. The true atheists are punished here; those who most loudly refuted the possibility of deities are damned to ever look upon the Heaven that could have been theirs. They howl and wail in eternal sorrow and regret for their faithlessness, but cannot take their eyes off of the beauty of the Divine City any more than you can. Paths lead both north and south from here, but you don't know if you can bear to wrench yourself away from this glory.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The condemned man mourns his godless existence."
+   ],
+   "items": [],
+   "ex": {
+    "s": "ath_second@hades7",
+    "n": "ath_fourth@hades7"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "VII: Torment of the Infidel"
+  },
+  "avar_first@hades7": {
+   "title": "Torment of the Avaricious: The Cloud of Insects",
+   "desc": "The air is swarming heavily with mosquitoes and gnats, thicker than you've ever seen before in your whole life. You find yourself frequently needing to brush off your arms and face, and you can't wait to see how many times your ankles get bitten. The souls punished here are those who cared only for their gold and treasures in life. They sit here squirming, with their hands firmly tied behind their backs, and you wince as you imagine what they must suffer until the end of time. You wince again as you hear the unpleasantly familiar sound of the ground crumbling and collapsing, and you know your way east is blocked. You must force your way past all these bugs and keep going.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The chained man twitches in obvious torture.",
+    "A giant mosquito buzzes about your head."
+   ],
+   "items": [],
+   "ex": {
+    "w": "avar_second@hades7"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Avaricious"
+  },
+  "avar_fourth@hades7": {
+   "title": "Torment of the Avaricious: Among the Insects",
+   "desc": "The gnats and mosquitoes are still amazingly dense here, but it's not nearly as bad as it could be. Also, you notice that the souls here are not chained down or tied up in any way. They are perfectly free to reach and scratch - wait. No, they're not. They have no fingers, toes, or teeth. These are the souls that only gave to help others when they were very old, so they would be remembered at their deaths as great philanthropists. Such pretensions of charity led them to this most fitting punishment; they can try and rub their itches away with their hands or feet, but their attempts will never be enough. You can head into a denser cloud of insects to the east, or navigate a rope bridge to the west, to what looks like a barren area.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The chained woman writhes to try and scratch herself.",
+    "A giant mosquito buzzes about your head."
+   ],
+   "items": [],
+   "ex": {
+    "e": "avar_third@hades7",
+    "w": "between_room@hades7"
+   },
+   "pos": [
+    -5,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Avaricious"
+  },
+  "avar_second@hades7": {
+   "title": "Torment of the Avaricious: The Swarm of Insects",
+   "desc": "The insects are very dense in this room, to the point where they begin to obscure your vision, and their incessant buzzing becomes a torment in itself. Augh! If you'd known you were going to be coming this way, you would have kidnapped a spider or two from Arachnos to take along! The souls here were extreme misers in life, unable to see beyond their counting-books to the joys they could bring to both themselves and others with the wealth they had. Now they are unable to see beyond the stone floor to which they are chained facedown. You find yourself needing to scratch, and you wonder if the itch is from an insect biting you, or a vicarious suffering of these souls' fate. You can retreat east or keep going west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A demon walks around observing the torment of the banished souls. (hidden)",
+    "The chained woman writhes to try and scratch herself."
+   ],
+   "items": [],
+   "ex": {
+    "e": "avar_first@hades7",
+    "w": "avar_third@hades7"
+   },
+   "pos": [
+    -3,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Avaricious"
+  },
+  "avar_third@hades7": {
+   "title": "Torment of the Avaricious: Surrounded by Insects",
+   "desc": "There are so many insects in this room that you don't see any souls in this room at all! That is, not until you bump into something and hear a cry. You squint to see through all the bugs, and notice that the ceiling is low enough to reach up and almost touch. The souls here have their feet chained spread-eagle to the floor, and their wrists shackled to the ceiling, so they get bitten in almost every conceivable place on a body. These are the ones who had the wealth to help many others in need, but coldly refused to give aid of any sort. Now they are damned to eternally feel what it is to need relief. You can head further west, or back east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A swirling storm cloud is here.",
+    "The chained man twitches in obvious torture."
+   ],
+   "items": [],
+   "ex": {
+    "e": "avar_second@hades7",
+    "w": "avar_fourth@hades7"
+   },
+   "pos": [
+    -4,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Avaricious"
+  },
+  "between_room@hades7": {
+   "title": "Torment of the Worldly: Between Torments",
+   "desc": "This place is relatively quiet. You hear the moans and wails of condemned souls, but their cries seem remote and unreal. Huge cliffs rise to the north and south of you, as stark and bleak as the fate of those who must spend eternity here. You can go across a rope bridge to the east, or pass through an archway to the west, but you really think you'd just like to stay here a few minutes and recover from all you've seen so far.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "avar_fourth@hades7",
+    "w": "glut_first@hades7"
+   },
+   "pos": [
+    -6,
+    0,
+    0
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "cave_room@hades7": {
+   "title": "Torment of the Worldly: The Dark Cave",
+   "desc": "Your light can't make out very much in this cave. It doesn't look like there's anything hiding in the shadows, but you are exceedingly nervous anyway. You probably should sit down and rest here, but you don't like the thought of staying here long. You can go west to a room filled with mirrors, or over a rickety wooden bridge to the south.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "pride_first@hades7",
+    "w": "van_fourth@hades7"
+   },
+   "pos": [
+    6,
+    6,
+    0
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "center_room@hades7": {
+   "title": "The Center of the Seventh Plane",
+   "desc": "You have heard tales of this plane of Hades, place of punishment for all those whose love of the material exceeded their love of the spiritual. A chill flutters up your spine as you hear the wail of a soul in torment, echoed by another, and yet another. The cries seem less filled with agony than with sorrow, which chills you even more. You murmur a brief prayer to your Deity to spare you from this fate. Paths lead in all directions, and it is not too late to return up. The smell of smoke drifts up from a covered pit in the floor, and a message written in blood is scrawled in the dust at your feet.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "lust_first@hades7",
+    "e": "van_first@hades7",
+    "d": "light_room@hades7",
+    "w": "avar_first@hades7",
+    "n": "ath_first@hades7"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "cross_room@hades7": {
+   "title": "Torment of the Worldly: The Crossroads",
+   "desc": "The ground rumbles behind you as you step into this small area of Hades, and you almost don't need to turn around to know there is a huge, yawning chasm behind you. This room is nothing very special, although compared to the sights you just left, this cavern seems extremely barren and frightening. There is no returning to the south from whence you came, but you may risk traveling to the west. There is also a very steep path leading downward, but looking down there reveals little because of the palpably thick darkness.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "avar_first@hades7",
+    "d": "path_room@hades7"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "empty_room@hades7": {
+   "title": "Torment of the Worldly: The Empty Room",
+   "desc": "This part of the plane is completely empty, and the howls and wails of pain seem very far away in here. Its smooth stone walls almost form a perfect cube, suggesting that this room was created manually. It is almost as if this room was designed for adventurers to sit and rest in. You don't trust it, but it does look like you could stop and catch your breath for a minute or two without worrying. The crawlway you squeezed your way through to get here looks quite narrow from this side, but you can either head into a light fog to the west, or grab a rope and swing over a large pit to the east.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "van_first@hades7",
+    "w": "cross_room@hades7"
+   },
+   "pos": [
+    1,
+    -5,
+    0
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "fork_room@hades7": {
+   "title": "Torment of the Worldly: A Fork in the Path",
+   "desc": "To the north, another of the ominous archways looms into view, while to the south a plain-looking path winds between two cliffs. There are a few big rocks up near the tops of the cliffs, but they look like they'd stay put if you headed that way. At this peaceful junction you are strongly tempted to take a break and rest your weary body. It doesn't look like any tortured wraiths are going to sneak up on you here. The smell of a gluttonous feast wafts from the east.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "glut_fourth@hades7",
+    "s": "lust_first@hades7",
+    "n": "cross_room@hades7"
+   },
+   "pos": [
+    -10,
+    0,
+    0
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "glut_first@hades7": {
+   "title": "Torment of the Glutton: The Foot of the Table",
+   "desc": "A huge banquet is laid out before your eyes! The large oak table is loaded with all sorts of mouthwatering delicacies. You hungrily reach for a nearby sweetroll, but your hand passes right through it. Your tummy rumbles regretfully at the realization that it's not solid. All the souls here have to suffer for their vice of gluttony, but apparently there are two different forms of punishment: either they are doomed to starve for eternity, or to forever have food constantly shoved down their throats. You are debating which is worse when suddenly a loud rumble sounds over your head, and an immense iron door slams down inside the archway to the east! You sigh, and are not completely surprised to find that you can't budge it. You just have to go west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A demon walks around observing the torment of the banished souls. (hidden)",
+    "A corpulent soul cries a muffled protest as more food is shoveled down",
+    "its throat.",
+    "An imp cackles gleefully as it shovels more food into the mouths of the",
+    "corpulent souls. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "w": "glut_second@hades7"
+   },
+   "pos": [
+    -6,
+    -1,
+    0
+   ],
+   "region": "VII: Torment of the Glutton"
+  },
+  "glut_fourth@hades7": {
+   "title": "Torment of the Glutton: The Head of the Table",
+   "desc": "You are standing at the head of an unbelievably huge oak table, loaded down with the biggest selection of food and drink that you have ever seen! A bottle of every conceivable type of wine, mead, beer or ale is set here at this end, and the imps have a field day with it. Some grab bottles to guzzle themselves, others pour it over their heads, and some use it to nearly drown the souls here that are condemned to constantly eat for eternity. As you watch this spectacle, you hear a moan of hunger nearby, and remember that some of the souls here would kill or die for a drop of liquid in their throats. You can go east and look at more of the table, or go through another archway to the west, similar to the one you came in.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gaunt soul moans a plea for the tiniest amount of food or drink.",
+    "An imp cackles gleefully as it shovels more food into the mouths of the",
+    "corpulent souls. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "glut_third@hades7",
+    "w": "fork_room@hades7"
+   },
+   "pos": [
+    -9,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Glutton"
+  },
+  "glut_second@hades7": {
+   "title": "Torment of the Glutton: The Middle of the Table",
+   "desc": "Delicious food stretches in both directions on this table, and you find your stomach rumbling appreciatively. Again, you see the souls suffering one of two forms of punishment. Some extremely thin souls have their hands chained behind them, and imps prick them with flaming weapons to keep them away from the food despite their pitiable cries of hunger. Other souls are amazingly fat, and are groaning in protest and probably stomachache as the imps literally shove more food down their gullets. You find you can go east back to the foot of the table, or west toward the head of it.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gaunt soul moans a plea for the tiniest amount of food or drink."
+   ],
+   "items": [],
+   "ex": {
+    "e": "glut_first@hades7",
+    "w": "glut_third@hades7"
+   },
+   "pos": [
+    -7,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Glutton"
+  },
+  "glut_third@hades7": {
+   "title": "Torment of the Glutton: Approaching the Head of the Table",
+   "desc": "You still can't get over the feast spread out before you! This must be something akin to what the souls in Heaven sit down to every evening, except the souls in Heaven can control if and how much they eat. Here, half of the souls are eternally kept away from the tantalizing food, and the other half seemingly have to consume the entire contents of the table. Again, you wish that flesh-clad souls were able to partake of this grand banquet - umm, then again, maybe not. You just saw one of the imps here defecate in the food. Ugh. You can go west to the very head of the table, or east to the middle of it.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A demon walks around observing the torment of the banished souls. (hidden)",
+    "A corpulent soul cries a muffled protest as more food is shoveled down",
+    "its throat."
+   ],
+   "items": [],
+   "ex": {
+    "e": "glut_second@hades7",
+    "w": "glut_fourth@hades7"
+   },
+   "pos": [
+    -8,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Glutton"
+  },
+  "kings_room@hades7": {
+   "title": "Reward of the Soul-Sellers: The Chamber of King Epicures",
+   "desc": "Your eyes slam shut at the sudden light in this room. While the souls in the rooms leading here had to suffer in darkness, King Epicures's chamber is well-lit by a torch in each corner. The room is lined with plush red carpet, and richly decorated with solid gold artifacts of priceless value, but all of them are too large and heavy to carry with you. Apparently the Dark One saw fit to so reward the man who led millions to believe that worldly goods were all that mattered, and turned them away from the spiritual rewards of the Deities. Your eyes are especially drawn to the narrow mosaic on the wall behind the King's throne. You can still escape to the south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "King Epicures rules over the worldly souls from his opulent chambers. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_fifth@hades7"
+   },
+   "pos": [
+    0,
+    6,
+    -2
+   ],
+   "region": "VII: Soul-Sellers"
+  },
+  "light_room@hades7": {
+   "title": "The Junction of the Planes",
+   "desc": "You no longer see any ground under your feet, but you also do not feel yourself falling. All around you is a green luminescence that doesn't seem to come from any source. You see something that looks like a window below you, and you think it may be a portal to a different place. The way behind you has vanished, but you're not sure if you regret leaving.",
+   "flags": "no-summon sacred no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "center_room2@hades8"
+   },
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "lust_first@hades7": {
+   "title": "Torment of the Lustful: The Huge Cavern",
+   "desc": "This place is huge. Your footsteps echo amazingly loudly in this immense cavern. You look around you and notice many souls chained to the smooth stone walls. They are all naked, and separated by gender: men on one wall, women on the opposite wall. Their chains have a surprising amount of slack in them, and the way they strain to grab any nearby member of the opposite gender makes you guess that these souls were tremendously promiscuous in their lifetimes. You hear a chilling cackle to the north, and a low rumble as a boulder rolls down from a cliff in that direction and comes to rest right in the middle of the pathway back. You sigh. There is no choice for you now, save to go south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "lust_second@hades7"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "VII: Torment of the Lustful"
+  },
+  "lust_fourth@hades7": {
+   "title": "Torment of the Lustful: The Narrow Passage",
+   "desc": "You can almost spread out your arms and touch the opposite walls of this passage. It seems like just a long bubble in solid stone, but it has perfect acoustics, and your footsteps echo as if it were a much larger room. You begin to feel claustrophobic. Only two souls are chained here, but you recognize them from a modern legend. Their names escape you, but you remember that the woman was the High Priestess of some deity, and her vows of chastity were successfully breached by the man chained across from her. They are much closer to each other than the other souls you've seen were, and you can tell by their faces that it is deeply anguishing to both of them. You can head back north to a small room with more chained souls in it, or squeeze your way south to a completely empty room.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A demon walks around observing the torment of the banished souls. (hidden)",
+    "The naked woman strains to reach her beloved.",
+    "The naked man tries to reach and touch his lover."
+   ],
+   "items": [],
+   "ex": {
+    "s": "empty_room@hades7",
+    "n": "lust_third@hades7"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "VII: Torment of the Lustful"
+  },
+  "lust_second@hades7": {
+   "title": "Torment of the Lustful: The Large Room",
+   "desc": "This place is about as big as a ballroom in the castle of any respectable kingdom. As before, you see souls chained naked on opposite walls from each other. These souls appear to be a bit finicky in whom they are reaching for. It turns out that these are the souls who engaged in adulterous activity with each other, but had plans to marry later. The chains that bind these souls have only a little bit of slack in them, and the manacles cut painfully into their wrists if they dare to reach too far. They constantly cry out their declarations of love for the one chained directly opposite them, and it begins to grate on your nerves. You can escape the noise to either the north or south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A demon walks around observing the torment of the banished souls. (hidden)",
+    "The naked man tries to reach and touch his lover.",
+    "The naked woman strains to reach her beloved."
+   ],
+   "items": [],
+   "ex": {
+    "s": "lust_third@hades7",
+    "n": "lust_first@hades7"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "VII: Torment of the Lustful"
+  },
+  "lust_third@hades7": {
+   "title": "Torment of the Lustful: The Small Chamber",
+   "desc": "This room is only about the size of a castle servant's bedroom. Accordingly, the chains that hold these souls to the wall are not very slack at all. This is the punishment of the souls who betrayed the vows of marriage and were intimate with others. They spent much time illicitly embracing, and now they are all damned to never embrace each other again. Their cries are filled with both passionate love and raw animal lust, and you shiver slightly. You can head north to a larger room, or further south to what appears to be a narrow crawlway.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The naked woman strains to reach her beloved.",
+    "The naked man tries to reach and touch his lover."
+   ],
+   "items": [],
+   "ex": {
+    "s": "lust_fourth@hades7",
+    "n": "lust_second@hades7"
+   },
+   "pos": [
+    0,
+    -3,
+    0
+   ],
+   "region": "VII: Torment of the Lustful"
+  },
+  "pact_fifth@hades7": {
+   "title": "Torment of the Soul-Sellers: Antechamber to King Epicures",
+   "desc": "Even though you've never been able to accurately gauge the size of these rooms because of the black obsidian walls, something tells you this room is a bit bigger than the others. It is also totally barren, save for a single framed portrait on the wall. But apparently that single thing is something of pain and loathing to the female lich who guards the King's Chambers, because she looks obviously pained every time her gaze chances to fall on it, and heaves a heartbreaking sigh. A pair of huge double doors loom ominously before you, but the way the lich raises her mallet to strike as she sees you enter makes you look over your shoulder to check that the door south is still open....",
+   "flags": "",
+   "mobs": [
+    "Shyneia stands here, guarding the doors to the King's chambers. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_fourth@hades7",
+    "n": "kings_room@hades7"
+   },
+   "pos": [
+    0,
+    5,
+    -2
+   ],
+   "region": "VII: Soul-Sellers"
+  },
+  "pact_first@hades7": {
+   "title": "Torment of the Soul-Sellers: The Antechamber",
+   "desc": "Your feeble light can barely reach to the door not twenty feet ahead of you. You shudder as you notice the Serpent carved on the door, and remember many of the old ghost stories you heard as a child about the people who would make pacts with the Dark One, selling their souls to him in return for riches or glory, except the Dark One would always get the better of them......He would give them what they desired, but not in the way they had expected, and they would still be forced to carry out his evil commands for all eternity. Suddenly you stop believing they were just stories....Again, the trail you descended on is too steep to travel back up. You have no choice but to pass through this door.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A chimaera guards the possessions of the Dark One. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "n": "pact_second@hades7"
+   },
+   "pos": [
+    0,
+    1,
+    -2
+   ],
+   "region": "VII: Soul-Sellers"
+  },
+  "pact_fourth@hades7": {
+   "title": "Torment of the Soul-Sellers: Liandro's Lair",
+   "desc": "Like the other chambers before this, it is carved of the cold obsidian that seems to swallow your light. Surprisingly, you see little here that you would imagine belonged to Liandro: strewn on the floor are various children's toys, and a lady's fan and gloves are set on the table. These items were most definitely put here to remind Liandro of the reason why he dared to sell his soul to the Dark One. But right now you are more concerned with getting through that door in front of you. You hope you would not need to retreat to the south....",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Liandro howls at your intrusion and lunges to destroy you."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_third@hades7",
+    "n": "pact_fifth@hades7"
+   },
+   "pos": [
+    0,
+    4,
+    -2
+   ],
+   "region": "VII: Soul-Sellers"
+  },
+  "pact_second@hades7": {
+   "title": "Torment of the Soul-Sellers: Caliander's Chamber",
+   "desc": "This is Caliander's chamber, carved out of black obsidian. You're not sure how big it is, because the walls only reflect back your light in small points. You find yourself needing to take deep breaths and hum to keep from completely panicking. The furniture here marks it as sort of a dressing-room: A wooden vanity with a mirror sits in the corner, and a few trinkets are scattered on it. A chair is here too, facing away from the vanity. Perhaps Caliander is tired of looking at herself? The door behind you is still usable, and there is another door to the north, leading further on.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Caliander sits here, with her face in her hands."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_first@hades7",
+    "n": "pact_third@hades7"
+   },
+   "pos": [
+    0,
+    2,
+    -2
+   ],
+   "region": "VII: Soul-Sellers"
+  },
+  "pact_third@hades7": {
+   "title": "Torment of the Soul-Sellers: Xarius's Quarters",
+   "desc": "This room is carved of the same cold black obsidian that plays tricks with your light and makes the room look bigger than it really is. You realize from the objects in here that Xarius was a warrior proud and strong; pieces of armour of many different sizes and workmanships litter the floor, and the standards of many kings hang on the walls. You find yourself growing uneasy at the thought of tangling with the shade of a true warrior, but you have little other choice if you wish to pass through the door ahead of you. The door behind you is still there if you need to make a hasty retreat.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Xarius sees you enter and draws his sword defensively."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_second@hades7",
+    "n": "pact_fourth@hades7"
+   },
+   "pos": [
+    0,
+    3,
+    -2
+   ],
+   "region": "VII: Soul-Sellers"
+  },
+  "path_room@hades7": {
+   "title": "The Downward Spiral",
+   "desc": "You feel another chill tickle the back of your neck as you carefully pick your way down this very steep path. The wails and howls of the tormented are eerily absent here, and you do not even hear the gravel crunching under your feet. The silence presses in close, almost tangibly, as if to try and smother you and stop your very breathing, and the shadows threaten to extinguish your light with their sheer darkness. But the path that brought you this far is too steep to climb back up, and you must keep descending.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "pact_first@hades7"
+   },
+   "pos": [
+    0,
+    1,
+    -1
+   ],
+   "region": "VII: Paths of the Worldly"
+  },
+  "pride_first@hades7": {
+   "title": "Torment of the Proud: At the Near End of the Circle",
+   "desc": "You blink and falter as you look around. For a second, you thought you'd walked into a monastery! All the tormented souls here are clad in robes of some shiny material. However, they walk very slowly, and their breathing is labored, as if they were truly made of lead and just covered with silk. They file eternally in a circle that seems to extend forever to the south. You hear a blood-curdling scream from not far away, as if someone's back were breaking. The wooden bridge to the north lies in splinters, but you can keep going to the south from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A demon walks around observing the torment of the banished souls. (hidden)",
+    "The forsaken man breathes heavily from carrying his burden.",
+    "An imp guards the chained-down souls to make sure they get stepped on. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "pride_second@hades7"
+   },
+   "pos": [
+    6,
+    5,
+    0
+   ],
+   "region": "VII: Torment of the Proud"
+  },
+  "pride_fourth@hades7": {
+   "title": "Torment of the Proud: At the Far End of the Circle",
+   "desc": "You can't get over the fact that this place looks like a big monastery! All the tormented souls here are clad in robes of some shiny material. However, they walk very slowly, and their breathing is labored, as if they were truly made of lead and just covered with silk. They file eternally in a circle that seems to extend forever to the north. You hear a blood-curdling scream from not far away, as if someone's back were breaking. You can go north, further inside this large circle, or south to what appears to be an intersection.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The forsaken woman struggles with the load on her shoulders.",
+    "An imp guards the chained-down souls to make sure they get stepped on. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "cross_room@hades7",
+    "n": "pride_third@hades7"
+   },
+   "pos": [
+    6,
+    2,
+    0
+   ],
+   "region": "VII: Torment of the Proud"
+  },
+  "pride_second@hades7": {
+   "title": "Torment of the Proud: In the Middle of the Circle",
+   "desc": "This looks so much like a group of monks wandering around chanting the Vespers! All the tormented souls here are clad in robes of some shiny material. However, they walk very slowly, and their breathing is labored, as if they were truly made of lead and just covered with silk. They file eternally in a circle that seems to extend forever to the north and south, not daring to stop and rest. You hear a blood-curdling scream from not far away, as if someone's back were breaking. You turn to identify the source of the sound, and notice a soul chained down in the middle of the path, doomed to suffer eternally by being trod on by these heavily weighted souls. You can follow these souls to either the north or south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The forsaken woman struggles with the load on her shoulders."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pride_third@hades7",
+    "n": "pride_first@hades7"
+   },
+   "pos": [
+    6,
+    4,
+    0
+   ],
+   "region": "VII: Torment of the Proud"
+  },
+  "pride_third@hades7": {
+   "title": "Torment of the Proud: In the Center of the Circle",
+   "desc": "This area of Hades almost looks like a monastery! No doubt another one of the Dark One's mockeries of those who serve the True deities. All the tormented souls here are clad in robes of some shiny material. However, they walk very slowly, and their breathing is labored, as if they were truly made of lead and just covered with silk. They file eternally in a circle that seems to extend forever to the north and south, and are rudely stabbed by imps if they dare to rest. You hear a blood-curdling scream from not far away, as if someone's back were breaking. You look horrified as you notice a soul chained down in the middle of their path. Imps flank it on either side, making sure the souls do not show compassion for it and walk around. You can follow this circle to either the north or south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A demon walks around observing the torment of the banished souls. (hidden)",
+    "The forsaken man breathes heavily from carrying his burden."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pride_fourth@hades7",
+    "n": "pride_second@hades7"
+   },
+   "pos": [
+    6,
+    3,
+    0
+   ],
+   "region": "VII: Torment of the Proud"
+  },
+  "van_first@hades7": {
+   "title": "Torment of the Vain: The Chamber of Mirrors",
+   "desc": "The rope that you used to swing across the pit cuts on a sharp rock and rudely dumps you on your posterior in this room. Nursing your bruised....ego, you notice that the walls of this room have many mirrors hung on them. It almost looks like a portrait gallery, but with the reflections taking the place of painted pictures. The souls in here are ones who were quite good-looking in life and were not very humble about it. They're not particularly pleasant to look at now; all of them have disfigured and scarred faces, and many have only patches of hair left on their heads. They wince as they glimpse into the mirrors, and some of them shed a tear or two. There are pits to both the east and west, guarded by gremlins so the souls don't try and jump in. There are no ropes within reach to the west, but you can swing over the one to the east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The tormented man sighs for his deformity.",
+    "An imp pricks the souls to keep their eyes open. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "van_second@hades7"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Vain"
+  },
+  "van_fourth@hades7": {
+   "title": "Torment of the Vain: The Room of Mirrors",
+   "desc": "This room seems to have a single mirror running around its walls, but the floor and ceiling are plain stone. You notice the souls look a little different in here, and suddenly you realize why. The souls in here seem to have been merged with the souls of some rather hideous animals. One has the head of an iguana, another the arms of a lobster. Others have elements of snake, camel, tarantula and warthog. These souls are ones who knew the power of their beauty, and turned it to their financial or political advantage, often at the expense of others. They had the bodies of humans and the hearts of beasts, and now they are damned to ever see their souls for the twisted things they are. You can go west to an even more heavily mirrored room, or east to a dark stone cave.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The tormented woman weeps at her grotesqueness.",
+    "An imp pricks the souls to keep their eyes open. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "cave_room@hades7",
+    "w": "van_third@hades7"
+   },
+   "pos": [
+    5,
+    6,
+    0
+   ],
+   "region": "VII: Torment of the Vain"
+  },
+  "van_second@hades7": {
+   "title": "Torment of the Vain: The Hall of Mirrors",
+   "desc": "The walls of this room are lined with mirrors placed edge to edge. You smirk as you notice your reflection cut in half by two adjacent mirrors, and sway from left to right a little bit to play with the illusion. The souls in here must have had a really big ego problem because of their looks, because they're sure ugly now! Most of them are hunchbacked and wrinkled, and covered with warts. Nearly all of them have missing eyes or teeth. You shiver in disgust and begin scoping out your exits. The pit to the west is guarded by wolves, to keep the souls from jumping in, and there are ropes in reach for swinging across. You can also continue to the east.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A demon walks around observing the torment of the banished souls. (hidden)",
+    "The tormented woman weeps at her grotesqueness."
+   ],
+   "items": [],
+   "ex": {
+    "e": "van_third@hades7",
+    "w": "van_first@hades7"
+   },
+   "pos": [
+    3,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Vain"
+  },
+  "van_third@hades7": {
+   "title": "Torment of the Vain: Surrounded by Mirrors",
+   "desc": "This room looks like one immense, cubical mirror. Part of the mirror on the floor is cracked, and reflects your image back eightfold. You nearly retch as you behold the souls who must suffer in this room. Many of them are covered with oozing blisters, some have grossly deformed limbs, and others have greasy, stringy hair. But not one of them is missing an eye. Oh, no. They have to suffer through eternity looking at their grotesquely maimed selves with perfect vision, and ever regret their self-obsession. The path can take you either east or west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The tormented man sighs for his deformity."
+   ],
+   "items": [],
+   "ex": {
+    "e": "van_fourth@hades7",
+    "w": "van_second@hades7"
+   },
+   "pos": [
+    4,
+    0,
+    0
+   ],
+   "region": "VII: Torment of the Vain"
+  },
+  "center_room2@hades8": {
+   "title": "The Center of the Eighth Plane",
+   "desc": "You feel rather warm as you enter this room, and an acrid smell assails your nose. Although you do not see any nearby, you guess that it is the legendary fire and brimstone that is associated with Hades. You hear the shrieks of souls in extreme pain, and realize that this must be the plane of punishment for the souls who led lives of cruelty and wickedness. As before, paths lead in all four directions, but you are much more nervous about leaving this room than you were in the level above you. The grate above appears to have shut itself, but you could probably poke around in the pit in the center of the room if you really wanted to. A message is burned into the wall beside you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    0,
+    0,
+    -2
+   ],
+   "region": "Beyond: Hades VIII",
+   "sign": "Hades VIII"
+  }
+ }
+}

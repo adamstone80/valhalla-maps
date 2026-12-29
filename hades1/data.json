@@ -1,0 +1,518 @@
+{
+ "title": "Hades I: The First Plane",
+ "date": "30 December 2026",
+ "rooms": {
+  "ent_hell@hades1": {
+   "title": "The Entrance to the First Plane",
+   "desc": "After regaining your sense of direction, you realize your curiosity may have cost you dearly this time. You stand looking out over the caverns and fissures making up the first plane of hell. Most of this land is bare but the heat is unbearable and occasionally small fires burst from the ground all about you. You hear a very steady stream of moans and shrieks from every direction. Directly in front of you a large gate of fire blocks you from proceeding any further.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "clan_guard@clan_aoh",
+    "u": "cave@volcano",
+    "n": "plane1_rm1@hades1"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "large_cavern@hades1": {
+   "title": "A Large Cavern",
+   "desc": "You exit the lit cavern into a somewhat dismal one. You notice the rock walls form a circular perimeter about the room and though you cannot tell for sure, it seems almost perfectly symmetric. Besides the normal rocks and dust scattered about the ground there is a large mat placed in the center. The low lighting makes it difficult to see clearly though.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "lit_cavern1@hades1"
+   },
+   "pos": [
+    2,
+    7,
+    0
+   ],
+   "region": "I: Bridge and Caverns"
+  },
+  "lit_cavern1@hades1": {
+   "title": "A Lit Cavern",
+   "desc": "Your nerves have a brief moment to rejoice after successfully traversing the shabby bridge. You now stand at the other end in a somewhat lighted cavern. The only source you can see are the many torches nailed into the cavern wall, and their fires look to be dimming with every passing breath.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "lit_cavern2@hades1",
+    "w": "lit_cavern3@hades1",
+    "s": "rope_bridge@hades1",
+    "n": "large_cavern@hades1"
+   },
+   "pos": [
+    2,
+    6,
+    0
+   ],
+   "region": "I: Bridge and Caverns"
+  },
+  "lit_cavern2@hades1": {
+   "title": "A Lit Cavern",
+   "desc": "You are in a similar cavern, in fact it would be hard to tell that you have left the previous room. As you explore your surroundings you notice these torches are getting quite dim, their light will not be noticeable very shortly.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Erinyes the Collector of Souls is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "lit_cavern4@hades1",
+    "w": "lit_cavern1@hades1"
+   },
+   "pos": [
+    3,
+    6,
+    0
+   ],
+   "region": "I: Bridge and Caverns"
+  },
+  "lit_cavern3@hades1": {
+   "title": "A Lit Cavern",
+   "desc": "You are in a similar cavern, in fact it would be hard to tell that you have left the previous room. As you explore your surroundings you notice these torches are getting quite dim, their light will not be noticeable very shortly.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Erinyes the Collector of Souls is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "lit_cavern1@hades1",
+    "w": "lit_cavern5@hades1"
+   },
+   "pos": [
+    1,
+    6,
+    0
+   ],
+   "region": "I: Bridge and Caverns"
+  },
+  "lit_cavern4@hades1": {
+   "title": "A Lit Cavern",
+   "desc": "The fires on the torches are just about out now, and your eyes must strain to make out the slightest detail. Your sense of sound does not fail you however and you can definitely hear a groaning noise, like the sounds of a floor giving way beneath your feet!",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "lit_cavern2@hades1"
+   },
+   "pos": [
+    4,
+    6,
+    0
+   ],
+   "region": "I: Bridge and Caverns"
+  },
+  "lit_cavern5@hades1": {
+   "title": "A Lit Cavern",
+   "desc": "The fires on the torches are just about out now, and your eyes must strain to make out the slightest detail. Your sense of sound does not fail you however and you can definitely hear a groaning noise, like the sounds of a floor giving way beneath your feet!",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "lit_cavern3@hades1"
+   },
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "region": "I: Bridge and Caverns"
+  },
+  "marble_court1@hades1": {
+   "title": "A Marble Court",
+   "desc": "This is a nice change from the monotony you have been traversing thus far in your journey. Your spirit picks up as you realize the end of the first plane is nearby. A steel railing runs the perimeter of the room, connecting to similar railings in adjacent rooms. You must be careful around them, a glance over their boundaries shows you what you would look like as a victim of fire abuse.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "marble_court2@hades1",
+    "w": "plane1_rm11@hades1",
+    "n": "marble_court3@hades1"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "I: Marble Courts"
+  },
+  "marble_court2@hades1": {
+   "title": "A Marble Court",
+   "desc": "This is a nice change from the monotony you have been traversing thus far in your journey. Your spirit picks up as you realize the end of the first plane is nearby. A steel railing runs the perimeter of the room, connecting to similar railings in adjacent rooms. You must be careful around them, a glance over their boundaries shows you what you would look like as a victim of fire abuse.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "marble_court1@hades1",
+    "n": "marble_court4@hades1"
+   },
+   "pos": [
+    3,
+    3,
+    0
+   ],
+   "region": "I: Marble Courts"
+  },
+  "marble_court3@hades1": {
+   "title": "A Marble Court",
+   "desc": "This is a nice change from the monotony you have been traversing thus far in your journey. Your spirit picks up as you realize the end of the first plane is nearby. A steel railing runs the perimeter of the room, connecting to similar railings in adjacent rooms. You must be careful around them, a glance over their boundaries shows you what you would look like as a victim of fire abuse. You notice a boulder in the wall which looks to be out of place, perhaps you can move it.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "marble_court4@hades1",
+    "s": "marble_court1@hades1"
+   },
+   "pos": [
+    2,
+    4,
+    0
+   ],
+   "region": "I: Marble Courts"
+  },
+  "marble_court4@hades1": {
+   "title": "A Marble Court",
+   "desc": "This is a nice change from the monotony you have been traversing thus far in your journey. Your spirit picks up as you realize the end of the first plane is nearby. A steel railing runs the perimeter of the room, connecting to similar railings in adjacent rooms. You must be careful around them, a glance over their boundaries shows you what you would look like as a victim of fire abuse.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "marble_court2@hades1",
+    "w": "marble_court3@hades1"
+   },
+   "pos": [
+    3,
+    4,
+    0
+   ],
+   "region": "I: Marble Courts"
+  },
+  "plane1_rm10@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane1_rm9@hades1"
+   },
+   "pos": [
+    -3,
+    4,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm11@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Before you stands the hunted one, Isophacles."
+   ],
+   "items": [],
+   "ex": {
+    "e": "marble_court1@hades1",
+    "s": "plane1_rm5@hades1"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm1@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "The fiery gates you passed through to get here are no longer visible to your eyes. The feeling of being caged sets in and you become aware that your survival depends on your powers of observation. You must battle the psychic confusion cast about your very existence to get out of here, for it is unlikely the exits, if any, will be easily found.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x5] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane1_rm3@hades1",
+    "w": "plane1_rm4@hades1",
+    "n": "plane1_rm2@hades1"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm2@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x4] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane1_rm5@hades1",
+    "s": "plane1_rm1@hades1",
+    "w": "plane1_rm6@hades1"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm3@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "plane1_rm1@hades1",
+    "n": "plane1_rm5@hades1"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm4@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x4] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane1_rm1@hades1",
+    "n": "plane1_rm6@hades1"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm5@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "plane1_rm2@hades1",
+    "s": "plane1_rm3@hades1",
+    "n": "plane1_rm11@hades1"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm6@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane1_rm2@hades1",
+    "s": "plane1_rm4@hades1",
+    "n": "plane1_rm7@hades1"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm7@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "s": "plane1_rm6@hades1",
+    "w": "plane1_rm8@hades1"
+   },
+   "pos": [
+    -1,
+    3,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm8@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane1_rm7@hades1",
+    "w": "rocky_tunnel1@hades1",
+    "n": "plane1_rm9@hades1"
+   },
+   "pos": [
+    -2,
+    3,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "plane1_rm9@hades1": {
+   "title": "The First Plane of Hell",
+   "desc": "There seem to be no distinguishing features here at all. Every direction yields a similar view, fiery caverns and brilliant red soil covering the grounds beneath. Shadows dance and play formed from the glow of several fires in the vicinity.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x5] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "plane1_rm10@hades1",
+    "s": "plane1_rm8@hades1"
+   },
+   "pos": [
+    -2,
+    4,
+    0
+   ],
+   "region": "I: The First Plane"
+  },
+  "rocky_tunnel1@hades1": {
+   "title": "A Rocky Tunnel",
+   "desc": "This tunnel seems to veer off from the rest of the first plane. The ground you walk and tunnel walls all appear much darker than those of the entrance to this plane. You notice the darkness is from the long collection of a smokey resin with an as of yet unknown cause. The tunnel continues to the west.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane1_rm8@hades1",
+    "w": "rocky_tunnel2@hades1"
+   },
+   "pos": [
+    -3,
+    3,
+    0
+   ],
+   "region": "I: Rocky Tunnel"
+  },
+  "rocky_tunnel2@hades1": {
+   "title": "A Rocky Tunnel",
+   "desc": "This tunnel seems to veer off from the rest of the first plane. The ground you walk and tunnel walls all appear much darker than those of the entrance to this plane. You notice the darkness is from the long collection of a smokey resin with an as of yet unknown cause. The tunnel continues to the west.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rocky_tunnel1@hades1",
+    "w": "rocky_tunnel3@hades1"
+   },
+   "pos": [
+    -4,
+    3,
+    0
+   ],
+   "region": "I: Rocky Tunnel"
+  },
+  "rocky_tunnel3@hades1": {
+   "title": "A Rocky Tunnel",
+   "desc": "This tunnel seems to veer off from the rest of the first plane. The ground you walk and tunnel walls all appear much darker than those of the entrance to this plane. You notice the darkness is from the long collection of a smokey resin with an as of yet unknown cause. There is a rocky doorway to the west, a foul odor looms in that direction. Perhaps you will be brave and enter it?",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "rocky_tunnel2@hades1"
+   },
+   "pos": [
+    -5,
+    3,
+    0
+   ],
+   "region": "I: Rocky Tunnel"
+  },
+  "rope_bridge@hades1": {
+   "title": "A Rope Bridge",
+   "desc": "If you had a choice this bridge would surely not be traversed, but you have a deep rooted feeling that you must cross it. Testing the bridge reveals a rather unnerving creaking sound from the rope connections. There is a lit cavern north of here and to the south is a door formed out of a large boulder. Somehow you feel a bit relieved, your natural intuition tells you this room lacks the magical barrier you sensed in every corner of hell. Though you can not reach this realm through teleportation you feel you can exit back to the mortal realm from here. There is a small hole in the floor of this area and if you enter it you might possibly find your way out.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "marble_court3@hades1",
+    "n": "lit_cavern1@hades1"
+   },
+   "pos": [
+    2,
+    5,
+    0
+   ],
+   "region": "I: Bridge and Caverns"
+  },
+  "clan_guard@clan_aoh": {
+   "title": "Entrance to the Tower of the Darkness",
+   "desc": "Bushes almost obscure a small trail making the entrance to the tower well covered. The trail leads to a small door made of rock at the bottom of the Tower. A small sign hangs on the door.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x6] A cloaked figure stands here motionless, guarding the path beyond",
+    "him."
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "Beyond: a clan hall",
+   "sign": "a clan hall"
+  },
+  "cave@volcano": {
+   "title": "Inside a Cave",
+   "desc": "You are standing in a small cave within the volcano. The cave is empty, except for an elaborate staircase made of red marble leading down. You can exit the cave to the east.",
+   "flags": "",
+   "mobs": [
+    "At the foot of the stairs floats a malevolent devil with his arms crossed and",
+    "an evil grin stretching his face. (hidden)"
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "region": "Beyond: the Volcano",
+   "sign": "the Volcano"
+  }
+ }
+}

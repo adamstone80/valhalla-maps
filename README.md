@@ -8,6 +8,14 @@
 | Midgaard (in-game survey) | `/midgaard/` | 2D and 3D map: 205 rooms plus 35 over the borders, data in `midgaard/data.json`; `build_haon.py midgaard` |
 | Cypress Forest (in-game survey) | `/cypress/` | 3D, 2D and parchment maps: 37 rooms plus 10 over the borders, data in `cypress/data.json`; `build_haon.py cypress`, `tools/parchment/make_parchment.py cypress` |
 | Etz-Nab Woods (in-game survey) | `/etznab/` | 3D, 2D and parchment maps: 118 rooms plus 4 over the borders, data in `etznab/data.json`; `build_haon.py etznab`, `tools/parchment/make_parchment.py etznab` |
+| Hades I: The First Plane (in-game survey) | `/hades1/` | 3D, 2D and parchment maps: 26 rooms, data in `hades1/data.json`; `build_haon.py hades1`, `tools/parchment/make_parchment.py hades1` |
+| Hades II: Molting Cave and Tar Pits (in-game survey) | `/hades2/` | 3D, 2D and parchment maps: 36 rooms, data in `hades2/data.json`; `build_haon.py hades2`, `tools/parchment/make_parchment.py hades2` |
+| Hades III: The Fire Pits (in-game survey) | `/hades3/` | 3D, 2D and parchment maps: 16 rooms, data in `hades3/data.json`; `build_haon.py hades3`, `tools/parchment/make_parchment.py hades3` |
+| Hades IV: The Shadow Plane (in-game survey) | `/hades4/` | 3D, 2D and parchment maps: 35 rooms, data in `hades4/data.json`; `build_haon.py hades4`, `tools/parchment/make_parchment.py hades4` |
+| Hades V: The Lake of Fire (in-game survey) | `/hades5/` | 3D, 2D and parchment maps: 34 rooms, data in `hades5/data.json`; `build_haon.py hades5`, `tools/parchment/make_parchment.py hades5` |
+| Hades VI: The Abyss (in-game survey) | `/hades6/` | 3D, 2D and parchment maps: 62 rooms, data in `hades6/data.json`; `build_haon.py hades6`, `tools/parchment/make_parchment.py hades6` |
+| Hades VII: Torment of the Worldly (in-game survey) | `/hades7/` | 3D, 2D and parchment maps: 38 rooms, data in `hades7/data.json`; `build_haon.py hades7`, `tools/parchment/make_parchment.py hades7` |
+| Hades VIII: Torment of the Wicked (in-game survey) | `/hades8/` | 3D, 2D and parchment maps: 41 rooms, data in `hades8/data.json`; `build_haon.py hades8`, `tools/parchment/make_parchment.py hades8` |
 | Farm (in-game survey) | `/farm/` | 2D and 3D map: 281 rooms plus one over the border, data in `farm/data.json`; `build_haon.py farm` |
 | Xiyang (rooms) | `/xiyang/` | `build_xiyang.py` |
 | The Pit (in-game survey) | `/pit/` | 2D and 3D map: 76 rooms over 13 levels plus the first room of each neighbouring zone, data in `pit/data.json`; `build_pit.py` (needs scipy, three, esbuild) |

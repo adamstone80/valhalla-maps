@@ -1,0 +1,41 @@
+{
+ "name": "Hades II: Molting Cave and Tar Pits",
+ "seed": 32,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "molt_entrance": [
+   "Molting Cave",
+   50,
+   56,
+   "middle"
+  ],
+  "hell2_tel": [
+   "Lemonade Stop",
+   -50,
+   56,
+   "middle"
+  ],
+  "spark_room": [
+   "Mystic Room",
+   0,
+   -34,
+   "middle"
+  ],
+  "hell2_exit": [
+   "The Drain",
+   0,
+   56,
+   "middle"
+  ],
+  "minotaur_h1": [
+   "Minotaurs",
+   0,
+   56,
+   "middle"
+  ]
+ }
+}

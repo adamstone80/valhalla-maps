@@ -1,0 +1,689 @@
+{
+ "title": "Hades IV: The Shadow Plane",
+ "date": "30 December 2026",
+ "rooms": {
+  "castle_1@hades4": {
+   "title": "The Gates Before the Castle",
+   "desc": "Finally, you stand before a solid-seeming object. The castle before you reminds you of a castle that might be seen back home. One of the biggest differences is that the whole building is shades of grey and black. No matter how hard you try, you cannot budge the ebony doors that seemingly open up into the castle.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "plane_10@hades4"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "IV: Gates and Castle"
+  },
+  "gateway_3@hades4": {
+   "title": "Gateway Between the Planes",
+   "desc": "A large gateway stands here. Waves of evil emanate from the black arch. The bright, flashing colors of the gateway are in strange contrast to the surrounding landscape. All colors, other than the gateway, have faded to a shadowy, dull gray. The grey ground feels almost insubstantial under your feet. From what you can see in the haze, the land extends out in all directions.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "plane3_rm7@hades3",
+    "n": "plane_1@hades4"
+   },
+   "pos": [
+    0,
+    -6,
+    0
+   ],
+   "region": "IV: Gates and Castle"
+  },
+  "gateway_5@hades4": {
+   "title": "Gateway Between the Planes",
+   "desc": "A large gateway stands here. Waves of evil emanate from the black arch. The bright, flashing colors of the gateway are in strange contrast to the surrounding landscape. All colors, other than the gateway, have faded to a shadowy, dull gray. The grey ground feels almost insubstantial under your feet. From what you can see in the haze, the land extends out in all directions.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "plane_15@hades4",
+    "d": "plane5_rm1@hades5"
+   },
+   "pos": [
+    3,
+    -1,
+    0
+   ],
+   "region": "IV: Gates and Castle"
+  },
+  "maze_0@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it, as if it is almost out of another dimension or plane slightly off from the one before. You feel as if you can phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction. You can exit this `maze' to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "plane_4@hades4",
+    "u": "maze_4@hades4",
+    "d": "maze_8@hades4",
+    "w": "maze_2@hades4",
+    "n": "maze_1@hades4"
+   },
+   "pos": [
+    3,
+    -2,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_1@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "maze_5@hades4",
+    "d": "maze_9@hades4",
+    "w": "maze_3@hades4",
+    "s": "maze_0@hades4"
+   },
+   "pos": [
+    2,
+    -2,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_2@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "maze_0@hades4",
+    "d": "maze_a@hades4",
+    "u": "maze_6@hades4",
+    "n": "maze_3@hades4"
+   },
+   "pos": [
+    0,
+    -2,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_3@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A frozen shade floats about here. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "maze_1@hades4",
+    "d": "maze_b@hades4",
+    "s": "maze_2@hades4",
+    "u": "maze_7@hades4"
+   },
+   "pos": [
+    0,
+    -1,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_4@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "maze_c@hades4",
+    "d": "maze_0@hades4",
+    "w": "maze_6@hades4",
+    "n": "maze_5@hades4"
+   },
+   "pos": [
+    3,
+    -2,
+    0
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_5@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A vaguely man-shaped shadow wanders about. (hidden)",
+    "A shadow knight floats about here. (hidden)",
+    "A frozen shade floats about here. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "u": "maze_d@hades4",
+    "d": "maze_1@hades4",
+    "w": "maze_7@hades4",
+    "s": "maze_4@hades4"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_6@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "maze_4@hades4",
+    "d": "maze_2@hades4",
+    "u": "maze_e@hades4",
+    "n": "maze_7@hades4"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_7@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, it is very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A vaguely man-shaped shadow wanders about. (hidden)",
+    "A frozen shade floats about here. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "maze_5@hades4",
+    "d": "maze_3@hades4",
+    "s": "maze_6@hades4",
+    "u": "maze_f@hades4"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_8@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A vaguely man-shaped shadow wanders about. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "u": "maze_c@hades4",
+    "d": "maze_0@hades4",
+    "w": "maze_a@hades4",
+    "n": "maze_9@hades4"
+   },
+   "pos": [
+    2,
+    -2,
+    -2
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_9@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "maze_d@hades4",
+    "d": "maze_1@hades4",
+    "w": "maze_b@hades4",
+    "s": "maze_8@hades4"
+   },
+   "pos": [
+    2,
+    -1,
+    -2
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_a@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "maze_8@hades4",
+    "d": "maze_2@hades4",
+    "u": "maze_e@hades4",
+    "n": "maze_b@hades4"
+   },
+   "pos": [
+    1,
+    -2,
+    -2
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_b@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "maze_9@hades4",
+    "d": "maze_3@hades4",
+    "s": "maze_a@hades4",
+    "u": "maze_f@hades4"
+   },
+   "pos": [
+    1,
+    -1,
+    -2
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_c@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "maze_4@hades4",
+    "d": "maze_8@hades4",
+    "w": "maze_e@hades4",
+    "n": "maze_d@hades4"
+   },
+   "pos": [
+    2,
+    -3,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_d@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A vaguely man-shaped shadow wanders about. (hidden)",
+    "A shadowy beast prowls about. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "u": "maze_5@hades4",
+    "d": "maze_9@hades4",
+    "w": "maze_f@hades4",
+    "s": "maze_c@hades4"
+   },
+   "pos": [
+    2,
+    -1,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_e@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A shadowy beast prowls about. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "maze_c@hades4",
+    "d": "maze_a@hades4",
+    "u": "maze_6@hades4",
+    "n": "maze_f@hades4"
+   },
+   "pos": [
+    1,
+    -2,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "maze_f@hades4": {
+   "title": "The Maze of Shadows",
+   "desc": "This maze has a strange feeling to it. You feel as if you can almost phase out of this space by simply moving up or down, very disorienting. The shadow-stuff floats around you like a mist, but this changing landscape disorients your sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A chest of black iron stands in the shadows, hard to make out even up close."
+   ],
+   "items": [],
+   "ex": {
+    "e": "maze_d@hades4",
+    "d": "maze_b@hades4",
+    "s": "maze_e@hades4",
+    "u": "maze_7@hades4"
+   },
+   "pos": [
+    1,
+    -1,
+    -1
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "pit_1@hades4": {
+   "title": "The Rim of the Pit",
+   "desc": "The normal 'floor' seems to come to an abrupt end here. A huge pit of darkness looms before you. You surely wouldn't want to fall down into its depths. You think you can hear a faint noise emanating from the pit.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "maze_7@hades4"
+   },
+   "pos": [
+    1,
+    -4,
+    0
+   ],
+   "region": "IV: Maze of Shadows"
+  },
+  "plane_10@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A shadow knight floats about here. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "plane_9@hades4",
+    "n": "castle_1@hades4"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_11@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "plane_12@hades4",
+    "w": "plane_8@hades4"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_12@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane_13@hades4",
+    "n": "plane_11@hades4"
+   },
+   "pos": [
+    2,
+    -4,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_13@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "plane_12@hades4",
+    "n": "plane_5@hades4"
+   },
+   "pos": [
+    3,
+    -4,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_14@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane_15@hades4",
+    "s": "plane_8@hades4"
+   },
+   "pos": [
+    1,
+    -1,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_15@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A shadow knight floats about here. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "gateway_5@hades4",
+    "w": "plane_14@hades4"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_1@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "gateway_3@hades4",
+    "n": "plane_2@hades4"
+   },
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_2@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "plane_1@hades4",
+    "n": "plane_6@hades4"
+   },
+   "pos": [
+    0,
+    -4,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_3@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane_2@hades4",
+    "n": "plane_4@hades4"
+   },
+   "pos": [
+    -1,
+    -4,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_4@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "plane_5@hades4",
+    "n": "maze_0@hades4"
+   },
+   "pos": [
+    3,
+    -3,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_5@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane_4@hades4",
+    "s": "plane_13@hades4"
+   },
+   "pos": [
+    2,
+    -3,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_6@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane_7@hades4",
+    "s": "plane_2@hades4"
+   },
+   "pos": [
+    0,
+    -3,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_7@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "plane_6@hades4",
+    "s": "pit_1@hades4",
+    "n": "plane_8@hades4"
+   },
+   "pos": [
+    1,
+    -3,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_8@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane_11@hades4",
+    "w": "plane_9@hades4",
+    "s": "plane_7@hades4",
+    "n": "plane_14@hades4"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane_9@hades4": {
+   "title": "The Shadow Plane",
+   "desc": "The dull gray fog surrounds you, limiting your vision. The shadow-stuff below is several shades darker and seems to be holding your weight. Shapes flit about in the distance. You stumble about here, seeking the spots that will allow you passage through them.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane_8@hades4",
+    "n": "plane_10@hades4"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "IV: The Shadow Plane"
+  },
+  "plane3_rm7@hades3": {
+   "title": "The Third Plane",
+   "desc": "You have reached the end of the descent in this direction. You can turn back and explore the caverns back towards the east or perhaps try to fit your body through a small crack in the ground. It does seem big enough for you to pass through but you cannot see anything clearly in that direction and who knows what may lie in wait beyond. The screams are now almost deafening and send a chill up your spine with every new occurrence.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "gateway_3@hades4"
+   },
+   "pos": [
+    0,
+    -6,
+    1
+   ],
+   "region": "Beyond: Hades III",
+   "sign": "Hades III"
+  },
+  "plane5_rm1@hades5": {
+   "title": "The Entrance to the Fifth Plane",
+   "desc": "You descend from the plane of shadows onto the embankment of a shimmering lake of fire. This place looks to be the northwest corner of the perimeter of land surrounding the lake. As close as you are to the scorching flames you would normally have burst into a fiery blaze by now, unexplainably you are unharmed! Off to the southeast in the center of the firelake you see a small island, at least it looks to be an island but it is hard to tell from here. There doesn't seem to be any way across the lake from here though, maybe somewhere along the perimeter you can find a means of transport.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    3,
+    -1,
+    -1
+   ],
+   "region": "Beyond: Hades V",
+   "sign": "Hades V"
+  }
+ }
+}

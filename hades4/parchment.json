@@ -1,0 +1,29 @@
+{
+ "name": "Hades IV: The Shadow Plane",
+ "seed": 34,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "castle_1": [
+   "Castle Gates",
+   0,
+   56,
+   "middle"
+  ],
+  "pit_1": [
+   "The Pit",
+   0,
+   56,
+   "middle"
+  ],
+  "maze_0": [
+   "Maze of Shadows",
+   0,
+   56,
+   "middle"
+  ]
+ }
+}

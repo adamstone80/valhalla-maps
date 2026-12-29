@@ -1,0 +1,1298 @@
+{
+ "title": "Hades VI: The Abyss",
+ "date": "30 December 2026",
+ "rooms": {
+  "abyss1@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "side1@hades6",
+    "d": "infinity1@hades6",
+    "s": "abyss8@hades6",
+    "n": "abyss2@hades6"
+   },
+   "pos": [
+    0,
+    0,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "abyss2@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "abyss3@hades6",
+    "d": "infinity2@hades6",
+    "s": "abyss1@hades6",
+    "u": "side2@hades6"
+   },
+   "pos": [
+    0,
+    2,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "abyss3@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "abyss4@hades6",
+    "d": "infinity3@hades6",
+    "w": "abyss2@hades6",
+    "u": "side3@hades6"
+   },
+   "pos": [
+    2,
+    2,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "abyss4@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "side4@hades6",
+    "d": "infinity4@hades6",
+    "w": "abyss3@hades6",
+    "s": "abyss5@hades6"
+   },
+   "pos": [
+    4,
+    2,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "abyss5@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "side5@hades6",
+    "d": "infinity5@hades6",
+    "s": "abyss6@hades6",
+    "n": "abyss4@hades6"
+   },
+   "pos": [
+    4,
+    0,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "abyss6@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "side6@hades6",
+    "d": "infinity6@hades6",
+    "w": "abyss7@hades6",
+    "n": "abyss5@hades6"
+   },
+   "pos": [
+    4,
+    -2,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "abyss7@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "abyss6@hades6",
+    "d": "infinity7@hades6",
+    "w": "abyss8@hades6",
+    "u": "side7@hades6"
+   },
+   "pos": [
+    2,
+    -2,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "abyss8@hades6": {
+   "title": "Deep In The Abyss",
+   "desc": "The downward descent has become nearly impossible. The bare stone lining the Abyss has become icy cold and deadly sheer. The wind abrades the rock with enough ferocity to whip a constant hail of debris into the air. The only respite is that the deafening roar has deafened you to the continuous screaming of the dying souls. Although your strength is lagging, lateral and vertical movement is still possible.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "abyss7@hades6",
+    "d": "infinity8@hades6",
+    "u": "side8@hades6",
+    "n": "abyss1@hades6"
+   },
+   "pos": [
+    0,
+    -2,
+    -2
+   ],
+   "region": "VI: Deep in the Abyss"
+  },
+  "bridge@hades6": {
+   "title": "The Bridge of Faith",
+   "desc": "Suspended over the Abyss, the invisible Bridge of Faith supports your weight by some ancient lost miracle of magic. The Abyss seems to spiral away below you and you tear your eyes away before the sight causes you to lose your balance. As your senses settle you realize that the vorpal winds and piercing wails are no longer present. The magic of the bridge seems to be providing a magic shielding that uplifts your soul. You believe this may be a good place to rest. By touch you find the bridge runs east and west.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "edge9@hades6",
+    "w": "platform@hades6"
+   },
+   "pos": [
+    3,
+    0,
+    0
+   ],
+   "region": "VI: Bridge and Platform"
+  },
+  "corridor@hades6": {
+   "title": "The Dark Windy Corridor",
+   "desc": "Gale force winds strike your back with a biting cold. You feel as if you are being forced into the room ahead. To the east the corridor appears to open into a huge chamber. As the wind drives you forward you realize a massive precipice looms ahead. The air currents are too strong to return west.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "edge1@hades6"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "VI: Bridge and Platform"
+  },
+  "done@hades6": {
+   "title": "Beyond the Abyss",
+   "desc": "Swirling colors flit about the room. Light and dark mix in endless patterns as the souls chosen for salvation pour into this room. The clamour of rejoicing spirits fills your heart. But yours is only a temporary visit. Below you a monstrous portal awaits to take you deeper into hell.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "center_room@hades7"
+   },
+   "pos": [
+    12,
+    0,
+    0
+   ],
+   "region": "VI: Bridge and Platform"
+  },
+  "edge10@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A guardian imp is here pushing souls down into the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "d": "side6@hades6",
+    "s": "edge11@hades6",
+    "n": "edge9@hades6"
+   },
+   "pos": [
+    4,
+    -1,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge11@hades6": {
+   "title": "On a Wide Ledge Near the Abyss",
+   "desc": "A slight widening of the ledge allows you a brief respite from the maddening sight of the Abyss, but the screams of the falling souls still assail your ears. In the center of the Abyss appears to be a platform upon which a massive creature adds its howling voice to the fury. The ledge under your feet is craggy enough to climb. To the west and north the ledge skirts the edge of the Abyss.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A fiery devil is here overlooking the imps and souls of the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "u": "first_gateway@nether_realm",
+    "d": "side6@hades6",
+    "w": "edge12@hades6",
+    "n": "edge10@hades6"
+   },
+   "pos": [
+    4,
+    -2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge12@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A guardian imp is here pushing souls down into the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "e": "edge11@hades6",
+    "d": "side6@hades6",
+    "w": "edge13@hades6"
+   },
+   "pos": [
+    3,
+    -2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge13@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A guardian imp is here pushing souls down into the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "e": "edge12@hades6",
+    "d": "side7@hades6",
+    "w": "edge14@hades6"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge14@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "edge13@hades6",
+    "d": "side8@hades6",
+    "w": "edge15@hades6"
+   },
+   "pos": [
+    1,
+    -2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge15@hades6": {
+   "title": "On a Wide Ledge Near the Abyss",
+   "desc": "A slight widening of the ledge allows you a brief respite from the maddening sight of the Abyss, but the screams of the falling souls still assail your ears. In the center of the Abyss appears to be a platform upon which a massive creature adds its howling voice to the fury. The ledge under your feet is craggy enough to climb. To the east and north the ledge skirts the edge of the Abyss.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A guardian imp is here pushing souls down into the Abyss.",
+    "A fiery devil is here overlooking the imps and souls of the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "e": "edge14@hades6",
+    "d": "side8@hades6",
+    "n": "edge16@hades6"
+   },
+   "pos": [
+    0,
+    -2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge16@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A transparent demon is here wandering about."
+   ],
+   "items": [],
+   "ex": {
+    "d": "side8@hades6",
+    "s": "edge15@hades6",
+    "n": "edge1@hades6"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge1@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. From the west a gale force wind chills your bones and blocks your retreat. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A transparent demon is here wandering about.",
+    "A guardian imp is here pushing souls down into the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "d": "side1@hades6",
+    "s": "edge16@hades6",
+    "n": "edge2@hades6"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge2@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "side2@hades6",
+    "s": "edge1@hades6",
+    "n": "edge3@hades6"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge3@hades6": {
+   "title": "On a Wide Ledge Near the Abyss",
+   "desc": "A slight widening of the ledge allows you a brief respite from the maddening sight of the Abyss, but the screams of the falling souls still assail your ears. In the center of the Abyss appears to be a platform upon which a massive creature adds its howling voice to the fury. The ledge under your feet is craggy enough to climb. To the east and south the ledge skirts the edge of the Abyss.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A soul scavenger is wandering the Abyss, looking for souls to eat.",
+    "A fiery devil is here overlooking the imps and souls of the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "e": "edge4@hades6",
+    "d": "side2@hades6",
+    "s": "edge2@hades6"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge4@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the east and west the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A guardian imp is here pushing souls down into the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "e": "edge5@hades6",
+    "d": "side2@hades6",
+    "w": "edge3@hades6"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge5@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the east and west the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A transparent demon is here wandering about."
+   ],
+   "items": [],
+   "ex": {
+    "e": "edge6@hades6",
+    "d": "side3@hades6",
+    "w": "edge4@hades6"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge6@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the east and west the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "edge7@hades6",
+    "d": "side4@hades6",
+    "w": "edge5@hades6"
+   },
+   "pos": [
+    3,
+    2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge7@hades6": {
+   "title": "On a Wide Ledge Near the Abyss",
+   "desc": "A slight widening of the ledge allows you a brief respite from the maddening sight of the Abyss, but the screams of the falling souls still assail your ears. In the center of the Abyss appears to be a platform upon which a massive creature adds its howling voice to the fury. The ledge under your feet is craggy enough to climb. To the west and south the ledge skirts the edge of the Abyss.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A fiery devil is here overlooking the imps and souls of the Abyss."
+   ],
+   "items": [],
+   "ex": {
+    "d": "side4@hades6",
+    "w": "edge6@hades6",
+    "s": "edge8@hades6"
+   },
+   "pos": [
+    4,
+    2,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge8@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. A blackness that chills your soul matches the wind that freezes your marrow. Screams and wails of souls falling into the deepest depths of hell tear at your ears. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A guardian imp is here pushing souls down into the Abyss.",
+    "A transparent demon is here wandering about."
+   ],
+   "items": [],
+   "ex": {
+    "d": "side4@hades6",
+    "s": "edge9@hades6",
+    "n": "edge7@hades6"
+   },
+   "pos": [
+    4,
+    1,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "edge9@hades6": {
+   "title": "On the Edge of the Abyss",
+   "desc": "An awesome sight assails your eyes. Before you lies the Abyss. Your senses swim as you look straight down into the infinite. The blackness that chilled your soul seems more bearable as do the winds. The screams and wails of souls falling into the deepest depths of hell are also fainter. The ledge under your feet is barely wide enough to pass but craggy enough to climb. To the north and south the ledge skirts the edge of the Abyss. There are several scratches and claw marks along the edge.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Mornick the Soul Overlord watches over souls in the Abyss. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "d": "side5@hades6",
+    "s": "edge10@hades6",
+    "n": "edge8@hades6"
+   },
+   "pos": [
+    4,
+    0,
+    0
+   ],
+   "region": "VI: Edge of the Abyss"
+  },
+  "entrance@hades6": {
+   "title": "The Dark Windy Entrance",
+   "desc": "Wild winds gust through this corner of a darkened corridor. Blasts of heat assail you from above while a bone chilling gust blows from the east. The hall is unlit but a faint glow from the east lights your way.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "corridor@hades6"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "VI: Bridge and Platform"
+  },
+  "floor1@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor@hades6",
+    "w": "floor5@hades6",
+    "s": "floor8@hades6",
+    "n": "floor2@hades6"
+   },
+   "pos": [
+    8,
+    0,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor2@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the southeast.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor3@hades6",
+    "w": "floor4@hades6",
+    "s": "floor1@hades6",
+    "n": "floor8@hades6"
+   },
+   "pos": [
+    7,
+    0,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor3@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the south.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor4@hades6",
+    "w": "floor2@hades6",
+    "s": "floor@hades6",
+    "n": "floor7@hades6"
+   },
+   "pos": [
+    9,
+    0,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor4@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the southwest.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor2@hades6",
+    "w": "floor3@hades6",
+    "s": "floor5@hades6",
+    "n": "floor6@hades6"
+   },
+   "pos": [
+    7,
+    -1,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor5@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor1@hades6",
+    "w": "floor@hades6",
+    "s": "floor6@hades6",
+    "n": "floor4@hades6"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor6@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the northwest.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor8@hades6",
+    "w": "floor7@hades6",
+    "s": "floor4@hades6",
+    "n": "floor5@hades6"
+   },
+   "pos": [
+    7,
+    1,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor7@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor6@hades6",
+    "w": "floor8@hades6",
+    "s": "floor3@hades6",
+    "n": "floor@hades6"
+   },
+   "pos": [
+    8,
+    -2,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor8@hades6": {
+   "title": "The Bottom of the Abyss",
+   "desc": "A deep endless blackness pervades the air with a tangible weight. The floor is the same icy cold black stone that lined the Abyss. Footsteps are muffled as if sound itself dare not disturb the deathly quiet. There is no sign of walls or barriers around you. A gentle breeze blows to the northeast.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "floor7@hades6",
+    "w": "floor6@hades6",
+    "s": "floor2@hades6",
+    "n": "floor1@hades6"
+   },
+   "pos": [
+    8,
+    1,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "floor@hades6": {
+   "title": "The Source of the Abyss",
+   "desc": "An awesome sight lies before you. Spinning in infinity, the soul vortex pulls the souls of the Abyss into the deepest depths of hell. The power surrounding the vortex crackles with lightning and glows hellishly as it consumes the souls of the dead. The vortex continues upward into the infinity above you that is the Abyss.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "floor5@hades6",
+    "s": "floor8@hades6",
+    "n": "floor2@hades6"
+   },
+   "pos": [
+    8,
+    -1,
+    0
+   ],
+   "region": "VI: Bottom of the Abyss"
+  },
+  "infinity11@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "infinity1@hades6",
+    "d": "infinity1@hades6",
+    "s": "infinity18@hades6",
+    "n": "infinity12@hades6"
+   },
+   "pos": [
+    0,
+    0,
+    -4
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity12@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity13@hades6",
+    "d": "infinity2@hades6",
+    "s": "infinity11@hades6",
+    "u": "infinity2@hades6"
+   },
+   "pos": [
+    -1,
+    2,
+    -2
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity13@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity14@hades6",
+    "d": "infinity3@hades6",
+    "w": "infinity12@hades6",
+    "u": "infinity3@hades6"
+   },
+   "pos": [
+    1,
+    2,
+    -2
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity14@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "infinity4@hades6",
+    "d": "infinity4@hades6",
+    "w": "infinity13@hades6",
+    "s": "infinity15@hades6"
+   },
+   "pos": [
+    3,
+    2,
+    -2
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity15@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "infinity5@hades6",
+    "d": "infinity5@hades6",
+    "s": "infinity16@hades6",
+    "n": "infinity14@hades6"
+   },
+   "pos": [
+    3,
+    0,
+    -2
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity16@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "infinity6@hades6",
+    "d": "infinity6@hades6",
+    "w": "infinity17@hades6",
+    "n": "infinity15@hades6"
+   },
+   "pos": [
+    4,
+    -2,
+    -4
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity17@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity16@hades6",
+    "d": "infinity7@hades6",
+    "w": "infinity18@hades6",
+    "u": "infinity7@hades6"
+   },
+   "pos": [
+    2,
+    -2,
+    -4
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity18@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity17@hades6",
+    "d": "infinity8@hades6",
+    "u": "infinity8@hades6",
+    "n": "infinity11@hades6"
+   },
+   "pos": [
+    0,
+    -2,
+    -4
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity1@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "abyss1@hades6",
+    "d": "infinity11@hades6",
+    "s": "infinity8@hades6",
+    "n": "infinity2@hades6"
+   },
+   "pos": [
+    0,
+    0,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity2@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity3@hades6",
+    "d": "infinity12@hades6",
+    "s": "infinity1@hades6",
+    "u": "abyss2@hades6"
+   },
+   "pos": [
+    0,
+    2,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity3@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity4@hades6",
+    "d": "infinity13@hades6",
+    "w": "infinity2@hades6",
+    "u": "abyss3@hades6"
+   },
+   "pos": [
+    2,
+    2,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity4@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "abyss4@hades6",
+    "d": "infinity14@hades6",
+    "w": "infinity3@hades6",
+    "s": "infinity5@hades6"
+   },
+   "pos": [
+    4,
+    2,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity5@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "abyss5@hades6",
+    "d": "infinity15@hades6",
+    "s": "infinity6@hades6",
+    "n": "infinity4@hades6"
+   },
+   "pos": [
+    4,
+    0,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity6@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "abyss6@hades6",
+    "d": "infinity16@hades6",
+    "w": "infinity7@hades6",
+    "n": "infinity5@hades6"
+   },
+   "pos": [
+    4,
+    -2,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity7@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity6@hades6",
+    "d": "infinity17@hades6",
+    "w": "infinity8@hades6",
+    "u": "abyss7@hades6"
+   },
+   "pos": [
+    2,
+    -2,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "infinity8@hades6": {
+   "title": "On the Edge of Infinity",
+   "desc": "Deep, endless blackness, and the pain of netherworld winds freezing your soul are all you know. Your mind is pushed to the brink and your eyes shut to block out the madness. At the very edges of your sanity you feel the sheer sides of the Abyss under your aching hands and the vorpal winds still tearing at your flesh. You have lost all sense of direction.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "infinity7@hades6",
+    "d": "infinity18@hades6",
+    "u": "abyss8@hades6",
+    "n": "infinity1@hades6"
+   },
+   "pos": [
+    0,
+    -2,
+    -3
+   ],
+   "region": "VI: Edge of Infinity"
+  },
+  "platform@hades6": {
+   "title": "The Platform over the Center of the Abyss",
+   "desc": "From this viewpoint the sight of the Abyss is overwhelming. Straight down stretches into an infinity of darkness and hell. Piercing screams and shrieking wails draw your eyes to the edges of the hellish pit where the faint glimmer of forsaken souls dot the icy black stone. Occasionally a glimmer dies as a soul is consumed by the netherworld creatures that feed within the Abyss. You force your gaze back to the platform to retain what precious little is left of your sanity. There do not appear to be any exits from this platform.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Vasslius the Soul Slinger is here throwing souls into the Abyss. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "e": "bridge@hades6"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "VI: Bridge and Platform"
+  },
+  "side1@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "edge1@hades6",
+    "d": "abyss1@hades6",
+    "s": "side8@hades6",
+    "n": "side2@hades6"
+   },
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "side2@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "side3@hades6",
+    "d": "abyss2@hades6",
+    "s": "side1@hades6",
+    "u": "edge3@hades6"
+   },
+   "pos": [
+    0,
+    2,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "side3@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "side4@hades6",
+    "d": "abyss3@hades6",
+    "w": "side2@hades6",
+    "u": "edge5@hades6"
+   },
+   "pos": [
+    2,
+    2,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "side4@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "edge7@hades6",
+    "d": "abyss4@hades6",
+    "w": "side3@hades6",
+    "s": "side5@hades6"
+   },
+   "pos": [
+    4,
+    2,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "side5@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "edge9@hades6",
+    "d": "abyss5@hades6",
+    "s": "side6@hades6",
+    "n": "side4@hades6"
+   },
+   "pos": [
+    4,
+    0,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "side6@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "u": "edge11@hades6",
+    "d": "abyss6@hades6",
+    "w": "side7@hades6",
+    "n": "side5@hades6"
+   },
+   "pos": [
+    4,
+    -2,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "side7@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "side6@hades6",
+    "d": "abyss7@hades6",
+    "w": "side8@hades6",
+    "u": "edge13@hades6"
+   },
+   "pos": [
+    2,
+    -2,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "side8@hades6": {
+   "title": "Clinging to the Edge of the Abyss",
+   "desc": "Vorpal winds whip past and the wailing reaches a new cacophony. The infinite darkness below you sucks at your sanity as the chill saps your strength. Around you, hapless souls cling to the bare stone and lament their fate. Only your continuing concentration on remaining attached to the edge of the Abyss keeps madness at bay. An arm's length above you is the rim of the Abyss while down leads deeper into infinity. A lateral move may also be possible.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "It is pitch black here: monsters and items could not be seen in the survey."
+   ],
+   "ex": {
+    "e": "side7@hades6",
+    "d": "abyss8@hades6",
+    "u": "edge15@hades6",
+    "n": "side1@hades6"
+   },
+   "pos": [
+    0,
+    -2,
+    -1
+   ],
+   "region": "VI: Clinging to the Edge"
+  },
+  "center_room@hades7": {
+   "title": "The Center of the Seventh Plane",
+   "desc": "You have heard tales of this plane of Hades, place of punishment for all those whose love of the material exceeded their love of the spiritual. A chill flutters up your spine as you hear the wail of a soul in torment, echoed by another, and yet another. The cries seem less filled with agony than with sorrow, which chills you even more. You murmur a brief prayer to your Deity to spare you from this fate. Paths lead in all directions, and it is not too late to return up. The smell of smoke drifts up from a covered pit in the floor, and a message written in blood is scrawled in the dust at your feet.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    12,
+    0,
+    -1
+   ],
+   "region": "Beyond: Hades VII",
+   "sign": "Hades VII"
+  },
+  "first_gateway@nether_realm": {
+   "title": "The First Gateway",
+   "desc": "This room is the first of the Nether Realm. Many pictures and medallions hang on the wall swirling with colors from the pulsing of the gateway. Looking around gives a sense of dizziness as the colors are extremely bright. An exit leads to the west from here.",
+   "flags": "no-weather",
+   "mobs": [
+    "A killer vine is here waiting to strangle someone."
+   ],
+   "items": [],
+   "ex": {},
+   "pos": [
+    4,
+    -2,
+    1
+   ],
+   "region": "Beyond: the Nether Realm",
+   "sign": "the Nether Realm"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "name": "Hades I: The First Plane",
+ "seed": 31,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "ent_hell": [
+   "Way In",
+   0,
+   56,
+   "middle"
+  ],
+  "rope_bridge": [
+   "Rope Bridge",
+   0,
+   56,
+   "middle"
+  ],
+  "large_cavern": [
+   "Large Cavern",
+   0,
+   56,
+   "middle"
+  ],
+  "marble_court1": [
+   "Marble Court",
+   0,
+   56,
+   "middle"
+  ]
+ }
+}

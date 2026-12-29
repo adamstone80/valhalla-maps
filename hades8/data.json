@@ -1,0 +1,814 @@
+{
+ "title": "Hades VIII: Torment of the Wicked",
+ "date": "30 December 2026",
+ "rooms": {
+  "center_room2@hades8": {
+   "title": "The Center of the Eighth Plane",
+   "desc": "You feel rather warm as you enter this room, and an acrid smell assails your nose. Although you do not see any nearby, you guess that it is the legendary fire and brimstone that is associated with Hades. You hear the shrieks of souls in extreme pain, and realize that this must be the plane of punishment for the souls who led lives of cruelty and wickedness. As before, paths lead in all four directions, but you are much more nervous about leaving this room than you were in the level above you. The grate above appears to have shut itself, but you could probably poke around in the pit in the center of the room if you really wanted to. A message is burned into the wall beside you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "theft_first@hades8",
+    "e": "sui_first@hades8",
+    "d": "death_trap@hades8",
+    "w": "trea_first@hades8",
+    "n": "murder_first@hades8"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "crossrd_room@hades8": {
+   "title": "The Torment of the Wicked: The Crossroads",
+   "desc": "The shadows lurk darkly in the corners of this stone chamber, but there are neither souls nor demons to be seen anywhere nearby. You relax a little bit, and then jump as you hear a cackle echo nearby. You don't like the thought of staying here long, but it really does appear to be the safest place you can find, so you might want to rest here. You can go either north or south from here, though the path to the north is lost in shadow.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "center_room2@hades8",
+    "n": "slan_fourth@hades8"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "death_trap@hades8": {
+   "title": "Death Trap (not entered)",
+   "desc": "The zone files mark this room as a death trap. It was not entered during the survey.",
+   "flags": "",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    0,
+    0,
+    -1
+   ],
+   "region": "VIII: Death Trap"
+  },
+  "dec_first@hades8": {
+   "title": "Torment of the Deceiver: Ankle-Deep in Manure",
+   "desc": "UGH! You are surrounded on all sides by heaps and heaps of animal dung. There is so much of it here that it is nearly impossible to see the iron-paved path running north and south through this room. You try only breathing through your mouth, but it doesn't help much. The souls in here are in various stages of immersion in the manure; some are able to walk about freely, others are buried up to their necks. They were reviled in life as alchemists and quack doctors, telling vicious lies for their own benefit. Now they spend eternity amid the refuse of animals, as the refuse of the Deities. Strangely, the path to the south runs into an unbroken stone wall where you swear you just walked through, but you can go north.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "The soul of an alchemist wades through the heaps of manure."
+   ],
+   "items": [],
+   "ex": {
+    "n": "dec_second@hades8"
+   },
+   "pos": [
+    -1,
+    -4,
+    0
+   ],
+   "region": "VIII: Torment of the Deceiver"
+  },
+  "dec_fourth@hades8": {
+   "title": "Torment of the Deceiver: Thigh-Deep in Manure",
+   "desc": "The path running north-south through this room is a little bit easier to spot than before; there is not as much dung piled up on it. The stench, though, is still overpowering. You try only breathing through your mouth, but it doesn't help much. The souls in here are in various stages of immersion in the manure; some are able to walk about freely, others are buried up to their necks. Those damned here are the ones who lied for their own gain, and tricked others out of their money and dignity. Now they wallow in the filth of their own lies. You think you can actually see a way out of all this muck and filth to the north of you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of a quack doctor picks its way through all the muck."
+   ],
+   "items": [],
+   "ex": {
+    "s": "dec_third@hades8",
+    "n": "split_road@hades8"
+   },
+   "pos": [
+    -1,
+    -1,
+    0
+   ],
+   "region": "VIII: Torment of the Deceiver"
+  },
+  "dec_second@hades8": {
+   "title": "Torment of the Deceiver: Knee-Deep in Manure",
+   "desc": "The piles of dung in here reach far over your head, and the smell is almost more than you can stand. The path to the north and south is covered with the muck, but you don't dare leave the path lest you get buried even deeper than you already are. The souls in here are in various stages of immersion in the manure; some are able to walk about freely, others are buried up to their necks. These are the liars and the conmen of the world above, and the degree to which they deceived others determined how deeply they were interred here. You nearly vomit as you see a hand reaching up from under a pile, and think about what that means.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gremlin makes sure no souls try to dig their way out of the dung. (hidden)",
+    "The soul of a quack doctor picks its way through all the muck."
+   ],
+   "items": [],
+   "ex": {
+    "s": "dec_first@hades8",
+    "n": "dec_third@hades8"
+   },
+   "pos": [
+    -1,
+    -3,
+    0
+   ],
+   "region": "VIII: Torment of the Deceiver"
+  },
+  "dec_third@hades8": {
+   "title": "Torment of the Deceiver: Waist-Deep in Manure",
+   "desc": "You find you are having a bit of trouble wading through all this muck, but you are sure you're on the iron path running north-south through this region of Hades. You are reminded of the legendary Augean stables, which went thirty years without being cleaned. You try only breathing through your mouth, but it doesn't get rid of the stench. The souls in here are in various stages of immersion in the manure; some are able to walk about freely, others are buried up to their necks. These are the ones who preyed on the innocence of others and made them believe falsehoods. You feel little pity for them, but you can still imagine how terrible a punishment it would be to endure this for eternity.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gremlin makes sure no souls try to dig their way out of the dung. (hidden)",
+    "The soul of an alchemist wades through the heaps of manure."
+   ],
+   "items": [],
+   "ex": {
+    "s": "dec_second@hades8",
+    "n": "dec_fourth@hades8"
+   },
+   "pos": [
+    -1,
+    -2,
+    0
+   ],
+   "region": "VIII: Torment of the Deceiver"
+  },
+  "empty1_room@hades8": {
+   "title": "Torment of the Wicked: An Empty Room",
+   "desc": "This cavernous chamber is completely silent save for the ringing echoes of your footsteps and the soft whispers of a gentle breeze. Wait a minute. The air in here is perfectly still. So where are the whisperings coming from? The shadows in here are a deep black, and something could probably hide in them easily to spy on you. You really feel a need to rest for a few minutes, but you're not sure if you really trust this room. You can escape to the north, west, or east.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "trea_fourth@hades8",
+    "w": "center_room2@hades8",
+    "n": "dec_first@hades8"
+   },
+   "pos": [
+    -1,
+    -5,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "fork_path@hades8": {
+   "title": "Torment of the Wicked: A Fork in the Path",
+   "desc": "You stumble into this room, look behind you - and notice that the way you just came from is lost in shadow. The agonizing screams of souls in pain are still bonechilling, but you realize that they're rather far away now. It seems to be a safe place to rest, but you hear a low eerie chuckle ring through the air here and realize that you are being watched from the shadows. If you need to rest here, you'd better not take too long. You can either keep heading east, or take a smaller path to the south.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "center_room2@hades8",
+    "s": "slan_first@hades8",
+    "w": "sui_fourth@hades8"
+   },
+   "pos": [
+    1,
+    5,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "inter_section@hades8": {
+   "title": "Torment of the Wicked: The Intersection",
+   "desc": "This room is completely empty - at least, as far as you can tell. The shadows here are very dark, though, and seem to feed off what light there is. You poke at a few of the shadows with your weapon, just to ease your mind. You don't hit anything, but for some reason you are still uneasy. You can fit back through the tunnel to the north, or you can go to the west, east, or south from here.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "crossrd_room@hades8",
+    "w": "split_road@hades8",
+    "s": "center_room2@hades8",
+    "n": "theft_fourth@hades8"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "murder_first@hades8": {
+   "title": "Torment of the Murderer: The Fiery Hall",
+   "desc": "Now THIS is the Hades you have heard the horror tales of! You are surrounded on all sides by dancing flames, and smell the strong reek of brimstone. The souls here writhe as the flames burn them over and over, and gremlins wreak even further havoc by repeatedly stabbing them in the back, or slashing their throats. Their screams are deafening, and you find your knees getting a little weak at the sight, but it is a most fitting punishment for these souls, who spent their lives inflicting death on others for profit. Fortunately, the flames do not harm the living, and you may safely go north. The way you came from is now a solid wall of stone, and somehow this completely fails to surprise you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "The soul of a mercenary screams as a knife is plunged into its back."
+   ],
+   "items": [],
+   "ex": {
+    "n": "murder_second@hades8"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "VIII: Torment of the Murderer"
+  },
+  "murder_fourth@hades8": {
+   "title": "Torment of the Murderer: The Cavern of Fire",
+   "desc": "Now THIS is the Hades you have heard the horror tales of, complete with the fire and brimstone of legends. The damned here scream in agony as they are singed by the flames, and black-winged gremlins run amok with flaming knives, stabbing the souls in the back, or slashing their throats without mercy. Luckily for you, the flames have no effect on living skin and bone, and you can either go south, further into the fiery hall, or north to the summit of a very steep hillside.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of the assassin howls silently as its throat is cut by a gremlin."
+   ],
+   "items": [],
+   "ex": {
+    "s": "murder_third@hades8",
+    "n": "steep_hill@hades8"
+   },
+   "pos": [
+    -1,
+    4,
+    0
+   ],
+   "region": "VIII: Torment of the Murderer"
+  },
+  "murder_second@hades8": {
+   "title": "Torment of the Murderer: The Flaming Hallway",
+   "desc": "The flames dance even higher in here, and the brimstone smell makes you choke. The souls here are in complete misery; not only do the flames burn them as they wander around, but gremlins wreak even further havoc by repeatedly stabbing them in the back, or slashing their throats. Their screams are deafening, and you find your knees getting a little weak at the sight, but you feel no pity for the damned here, who spent their lives as assassins and mercenaries. Fortunately, the flames do not burn living flesh, and you may safely go north or south from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "An ugly little gremlin wreaks havoc with its knife and loves it. (hidden)",
+    "The soul of the assassin howls silently as its throat is cut by a gremlin."
+   ],
+   "items": [],
+   "ex": {
+    "s": "murder_first@hades8",
+    "n": "murder_third@hades8"
+   },
+   "pos": [
+    0,
+    2,
+    0
+   ],
+   "region": "VIII: Torment of the Murderer"
+  },
+  "murder_third@hades8": {
+   "title": "Torment of the Murderer: The Blazing Hall",
+   "desc": "You always wondered if Hades was all the fire and brimstone that the fanatical priests have screamed about for so long. Well, this part of it sure is! The souls here writhe as the flames burn them without mercy, and their pains are increased by the gremlins who gleefully plant their flaming knives in the backs of some of the souls, and rake them across the throats of the others. The screams are deafening, and you feel a little sick to your stomach. Is it because you are repulsed by all this death, or because you fear your less-than-gentle lifestyle will land you in here with them? You can go either north or south from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x4] A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "An ugly little gremlin wreaks havoc with its knife and loves it. (hidden)",
+    "The soul of a mercenary screams as a knife is plunged into its back."
+   ],
+   "items": [],
+   "ex": {
+    "s": "murder_second@hades8",
+    "n": "murder_fourth@hades8"
+   },
+   "pos": [
+    -1,
+    3,
+    0
+   ],
+   "region": "VIII: Torment of the Murderer"
+  },
+  "pact_fifth2@hades8": {
+   "title": "Torment of the Soul-Sellers: The Barren Chamber",
+   "desc": "This room is completely empty, and the walls are made of the same black onyx as all the others. If it were not for the doors to both the north and south of you, you would think that your light had failed you. No soul inhabits this room yet, and you wonder who will be chosen to dwell here, surrounded by painful reminders of their foolish dealings with the Dark One. A sudden, sharp pain grips your chest, and you have wild thoughts of this becoming YOUR home for eternity. You can go back south, or through the carved door to the north. You know for sure you don't want to stay here.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "pact_fourth2@hades8",
+    "n": "pact_sixth2@hades8"
+   },
+   "pos": [
+    0,
+    9,
+    -2
+   ],
+   "region": "VIII: Soul-Sellers"
+  },
+  "pact_first2@hades8": {
+   "title": "Torment of the Soul-Sellers: The Foyer",
+   "desc": "This room is rather dark, and you don't see any walls to it. OOPS - you just bumped into one. They seem to be carved from black onyx, and so do not reflect your light back at all. You can make out a large, intricately carved wooden door about twenty feet to the north of you, but standing in the way is a very ugly harpy. You don't like the thought of tangling with such an ugly smelly creature, but there's no way back up, and it's standing in front of the only other direction you can go.",
+   "flags": "",
+   "mobs": [
+    "A hideously ugly harpy squawks menacingly as you get too close to",
+    "the door. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "n": "pact_second2@hades8"
+   },
+   "pos": [
+    0,
+    5,
+    -2
+   ],
+   "region": "VIII: Soul-Sellers"
+  },
+  "pact_fourth2@hades8": {
+   "title": "Torment of the Soul-Sellers: The Quarters of Althia",
+   "desc": "Unlike all the rooms before this, you can actually see where the walls are in here! They are made of the same mysterious onyx, but they are decorated with many bloodstained tapestries. Broken marble and alabaster statues pose imperfectly around the room. If all these treasures were intact, they would be worth a lifetime's fortune, but now they are junk. It looks like Althia's wealth was somehow ill-obtained, and she is to be forever reminded of it. You can either go back south, or try and get through the door to the north of you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Althia stands here proudly, and tosses her head haughtily at your",
+    "entrance."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_third2@hades8",
+    "n": "pact_fifth2@hades8"
+   },
+   "pos": [
+    0,
+    8,
+    -2
+   ],
+   "region": "VIII: Soul-Sellers"
+  },
+  "pact_second2@hades8": {
+   "title": "Torment of the Soul-Sellers: The Chamber of Talrik",
+   "desc": "This room, too, is carved of that strange black onyx that simply swallows your light, so you have no idea where the walls are. Many things lie strewn on the floor in this room, as if they were thrown in a fit of rage. Among them are a rusting crown and a moth-eaten cape. Another door is directly to your north, as intricately carved as the one you walked through. Fortunately for you, the door to the south is still there too.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Talrik looks you up and down coldly and squares his shoulders, ready to",
+    "defend himself."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_first2@hades8",
+    "n": "pact_third2@hades8"
+   },
+   "pos": [
+    0,
+    6,
+    -2
+   ],
+   "region": "VIII: Soul-Sellers"
+  },
+  "pact_sixth2@hades8": {
+   "title": "Torment of the Soul-Sellers: Before Queen Jezebel's Lair",
+   "desc": "This room is not carved out of the same onyx that marked the other rooms, but it is still dark. The walls, the benches, and the door behind you have been blackened, as if a terrible fire had ravaged it. In fact, it seems that the only thing completely intact is the extremely large door leading into the Queen's Lair. Its exquisitely carved face has been coated with pure gold, and it gleams invitingly. However, it is guarded by an elven woman who appears to be a witch. She scowls at your intrusion and raises her staff threateningly. You'd better hope that door to the south is still open....",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Jolien guards the Queen's Lair with a scowl on her face. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_fifth2@hades8",
+    "n": "queens_lair@hades8"
+   },
+   "pos": [
+    0,
+    10,
+    -2
+   ],
+   "region": "VIII: Soul-Sellers"
+  },
+  "pact_third2@hades8": {
+   "title": "Torment of the Soul-Sellers: The Lair of Grymwulf",
+   "desc": "As all the rooms before it, this chamber is carved of the mysterious black onyx. A few articles of tattered leather armour lie on the floor here, as does a blunted and rusty longsword, and a withered branch of some type. Perhaps Grymwulf himself was the warrior depicted in the carving on the door to this room. Your light flickers and dances, but still cannot see any sign of where a wall may be placed. All you can see is that large door to the north of you, and the other door behind you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Grymwulf draws his sword as he sees you enter."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_second2@hades8",
+    "n": "pact_fourth2@hades8"
+   },
+   "pos": [
+    0,
+    7,
+    -2
+   ],
+   "region": "VIII: Soul-Sellers"
+  },
+  "queens_lair@hades8": {
+   "title": "Reward of the Soul-Sellers: Queen Jezebel's Lair",
+   "desc": "Augh! The lights in here nearly blind you after the near-total darkness of the rooms leading to it. A huge marble throne sits against the east wall, and two bright lanterns blaze on either side of it. Hanging on the wall opposite it is a portrait of the most beautiful human woman you've ever seen in your life. You wonder if that could possibly have been Queen Jezebel when she was alive. All you know now is that she has been made the ruler of all the wicked souls, and dominates them in the form of the Dark One's serpent.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Queen Jezebel sees you approaching and rears her head to strike."
+   ],
+   "items": [],
+   "ex": {
+    "s": "pact_sixth2@hades8"
+   },
+   "pos": [
+    0,
+    11,
+    -2
+   ],
+   "region": "VIII: Soul-Sellers"
+  },
+  "slan_first@hades8": {
+   "title": "Torment of the Slanderous: The Bloodstained Room",
+   "desc": "The floor and walls of this room are coated with dried blood, and so are the souls in this room. They appear to be itching very badly, but scratching themselves cuts through their clothing and skin, making them bleed and scream in pain. These are the ones whose vile rumors and sharp tongues made life miserable for others around them. Now their razor-sharp fingernails shall make their lives miserable if they try to seek relief from the itching. The path to the north has vanished behind you, but you can keep going south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of the slanderer screams as its attempts to scratch cut its",
+    "leg open to the bone."
+   ],
+   "items": [],
+   "ex": {
+    "s": "slan_second@hades8"
+   },
+   "pos": [
+    1,
+    4,
+    0
+   ],
+   "region": "VIII: Torment of the Slanderous"
+  },
+  "slan_fourth@hades8": {
+   "title": "Torment of the Slanderous: The Blood-Filled Room",
+   "desc": "The floor and walls of this room are coated with dried blood, and so are the souls in this room. They appear to be itching very badly, but scratching themselves only replaces the itch with agony. Their sharp fingernails draw blood in parallel lines, making them scream in pain. These are the ones whose vile rumors and sharp tongues made life miserable for others around them. Now their razor-sharp fingernails shall make their lives miserable if they try to seek relief from the itching. You can either go north, among more of the slanderous souls, or south to what looks like a crossroads.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of a rumormonger weeps for its life of vicious talk."
+   ],
+   "items": [],
+   "ex": {
+    "s": "crossrd_room@hades8",
+    "n": "slan_third@hades8"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "VIII: Torment of the Slanderous"
+  },
+  "slan_second@hades8": {
+   "title": "Torment of the Slanderous: The Bloody Room",
+   "desc": "The floor and walls of this room are drenched with dried blood, and so are the souls in this room. They appear to be itching very badly, but every time they try and scratch, their fingernails slice deeply into their skin, making them bleed profusely and causing them to scream in excruciating pain. These souls are the ones known and reviled for their slanderous gossip when they were alive. Their fingernails are now every bit as sharp as their tongues, and cause them as much pain here as their rumors caused other people in life. You can follow this bloodied path to either the north or south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x6] A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "A gremlin cackles as one of the souls accidentally slices off her own",
+    "arm. (hidden)",
+    "The soul of a rumormonger weeps for its life of vicious talk."
+   ],
+   "items": [],
+   "ex": {
+    "s": "slan_third@hades8",
+    "n": "slan_first@hades8"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "VIII: Torment of the Slanderous"
+  },
+  "slan_third@hades8": {
+   "title": "Torment of the Slanderous: The Snake Room",
+   "desc": "There is no blood on the floor here, and the souls here have no fingernails to scratch themselves with. Instead, you see that all the souls in this room have the heads of cobras! Instead of scratching themselves to relieve their itching, they have to bite themselves, and they shiver in agony as their own venom courses through their bodies. The vicious rumors that these souls spread in their lifetimes succeeded in turning people against each other. As these souls poisoned the love between families and friends when they lived, so they must poison themselves for eternity here. You may leave to either the north or south from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gremlin cackles as one of the souls accidentally slices off her own",
+    "arm. (hidden)",
+    "The soul of the slanderer screams as its attempts to scratch cut its",
+    "leg open to the bone."
+   ],
+   "items": [],
+   "ex": {
+    "s": "slan_fourth@hades8",
+    "n": "slan_second@hades8"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "VIII: Torment of the Slanderous"
+  },
+  "split_road@hades8": {
+   "title": "Torment of the Wicked: A Gravel Road",
+   "desc": "You find yourself standing at the bend of a gravel road. You look both to the south and the north, where the road leads and begin to get very nervous. A large torch burns at the side of the road to light it, but the shadows are still very present here, and you think you hear things moving around inside their dark sanctuary. You really don't want to spend very long here, but the road does seem to be deserted in both directions, so you might be safe for a while.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "dec_fourth@hades8",
+    "n": "center_room2@hades8"
+   },
+   "pos": [
+    -2,
+    0,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "steep_hill@hades8": {
+   "title": "Torment of the Wicked: At the Top of a Steep Hill",
+   "desc": "This path ends abruptly at the top of a very steep hill. You try and look to see where it leads, but you only see darkness. The path down is littered with sand, and you don't know if you'd be able to climb back up if you started down it. Still, you don't want to linger for very long in this room; the shadows here are awfully spooky, and you think you see things moving around in them. You look behind you, and realize that the path south is lost in a thick black fog.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "murder_fourth@hades8",
+    "d": "steep_trail@hades8"
+   },
+   "pos": [
+    0,
+    6,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "steep_trail@hades8": {
+   "title": "Torment of the Wicked: A Steep Trail",
+   "desc": "You can barely stop yourself from tumbling head over heels down this insanely steep path. Apparently only souls and demons were intended to travel here. A bit of sand slides down from under your feet as you stop to look here. It is eerily silent, and you feel the shadows tangibly press in to crush you. You try to return up, but the way is too slippery with sand. You have to follow this path all the way down.",
+   "flags": "no-summon no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "pact_first2@hades8"
+   },
+   "pos": [
+    0,
+    5,
+    -1
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "sui_first@hades8": {
+   "title": "Torment of the Suicides: In a Cloud of Black Smoke",
+   "desc": "You are engulfed in a cloud of black smoke that makes you cough incessantly. You can hear the crack of a whip, and a scream as it lands on someone's back. The taunts and cackles of the demons here tell you that this is where all those who committed suicide have been condemned. The smoke stifles their breathing just as they stifled their lives. You look around for the exits, and realize that the smoke is so thick that you can't see any! You can, however, hear more screams in one direction. You think it's east, but you're too disoriented to know for sure.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "The soul of a youth cries out as the whip lands on its back."
+   ],
+   "items": [],
+   "ex": {
+    "e": "sui_second@hades8"
+   },
+   "pos": [
+    -3,
+    5,
+    0
+   ],
+   "region": "VIII: Torment of the Suicide"
+  },
+  "sui_fourth@hades8": {
+   "title": "Torment of the Suicides: The Choking Black Smoke",
+   "desc": "You are engulfed in a cloud of black smoke that makes you choke and gag. You can hear the crack of a whip, and a scream as it lands on someone's back. This is where those who killed themselves have been thrown to rot. They must choke forever in this black smoke, and every day receive one lash on the back for every year longer they would have lived. You suddenly bump into a wall in front of you, and find that there is an exit leading out of the smoke here! You can also hear more screaming to what you think is the west of you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of a soldier sputters and coughs in the black smoke."
+   ],
+   "items": [],
+   "ex": {
+    "e": "fork_path@hades8",
+    "w": "sui_third@hades8"
+   },
+   "pos": [
+    0,
+    5,
+    0
+   ],
+   "region": "VIII: Torment of the Suicide"
+  },
+  "sui_second@hades8": {
+   "title": "Torment of the Suicides: Engulfed in Black Smoke",
+   "desc": "You are engulfed in a cloud of black smoke that makes you choke and gag. You can hear the crack of a whip, and a scream as it lands on someone's back. This is where those who killed themselves have been thrown to rot. They must choke forever in this black smoke, and every day receive one lash on the back for every year longer they would have lived. You look around for the exits, and realize that the smoke is so thick that you can't see any! You can, however, hear more screams. They seem to be coming from the east and west, but you can't really tell.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gremlin runs about whipping the stifled souls. (hidden)",
+    "The soul of a soldier sputters and coughs in the black smoke."
+   ],
+   "items": [],
+   "ex": {
+    "e": "sui_third@hades8",
+    "w": "sui_first@hades8"
+   },
+   "pos": [
+    -2,
+    5,
+    0
+   ],
+   "region": "VIII: Torment of the Suicide"
+  },
+  "sui_third@hades8": {
+   "title": "Torment of the Suicides: Surrounded by Black Smoke",
+   "desc": "You are in the middle of a cloud of black smoke that stings your eyes and tickles your throat. This is where those who died at their own hands must suffer for eternity. Every day, in addition to having to forever suffer in this hot acrid smoke, they must take one lash on the back for every extra year of life they would have had. You look around for the exits, and realize that the smoke is so thick that you can't see any! You can, however, hear more screams. They seem to be coming from the east and west, but you can't really tell.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gremlin runs about whipping the stifled souls. (hidden)",
+    "The soul of a youth cries out as the whip lands on its back."
+   ],
+   "items": [],
+   "ex": {
+    "e": "sui_fourth@hades8",
+    "w": "sui_second@hades8"
+   },
+   "pos": [
+    -1,
+    5,
+    0
+   ],
+   "region": "VIII: Torment of the Suicide"
+  },
+  "theft_first@hades8": {
+   "title": "Torment of the Thief: The Darkened Room",
+   "desc": "Your light grows dim and feeble as you enter this room, and you can hardly see your hand in front of your face. Someone does not want this room well-lit. Suddenly, from behind you, you hear a bloodcurdling scream. You whirl around to see that something has ripped out the stomach of one of the souls that wander sadly among these rooms, and it now lies on the floor. Amazingly, you see no scar or open wound on the body of the victim. A wandering soul whispers to you that all who must suffer here are ones who were famed in the more evil circles as being master thieves and highwaymen. It is very dark in here, but you can make out one exit to the south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "The soul of the pirate screams as its heart is torn from its chest."
+   ],
+   "items": [],
+   "ex": {
+    "s": "theft_second@hades8"
+   },
+   "pos": [
+    0,
+    4,
+    0
+   ],
+   "region": "VIII: Torment of the Thief"
+  },
+  "theft_fourth@hades8": {
+   "title": "Torment of the Thief: The Dark Room",
+   "desc": "Your light barely illuminates this room at all, and you doubt that you can see three feet in front of you. Someone does not want this room well-lit. Suddenly, from behind you, you hear a bloodcurdling scream. You turn around, and your light picks out a pair of lungs that are lying in the dust, obviously torn out of someone's chest. Amazingly, you see no scar or open wound on any of the souls that are nearby. You cover your chest protectively, and probe your light into the corners of this room looking for exits. You can go back north, into a very dim room, or you think you can see a narrow tunnel leading to the south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gremlin cackles wickedly, clenching a fistful of guts. (hidden)",
+    "The soul of a bandit screams, bent double in pain."
+   ],
+   "items": [],
+   "ex": {
+    "s": "inter_section@hades8",
+    "n": "theft_third@hades8"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "VIII: Torment of the Thief"
+  },
+  "theft_second@hades8": {
+   "title": "Torment of the Thief: The Dim Room",
+   "desc": "You peer intently around this dimly lit room, but cannot see very far beyond the small ring your light sheds here. You see a few sad-looking souls in here, and some darker-than-average shadows darting around. Suddenly, from nearby, you hear a wail of agonizing pain. You whirl around to see that something has ripped out the intestine of one of the souls that wander sadly among these rooms, and it now lies in the dust. The souls who have been damned here were famous as pirates and robbers in their lives, but their skills at thievery pale compared to the demons who torture them like this.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "A gremlin cackles wickedly, clenching a fistful of guts. (hidden)",
+    "The soul of a bandit screams, bent double in pain."
+   ],
+   "items": [],
+   "ex": {
+    "s": "theft_third@hades8",
+    "n": "theft_first@hades8"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "VIII: Torment of the Thief"
+  },
+  "theft_third@hades8": {
+   "title": "Torment of the Thief: The Poorly Lit Room",
+   "desc": "Your light does little to augment the very dim lighting in here, but you don't think you'll bump into anyone. Out of nowhere, and not too far away, you hear a bonechilling shriek. You turn to see that something has ripped out the heart of one of the souls that wander sadly among these rooms, and it now lies on the ground. Amazingly, there is no mark on any nearby soul to show that its chest was so plundered. The condemned here are those who lived their entire lives stealing away others' livelihoods, and now they must endure eternity having their vitality slowly stripped from them. The path leads north and south.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of the pirate screams as its heart is torn from its chest."
+   ],
+   "items": [],
+   "ex": {
+    "s": "theft_fourth@hades8",
+    "n": "theft_second@hades8"
+   },
+   "pos": [
+    -1,
+    2,
+    0
+   ],
+   "region": "VIII: Torment of the Thief"
+  },
+  "trea_first@hades8": {
+   "title": "Torment of the Traitor: The Hail of Fire",
+   "desc": "Wow! A fireball falls from thin air and just barely misses your head! You duck, and then realize that you felt no heat coming from that fireball. Just an illusion, perhaps? Not to the souls who are wandering about in this room! You hear howls and screams as the raining flames land on their backs. These souls are the ones who gained the trust of others and then betrayed it. Now the fires of divine wrath punish them for their wicked behaviour. You look behind you, and see that an immense wall of fire now blocks your way to the east. You have little choice save to follow a flagstone path to the west.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of a turncoat howls in agony as a fireball lands on its back."
+   ],
+   "items": [],
+   "ex": {
+    "w": "trea_second@hades8"
+   },
+   "pos": [
+    3,
+    -5,
+    0
+   ],
+   "region": "VIII: Torment of the Treacherous"
+  },
+  "trea_fourth@hades8": {
+   "title": "Torment of the Traitor: The Flaming Rain",
+   "desc": "The fireballs falling in here are much smaller, and much more numerous, so it looks like an everyday hailstorm, except the hailstones are hot rather than cold. Many fall on you, but you do not see or feel your flesh burning. It seems this fire was only meant for the treacherous souls who run around madly in here. Their feeble attempts to avoid being hit with the flames meet with no success, and you hear them scream loudly as they are burned all over. The flagstone path leads east from here, and a second wall of fire blazes to the west of you.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The soul of a spy screams chillingly as she is burned by a fiery missile."
+   ],
+   "items": [],
+   "ex": {
+    "e": "trea_third@hades8",
+    "w": "empty1_room@hades8"
+   },
+   "pos": [
+    0,
+    -5,
+    0
+   ],
+   "region": "VIII: Torment of the Treacherous"
+  },
+  "trea_second@hades8": {
+   "title": "Torment of the Traitor: The Rain of Fire",
+   "desc": "Ouch! A fireball falls from out of nowhere and lands on your left arm! Wait a minute...that didn't really hurt at all! Apparently these flames do not affect living creatures, and only hurt the souls that are wandering around in here. They try to avoid the brimstone hail, but without success, and you hear them wail and cry as the raining flames land on their bodies. These souls were notorious in their lives as being spies and turncoats. They have been condemned here to suffer eternally for their cruelty. The path of flagstones leads both east and west from here.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A devil roams around making sure the souls are in as much misery as",
+    "possible. (hidden)",
+    "A gremlin prods the souls into the path of the falling flames. (hidden)",
+    "The soul of a spy screams chillingly as she is burned by a fiery missile."
+   ],
+   "items": [],
+   "ex": {
+    "e": "trea_first@hades8",
+    "w": "trea_third@hades8"
+   },
+   "pos": [
+    2,
+    -5,
+    0
+   ],
+   "region": "VIII: Torment of the Treacherous"
+  },
+  "trea_third@hades8": {
+   "title": "Torment of the Traitor: The Brimstone Hail",
+   "desc": "You smell the unmistakable reek of brimstone as flaming rocks of it fall from above your head. Fortunately, though, it seems again that these fiery missiles will not burn you. However, they cause tremendous pain to the souls that must wander in here forever. They run like rabbits, trying to dodge the brimstone, but inevitably one or two fall on them, and they scream in unimaginable agony. You flinch once on their behalf, then remember that it is Divine will that they suffer thus, and pitying the damned is a sin in itself. The flagstones will take you either east or west from this room.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A gremlin prods the souls into the path of the falling flames. (hidden)",
+    "The soul of a turncoat howls in agony as a fireball lands on its back."
+   ],
+   "items": [],
+   "ex": {
+    "e": "trea_second@hades8",
+    "w": "trea_fourth@hades8"
+   },
+   "pos": [
+    1,
+    -5,
+    0
+   ],
+   "region": "VIII: Torment of the Treacherous"
+  },
+  "white_light@hades8": {
+   "title": "The Final Torment: A Passage To and From Salvation",
+   "desc": "You blink a few times as you look around. You seem to be floating in a soft white light that has no source. A portal hovers in the air above you, wreathed in white mist as if it were a picture. It does not lead to the Queen's Lair, and you are somewhat thankful. Unless you want to float here forever, you can leave up.",
+   "flags": "no-summon sacred no-mobile no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "market_sq@midgaard"
+   },
+   "pos": [
+    6,
+    0,
+    0
+   ],
+   "region": "VIII: Paths of the Wicked"
+  },
+  "market_sq@midgaard": {
+   "title": "The Market Square",
+   "desc": "A huge ancient oak tree stands majestically in the middle of this place. The Cathedral Square and the great Cathedral of Midgaard are north of here, and the very broad Royal Avenue leads south through the city. Main Street leads east and west.",
+   "flags": "",
+   "mobs": [
+    "A Christmas Tree grows here filling the city with cheer.",
+    "The Newsstand is here.",
+    "A large golden obelisk majestically towers above you."
+   ],
+   "items": [
+    "An unlit Yule lantern hangs by the obelisk.",
+    "A large map of the various parts of Valhalla hangs on the wall."
+   ],
+   "ex": {},
+   "pos": [
+    6,
+    0,
+    1
+   ],
+   "region": "Beyond: Midgaard",
+   "sign": "Midgaard"
+  }
+ }
+}

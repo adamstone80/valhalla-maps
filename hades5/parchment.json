@@ -1,0 +1,41 @@
+{
+ "name": "Hades V: The Lake of Fire",
+ "seed": 35,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "throne": [
+   "Throne",
+   0,
+   56,
+   "middle"
+  ],
+  "lair": [
+   "The Lair",
+   0,
+   56,
+   "middle"
+  ],
+  "grave_ent": [
+   "Graveyard",
+   0,
+   56,
+   "middle"
+  ],
+  "jail_illusion": [
+   "Jail",
+   0,
+   56,
+   "middle"
+  ],
+  "untouched": [
+   "Untouched Room",
+   0,
+   56,
+   "middle"
+  ]
+ }
+}

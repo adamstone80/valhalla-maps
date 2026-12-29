@@ -1,0 +1,333 @@
+{
+ "title": "Hades III: The Fire Pits",
+ "date": "30 December 2026",
+ "rooms": {
+  "ananta_lair@hades3": {
+   "title": "The Lair of Ananta",
+   "desc": "As you emerge from the crevice in the floor you are taken by the soft glow whose source is the far corner of the room. Scattered about you are many bones, some of which look to be human but most are unknown to you. Your intuition alarms you however, for these bones look to be very old, meaning the dragon Ananta must be growing hungry. The smell here is foul, then again, have you ever visited a sweet smelling dragon lair? As you cast your gaze about the lair you notice what looks to be a nest near the source of the glow.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The Dragon Ananta waits here to serve her master."
+   ],
+   "items": [],
+   "ex": {
+    "d": "plane3_rm5@hades3"
+   },
+   "pos": [
+    0,
+    0,
+    1
+   ],
+   "region": "III: Ananta's Lair"
+  },
+  "fire_pits1@hades3": {
+   "title": "The Fire Pits",
+   "desc": "You get a very bad feeling being here. The atmosphere in this sector of the third plane is very different, unexplainable but you know you must watch every move you make. Large craters seemingly tear the landscape up all around you and large uncontrollable fires jut forth from them. If you look closely enough, you can occasionally see some sort of tail swirl out of the pool of fire within the craters. Probably best not to investigate any further.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Yeenoghu the Demon Lord of Gnolls is here.",
+    "[x4] A disgusting Lemure slides across the floor towards you.",
+    "A large Verain stares at you with a lifeless grin."
+   ],
+   "items": [],
+   "ex": {
+    "e": "fire_pits2@hades3",
+    "s": "plane3_rm3@hades3"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "III: Fire Pits"
+  },
+  "fire_pits2@hades3": {
+   "title": "The Fire Pits",
+   "desc": "You get a very bad feeling being here. The atmosphere in this sector of the third plane is very different, unexplainable but you know you must watch every move you make. Large craters seemingly tear the landscape up all around you and large uncontrollable fires jut forth from them. If you look closely enough, you can occasionally see some sort of tail swirl out of the pool of fire within the craters. Probably best not to investigate any further.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "fire_pits1@hades3",
+    "s": "plane3_rm1@hades3",
+    "n": "fire_pits3@hades3"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "III: Fire Pits"
+  },
+  "fire_pits3@hades3": {
+   "title": "The Fire Pits",
+   "desc": "You get a very bad feeling being here. The atmosphere in this sector of the third plane is very different, unexplainable but you know you must watch every move you make. Large craters seemingly tear the landscape up all around you and large uncontrollable fires jut forth from them. If you look closely enough, you can occasionally see some sort of tail swirl out of the pool of fire within the craters. Probably best not to investigate any further.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "fire_pits4@hades3",
+    "s": "fire_pits2@hades3"
+   },
+   "pos": [
+    2,
+    4,
+    0
+   ],
+   "region": "III: Fire Pits"
+  },
+  "fire_pits4@hades3": {
+   "title": "The Fire Pits",
+   "desc": "You get a very bad feeling being here. The atmosphere in this sector of the third plane is very different, unexplainable but you know you must watch every move you make. Large craters seemingly tear the landscape up all around you and large uncontrollable fires jut forth from them. If you look closely enough, you can occasionally see some sort of tail swirl out of the pool of fire within the craters. Probably best not to investigate any further.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "fire_pits3@hades3"
+   },
+   "pos": [
+    3,
+    4,
+    0
+   ],
+   "region": "III: Fire Pits"
+  },
+  "fire_pits5@hades3": {
+   "title": "The Fire Pits",
+   "desc": "You get a very bad feeling being here. The atmosphere in this sector of the third plane is very different, unexplainable but you know you must watch every move you make. Large craters seemingly tear the landscape up all around you and large uncontrollable fires jut forth from them. If you look closely enough, you can occasionally see some sort of tail swirl out of the pool of fire within the craters. Probably best not to investigate any further.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x4] A disgusting Lemure slides across the floor towards you.",
+    "A large Verain stares at you with a lifeless grin."
+   ],
+   "items": [],
+   "ex": {
+    "e": "fire_pits6@hades3",
+    "w": "plane3_rm1@hades3"
+   },
+   "pos": [
+    3,
+    2,
+    0
+   ],
+   "region": "III: Fire Pits"
+  },
+  "fire_pits6@hades3": {
+   "title": "The Fire Pits",
+   "desc": "You get a very bad feeling being here. The atmosphere in this sector of the third plane is very different, unexplainable but you know you must watch every move you make. Large craters seemingly tear the landscape up all around you and large uncontrollable fires jut forth from them. If you look closely enough, you can occasionally see some sort of tail swirl out of the pool of fire within the craters. Probably best not to investigate any further.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "fire_pits7@hades3",
+    "w": "fire_pits5@hades3"
+   },
+   "pos": [
+    4,
+    2,
+    0
+   ],
+   "region": "III: Fire Pits"
+  },
+  "fire_pits7@hades3": {
+   "title": "The Fire Pits",
+   "desc": "You get a very bad feeling being here. The atmosphere in this sector of the third plane is very different, unexplainable but you know you must watch every move you make. A very audible shriek can be heard but its source can't be placed. It almost feels as if the shriek is coming from every direction at once. Actually now that you think about it, the shriek is coming from you!",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "fire_pits6@hades3"
+   },
+   "pos": [
+    5,
+    2,
+    0
+   ],
+   "region": "III: Fire Pits"
+  },
+  "plane3_rm1@hades3": {
+   "title": "The Third Plane",
+   "desc": "Luckily you didn't wind up like the corpses scattered about the ground here. You are actually lucky, you landed on one to break your fall and though it smells vile, you are still alive. This area looks similar to the first plane, except every few feet a stalagmite juts from the earth, creating somewhat of an obstacle course for you to get through. You could easily get lost here!",
+   "flags": "no-summon no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A disgusting Lemure slides across the floor towards you.",
+    "A large Verain stares at you with a lifeless grin.",
+    "A Minotaur is scavenging here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "fire_pits5@hades3",
+    "w": "plane3_rm3@hades3",
+    "s": "plane3_rm2@hades3",
+    "n": "fire_pits2@hades3"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "plane3_rm2@hades3": {
+   "title": "The Third Plane",
+   "desc": "The only light provided by this room comes from the many fires jutting from the cracks in the ground you walk on. On the walls you can see deep scratch marks embedded within. At first they look like something that could have been made from a creature above but at closer inspection your doubts are confirmed. These were definitely carved here by some sort of devil, one who makes use of a powerful looking acid it seems from the way the rock 'melts' away from the scratches. Exits lead in all directions.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] Yeenoghu the Demon Lord of Gnolls is here.",
+    "[x2] A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "w": "plane3_rm4@hades3",
+    "s": "plane3_rm8@hades3",
+    "n": "plane3_rm1@hades3"
+   },
+   "pos": [
+    2,
+    1,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "plane3_rm3@hades3": {
+   "title": "The Third Plane",
+   "desc": "This plane of hell has seemingly opened up, appearing much more expansive than the upper plane. The walls have deep scratches every few feet, perhaps something was marking its territory. Far off to the east you see bright flickers of red tinted light, looks like the cause is a fire but then again there haven't been many rooms here without them. A violent shrieking sound suddenly bursts from far to the west, maybe that direction is not such a good idea.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Yeenoghu the Demon Lord of Gnolls is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane3_rm1@hades3",
+    "w": "plane3_rm6@hades3",
+    "s": "plane3_rm4@hades3",
+    "n": "fire_pits1@hades3"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "plane3_rm4@hades3": {
+   "title": "The Third Plane",
+   "desc": "This plane of hell has seemingly opened up, appearing much more expansive than the upper plane. The walls have deep scratches every few feet, perhaps something was marking its territory. Far off to the east you see bright flickers of red tinted light, looks like the cause is a fire but then again there haven't been many rooms here without them. A violent shrieking sound suddenly bursts from far to the west, maybe that direction is not such a good idea.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane3_rm2@hades3",
+    "w": "plane3_rm5@hades3",
+    "n": "plane3_rm3@hades3"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "plane3_rm5@hades3": {
+   "title": "The Third Plane",
+   "desc": "This plane of hell has seemingly opened up, appearing much more expansive than the upper plane. The walls have deep scratches every few feet, perhaps something was marking its territory. Far off to the east you see bright flickers of red tinted light, looks like the cause is a fire but then again there haven't been many rooms here without them. A violent shrieking sound suddenly bursts from far to the west, maybe that direction is not such a good idea. You notice the ceiling of this room gets lower towards the northeastern corner of the room where there appears to be a crevice just large enough for one member of your party to squeeze through.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane3_rm4@hades3",
+    "u": "ananta_lair@hades3",
+    "n": "plane3_rm6@hades3"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "plane3_rm6@hades3": {
+   "title": "The Third Plane",
+   "desc": "You notice to the west that the ground starts a steady descent and as far as you look you cannot see the destination of such a route. The walls around you here are a lot darker than those you have noticed before, maybe the lasting fires of hell have charred them to this point. The screams you heard before most certainly come from the west and they do sound a bit closer now. Exits lead in all directions.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane3_rm3@hades3",
+    "w": "plane3_rm7@hades3",
+    "s": "plane3_rm5@hades3",
+    "n": "plane3_rm3@hades3"
+   },
+   "pos": [
+    -1,
+    1,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "plane3_rm7@hades3": {
+   "title": "The Third Plane",
+   "desc": "You have reached the end of the descent in this direction. You can turn back and explore the caverns back towards the east or perhaps try to fit your body through a small crack in the ground. It does seem big enough for you to pass through but you cannot see anything clearly in that direction and who knows what may lie in wait beyond. The screams are now almost deafening and send a chill up your spine with every new occurrence.",
+   "flags": "no-mobile no-weather",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "plane3_rm6@hades3",
+    "d": "gateway_3@hades4",
+    "s": "plane3_rm5@hades3"
+   },
+   "pos": [
+    0,
+    1,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "plane3_rm8@hades3": {
+   "title": "The Third Plane",
+   "desc": "It appears you may have stumbled upon some sort of maze, this place looks just like the room you were in, although it could be some sort of illusion. Asmodeus is quite known for casting confusion spells in the hopes to unknowingly lure adventurers to his mercy below on the ninth plane.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A disgusting Lemure slides across the floor towards you."
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane3_rm2@hades3",
+    "s": "plane3_rm5@hades3"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "III: The Third Plane"
+  },
+  "gateway_3@hades4": {
+   "title": "Gateway Between the Planes",
+   "desc": "A large gateway stands here. Waves of evil emanate from the black arch. The bright, flashing colors of the gateway are in strange contrast to the surrounding landscape. All colors, other than the gateway, have faded to a shadowy, dull gray. The grey ground feels almost insubstantial under your feet. From what you can see in the haze, the land extends out in all directions.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "u": "plane3_rm7@hades3"
+   },
+   "pos": [
+    0,
+    1,
+    -1
+   ],
+   "region": "Beyond: Hades IV",
+   "sign": "Hades IV"
+  }
+ }
+}

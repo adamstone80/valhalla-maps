@@ -26,8 +26,16 @@ ZONES = {"gremlin": ("Barnham's farm, overrun by gremlins and grumpkins, and the
          "midgaard": ("The city of Midgaard: streets, shops, cathedral, river, park and walls", "market_sq@midgaard"),
          "farm": ("Orchards, crops, barns, pastures, meadows and the pond", "farm_6@farm"),
          "cypress": ("The forest west of Midgaard: trails, stable yard, tree circle and river", "trail1@cypress"),
-         "etznab": ("The ancient woods south of Midgaard, the central trail and the ancient tree", "n_incline@etznab")}
-LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf", "farm", "cypress", "etznab"}  # neighbour folders that have a map to link to
+         "etznab": ("The ancient woods south of Midgaard, the central trail and the ancient tree", "n_incline@etznab"),
+         "hades1": ('The first plane: fiery caverns, a rope bridge and marble courts', "ent_hell@hades1"),
+         "hades2": ('Molting caves, tar pits and minotaur dwellings', "molt_entrance@hades2"),
+         "hades3": ('The third plane, its fire pits and the lair of Ananta', "plane3_rm1@hades3"),
+         "hades4": ('The Shadow Plane, the Maze of Shadows and the castle gates', "gateway_3@hades4"),
+         "hades5": ('The lake of fire, the illusions, the graveyard and the throne', "plane5_rm1@hades5"),
+         "hades6": ('The Abyss: edge, depths, floor and the edge of infinity', "entrance@hades6"),
+         "hades7": ('The torments of the worldly and the soul-sellers', "center_room@hades7"),
+         "hades8": ('The torments of the wicked and the soul-sellers', "center_room2@hades8")}
+LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf", "farm", "cypress", "etznab", "hades1", "hades2", "hades3", "hades4", "hades5", "hades6", "hades7", "hades8"}  # neighbour folders that have a map to link to
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
 def link_parchment(zone):
     """Add the '2D Parchment map' view button to zones that have one."""

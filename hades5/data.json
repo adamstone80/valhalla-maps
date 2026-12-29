@@ -1,0 +1,643 @@
+{
+ "title": "Hades V: The Lake of Fire",
+ "date": "30 December 2026",
+ "rooms": {
+  "accuse_illusion@hades5": {
+   "title": "Guard's Office",
+   "desc": "You are inside the guards' office. Through the window in the northern wall you see the Bank beyond the village road. There is a sign hanging on the wall. You get the feeling the walls around you are a living illusion.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Adolf the Captain of the guard is here."
+   ],
+   "items": [],
+   "ex": {
+    "e": "lair@hades5",
+    "s": "jail_illusion@hades5"
+   },
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "region": "V: Illusions"
+  },
+  "altar_illusion@hades5": {
+   "title": "The Wizard's Personal Altar",
+   "desc": "You stand before the personal altar of worship of Tobas of Telven. There is a small dais with a statue of Odin resting at its center. As you stand here, you feel less fatigued. You notice the spring is slowly creeping back into your step, and that your spirits are lifting. Somehow you get the feeling you stand in a living illusion!",
+   "flags": "no-summon sacred no-mobile indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Tobas the wizard is standing here, trying to work out the finer points of",
+    "his newest spell to open jars. Somehow this does not seem like Tobas, this",
+    "person appears a bit too calm and reserved to be the wizard!"
+   ],
+   "items": [],
+   "ex": {
+    "n": "sm_path2@hades5"
+   },
+   "pos": [
+    2,
+    -1,
+    0
+   ],
+   "region": "V: Illusions"
+  },
+  "cave_illusion@hades5": {
+   "title": "The Fiery Cave",
+   "desc": "Ouch!...Hot Hot Hot! Great amounts of flame and steam issue forth from the floor of the cave. To the north you can see a great wooden doorway, however it looks pretty solidly bolted. I doubt you could get through and you might not want to anyway! As you stand here pondering your next move you get the overwhelming feeling that this very room is merely illusion!",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "grave_ent@hades5"
+   },
+   "pos": [
+    3,
+    1,
+    0
+   ],
+   "region": "V: Illusions"
+  },
+  "eotp_1@hades5": {
+   "title": "The edge of the plane",
+   "desc": "You walk over and can literally peer off into the fire of Hades as you enter the dark region marking the edge of this plane of Hades. All life is barred from this area of land and all liquid boils away faster than thought possible. It seems so hot, you're surprised that your blood doesn't start to boil right in your veins! All exits out of this place seem better than staying here except the one that leads off of the frying pan and into the fire.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "eotp_2@hades5",
+    "w": "off_plane@hades5",
+    "s": "off_plane@hades5",
+    "n": "off_plane@hades5"
+   },
+   "pos": [
+    0,
+    3,
+    0
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "eotp_2@hades5": {
+   "title": "The edge of the plane",
+   "desc": "You walk over and can literally peer off into the fire of Hades as you enter the dark region marking the edge of this plane of Hades. All life is barred from this area of land and all liquid boils away faster than thought possible. It seems so hot, you're surprised that your blood doesn't start to boil right in your veins! All exits out of this place seem better than staying here except the one that leads off of the frying pan and into the fire. The feeling that you walk the planes of illusion is still near but drifting as you move towards the north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "eotp_3@hades5",
+    "w": "eotp_1@hades5",
+    "s": "open_plot@hades5",
+    "n": "off_plane@hades5"
+   },
+   "pos": [
+    2,
+    3,
+    0
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "eotp_3@hades5": {
+   "title": "The edge of the plane",
+   "desc": "You walk over and can literally peer off into the fire of Hades as you enter the dark region marking the edge of this plane of Hades. All life is barred from this area of land and all liquid boils away faster than thought possible. It seems so hot, you're surprised that your blood doesn't start to boil right in your veins! All exits out of this place seem better than staying here except the one that leads off of the frying pan and into the fire.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "off_plane@hades5",
+    "w": "eotp_2@hades5",
+    "s": "off_plane@hades5",
+    "n": "off_plane@hades5"
+   },
+   "pos": [
+    3,
+    3,
+    0
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "grave_ent@hades5": {
+   "title": "The graveyard entrance",
+   "desc": "You stand before a HUGE iron gate that makes the city walls of Midgaard look like a child's sand castle. The wrought iron fence is over 15 feet tall and is topped with towers that shine blue flame from one to the next, making it impossible to ever cross over the top. The only way in is through the front gates. Atop the towers holding the gate are a pair of well-crafted black statues. You see what appears to be a cave to the east and the graveyard continues through the gates to the north. The feeling that you stand in mere illusion grows stronger.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [
+    "[x2] Atop the tower stands a statue of a gargoyle carved of jet black stone."
+   ],
+   "ex": {
+    "s": "sm_path2@hades5",
+    "e": "cave_illusion@hades5",
+    "d": "pit_despair@hades5",
+    "w": "sm_path1@hades5",
+    "n": "open_plot@hades5"
+   },
+   "pos": [
+    2,
+    1,
+    0
+   ],
+   "region": "V: Graveyard and Underground"
+  },
+  "jail_illusion@hades5": {
+   "title": "The Jail",
+   "desc": "You are in a dark and humid jail. The dark stone walls are hard and cold to the touch. A heavy steel door, supposed to keep prisoners inside the jail, is in the north stone wall. The very fabric of reality here seems all too bleak, this seems like an illusion!",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "n": "accuse_illusion@hades5"
+   },
+   "pos": [
+    0,
+    -1,
+    0
+   ],
+   "region": "V: Illusions"
+  },
+  "lair@hades5": {
+   "title": "The Lair",
+   "desc": "The odor in this room is unbearable. Smoke fills the room from the river of lava that bubbles through it. Small, green mushrooms grow all over the banks of the river, shedding a green hue to the entire room. Human skeletons and half burned corpses litter the floor from wall to wall. Then, just as you thought this nightmare might be completely harmless to you......",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "sm_path2@hades5",
+    "w": "accuse_illusion@hades5",
+    "n": "sm_path1@hades5"
+   },
+   "pos": [
+    1,
+    0,
+    0
+   ],
+   "region": "V: Throne and Lair"
+  },
+  "off_plane@hades5": {
+   "title": "Off the plane",
+   "desc": "As you leap from the edge you get a last glimpse of the planes of illusion far behind you now. You tumble head over heels down into the blackness below. As you near the end of your fall you seem to float slowly so that your touchdown into the next plane will not crush you instantly. Apparently forces are at work seeing to your safe landing. You finally reach the planes of souls.",
+   "flags": "no-summon no-weather indoors no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "entrance@hades6"
+   },
+   "pos": [
+    2,
+    4,
+    0
+   ],
+   "region": "V: Throne and Lair"
+  },
+  "open_plot@hades5": {
+   "title": "An open plot",
+   "desc": "There are several holes dug waiting to be filled with coffins. A strange mist covers the land here and flows in and out of the holes. To the north you see the barren land marking the end of this plane. To the south you can return back to the entrance of this God forsaken place. You feel an evil presence nearby, maybe it is just an illusion. One of these strange plots looks like you could Enter it if you tried, but I doubt that would be a great idea.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "grave_ent@hades5",
+    "n": "eotp_2@hades5"
+   },
+   "pos": [
+    2,
+    2,
+    0
+   ],
+   "region": "V: Graveyard and Underground"
+  },
+  "pit_despair@hades5": {
+   "title": "The Pit of Despair",
+   "desc": "You have emerged from the underground into what looks like a cavernous ledge of sorts. This place reminds you of the rocky planes of hell, but you have never ventured into anything that looked like this. There are several full corpses in one corner and many scattered bones in the others. Which pile will your bones lay to rest?",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A scorched chest stands at the edge of the pit.",
+    "[x2] A fire lizard slithers forward ready to strike!",
+    "The brutish Pit Guard waits glaring at you. (hidden)"
+   ],
+   "items": [],
+   "ex": {
+    "d": "plane5_rm2@hades5"
+   },
+   "pos": [
+    2,
+    1,
+    -1
+   ],
+   "region": "V: Graveyard and Underground"
+  },
+  "plane5_rm10@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. As you take in your surroundings, suddenly a large fiery tendril emerges from the lake, twisting and writhing just inches from your face.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [],
+   "ex": {
+    "s": "plane5_rm9@hades5",
+    "w": "plane5_rm11@hades5"
+   },
+   "pos": [
+    5,
+    2,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm11@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. A very large skeleton is crumpled in the corner, but try as you might you cannot place what creature could possibly have such a bone structure.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x3] A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane5_rm10@hades5",
+    "w": "plane5_rm12@hades5"
+   },
+   "pos": [
+    4,
+    2,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm12@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. In the wall right next to you there is a very large hole, it seems menacing.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane5_rm11@hades5",
+    "w": "plane5_rm1@hades5"
+   },
+   "pos": [
+    3,
+    2,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm1@hades5": {
+   "title": "The Entrance to the Fifth Plane",
+   "desc": "You descend from the plane of shadows onto the embankment of a shimmering lake of fire. This place looks to be the northwest corner of the perimeter of land surrounding the lake. As close as you are to the scorching flames you would normally have burst into a fiery blaze by now, unexplainably you are unharmed! Off to the southeast in the center of the firelake you see a small island, at least it looks to be an island but it is hard to tell from here. There doesn't seem to be any way across the lake from here though, maybe somewhere along the perimeter you can find a means of transport.",
+   "flags": "no-summon no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "plane5_rm12@hades5",
+    "s": "plane5_rm2@hades5"
+   },
+   "pos": [
+    2,
+    2,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm2@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. There are many scattered bones lying about, from the looks of it probably enough to make up the skeletons of a medium sized expedition. One bone lies next to what appears to be a rather large crevice in the rock wall. There is a foul stench coming from above, it seems like you could climb up to see what is there.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [],
+   "ex": {
+    "u": "pit_despair@hades5",
+    "s": "plane5_rm3@hades5",
+    "n": "plane5_rm1@hades5"
+   },
+   "pos": [
+    2,
+    1,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm3@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [
+    "A cloth tunic lies at your feet."
+   ],
+   "ex": {
+    "s": "plane5_rm4@hades5",
+    "n": "plane5_rm2@hades5"
+   },
+   "pos": [
+    2,
+    0,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm4@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. The flames, which jut persistently from the lake, begin to spin and swirl in the air until they come together to form a large shape resembling a human arm.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane5_rm5@hades5",
+    "n": "plane5_rm3@hades5"
+   },
+   "pos": [
+    2,
+    -1,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm5@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. You notice a large crevice in the rock wall.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "[x2] A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [],
+   "ex": {
+    "e": "plane5_rm6@hades5",
+    "w": "plane5_rm4@hades5"
+   },
+   "pos": [
+    3,
+    -1,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm6@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. You see the first signs of recent life since your descent from the shadow plane, a heap of blood and gore splattered to the wall behind you. Your judgement tells you whatever it was has been killed only a few hours ago, a tingle races up your spine.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "untouched@hades5",
+    "w": "plane5_rm5@hades5"
+   },
+   "pos": [
+    4,
+    -1,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm8@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it. In the corner there is a large crack in the rock wall, looks big enough for something nasty to fit through.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "s": "untouched@hades5",
+    "n": "plane5_rm9@hades5"
+   },
+   "pos": [
+    5,
+    0,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "plane5_rm9@hades5": {
+   "title": "The Fifth Plane",
+   "desc": "You are standing on the embankment which makes up the perimeter of the lake of fire. The ground underfoot is well charred and has grown black as tar over the eons from the constant scorching of the lake. In the center of the lake you see a small island which has a slight glow hovering above it.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "A fire lizard slithers forward ready to strike!"
+   ],
+   "items": [
+    "A cloth tunic lies at your feet."
+   ],
+   "ex": {
+    "s": "plane5_rm8@hades5",
+    "n": "plane5_rm10@hades5"
+   },
+   "pos": [
+    5,
+    1,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "sm_path1@hades5": {
+   "title": "The smouldering path",
+   "desc": "The landscape is vastly different from the previous ones. It seems every step lands you in a new setting and some seem impossible to comprehend. The path here smoulders from the heat radiating all around, it leads north, east and south.",
+   "flags": "no-summon sacred no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "e": "grave_ent@hades5",
+    "s": "lair@hades5",
+    "n": "throne@hades5"
+   },
+   "pos": [
+    1,
+    1,
+    0
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "sm_path2@hades5": {
+   "title": "The smouldering path",
+   "desc": "You now stand in a landscape so different from where you just were. It seems everywhere you turn you wind up in a new setting and some seem impossible to comprehend. The path you walk now smoulders from the heat radiating all around, it leads north, west and south.",
+   "flags": "no-summon sacred no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "lair@hades5",
+    "s": "altar_illusion@hades5",
+    "n": "grave_ent@hades5"
+   },
+   "pos": [
+    2,
+    0,
+    0
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "throne@hades5": {
+   "title": "The Throne Room",
+   "desc": "This wondrous room is filled with all the splendor a king such as Welmar would own. A majestic throne fills the entire west wall. On the east wall two large bardiches are mounted in an X as a symbol of the war torn planes above-ground. In the center of the room there is a large oak table with a beautiful glossy surface. There are richly upholstered chairs lining the oak table. This room reeks of riches.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "Tom, the king's lifeguard, is here. (hidden)",
+    "Tim, the king's lifeguard, is here. (hidden)",
+    "King Welmar is here."
+   ],
+   "items": [
+    "Two golden goblets rest on the table before you."
+   ],
+   "ex": {
+    "s": "sm_path1@hades5"
+   },
+   "pos": [
+    1,
+    2,
+    0
+   ],
+   "region": "V: Throne and Lair"
+  },
+  "under_ground1@hades5": {
+   "title": "Under the ground",
+   "desc": "You have been dragged down beneath the surface and left here to fend for yourself. The Horseman is nowhere in sight now and you notice the only exit is down.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "under_ground2@hades5"
+   },
+   "pos": [
+    8,
+    0,
+    0
+   ],
+   "region": "V: Graveyard and Underground"
+  },
+  "under_ground2@hades5": {
+   "title": "Under the ground",
+   "desc": "You have been dragged down beneath the surface and are being brought to stand forth before the evil lord Asmodeus. There does not seem to be any way to escape. There are some corpses here with you, perhaps you are not the first to be taken down into the depths of hell.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "d": "under_ground3@hades5"
+   },
+   "pos": [
+    8,
+    0,
+    -1
+   ],
+   "region": "V: Graveyard and Underground"
+  },
+  "under_ground3@hades5": {
+   "title": "Under the ground",
+   "desc": "You have come to what seems a dead end. The only thing that looks promising is a small crevice in the wall, it looks big enough to perhaps allow you entrance. The temperature grows increasingly hotter as you descend at the will of the Horseman. It does not seem to affect him but you don't think you can take much more!",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    8,
+    0,
+    -2
+   ],
+   "region": "V: Graveyard and Underground"
+  },
+  "under_lake1@hades5": {
+   "title": "Under the FireLake",
+   "desc": "You are defying the laws of physics just by being here! You can clearly see the lake of fire directly overhead, yet you are unharmed and seem to be standing on solid ground. The shimmering of the flames above provides enough of a light source to guide your way. The only noticeable exit is south.",
+   "flags": "",
+   "mobs": [
+    "The evil lord Asmodeus towers before you grinning evilly."
+   ],
+   "items": [],
+   "ex": {
+    "s": "throne@hades5"
+   },
+   "pos": [
+    1,
+    3,
+    0
+   ],
+   "region": "V: Under the Fire Lake"
+  },
+  "under_lake2@hades5": {
+   "title": "Under the FireLake",
+   "desc": "You are defying the laws of physics just by being here! You can clearly see the lake of fire directly overhead, yet you are unharmed and seem to be standing on solid ground. The shimmering of the flames above provides enough of a light source to guide your way. The only noticeable exit is east.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The evil lord Asmodeus towers before you grinning evilly."
+   ],
+   "items": [],
+   "ex": {
+    "e": "accuse_illusion@hades5"
+   },
+   "pos": [
+    -1,
+    0,
+    0
+   ],
+   "region": "V: Under the Fire Lake"
+  },
+  "under_lake3@hades5": {
+   "title": "Under the FireLake",
+   "desc": "You are defying the laws of physics just by being here! You can clearly see the lake of fire directly overhead, yet you are unharmed and seem to be standing on solid ground. The shimmering of the flames above provides enough of a light source to guide your way. The only noticeable exit is north.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The evil lord Asmodeus towers before you grinning evilly."
+   ],
+   "items": [],
+   "ex": {
+    "n": "altar_illusion@hades5"
+   },
+   "pos": [
+    2,
+    -2,
+    0
+   ],
+   "region": "V: Under the Fire Lake"
+  },
+  "under_lake4@hades5": {
+   "title": "Under the FireLake",
+   "desc": "You are defying the laws of physics just by being here! You can clearly see the lake of fire directly overhead, yet you are unharmed and seem to be standing on solid ground. The shimmering of the flames above provides enough of a light source to guide your way. The only noticeable exit is west.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [
+    "The evil lord Asmodeus towers before you grinning evilly."
+   ],
+   "items": [],
+   "ex": {
+    "w": "cave_illusion@hades5"
+   },
+   "pos": [
+    4,
+    1,
+    0
+   ],
+   "region": "V: Under the Fire Lake"
+  },
+  "untouched@hades5": {
+   "title": "The Untouched Room",
+   "desc": "You seem to have found one place along the perimeter immune to the fiery tendrils shot from the lake. You can visibly notice the flames approach and recede, defeated by some unseen force guarding this section of the embankment. Your view of the island in the center of the lake is much clearer here, perhaps that indicates some form of connection from here. You notice a sign which has been sculpted directly into the rock wall. The sign reads: Adventurers Beware! Turn back while your blood still remains, travel any further will beckon the ultimate forces of true evil to your presence. Take this as your final warning, the flesh of mortals has no place here! Begone at once!",
+   "flags": "no-summon sacred no-mobile no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {
+    "w": "plane5_rm6@hades5",
+    "n": "plane5_rm8@hades5"
+   },
+   "pos": [
+    5,
+    -1,
+    -2
+   ],
+   "region": "V: The Lake Shore"
+  },
+  "entrance@hades6": {
+   "title": "The Dark Windy Entrance",
+   "desc": "Wild winds gust through this corner of a darkened corridor. Blasts of heat assail you from above while a bone chilling gust blows from the east. The hall is unlit but a faint glow from the east lights your way.",
+   "flags": "no-summon no-weather no-summon-from no-teleport no-teleport-to",
+   "mobs": [],
+   "items": [],
+   "ex": {},
+   "pos": [
+    2,
+    4,
+    -1
+   ],
+   "region": "Beyond: Hades VI",
+   "sign": "Hades VI"
+  }
+ }
+}

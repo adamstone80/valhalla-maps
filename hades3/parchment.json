@@ -1,0 +1,23 @@
+{
+ "name": "Hades III: The Fire Pits",
+ "seed": 33,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "ananta_lair": [
+   "Lair of Ananta",
+   0,
+   56,
+   "middle"
+  ],
+  "fire_pits1": [
+   "Fire Pits",
+   0,
+   56,
+   "middle"
+  ]
+ }
+}

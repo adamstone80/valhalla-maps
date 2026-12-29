@@ -1,0 +1,35 @@
+{
+ "name": "Hades VI: The Abyss",
+ "seed": 36,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "entrance": [
+   "Windy Entrance",
+   0,
+   56,
+   "middle"
+  ],
+  "bridge": [
+   "Bridge of Faith",
+   40,
+   56,
+   "middle"
+  ],
+  "platform": [
+   "Platform",
+   -30,
+   -34,
+   "middle"
+  ],
+  "done": [
+   "Beyond the Abyss",
+   0,
+   -34,
+   "middle"
+  ]
+ }
+}

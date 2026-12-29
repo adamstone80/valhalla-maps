@@ -1,0 +1,29 @@
+{
+ "name": "Hades VIII: Torment of the Wicked",
+ "seed": 38,
+ "terrain": "rock",
+ "levels": [
+  "Upper level",
+  "Lower level"
+ ],
+ "labels": {
+  "center_room2": [
+   "Centre",
+   0,
+   56,
+   "middle"
+  ],
+  "death_trap": [
+   "DEATH TRAP",
+   0,
+   56,
+   "middle"
+  ],
+  "queens_lair": [
+   "Queen Jezebel",
+   0,
+   56,
+   "middle"
+  ]
+ }
+}
