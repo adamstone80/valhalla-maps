@@ -102,6 +102,8 @@ Surveyed in game on 29 December 2026 (zones farm, farm1, farm2 and farm3 on one 
 
 Surveyed in game on 29 December 2026: 205 rooms, shown in 3D and 2D, with the first room of each neighbouring zone. Connections into the two secret rooms are not drawn.
 
+**2D Parchment map:** https://adamstone80.github.io/valhalla-maps/midgaard/parchment/ (a hand-drawn style chart, also linked from the Midgaard page).
+
 ## Rebuilding
 
 ```

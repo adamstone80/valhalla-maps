@@ -27,6 +27,19 @@ ZONES = {"gremlin": ("Barnham's farm, overrun by gremlins and grumpkins, and the
          "farm": ("Orchards, crops, barns, pastures, meadows and the pond", "farm_6@farm")}
 LINKS = {"udgaard", "haon_dor", "toy", "clan_bus", "fields", "ogre1", "elfdom", "halfzon", "forest", "ogre", "wcastle", "blcastle", "warntz", "neptune", "midgaard", "ratswarf", "farm"}  # neighbour folders that have a map to link to
 V = {"n": (0, 1), "s": (0, -1), "e": (1, 0), "w": (-1, 0)}
+def link_parchment(zone):
+    """Add the '2D Parchment map' view button to zones that have one."""
+    if not os.path.exists(f"{HERE}/{zone}/parchment/index.html"):
+        return
+    page = f"{HERE}/{zone}/index.html"
+    html = open(page).read()
+    tab = '<button class="tab" data-mode="3d">3D</button>'
+    link = '<a class="tab" style="text-decoration:none" href="parchment/">2D Parchment map</a>'
+    if link not in html:
+        assert tab in html
+        open(page, "w").write(html.replace(tab, tab + link, 1))
+
+
 def flags(s):
     f = set(s.split()) if s != "NOBITS" else set()
     return {"tele": not f & {"no-teleport", "no-teleport-to"}, "summon": not f & {"no-summon", "no-summon-from"},
@@ -63,3 +76,4 @@ for zone in sys.argv[1:] or list(ZONES):
                         "--keep", "--zone", D["title"], "--short", D["title"], "--subtitle", sub,
                         "--note", f"Unofficial fan map from an in-game survey of {D.get('date', '29 December 2026' if zone == 'gremlin' else '28 December 2026')}. Monsters wander. The game is the final word.", *bent],
                        check=True, env={**os.environ, "NODE_DIR": HERE})
+        link_parchment(zone)
