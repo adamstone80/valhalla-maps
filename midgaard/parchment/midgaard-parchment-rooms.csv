@@ -1,0 +1,206 @@
+room,roomname,x,y,where
+accuse_room@midgaard,The Cityguard Office,1940,1335,chart
+armour_shop@midgaard,The Armourer's,1140,2028,chart
+baker_shop@midgaard,The Baker's,1060,1461,chart
+baker_st1@midgaard,Baker Street,1060,1083,chart
+baker_st2@midgaard,Baker Street,1060,768,chart
+bank@midgaard,The Bank,2020,2343,chart
+boat_bridge@midgaard,The Boat Bridge,1140,1650,chart
+boat_shop@midgaard,The Boat Shop,900,1524,chart
+bsmith_shop@midgaard,The Blacksmith's,1460,2154,chart
+butcher_shop@midgaard,The Butcher's,2260,1461,chart
+carp_shop@midgaard,The Carpenter's,1220,2217,chart
+col_rd1@midgaard,Colosseum Road,1300,1839,chart
+col_rd2@midgaard,Colosseum Road,1300,2280,chart
+col_rd3@midgaard,Colosseum Road,1300,2406,chart
+col_rd4@midgaard,Colosseum Road,1300,2469,chart
+col_rd5@midgaard,Colosseum Road,1300,2532,chart
+col_sq1@midgaard,Colosseum Square,1220,2028,chart
+col_sq2@midgaard,Colosseum Square,1300,2028,chart
+col_sq3@midgaard,Colosseum Square,1380,2028,chart
+col_sq4@midgaard,Colosseum Square,1380,2091,chart
+col_sq5@midgaard,Colosseum Square,1380,2154,chart
+col_sq6@midgaard,Colosseum Square,1300,2154,chart
+col_sq7@midgaard,Colosseum Square,1220,2154,chart
+col_sq8@midgaard,Colosseum Square,1220,2091,chart
+crypt@midgaard,Cathedral Crypt,420,3880,panel
+cth_altar@midgaard,Cathedral Altar,1620,768,chart
+cth_e_aisle@midgaard,The Eastern Aisle,1700,831,chart
+cth_entrance@midgaard,Cathedral Entrance,1620,957,chart
+cth_n_stairs1@midgaard,A Narrow Stairway,1700,768,chart
+cth_n_stairs2@midgaard,A Narrow Stairway,860,3640,panel
+cth_n_stairs3@midgaard,A Narrow Stairway,860,3520,panel
+cth_n_tower@midgaard,The Northern Belfry,860,3400,panel
+cth_nave@midgaard,Cathedral Nave,1620,831,chart
+cth_road@midgaard,Cathedral Road,1620,579,chart
+cth_sanctum@midgaard,Inner Sanctum,1620,705,chart
+cth_se_stairs1@midgaard,A Narrow Stairway,640,3640,panel
+cth_se_stairs2@midgaard,A Narrow Stairway,640,3520,panel
+cth_se_tower@midgaard,The Southeast Belfry,640,3400,panel
+cth_square1@midgaard,Cathedral Square,1620,1083,chart
+cth_square2@midgaard,By the southeast tower of the Cathedral,1780,1083,chart
+cth_square3@midgaard,On the east side of the Cathedral,1780,957,chart
+cth_square4@midgaard,Northeast of the Cathedral,1780,642,chart
+cth_square5@midgaard,North of the Cathedral,1620,642,chart
+cth_square6@midgaard,Northwest of the Cathedral,1460,642,chart
+cth_square7@midgaard,On the west side of the Cathedral,1460,957,chart
+cth_square8@midgaard,By the southwest tower of the Cathedral,1460,1083,chart
+cth_sw_stairs1@midgaard,A Narrow Stairway,420,3640,panel
+cth_sw_stairs2@midgaard,A Narrow Stairway,420,3520,panel
+cth_sw_tower@midgaard,The Southwest Belfry,420,3400,panel
+cth_w_aisle@midgaard,The Western Aisle,1540,831,chart
+east_bridge@midgaard,On the East Bridge,2340,1650,chart
+elm_street1@midgaard,Elm Street,2180,2091,chart
+elm_street2@midgaard,Elm Street,2260,2091,chart
+engraver_back@midgaard,At Reejay's Engraving Removal Emporium,2750,3790,panel
+engraver_shop@midgaard,At Veejay's Engraving Workshop,2180,1524,chart
+fish_shop@midgaard,The Fishmonger's,1380,1524,chart
+glad_rd1@midgaard,Gladiator Road,820,2091,chart
+glad_rd2@midgaard,Gladiator Road,980,2091,chart
+glad_rd3@midgaard,Gladiator Road,1460,2091,chart
+glad_rd4@midgaard,Gladiator Road,1540,2091,chart
+greeng_shop@midgaard,The Greengrocer's,1300,1461,chart
+grub_barrel@midgaard,a barrel,2750,3880,panel
+grub_cellar1@midgaard,The Grubby Inn Wine Cellar,1060,3880,panel
+grub_cellar2@midgaard,The Grubby Inn Cellar,1230,3880,panel
+grub_cellar3@midgaard,The Grubby Inn Cellar,1400,3880,panel
+grub_closet@midgaard,a closet,1540,3880,panel
+grub_corr@midgaard,Madame's Place,1400,3640,panel
+grub_inn@midgaard,The Grubby Inn,900,1083,chart
+grub_joy1@midgaard,Room 1 at the Grubby Inn,1130,3640,panel
+grub_joy2@midgaard,Room 2 at the Grubby Inn,1260,3640,panel
+grub_joy3@midgaard,Room 3 at the Grubby Inn,1540,3640,panel
+grub_smug@midgaard,Filthy's Smug,820,1083,chart
+grunting_inn@midgaard,The Grunting Boar Inn,1700,1461,chart
+guard_dorm@midgaard,The Guard Dormitory,1860,1272,chart
+guard_skill@midgaard,The Guard Gym,1940,1209,chart
+guard_spell@midgaard,The Guard Lecture Room,2020,1272,chart
+guard_yard@midgaard,The Yard,1940,1272,chart
+in_egate@midgaard,Inside the East Gate of Midgaard,2340,1398,chart
+in_ngate@midgaard,Inside the North Gate of Midgaard,1620,516,chart
+in_sgate@midgaard,Inside the South Gate of Midgaard,1620,2595,chart
+in_wgate@midgaard,Inside the West Gate of Midgaard,660,1398,chart
+ironmon_shop@midgaard,The Ironmonger's,820,1461,chart
+jail@midgaard,The Jail,1860,1335,chart
+jandump@midgaard,The Grunting Janitor,1540,1461,chart
+jewel_shop@midgaard,The Jeweller's Shop,1860,2343,chart
+leather_shop@midgaard,The Leather Shop,2260,1335,chart
+mag_dormitory@midgaard,Magic School Dormitory,1870,3640,panel
+mag_hall@midgaard,Magic School Hall,1940,957,chart
+mag_lecture@midgaard,Lecture Room,1860,1020,chart
+mag_n_stair1@midgaard,Northern Stairway,1940,894,chart
+mag_n_stair2@midgaard,Northern Stairway,1740,3640,panel
+mag_n_tower@midgaard,Northern Tower of Magic Academy,1740,3520,panel
+mag_refectory@midgaard,Refectory,1860,894,chart
+mag_s_stair1@midgaard,Southern Stairway,1940,1020,chart
+mag_s_stair2@midgaard,Southern Stairway,2000,3640,panel
+mag_s_tower@midgaard,Southern Tower of Magic Academy,2000,3520,panel
+mag_yard@midgaard,The Magic School Yard,1860,957,chart
+magic_shop@midgaard,The Magic Shop,2180,831,chart
+main_st1@midgaard,Main Street,820,1398,chart
+main_st2@midgaard,Main Street,1060,1398,chart
+main_st3@midgaard,Main Street,1300,1398,chart
+main_st4@midgaard,Main Street,1940,1398,chart
+main_st5@midgaard,Main Street,2100,1398,chart
+main_st6@midgaard,Main Street,2260,1398,chart
+market_sq@midgaard,The Market Square,1620,1398,chart
+mdonate@midgaard,The Midgaard Donations Room,1540,705,chart
+mid_storage@midgaard,Storage Office,2100,2343,chart
+mortician_shop@midgaard,The Mortician's,1140,2154,chart
+n_prom1@midgaard,The Northern Promenade,1700,1587,chart
+n_prom2@midgaard,The Northern Promenade,2100,1587,chart
+n_prom3@midgaard,The Northern Promenade,2260,1587,chart
+palace_rd1@midgaard,Palace Road,1780,2343,chart
+palace_rd2@midgaard,Palace Road,1780,2406,chart
+palace_rd3@midgaard,Palace Road,1780,2469,chart
+palace_rd4@midgaard,Palace Road,1620,2469,chart
+palace_rd5@midgaard,Palace Road,1460,2469,chart
+palace_rd6@midgaard,Palace Road,1460,2406,chart
+palace_rd7@midgaard,Palace Road,1460,2343,chart
+palace_rd8@midgaard,Palace Road,1620,2532,chart
+palace_sq@midgaard,Palace Square,1620,2343,chart
+park1@midgaard,Park Entrance,1940,2028,chart
+park2@midgaard,The Park,1860,2028,chart
+park3@midgaard,Park Entrance,1860,2091,chart
+park4@midgaard,Park Entrance,1940,2154,chart
+park5@midgaard,The Park,2020,2154,chart
+park6@midgaard,Park Entrance,2020,2091,chart
+park7@midgaard,The Park,2020,1965,chart
+park8@midgaard,The Park,2100,1965,chart
+park9@midgaard,The Park,2100,2028,chart
+park_cafe@midgaard,Park Cafe,1860,2154,chart
+park_circle@midgaard,Stone Circle,1940,2091,chart
+park_pond@midgaard,Park Pond,2020,2028,chart
+park_rd1@midgaard,Park Road,1940,1902,chart
+park_rd2@midgaard,Park Road,1940,2343,chart
+park_rd3@midgaard,Park Road,1940,2406,chart
+park_rd4@midgaard,Park Road,1940,2469,chart
+park_rd5@midgaard,Park Road,1940,2532,chart
+penny_lane1@midgaard,Penny Lane,1700,2091,chart
+penny_lane2@midgaard,Penny Lane,1780,2091,chart
+pet_shop@midgaard,The Pet Shop,820,1335,chart
+postoffice@midgaard,The Post Office,2020,1524,chart
+rainbow_1@midgaard,On A Rainbow,2200,3640,panel
+rainbow_2@midgaard,On A Rainbow,2200,3520,panel
+rainbow_3@midgaard,On A Rainbow,2200,3400,panel
+rainbow_4@midgaard,On A Rainbow,2400,3400,panel
+rainbow_5@midgaard,On A Rainbow,2400,3520,panel
+reception@midgaard,The Reception,2600,3640,panel
+river1@midgaard,On the River in Midgaard,1140,1713,chart
+rn_001@midgaard,West Bridge,500,1398,chart
+rn_002@midgaard,Inside the Western Gate,580,1398,chart
+rn_007@midgaard,North Bridge,1620,390,chart
+rn_008@midgaard,Inside the Northern Gate,1620,453,chart
+rn_012@midgaard,Inside the Eastern Gate,2420,1398,chart
+rn_013@midgaard,East Bridge,2500,1398,chart
+rn_017@midgaard,Inside the Southern Gate,1620,2658,chart
+rn_018@midgaard,South Bridge,1620,2721,chart
+royal_av1@midgaard,Royal Avenue,1620,1461,chart
+royal_av2@midgaard,Royal Avenue,1620,1587,chart
+royal_av3@midgaard,Royal Avenue,1620,1776,chart
+royal_av4@midgaard,Royal Avenue,1620,1839,chart
+royal_av5@midgaard,Royal Avenue,1620,2091,chart
+royal_av6@midgaard,Royal Avenue,1620,2217,chart
+royal_bridge@midgaard,The Royal Bridge,1620,1650,chart
+s_prom1@midgaard,The Southern Promenade,1220,1776,chart
+s_prom2@midgaard,The Southern Promenade,1300,1776,chart
+s_prom3@midgaard,The Southern Promenade,1380,1776,chart
+s_prom4@midgaard,The Southern Promenade,1780,1776,chart
+s_prom5@midgaard,The Southern Promenade,1940,1776,chart
+s_prom6@midgaard,The Southern Promenade,2260,1776,chart
+stable2@midgaard,The Stable,2260,831,chart
+stall2@midgaard,The Stalls,2260,768,chart
+tack_shop2@midgaard,The Tack Shop,2260,894,chart
+tailor_shop@midgaard,The Tailor's,2180,1083,chart
+tailor_st1@midgaard,Tailor Street,2100,1083,chart
+tailor_st2@midgaard,Tailor Street,2100,831,chart
+tailor_st3@midgaard,Tailor Street,2100,1524,chart
+th_citizen@midgaard,The Hall of the Citizens,1380,1272,chart
+th_council@midgaard,The Council Hall,1300,1209,chart
+th_entrance@midgaard,The Town Hall Entrance,1300,1272,chart
+th_library@midgaard,The Town Library,1220,1272,chart
+thief_guild@midgaard,The Abandoned Original Thieves' Guild,2750,3700,panel
+wall_rd1@midgaard,Wall Road,660,1776,chart
+wall_rd10@midgaard,Wall Road,2340,831,chart
+wall_rd11@midgaard,Wall Road,2340,516,chart
+wall_rd12@midgaard,Wall Road,2100,516,chart
+wall_rd13@midgaard,Wall Road,1060,516,chart
+wall_rd14@midgaard,Wall Road,660,516,chart
+wall_rd15@midgaard,Wall Road,660,831,chart
+wall_rd16@midgaard,Wall Road,660,1587,chart
+wall_rd2@midgaard,Wall Road,660,2091,chart
+wall_rd3@midgaard,Wall Road,660,2595,chart
+wall_rd4@midgaard,Wall Road,1300,2595,chart
+wall_rd5@midgaard,Wall Road,1940,2595,chart
+wall_rd6@midgaard,Wall Road,2340,2595,chart
+wall_rd7@midgaard,Wall Road,2340,2091,chart
+wall_rd8@midgaard,Wall Road,2340,1776,chart
+wall_rd9@midgaard,Wall Road,2340,1587,chart
+wand_shop@midgaard,Randall's Shop of Wand and Stave Recharging,1220,2532,chart
+warehouse@midgaard,Abandoned Warehouse,1140,1524,chart
+weapon_shop@midgaard,The Weaponsmith's,1380,2217,chart
+west_bridge@midgaard,On the West Bridge,660,1650,chart
+wharf1@midgaard,The Wharf,900,1587,chart
+wharf2@midgaard,The Wharf,1140,1587,chart
+wharf3@midgaard,The Wharf,1380,1587,chart
+wiz_entrance@midgaard,A Dusty Entrance Hall,1940,1461,chart
